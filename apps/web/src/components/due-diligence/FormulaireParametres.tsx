@@ -135,7 +135,7 @@ export function FormulaireParametres({
     () => [
       {
         valeur: SOURCE_AVIS,
-        libelle: langue === "en" ? "Expert opinion (no evidence)" : "Avis d'expert (sans preuve)",
+        libelle: langue !== "fr" ? "Expert opinion (no evidence)" : "Avis d'expert (sans preuve)",
       },
       ...preuves.map((p) => ({
         valeur: p.id,

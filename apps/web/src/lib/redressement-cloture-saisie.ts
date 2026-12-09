@@ -35,7 +35,7 @@ export function corpsValidationCloture(
       ok: false,
       erreurs: {
         motif:
-          langue === "en"
+          langue !== "fr"
             ? `Reason too long (${RED_CLOTURE_MOTIF_MAX} characters at most).`
             : `Motif trop long (${RED_CLOTURE_MOTIF_MAX} caractères au plus).`,
       },

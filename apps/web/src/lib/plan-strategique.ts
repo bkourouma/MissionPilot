@@ -140,12 +140,12 @@ export function presentationStatutPlan(
   langue: Langue = "fr",
 ): PresentationStatutPlan {
   const base = STATUT_CONTENU_PLAN[statut];
-  return langue === "en" ? { ...base, ...STATUT_CONTENU_PLAN_EN[statut] } : base;
+  return langue !== "fr" ? { ...base, ...STATUT_CONTENU_PLAN_EN[statut] } : base;
 }
 
 export function libelleStatutContenu(statut: string, langue: Langue = "fr"): string {
   const connu = STATUT_CONTENU_PLAN[statut as StatutContenuPlan];
-  if (!connu) return langue === "en" ? "Unknown status" : "Statut inconnu";
+  if (!connu) return langue !== "fr" ? "Unknown status" : "Statut inconnu";
   return presentationStatutPlan(statut as StatutContenuPlan, langue).libelle;
 }
 
@@ -181,16 +181,16 @@ const TYPE_ELEMENT_PLAN_LIBELLES_EN: Record<TypeElementPlan, string> = {
 };
 
 export const libellePerspective = (p: unknown, langue: Langue = "fr") =>
-  (langue === "en" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES)[p as PerspectivePlan] ??
-  (langue === "en" ? "Perspective not specified" : "Perspective non précisée");
+  (langue !== "fr" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES)[p as PerspectivePlan] ??
+  (langue !== "fr" ? "Perspective not specified" : "Perspective non précisée");
 
 export const libelleStatutInitiative = (s: unknown, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_INITIATIVE_LIBELLES_EN : STATUT_INITIATIVE_LIBELLES)[
+  (langue !== "fr" ? STATUT_INITIATIVE_LIBELLES_EN : STATUT_INITIATIVE_LIBELLES)[
     s as StatutInitiative
-  ] ?? (langue === "en" ? "Status not specified" : "Statut non précisé");
+  ] ?? (langue !== "fr" ? "Status not specified" : "Statut non précisé");
 
 export const libelleType = (t: TypeElementPlan, langue: Langue = "fr") =>
-  (langue === "en" ? TYPE_ELEMENT_PLAN_LIBELLES_EN : TYPE_ELEMENT_PLAN_LIBELLES)[t] ?? t;
+  (langue !== "fr" ? TYPE_ELEMENT_PLAN_LIBELLES_EN : TYPE_ELEMENT_PLAN_LIBELLES)[t] ?? t;
 
 /** Nombre maximal de contenus par plan (API : 409 au-delà). */
 export const ELEMENTS_PLAN_MAX = 300;
@@ -198,7 +198,7 @@ export const ELEMENTS_PLAN_MAX = 300;
 export const MESSAGE_ELEMENTS_MAX = `Ce plan compte ${ELEMENTS_PLAN_MAX} contenus, le maximum : retirez ou regroupez des contenus existants plutôt que d'en ajouter.`;
 
 export const messageElementsMax = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? `This plan has ${ELEMENTS_PLAN_MAX} items, the maximum: remove or merge existing items rather than adding more.`
     : MESSAGE_ELEMENTS_MAX;
 
@@ -213,7 +213,7 @@ export const DEVISES_PLAN: readonly { valeur: Devise; libelle: string }[] = [
 ];
 
 export const devisesPlan = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? [
         { valeur: "XOF" as Devise, libelle: "CFA franc (WAEMU, XOF)" },
         { valeur: "XAF" as Devise, libelle: "CFA franc (CEMAC, XAF)" },
@@ -236,7 +236,7 @@ export function optionsHorizon(langue: Langue = "fr") {
     .map((h) => ({
       valeur: String(h),
       libelle:
-        langue === "en"
+        langue !== "fr"
           ? `${h} years${h === HORIZON_PLAN.defaut ? " (default)" : ""}`
           : `${h} ans${h === HORIZON_PLAN.defaut ? " (par défaut)" : ""}`,
     }));
@@ -292,9 +292,9 @@ export function libelleElement(
 ): string {
   const titre = lireTexte(e.donnees, "titre");
   const type = libelleType(e.type, langue);
-  const guillemets = (x: string) => (langue === "en" ? `\u201c${x}\u201d` : `« ${x} »`);
+  const guillemets = (x: string) => (langue !== "fr" ? `\u201c${x}\u201d` : `« ${x} »`);
   const base = titre ? `${type} ${guillemets(titre)}` : type;
-  return e.retire ? `${base} ${langue === "en" ? "(removed)" : "(retiré)"}` : base;
+  return e.retire ? `${base} ${langue !== "fr" ? "(removed)" : "(retiré)"}` : base;
 }
 
 /** « Version 3 · Validé · par Awa Koné · 12 janv. 2027 à 14:05 ». */
@@ -302,7 +302,7 @@ export function libelleVersionElement(
   v: Pick<VersionElementPlan, "version" | "statut_contenu" | "auteur_nom" | "cree_le">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu, langue)} · by ${v.auteur_nom} · ${formaterDateHeure(v.cree_le, undefined, langue)}`;
   }
   return `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu)} · par ${v.auteur_nom} · ${formaterDateHeure(v.cree_le)}`;
@@ -351,7 +351,7 @@ export const MESSAGE_MISSION_CLOTUREE =
   "La mission est clôturée : le plan reste consultable mais ne se modifie plus.";
 
 export const messageMissionCloturee = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? "The engagement is closed: the plan can still be viewed but can no longer be edited."
     : MESSAGE_MISSION_CLOTUREE;
 
@@ -392,7 +392,7 @@ export function raisonValidationElement(
   const d = droitsPlan(ctx);
   if (!d.valider || e.statut_contenu === "valide") return null;
   if (!d.dispense && e.auteur_id === ctx.utilisateurId) {
-    return langue === "en" ? RAISON_AUTEUR_CONTENU_EN : RAISON_AUTEUR_CONTENU;
+    return langue !== "fr" ? RAISON_AUTEUR_CONTENU_EN : RAISON_AUTEUR_CONTENU;
   }
   return null;
 }
@@ -411,7 +411,7 @@ export function raisonValidationModele(
   const d = droitsPlan(ctx);
   if (!d.valider || v.validation) return null;
   if (!d.dispense && v.cree_par === ctx.utilisateurId) {
-    return langue === "en" ? RAISON_AUTEUR_MODELE_EN : RAISON_AUTEUR_MODELE;
+    return langue !== "fr" ? RAISON_AUTEUR_MODELE_EN : RAISON_AUTEUR_MODELE;
   }
   return null;
 }
@@ -508,7 +508,7 @@ export function manquesPartage(
   for (const e of plan.elements) {
     if (e.statut_contenu !== "valide") {
       manques.push(
-        langue === "en"
+        langue !== "fr"
           ? `${libelleElement(e, langue)}: version ${e.version} with status \u201c${libelleStatutContenu(e.statut_contenu, langue)}\u201d, to be approved.`
           : `${libelleElement(e)} : version ${e.version} au statut « ${libelleStatutContenu(e.statut_contenu)} », à faire valider.`,
       );
@@ -534,7 +534,7 @@ export function messageEcriture(
   partageRetire: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const statutEn = libelleStatutContenu(e.statut_contenu, langue);
     const baseEn = {
       creation: `Content added (version ${e.version}, status \u201c${statutEn}\u201d): it must be approved by an engagement lead.`,
@@ -567,7 +567,7 @@ export const AVERTISSEMENT_PARTAGE_EN =
   "This plan is shared with the client. Any change (new content, new version, removal, new financial model version) immediately withdraws this sharing: everything must be approved and then shared again.";
 
 export const avertissementPartage = (langue: Langue = "fr") =>
-  langue === "en" ? AVERTISSEMENT_PARTAGE_EN : AVERTISSEMENT_PARTAGE;
+  langue !== "fr" ? AVERTISSEMENT_PARTAGE_EN : AVERTISSEMENT_PARTAGE;
 
 // --- Messages d'erreur ------------------------------------------------------------------------
 
@@ -606,7 +606,7 @@ export function messagePlan(
   action: ActionPlan = "rediger",
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (e instanceof ErreurApi) {
     if (e.code === "VALIDATION_REQUISE") {
       return en ? `Segregation of duties: ${e.message}` : `Séparation des tâches : ${e.message}`;

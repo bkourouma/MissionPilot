@@ -92,7 +92,7 @@ export default async function PageEnvoi({
         <dl className="mp-liste-def">
           <div>
             <dt>{t("Mode de réponse", "Response mode")}</dt>
-            <dd>{`${libelleMode(envoi.mode, langue)}${t(" : ", ": ")}${(langue === "en" ? AIDE_MODE_EN : AIDE_MODE)[envoi.mode] ?? ""}`}</dd>
+            <dd>{`${libelleMode(envoi.mode, langue)}${t(" : ", ": ")}${(langue !== "fr" ? AIDE_MODE_EN : AIDE_MODE)[envoi.mode] ?? ""}`}</dd>
           </div>
           <div>
             <dt>{t("Réponses soumises", "Submitted responses")}</dt>

@@ -60,7 +60,7 @@ export function raisonSansEcriture(
   roles: readonly Role[],
   langue: Langue = "fr",
 ): string {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   if (mission.statut === "cloturee") {
     return t(
       "La mission est clôturée : le dossier de redressement est en lecture seule.",
@@ -121,7 +121,7 @@ export function validationCauses(
       proposee: true,
       autorisee: false,
       raison:
-        langue === "en" ? TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS_EN : TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS,
+        langue !== "fr" ? TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS_EN : TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS,
     };
   }
   return { proposee: true, autorisee: true, raison: null };

@@ -71,7 +71,7 @@ export const MESSAGES_ERREURS_IA: Readonly<Record<string, string>> = {
 /** Message affichable d'une erreur d'appel IA (toujours en français). */
 export function messageErreurIa(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e);
-  const fixe = (langue === "en" ? MESSAGES_ERREURS_IA_EN : MESSAGES_ERREURS_IA)[e.code];
+  const fixe = (langue !== "fr" ? MESSAGES_ERREURS_IA_EN : MESSAGES_ERREURS_IA)[e.code];
   if (fixe) return fixe;
   // Refus explicites de l'API (séparation des tâches, fournisseur, quota journalier
   // QUOTA_IA_UTILISATEUR dont le nombre vient de l'API) : son message précis.
@@ -94,7 +94,7 @@ export function erreurTestConnexion(
   langue: Langue = "fr",
 ): { titre: string; message: string } {
   const code = e instanceof ErreurApi ? e.code : null;
-  const en = langue === "en";
+  const en = langue !== "fr";
   const titre =
     code === "CLE_IA_ILLISIBLE"
       ? en

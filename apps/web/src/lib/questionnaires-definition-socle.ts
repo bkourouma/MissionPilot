@@ -58,10 +58,10 @@ export const libelleEchelleType = (
   langue: Langue = "fr",
 ) =>
   id === "accord"
-    ? langue === "en"
+    ? langue !== "fr"
       ? "Agreement scale"
       : "Échelle d'accord"
-    : langue === "en"
+    : langue !== "fr"
       ? "Maturity scale"
       : "Échelle de maturité";
 export type ModeleQuestion = (typeof MODELES_QUESTION)[number];
@@ -102,7 +102,7 @@ export const MODELE_QUESTION_EN: Record<ModeleQuestion, { libelle: string; aide:
 
 /** Libellé et aide d'un type de question dans la langue demandée. */
 export const modeleQuestionTexte = (m: ModeleQuestion, langue: Langue = "fr") =>
-  (langue === "en" ? MODELE_QUESTION_EN : MODELE_QUESTION)[m];
+  (langue !== "fr" ? MODELE_QUESTION_EN : MODELE_QUESTION)[m];
 
 export const estModeleQuestion = (v: string): v is ModeleQuestion =>
   (MODELES_QUESTION as readonly string[]).includes(v);

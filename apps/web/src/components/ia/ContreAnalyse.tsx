@@ -206,7 +206,7 @@ function ResultatRevue({ revue }: { revue: RevueContradictoire }) {
           const items = c[s.cle];
           return (
             <div key={s.cle} className="mp-contre-analyse__section">
-              <h5>{`${langue === "en" ? SECTIONS_REVUE_EN[s.cle].titre : s.titre} (${items.length})`}</h5>
+              <h5>{`${langue !== "fr" ? SECTIONS_REVUE_EN[s.cle].titre : s.titre} (${items.length})`}</h5>
               {items.length === 0 ? (
                 <p className="mp-texte-petit mp-texte-doux">{t("Aucune.", "None.")}</p>
               ) : (

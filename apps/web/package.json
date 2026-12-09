@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "i18n:catalogues": "node ../../scripts/i18n-construire-catalogues.cjs",
+    "predev": "pnpm i18n:catalogues",
     "dev": "next dev -p 3100",
+    "prebuild": "pnpm i18n:catalogues",
     "build": "next build",
     "start": "next start -p 3100",
     "typecheck": "tsc --noEmit",

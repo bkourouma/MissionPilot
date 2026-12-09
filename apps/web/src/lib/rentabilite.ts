@@ -54,7 +54,7 @@ export const NIVEAU_RENTABILITE_LIBELLES_EN: Record<NiveauRentabilite, string> =
 };
 
 export const libelleNiveauRentabilite = (n: NiveauRentabilite, langue: Langue = "fr") =>
-  (langue === "en" ? NIVEAU_RENTABILITE_LIBELLES_EN : NIVEAU_RENTABILITE_LIBELLES)[n];
+  (langue !== "fr" ? NIVEAU_RENTABILITE_LIBELLES_EN : NIVEAU_RENTABILITE_LIBELLES)[n];
 
 export const OPTIONS_NIVEAUX_RENTABILITE = NIVEAUX_RENTABILITE.map((n) => ({
   valeur: n,

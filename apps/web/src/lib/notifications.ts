@@ -44,7 +44,7 @@ export function lienNotification(lien: string | null | undefined): string | null
 
 /** Nom accessible de la cloche : « Notifications, 3 non lues ». */
 export function libelleCloche(nonLues: number | null, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (nonLues === null || nonLues <= 0) return "Notifications, none unread";
     return `Notifications, ${nonLues} unread`;
   }

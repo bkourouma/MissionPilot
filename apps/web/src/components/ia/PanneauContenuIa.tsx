@@ -589,7 +589,7 @@ function TracabiliteIa({ g }: { g: GenerationIa }) {
               <ul className="mp-liste-simple">
                 {g.sources.map((s) => (
                   <li key={`${s.type}-${s.id}`}>
-                    {`${(langue === "en" ? TYPE_SOURCE_IA_LIBELLES_EN : TYPE_SOURCE_LIBELLES)[s.type] ?? s.type}${t(" : ", ": ")}${s.libelle}`}
+                    {`${(langue !== "fr" ? TYPE_SOURCE_IA_LIBELLES_EN : TYPE_SOURCE_LIBELLES)[s.type] ?? s.type}${t(" : ", ": ")}${s.libelle}`}
                   </li>
                 ))}
               </ul>

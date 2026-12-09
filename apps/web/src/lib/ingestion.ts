@@ -209,7 +209,7 @@ const LIBELLES_CONFUSION_OCR_EN: Record<ConfusionOcr, string> = {
 export const LIBELLES_FORMAT: Record<FormatIngestion, string> = { pdf: "PDF", xlsx: "Excel" };
 
 export function libelleStatutDocument(s: StatutDocumentIngestion, langue: Langue = "fr"): string {
-  return (langue === "en" ? STATUT_DOCUMENT_EN : STATUT_DOCUMENT)[s]?.libelle ?? s;
+  return (langue !== "fr" ? STATUT_DOCUMENT_EN : STATUT_DOCUMENT)[s]?.libelle ?? s;
 }
 
 export function tonaliteStatutDocument(s: StatutDocumentIngestion): TonaliteStatut {
@@ -221,7 +221,7 @@ export function libelleResultat(
   r: ResultatIngestion | null | undefined,
   langue: Langue = "fr",
 ): string {
-  return r ? ((langue === "en" ? LIBELLES_RESULTAT_EN : LIBELLES_RESULTAT)[r] ?? r) : "—";
+  return r ? ((langue !== "fr" ? LIBELLES_RESULTAT_EN : LIBELLES_RESULTAT)[r] ?? r) : "—";
 }
 
 /** Le texte des pages de ce document a été purgé (les références de page restent valables). */
@@ -230,18 +230,18 @@ export function textePurge(doc: { texte_purge_le?: string | null } | null | unde
 }
 
 export function libelleUsage(u: UsageIngestion, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_USAGE_EN : LIBELLES_USAGE_INGESTION)[u] ?? u;
+  return (langue !== "fr" ? LIBELLES_USAGE_EN : LIBELLES_USAGE_INGESTION)[u] ?? u;
 }
 
 export function libelleMethode(
   m: MethodeExtraction | null | undefined,
   langue: Langue = "fr",
 ): string {
-  return m ? ((langue === "en" ? LIBELLES_METHODE_EN : LIBELLES_METHODE)[m] ?? m) : "—";
+  return m ? ((langue !== "fr" ? LIBELLES_METHODE_EN : LIBELLES_METHODE)[m] ?? m) : "—";
 }
 
 export function libelleStatutExtraction(s: StatutExtraction, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_STATUT_EXTRACTION_EN : LIBELLES_STATUT_EXTRACTION)[s] ?? s;
+  return (langue !== "fr" ? LIBELLES_STATUT_EXTRACTION_EN : LIBELLES_STATUT_EXTRACTION)[s] ?? s;
 }
 
 /** Message lisible d'un code d'erreur d'ingestion ; repli sur l'erreur interne pour un code inconnu. */
@@ -265,7 +265,7 @@ export function aideErreurIngestion(
 
 /** Libellé d'une confusion de lecture : « lettre O lue pour le chiffre 0 ». */
 export function libelleConfusionOcr(c: ConfusionOcr, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_CONFUSION_OCR_EN : LIBELLES_CONFUSION_OCR)[c] ?? c;
+  return (langue !== "fr" ? LIBELLES_CONFUSION_OCR_EN : LIBELLES_CONFUSION_OCR)[c] ?? c;
 }
 
 /** Confusions en clair, séparées par un point-virgule ; « — » s'il n'y en a pas. */
@@ -274,7 +274,7 @@ export function decrireConfusionsOcr(
   langue: Langue = "fr",
 ): string {
   const l = (confusions ?? []).map((c) => libelleConfusionOcr(c, langue));
-  return l.length === 0 ? "—" : l.join(langue === "en" ? "; " : " ; ");
+  return l.length === 0 ? "—" : l.join(langue !== "fr" ? "; " : " ; ");
 }
 
 export function libelleErreurIngestion(
@@ -282,7 +282,7 @@ export function libelleErreurIngestion(
   langue: Langue = "fr",
 ): string | null {
   if (!code) return null;
-  const table = langue === "en" ? LIBELLES_ERREUR_INGESTION_EN : LIBELLES_ERREUR_INGESTION;
+  const table = langue !== "fr" ? LIBELLES_ERREUR_INGESTION_EN : LIBELLES_ERREUR_INGESTION;
   return table[code as CodeErreurIngestion] ?? table.ERREUR_INTERNE;
 }
 
@@ -318,7 +318,7 @@ export function formaterTaille(octets: number, langue: Langue = "fr"): string {
   if (!Number.isFinite(octets) || octets < 0) return "—";
   const nf = (v: number) =>
     new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 1 }).format(v);
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (octets < 1024) return `${Math.round(octets)} ${en ? "B" : "o"}`;
   if (octets < 1024 * 1024) return `${nf(octets / 1024)} ${en ? "KB" : "Ko"}`;
   return `${nf(octets / (1024 * 1024))} ${en ? "MB" : "Mo"}`;
@@ -333,7 +333,7 @@ export function formaterConfiancePage(pm: number | null | undefined): string {
 /** Taille d'une page pour la liste : « 1 240 caractères ». */
 export function formaterCaracteres(n: number, langue: Langue = "fr"): string {
   const nombre = new Intl.NumberFormat(LOCALES_INTL[langue]).format(n);
-  return langue === "en"
+  return langue !== "fr"
     ? `${nombre} character${n > 1 ? "s" : ""}`
     : `${nombre} caractère${n > 1 ? "s" : ""}`;
 }
@@ -423,7 +423,7 @@ export const TEXTE_SCAN_OCR_EN =
 
 /** Rappel des limites, affiché près du champ fichier. */
 export function aideLimitesIngestion(langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return (
       `PDF with text (${mo(PLAFONDS_INGESTION.tailleOctetsPdf)} MB and ${PLAFONDS_INGESTION.pagesMax} pages at most) ` +
       `or Excel .xlsx workbook (${mo(PLAFONDS_INGESTION.tailleOctetsXlsx)} MB at most). ` +

@@ -33,7 +33,7 @@ export async function ClotureControles({ contenu }: { contenu: RedClotureContenu
           {contenu.controles.map((c) => (
             <li key={c.code}>
               <span className="mp-clo-controles__libelle">
-                {langue === "en" ? libelleControle(c.code, langue) : c.libelle}
+                {langue !== "fr" ? libelleControle(c.code, langue) : c.libelle}
               </span>
               <BadgeStatut tonalite="neutre" sansIcone>
                 {c.bloquant ? t("Bloquant", "Blocking") : t("Informatif", "Informational")}

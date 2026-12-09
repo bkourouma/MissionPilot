@@ -47,7 +47,7 @@ export function FichierJoint({ fichier: f, prefixe, contexte }: FichierJointProp
             href={hrefFichier(f.id, "inline")}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`${langue === "en" ? "Open" : "Ouvrir"} ${f.nom}${suffixe} ${langue === "en" ? "(new tab)" : "(nouvel onglet)"}`}
+            aria-label={`${langue !== "fr" ? "Open" : "Ouvrir"} ${f.nom}${suffixe} ${langue !== "fr" ? "(new tab)" : "(nouvel onglet)"}`}
           >
             <Icone nom="oeil" taille={18} />
             <span>
@@ -61,7 +61,7 @@ export function FichierJoint({ fichier: f, prefixe, contexte }: FichierJointProp
           target="_blank"
           rel="noopener noreferrer"
           download={f.nom}
-          aria-label={`${langue === "en" ? "Download" : "Télécharger"} ${f.nom}${suffixe}`}
+          aria-label={`${langue !== "fr" ? "Download" : "Télécharger"} ${f.nom}${suffixe}`}
         >
           <Icone nom="telechargement" taille={18} />
           <span>

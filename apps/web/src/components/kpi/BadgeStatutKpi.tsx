@@ -19,7 +19,7 @@ export function BadgeStatutKpi({ statut, prefixe, langue = "fr" }: BadgeStatutKp
   return (
     <BadgeStatut tonalite={s.tonalite}>
       <span className="mp-visuellement-cache">
-        {prefixe ?? (langue === "en" ? "Status: " : "Statut : ")}
+        {prefixe ?? (langue !== "fr" ? "Status: " : "Statut : ")}
       </span>
       {s.libelle}
     </BadgeStatut>

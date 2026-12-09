@@ -35,7 +35,7 @@ export const CONTROLE_LIBELLES_EN: Record<ParametresTemps["controle_capacite"], 
 };
 
 export const libelleControle = (c: ParametresTemps["controle_capacite"], langue: Langue = "fr") =>
-  (langue === "en" ? CONTROLE_LIBELLES_EN : CONTROLE_LIBELLES)[c];
+  (langue !== "fr" ? CONTROLE_LIBELLES_EN : CONTROLE_LIBELLES)[c];
 
 export function validerParametresTemps(
   s: {
@@ -109,17 +109,21 @@ export interface PeriodeTemps {
   motif_reouverture?: string | null;
 }
 
-const NOMS_MOIS = {
+const NOMS_MOIS_EN = new Intl.DateTimeFormat(LOCALES_INTL.en, {
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
+const NOMS_MOIS: Record<Langue, Intl.DateTimeFormat> = {
   fr: new Intl.DateTimeFormat(LOCALES_INTL.fr, {
     month: "long",
     year: "numeric",
     timeZone: "UTC",
   }),
-  en: new Intl.DateTimeFormat(LOCALES_INTL.en, {
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  }),
+  en: NOMS_MOIS_EN,
+  es: NOMS_MOIS_EN,
+  ar: NOMS_MOIS_EN,
 };
 
 /** « 2026-09 » → « Septembre 2026 ». */
@@ -153,7 +157,7 @@ export const STATUT_PERIODE_EN: Record<
 };
 
 export const statutPeriode = (s: PeriodeTemps["statut"], langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_PERIODE_EN : STATUT_PERIODE)[s];
+  (langue !== "fr" ? STATUT_PERIODE_EN : STATUT_PERIODE)[s];
 
 /**
  * Actions sur un mois : clôturer un mois terminé et ouvert (temps.cloturer) ; rouvrir un mois
@@ -195,7 +199,7 @@ export const STATUT_CORRECTION_EN: Record<
 };
 
 export const statutCorrection = (s: StatutCorrection, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CORRECTION_EN : STATUT_CORRECTION)[s];
+  (langue !== "fr" ? STATUT_CORRECTION_EN : STATUT_CORRECTION)[s];
 
 export interface Correction {
   id: string;

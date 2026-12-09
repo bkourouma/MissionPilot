@@ -148,7 +148,7 @@ export function ResultatMarche({
 }) {
   const t = useT();
   const langue = useLangue();
-  const etages = langue === "en" ? ETAGES_EN : ETAGES;
+  const etages = langue !== "fr" ? ETAGES_EN : ETAGES;
   const etageDefaut = t("Étage", "Tier");
   return (
     <div className="mp-dd-pile">

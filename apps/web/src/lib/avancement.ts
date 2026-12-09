@@ -180,7 +180,7 @@ export const aucunRapportPortail = {
 
 /** Versions anglaises des libellés ci-dessus, regroupées pour les appelants. */
 export function libellesAvancement(langue: Langue = "fr") {
-  if (langue !== "en") {
+  if (langue === "fr") {
     return {
       mentionVisibiliteClient: MENTION_VISIBILITE_CLIENT,
       libelleBrouillonIa: LIBELLE_BROUILLON_IA,
@@ -220,7 +220,7 @@ export const libelleSemaineRapport = (
 ): string => {
   const d = lireDate(r.semaine);
   const f = lireDate(r.semaine_fin);
-  if (langue !== "en" || !d || !f) return libelleSemaine(r.semaine, r.semaine_fin);
+  if (langue === "fr" || !d || !f) return libelleSemaine(r.semaine, r.semaine_fin);
   const fmt = (o: Intl.DateTimeFormatOptions) =>
     new Intl.DateTimeFormat(LOCALES_INTL.en, { ...o, timeZone: "UTC" });
   const memeMois = d.getUTCMonth() === f.getUTCMonth() && d.getUTCFullYear() === f.getUTCFullYear();
@@ -298,7 +298,7 @@ export function statutKpiAvancement(
   langue: Langue = "fr",
 ): Libelle {
   const base = STATUT_KPI_AVANCEMENT[statut];
-  return langue === "en" ? { ...base, libelle: LIBELLES_KPI_EN[statut] } : base;
+  return langue !== "fr" ? { ...base, libelle: LIBELLES_KPI_EN[statut] } : base;
 }
 
 export const LIBELLES_FAIT_SAILLANT: Record<
@@ -326,7 +326,7 @@ export const LIBELLES_FAIT_SAILLANT_EN: Record<keyof typeof LIBELLES_FAIT_SAILLA
 export const libelleFaitSaillant = (
   code: keyof typeof LIBELLES_FAIT_SAILLANT,
   langue: Langue = "fr",
-): string => (langue === "en" ? LIBELLES_FAIT_SAILLANT_EN[code] : LIBELLES_FAIT_SAILLANT[code]);
+): string => (langue !== "fr" ? LIBELLES_FAIT_SAILLANT_EN[code] : LIBELLES_FAIT_SAILLANT[code]);
 
 /** Valeur de KPI avec son unité, « — » si absente. */
 export function formaterValeurKpi(
@@ -508,7 +508,7 @@ export const estConflitVersion = (e: unknown): boolean =>
 /** Message affichable (français) pour une erreur d'appel. */
 export function messageAvancement(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const connu = (langue === "en" ? MESSAGES_AVANCEMENT_EN : MESSAGES_AVANCEMENT)[e.code];
+    const connu = (langue !== "fr" ? MESSAGES_AVANCEMENT_EN : MESSAGES_AVANCEMENT)[e.code];
     if (connu) return connu;
   }
   return messageErreur(e);

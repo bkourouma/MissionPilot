@@ -37,7 +37,7 @@ export function Trajectoire({
   const xr = x(realises);
   const depasse = atterrissage > budget;
   const libelle =
-    langue === "en"
+    langue !== "fr"
       ? `${formaterJours(realises, langue)} done of ${formaterJours(budget, langue)} budgeted, estimated landing at ${formaterJours(atterrissage, langue)}`
       : `${formaterJours(realises)} réalisés sur ${formaterJours(budget)} budgétés, atterrissage estimé à ${formaterJours(atterrissage)}`;
   return (

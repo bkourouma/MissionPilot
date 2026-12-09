@@ -68,7 +68,7 @@ export function resumePartages(
     elements.push({
       id: "missions",
       texte:
-        langue === "en"
+        langue !== "fr"
           ? `${nbMissions} shared engagement${nbMissions > 1 ? "s" : ""}`
           : pluriel(nbMissions, "mission partagée", "missions partagées"),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,
@@ -78,7 +78,7 @@ export function resumePartages(
     elements.push({
       id: "documents",
       texte:
-        langue === "en"
+        langue !== "fr"
           ? `${nbDocuments} document${nbDocuments > 1 ? "s" : ""} made available`
           : pluriel(nbDocuments, "document mis à disposition", "documents mis à disposition"),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,

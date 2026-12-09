@@ -39,12 +39,12 @@ import { obtenirSession } from "../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Dashboard" : "Tableau de bord" };
+  return { title: langue !== "fr" ? "Dashboard" : "Tableau de bord" };
 }
 
 export default async function TableauDeBord() {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { utilisateur } = await obtenirSession();
   const repartition = repartirModules(entreesAutorisees(utilisateur.roles), langue);
   // Semaine en cours (lundi au dimanche) ; jalons et feuilles évalués au plus tard aujourd'hui.

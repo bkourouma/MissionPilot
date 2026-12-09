@@ -21,7 +21,7 @@ export function BandeauSimule({ children }: BandeauSimuleProps) {
     <Alerte tonalite="info" annonce="aucune" titre={textesCanaux(langue).bandeauSimule}>
       {children ?? (
         <p>
-          {langue === "en"
+          {langue !== "fr"
             ? "Channels are simulators: neither WhatsApp, SMS nor any real operator is contacted, and only test numbers are accepted."
             : "Les canaux sont des simulateurs : ni WhatsApp, ni SMS, ni opérateur réel n'est contacté, et seuls des numéros de test sont acceptés."}
         </p>

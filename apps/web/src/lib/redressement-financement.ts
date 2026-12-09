@@ -125,13 +125,13 @@ const NATURE_FINANCEMENT_EN: Record<string, string> = {
 };
 
 export const libelleRatioCovenant = (r: RedCovenantRatio, langue: Langue = "fr") =>
-  langue === "en" ? (RATIO_COVENANT_EN[r] ?? r) : (RED_COVENANT_RATIO_LIBELLES[r] ?? r);
+  langue !== "fr" ? (RATIO_COVENANT_EN[r] ?? r) : (RED_COVENANT_RATIO_LIBELLES[r] ?? r);
 export const libelleStatutCovenant = (s: RedCovenantStatut, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_COVENANT_EN[s] ?? s) : (RED_COVENANT_STATUT_LIBELLES[s] ?? s);
+  langue !== "fr" ? (STATUT_COVENANT_EN[s] ?? s) : (RED_COVENANT_STATUT_LIBELLES[s] ?? s);
 export const libelleStatutFinancement = (s: RedFinancementStatut, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_FINANCEMENT_EN[s] ?? s) : (RED_FINANCEMENT_STATUT_LIBELLES[s] ?? s);
+  langue !== "fr" ? (STATUT_FINANCEMENT_EN[s] ?? s) : (RED_FINANCEMENT_STATUT_LIBELLES[s] ?? s);
 export const libelleNatureFinancement = (n: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (NATURE_FINANCEMENT_EN[n] ?? n)
     : ((RED_FINANCEMENT_NATURE_LIBELLES as Record<string, string>)[n] ?? n);
 
@@ -148,25 +148,25 @@ const TYPE_PERIODE_EN: Record<string, string> = { annee: "Years", semestre: "Hal
 const SENS_FINANCEMENT_EN: Record<string, string> = { emploi: "Uses", ressource: "Resources" };
 
 export const libelleFrequenceCovenant = (f: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (FREQUENCE_COVENANT_EN[f] ?? f)
     : ((RED_COVENANT_FREQUENCE_LIBELLES as Record<string, string>)[f] ?? f);
 export const libelleOperateurCovenant = (o: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (OPERATEUR_COVENANT_EN[o] ?? o)
     : ((RED_COVENANT_OPERATEUR_LIBELLES as Record<string, string>)[o] ?? o);
 export const libelleTypePeriodeFinancement = (p: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (TYPE_PERIODE_EN[p] ?? p)
     : ((RED_FINANCEMENT_TYPE_PERIODE_LIBELLES as Record<string, string>)[p] ?? p);
 export const libelleSensFinancement = (s: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (SENS_FINANCEMENT_EN[s] ?? s)
     : ((RED_FINANCEMENT_SENS_LIBELLES as Record<string, string>)[s] ?? s);
 
 /** Mention fixe des covenants (« constat arithmétique », jamais une qualification). */
 export const mentionCovenant = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? "Arithmetic observation of the accepted fiscal year's ratio against the entered threshold: it does not characterize the position under the financing agreement."
     : MENTION_COVENANT;
 
@@ -249,17 +249,17 @@ const MOIS = [
 export function libelleMois(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
-  return `${(langue === "en" ? MOIS_EN : MOIS)[Number(m[2]) - 1]} ${m[1]}`;
+  return `${(langue !== "fr" ? MOIS_EN : MOIS)[Number(m[2]) - 1]} ${m[1]}`;
 }
 
 /** « 2 semaines » / « 1 semaine » (semaines réalisées d'un mois). */
 export const libelleNombreSemaines = (n: number, langue: Langue = "fr") =>
-  `${n} ${langue === "en" ? "week" : "semaine"}${n > 1 ? "s" : ""}`;
+  `${n} ${langue !== "fr" ? "week" : "semaine"}${n > 1 ? "s" : ""}`;
 
 /** « semaines 3, 4 » / « semaine 3 » ; liste vide : « — ». */
 export function libelleSemainesTension(semaines: readonly number[], langue: Langue = "fr"): string {
   if (semaines.length === 0) return VALEUR_ABSENTE;
-  const mot = langue === "en" ? "week" : "semaine";
+  const mot = langue !== "fr" ? "week" : "semaine";
   return `${mot}${semaines.length > 1 ? "s" : ""} ${semaines.join(", ")}`;
 }
 
@@ -298,7 +298,7 @@ export function libelleExigenceCovenant(
   langue: Langue = "fr",
 ): string {
   const mot =
-    langue === "en"
+    langue !== "fr"
       ? c.operateur === "min"
         ? "At least"
         : "At most"
@@ -320,7 +320,7 @@ export function libelleRaisonCovenant(c: RedCovenantVue): string {
 
 /** Raison d'un covenant non calculable, dans la langue demandée. */
 export function libelleRaisonCovenantLangue(c: RedCovenantVue, langue: Langue = "fr"): string {
-  if (langue !== "en") return libelleRaisonCovenant(c);
+  if (langue === "fr") return libelleRaisonCovenant(c);
   const e = c.evaluation;
   if (e.raison === null) return "";
   if (e.raison === "ratio_non_calculable" && e.manquants.length > 0) {
@@ -332,7 +332,7 @@ export function libelleRaisonCovenantLangue(c: RedCovenantVue, langue: Langue = 
 /** Couverture en points de base de l'API : « 125 % » ; absente : « — ». */
 export function formaterCouverture(pb: number | null | undefined, langue: Langue = "fr"): string {
   if (typeof pb !== "number" || !Number.isFinite(pb)) return VALEUR_ABSENTE;
-  return langue === "en"
+  return langue !== "fr"
     ? `${formaterNombre(pb / 100, 1, langue)}%`
     : `${formaterNombre(pb / 100, 1)} %`;
 }

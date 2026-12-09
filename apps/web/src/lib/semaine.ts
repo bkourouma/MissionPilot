@@ -73,7 +73,14 @@ const formateurs = (langue: Langue) => ({
     timeZone: "UTC",
   }),
 });
-const FORMATEURS = { fr: formateurs("fr"), en: formateurs("en") };
+const FORMATEURS_EN = formateurs("en");
+// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
+const FORMATEURS: Record<Langue, ReturnType<typeof formateurs>> = {
+  fr: formateurs("fr"),
+  en: FORMATEURS_EN,
+  es: FORMATEURS_EN,
+  ar: FORMATEURS_EN,
+};
 
 function versDate(date: string): Date | null {
   const m = DATE_ISO.exec(date);
@@ -100,7 +107,7 @@ export function libelleJourCourt(date: string, langue: Langue = "fr"): string {
 export function libelleSemaine(debut: string, fin: string, langue: Langue = "fr"): string {
   const d = versDate(debut);
   const f = versDate(fin);
-  const en = langue === "en";
+  const en = langue !== "fr";
   const { JOUR_MOIS } = FORMATEURS[langue];
   if (!d || !f) return en ? `Week of ${debut} to ${fin}` : `Semaine du ${debut} au ${fin}`;
   const memeMois = d.getUTCMonth() === f.getUTCMonth() && d.getUTCFullYear() === f.getUTCFullYear();

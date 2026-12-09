@@ -136,7 +136,7 @@ function rang(index: string | undefined): number | null {
 
 /** Chemin d'hypothèse du moteur → libellé français (« effectifs[0].tauxChargesSociales »). */
 export function libelleChemin(chemin: string, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const LIB_HYP = en ? LIBELLES_HYPOTHESES_EN : LIBELLES_HYPOTHESES;
   const LIB_SOUS = en ? LIBELLES_SOUS_CHAMPS_EN : LIBELLES_SOUS_CHAMPS;
   const ELEM = en ? ELEMENTS_LISTE_EN : ELEMENTS_LISTE;
@@ -177,7 +177,7 @@ export function traduireMessageMoteur(message: string, langue: Langue = "fr"): s
     const technique = /[A-Z[.]/.test(jeton);
     const libelle = libelleChemin(jeton, langue);
     if (!technique || libelle === jeton) return jeton;
-    return langue === "en" ? `“${libelle}”` : `« ${libelle} »`;
+    return langue !== "fr" ? `“${libelle}”` : `« ${libelle} »`;
   });
 }
 
@@ -231,7 +231,7 @@ export function lireComparaison(
   if (x === null || y === null) {
     return {
       erreur:
-        langue === "en"
+        langue !== "fr"
           ? "Enter two version numbers (whole numbers starting at 1)."
           : "Indiquez deux numéros de version (nombres entiers à partir de 1).",
     };
@@ -239,7 +239,7 @@ export function lireComparaison(
   if (x === y) {
     return {
       erreur:
-        langue === "en"
+        langue !== "fr"
           ? "Choose two different versions to compare."
           : "Choisissez deux versions différentes à comparer.",
     };
@@ -255,7 +255,7 @@ export function noteTauxRoi(
   langue: Langue = "fr",
 ) {
   const taux = formaterPoints(r.taux_actualisation, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     return r.source_taux === "modele" && r.modele_version !== null
       ? `NPV at the discount rate of financial model version ${r.modele_version} (${taux}); year-0 cash flow (budget) is not discounted.`
       : `No financial model: NPV at the engine's starting discount rate (${taux}), to be confirmed by an expert; year-0 cash flow (budget) is not discounted.`;

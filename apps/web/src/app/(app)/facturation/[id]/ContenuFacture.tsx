@@ -30,7 +30,7 @@ import { montantVersSaisie } from "../../../../lib/saisie";
 
 const NBSP = " ";
 const pct = (n: number, langue: Langue) =>
-  langue === "en" ? formaterNombre(n, 4, langue) + "%" : formaterNombre(n, 4) + NBSP + "%";
+  langue !== "fr" ? formaterNombre(n, 4, langue) + "%" : formaterNombre(n, 4) + NBSP + "%";
 
 function libelleRemise(
   type: TypeRemise | null,

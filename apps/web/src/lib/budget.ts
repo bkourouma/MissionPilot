@@ -123,7 +123,7 @@ export const NATURE_LIBELLES_EN: Record<NatureLigneBudget, string> = {
 };
 
 export const libelleNature = (n: NatureLigneBudget, langue: Langue = "fr") =>
-  (langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
+  (langue !== "fr" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
 
 export const STATUT_ECART: Record<StatutEcart, { libelle: string; tonalite: TonaliteStatut }> = {
   ajoutee: { libelle: "Ajoutée", tonalite: "attention" },
@@ -140,11 +140,11 @@ export const STATUT_ECART_EN: Record<StatutEcart, { libelle: string; tonalite: T
 };
 
 export const statutEcart = (s: StatutEcart, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ECART_EN : STATUT_ECART)[s];
+  (langue !== "fr" ? STATUT_ECART_EN : STATUT_ECART)[s];
 
 /** Libellé court d'une version : « V1 — Budget initial (signé) ». */
 export const libelleVersion = (v: Pick<VersionBudget, "numero" | "type">, langue: Langue = "fr") =>
-  `V${v.numero} — ${(langue === "en" ? TYPE_VERSION_LIBELLES_EN : TYPE_VERSION_LIBELLES)[v.type]}`;
+  `V${v.numero} — ${(langue !== "fr" ? TYPE_VERSION_LIBELLES_EN : TYPE_VERSION_LIBELLES)[v.type]}`;
 
 export function etatVersion(
   v: Pick<VersionBudget, "figee" | "type">,

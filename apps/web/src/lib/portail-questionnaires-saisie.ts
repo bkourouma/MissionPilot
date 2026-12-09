@@ -125,7 +125,7 @@ function bornesNombre(
   langue: Langue = "fr",
 ): string {
   const u = unite ? `${NBSP}${unite}` : "";
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (min !== undefined && max !== undefined) {
       return `The value must be between ${formaterNombre(min, 4, langue)} and ${formaterNombre(max, 4, langue)}${u}.`;
     }
@@ -145,7 +145,7 @@ function bornesDate(
   max: string | undefined,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (min && max) {
       return `The date must be between ${formaterDate(min, undefined, langue)} and ${formaterDate(max, undefined, langue)}.`;
     }
@@ -164,7 +164,7 @@ function lireChoixMultiple(
   s: ValeurSaisie,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!Array.isArray(s)) {
     return s === null || s === undefined
       ? vide
@@ -193,7 +193,7 @@ function lireNumerique(
   s: ValeurSaisie,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const n = typeof s === "number" ? s : typeof s === "string" ? lireNombre(s) : null;
   if (n === null) return vide;
   if (!Number.isFinite(n)) {
@@ -227,7 +227,7 @@ export function lireSaisie(
   s: ValeurSaisie | undefined,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (s === undefined || s === null) return vide;
   switch (q.type) {
     case "likert":
@@ -501,7 +501,7 @@ export function reconcilier(
 // --- Contrôle avant l'envoi ----------------------------------------------------------------
 
 function messageObligatoire(q: QuestionQuestionnaire, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (q.type) {
       case "likert":
       case "choix_unique":
@@ -552,7 +552,7 @@ export function erreursAvantEnvoi(
   for (const q of questionsDe(def)) {
     if (!visibles.has(q.id)) continue;
     if (possede(conflits, q.id)) {
-      erreurs.push({ id: q.id, message: langue === "en" ? MESSAGE_CONFLIT_EN : MESSAGE_CONFLIT });
+      erreurs.push({ id: q.id, message: langue !== "fr" ? MESSAGE_CONFLIT_EN : MESSAGE_CONFLIT });
       continue;
     }
     const r = lireSaisie(q, propre(saisies, q.id), langue);
@@ -567,7 +567,7 @@ export function erreursAvantEnvoi(
 
 /** Aide sous un champ, construite d'après la question (bornes, nombre de choix, longueur). */
 export function aideChamp(q: QuestionQuestionnaire, langue: Langue = "fr"): string | null {
-  if (langue === "en") return aideChampEn(q);
+  if (langue !== "fr") return aideChampEn(q);
   switch (q.type) {
     case "choix_multiple": {
       const min = q.minSelections ?? 1;
@@ -643,7 +643,7 @@ export const longueurMax = (q: Extract<QuestionQuestionnaire, { type: "texte" }>
 /** Compteur de caractères : « 120 caractères sur 2 000 ». */
 export function compteurCaracteres(texte: string, max: number, langue: Langue = "fr"): string {
   const n = texte.trim().length;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${formaterNombre(n, 0, langue)} character${n > 1 ? "s" : ""} of ${formaterNombre(max, 0, langue)}`;
   }
   return `${formaterNombre(n, 0)} caractère${n > 1 ? "s" : ""} sur ${formaterNombre(max, 0)}`;

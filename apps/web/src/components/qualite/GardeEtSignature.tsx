@@ -166,7 +166,7 @@ export function GardeEtSignature({ detail, droits }: GardeEtSignatureProps) {
           <p>
             <strong>{t("Signé", "Signed")}</strong> {t("par", "by")}{" "}
             {signature.signataire_nom ?? "—"} (
-            {langue === "en"
+            {langue !== "fr"
               ? (QUALITES_SIGNATAIRE_EN[signature.qualite] ?? signature.qualite.replace("_", " "))
               : signature.qualite.replace("_", " ")}
             ) {t("le", "on")} {formaterDateHeure(signature.signe_le, undefined, langue)},{" "}

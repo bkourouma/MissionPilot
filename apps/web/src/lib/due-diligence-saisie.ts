@@ -1778,7 +1778,7 @@ export function messageSaisieEn(m: string): string {
 }
 
 function localiser<C, K extends string>(r: Resultat<C, K>, langue: Langue): Resultat<C, K> {
-  if (langue !== "en" || r.ok) return r;
+  if (langue === "fr" || r.ok) return r;
   const erreurs: Partial<Record<K, string>> = {};
   for (const [cle, message] of Object.entries(r.erreurs) as [K, string][]) {
     erreurs[cle] = messageSaisieEn(message);

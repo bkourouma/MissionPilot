@@ -485,18 +485,21 @@ Monorepo pnpm (ADR-001), TypeScript strict (`tsconfig.base.json`), modules ESM.
 
 ## 6. Textes affichés et internationalisation
 
-Interface bilingue français / anglais depuis le 2026-11-13 (ADR-014). Langue :
-cookie `mp_langue` (sélecteur FR / EN), sinon `Accept-Language`, sinon français
-(`packages/shared/src/langue.ts`). Chaque texte porte ses deux versions là où il
-est écrit : `t("Enregistrer", "Save")`, par `useT()` dans un composant client
-(`components/i18n/FournisseurLangue.tsx`), `await obtenirT()` dans un composant
-serveur ou `generateMetadata` (`lib/i18n/serveur.ts`), `<T fr="…" en="…" />` dans un
-composant sans directive partagé ; une bibliothèque de libellés prend un dernier
-paramètre facultatif `langue: Langue = "fr"` (les tests restent en français) ; une
-page serveur passe `langue`, jamais `t`, à un composant client. Rôles :
-`ROLE_LIBELLES`, `ROLE_LIBELLES_EN`, `libelleRole(role, langue)`
-(`packages/shared/src/roles.ts`). Messages d'erreur de l'API : écrits en français,
-traduits par le gestionnaire d'`app.ts` via `apps/api/src/i18n/messages-en.ts`.
+Interface en quatre langues (fr, en, es, ar en RTL) depuis le 2026-12-09 (ADR-015, qui étend
+ADR-014). Langue : cookie `mp_langue` (menu à quatre entrées), sinon `Accept-Language`, sinon
+français (`packages/shared/src/langue.ts`). Chaque texte porte ses versions française et anglaise
+là où il est écrit : `t("Enregistrer", "Save")`, par `useT()` dans un composant client
+(`components/i18n/FournisseurLangue.tsx`), `await obtenirT()` dans un composant serveur ou
+`generateMetadata` (`lib/i18n/serveur.ts`), `<T fr="…" en="…" />` dans un composant sans directive
+partagé ; la signature de `t` ne change pas. Le catalogue es / ar est GÉNÉRÉ
+(`scripts/i18n-extraire.cjs`, traduction, `scripts/i18n-construire-catalogues.cjs`) : ne jamais
+l'éditer à la main. es et ar cherchent le français dans le catalogue puis retombent sur l'anglais,
+jamais sur le français : comparer à `!== "fr"`, jamais à `=== "en"`. Une bibliothèque de libellés
+prend un dernier paramètre facultatif `langue: Langue = "fr"` (les tests restent en français) ; une
+page serveur passe `langue`, jamais `t`, à un composant client. Rôles : `ROLE_LIBELLES`,
+`ROLE_LIBELLES_EN`, `libelleRole(role, langue)` (`packages/shared/src/roles.ts`). Messages d'erreur
+de l'API : écrits en français, traduits par le gestionnaire d'`app.ts` via la table anglaise
+`apps/api/src/i18n/messages-en*.ts`, puis les catalogues `apps/api/src/i18n/catalogues`.
 Hors champ : contenus saisis ou produits par l'IA, PDF, e-mails, notifications.
 Les fonctions de `lib/format.ts` prennent la langue en dernier paramètre facultatif. Toute date affichée passe par
 `formaterDate` (`apps/web/src/lib/format.ts`, « 12 janv. 2027 », jamais d'ISO brut : lot 10, A-11) ; un

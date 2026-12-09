@@ -25,14 +25,14 @@ export const MENTION_PLAN_VIVANT_EN =
   "actuals entered and derives an annual projection from them. Variances, breakdown and projection are " +
   "computed by the firm's engine; AI can only comment on them, subject to a consultant's approval.";
 export const mentionPlanVivant = (langue: Langue = "fr") =>
-  langue === "en" ? MENTION_PLAN_VIVANT_EN : MENTION_PLAN_VIVANT;
+  langue !== "fr" ? MENTION_PLAN_VIVANT_EN : MENTION_PLAN_VIVANT;
 
 export const MENTION_PROJECTION_SIMPLIFIEE_EN =
   "Simplified projection: the re-forecast closing cash takes the planned cash, adjusted for the " +
   "variance observed at the end of the last quarter and for the EBITDA variance over the rest of the " +
   "fiscal year. It does not replace a recalculation of the financial model.";
 export const mentionProjectionSimplifiee = (langue: Langue = "fr") =>
-  langue === "en" ? MENTION_PROJECTION_SIMPLIFIEE_EN : MENTION_PROJECTION_SIMPLIFIEE;
+  langue !== "fr" ? MENTION_PROJECTION_SIMPLIFIEE_EN : MENTION_PROJECTION_SIMPLIFIEE;
 
 export const LIBELLE_METHODE = METHODE_REPREVISION_PLAN_LIBELLES;
 export const LIBELLE_METHODE_EN: Record<MethodeReprevisionPlan, string> = {
@@ -55,10 +55,10 @@ export const EXPLICATION_METHODE_EN: Record<MethodeReprevisionPlan, string> = {
     "The rest of the fiscal year is adjusted by the ratio of actual to planned revenue (between 50% and 150%).",
 };
 export const explicationMethode = (m: MethodeReprevisionPlan, langue: Langue = "fr") =>
-  (langue === "en" ? EXPLICATION_METHODE_EN : EXPLICATION_METHODE)[m];
+  (langue !== "fr" ? EXPLICATION_METHODE_EN : EXPLICATION_METHODE)[m];
 
 export const LIBELLE_TRIMESTRE = (t: number, langue: Langue = "fr") =>
-  `${langue === "en" ? "Quarter" : "Trimestre"} ${t}`;
+  `${langue !== "fr" ? "Quarter" : "Trimestre"} ${t}`;
 export const MESSAGE_AUCUN_REALISE = "Aucun réalisé n'est encore saisi pour cet exercice.";
 export const MESSAGE_AUCUNE_VERSION_VALIDEE =
   "Aucune version validée du modèle financier : faites valider une version dans l'onglet Modèle financier pour pouvoir re-prévoir.";
@@ -99,7 +99,7 @@ export const LIBELLE_MESURES_EN = {
   tresorerieCloture: "Closing cash (simplified projection)",
 } as const;
 export const libelleMesures = (langue: Langue = "fr") =>
-  langue === "en" ? LIBELLE_MESURES_EN : LIBELLE_MESURES;
+  langue !== "fr" ? LIBELLE_MESURES_EN : LIBELLE_MESURES;
 
 // --- Mise en forme ----------------------------------------------------------------------------
 
@@ -141,7 +141,7 @@ export const formaterSeuil = (pourMille: number, langue: Langue = "fr") =>
 
 export function libelleMethode(m: string, langue: Langue = "fr"): string {
   return (
-    ((langue === "en" ? LIBELLE_METHODE_EN : LIBELLE_METHODE) as Record<string, string>)[m] ?? m
+    ((langue !== "fr" ? LIBELLE_METHODE_EN : LIBELLE_METHODE) as Record<string, string>)[m] ?? m
   );
 }
 

@@ -42,7 +42,7 @@ export default async function PageAjustementsDd({
   const langue = await obtenirLangue();
   const t = await obtenirT();
   const L = libellesDd(langue);
-  const champs = langue === "en" ? CHAMP_AJUSTEMENT_LIBELLES_EN : CHAMP_AJUSTEMENT_LIBELLES;
+  const champs = langue !== "fr" ? CHAMP_AJUSTEMENT_LIBELLES_EN : CHAMP_AJUSTEMENT_LIBELLES;
   await exigerPermission("dd.lire");
   const cible = lireCibleAjustement(await searchParams);
   const r = await chargerServeur<{ elements: AjustementDd[] }>(cheminAjustements(dossierId));

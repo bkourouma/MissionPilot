@@ -12,7 +12,7 @@ export function titreDePage(titreDocument: string): string {
 export function annonceChangementPage(titreDocument: string, langue: Langue): string {
   const titre = titreDePage(titreDocument);
   if (!titre || titre === "CabinetPilot") return "";
-  return langue === "en" ? `Page: ${titre}` : `Page : ${titre}`;
+  return langue !== "fr" ? `Page: ${titre}` : `Page : ${titre}`;
 }
 
 /**

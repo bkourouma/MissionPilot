@@ -1,0 +1,2436 @@
+{
+  "morceau": 7,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Confirmées",
+      "en": "Confirmed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Contenu du dossier",
+      "en": "File content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "En retard : {0} · Sans responsable : {1} · Sans indicateur : {2}",
+      "en": "Overdue: {0} · No owner: {1} · No KPI: {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Exclusion non levée : bloquant",
+      "en": "Exclusion not cleared: blocking",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Exclusions non levées : {0}. Thèmes à documenter : {1}.",
+      "en": "Exclusions not cleared: {0}. Themes to document: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Fourchette",
+      "en": "Range",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Fragiles",
+      "en": "Weak",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Hypothèses",
+      "en": "Hypotheses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Hypothèses par état",
+      "en": "Hypotheses by state",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Infirmées",
+      "en": "Refuted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "La synthèse du dossier n'a pas pu être chargée.",
+      "en": "The file summary could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Non concluantes",
+      "en": "Inconclusive",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvertes",
+      "en": "Open",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/lib/pipeline.ts"
+      ]
+    },
+    {
+      "fr": "Ouvrir l'arbre d'hypothèses",
+      "en": "Open the hypothesis tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir la revue E&S",
+      "en": "Open the E&S review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir le dimensionnement",
+      "en": "Open the sizing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir le plan",
+      "en": "Open the plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les analyses",
+      "en": "Open the analyses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les notes",
+      "en": "Open the memos",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les risques",
+      "en": "Open the risks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Plan des 100 jours",
+      "en": "100-day plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Points d'analyse",
+      "en": "Analysis items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Risques",
+      "en": "Risks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/components/due-diligence/CarteChaine.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Risques par famille",
+      "en": "Risks by family",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Signaux d'alerte : {0} applicable(s), {1} constaté(s), {2} à vérifier. ",
+      "en": "Warning signals: {0} applicable, {1} observed, {2} to verify. ",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Solides",
+      "en": "Strong",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Solidité des affirmations",
+      "en": "Strength of statements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Sources",
+      "en": "Sources",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/components/preuves/CitationsLivrable.tsx"
+      ]
+    },
+    {
+      "fr": "Synthèse du dossier",
+      "en": "File summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "des actions terminées ({0} sur {1})",
+      "en": "of actions done ({0} out of {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "{0} affirmation(s) de classe R2 ou R3 sans preuve ni avis d'expert signé.",
+      "en": "{0} statement(s) of class R2 or R3 with no evidence or signed expert opinion.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "{0} ajustement(s) tracé(s)",
+      "en": "{0} adjustment(s) traced",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "{0} incohérence(s) dans l'arbre : un parent confirmé a un enfant infirmé, ou l'inverse.",
+      "en": "{0} inconsistency(ies) in the tree: a confirmed parent has a refuted child, or the reverse.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "{0} risque(s) élevé(s) ou critique(s) à documenter : source absente ou fragile.",
+      "en": "{0} high or critical risk(s) to document: source missing or weak.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Étapes de chaîne",
+      "en": "Chain steps",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Étayées",
+      "en": "Supported",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Actions en retard",
+      "en": "Overdue actions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx",
+        "apps/web/src/components/redressement/ClotureAvancement.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx"
+      ]
+    },
+    {
+      "fr": "Actions à compléter",
+      "en": "Actions to complete",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune action n'est planifiée : ajoutez la première ci-dessous.",
+      "en": "No action is planned: add the first one below.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune action n'est planifiée pour le moment.",
+      "en": "No action is planned for now.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Date d'opération non précisée",
+      "en": "Transaction date not specified",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le plan des 100 jours n'a pas pu être chargé.",
+      "en": "The 100-day plan could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les actions sont positionnées en jours après l'opération. Renseignez la date d'opération dans le cadrage pour afficher les dates et repérer les retards.",
+      "en": "Actions are positioned in days after the transaction. Enter the transaction date in the scoping to show dates and spot delays.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle action",
+      "en": "New action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sans indicateur",
+      "en": "No KPI",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sans responsable",
+      "en": "No owner",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "des actions sont terminées ({0} sur {1}).",
+      "en": "of actions are done ({0} out of {1}).",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Activer l'option dans les paramètres",
+      "en": "Enable the option in the settings",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Comptes investisseurs",
+      "en": "Investor accounts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'investisseur consulte en lecture seule les notes validées que vous publiez ici, avec les rapports que vous choisissez. Rien n'est publié sans votre action, et chaque note reste une copie figée de la version validée.",
+      "en": "The investor views, read-only, the approved memos you publish here, with the reports you choose. Nothing is published without your action, and each memo remains a frozen copy of the approved version.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "La mission est clôturée : le partage est figé, les actions seront refusées.",
+      "en": "The engagement is closed: sharing is frozen, actions will be refused.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le partage avec l'investisseur est réservé aux associés et aux directeurs de mission du cabinet.",
+      "en": "Sharing with the investor is reserved for the firm's partners and engagement directors.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le partage avec l'investisseur n'a pas pu être chargé.",
+      "en": "The sharing with the investor could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Notes publiables",
+      "en": "Publishable memos",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"
+      ]
+    },
+    {
+      "fr": "Option désactivée",
+      "en": "Option disabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Partage avec l'investisseur",
+      "en": "Sharing with the investor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Portail activé",
+      "en": "Portal enabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Portail désactivé",
+      "en": "Portal disabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Publications actives",
+      "en": "Active publications",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun risque de cette famille.",
+      "en": "No risk in this family.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun risque n'est enregistré : la checklist est vide.",
+      "en": "No risk is recorded: the checklist is empty.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun risque ne correspond à ces filtres.",
+      "en": "No risk matches these filters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger ou retirer ce risque",
+      "en": "Edit or remove this risk",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Famille",
+      "en": "Family",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/notation/PonderationsGrille.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx"
+      ]
+    },
+    {
+      "fr": "Filtrer les risques",
+      "en": "Filter the risks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les risques n'ont pas pu être chargés.",
+      "en": "The risks could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Risques du dossier",
+      "en": "File risks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Risques à documenter",
+      "en": "Risks to document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} risque(s) élevé(s) ou critique(s) n'ont aucune source ou une source fragile : ajoutez des preuves à leur justification.",
+      "en": "{0} high or critical risk(s) have no source or a weak source: add evidence to their justification.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "À documenter",
+      "en": "To document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Étape",
+      "en": "Step",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx"
+      ]
+    },
+    {
+      "fr": "Étape de la chaîne",
+      "en": "Value chain step",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des dossiers de due diligence…",
+      "en": "Loading the due diligence files…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/loading.tsx"]
+    },
+    {
+      "fr": "Cadrage de l'opération",
+      "en": "Transaction scoping",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx"
+      ]
+    },
+    {
+      "fr": "Cadrez l'opération étudiée : elle guidera toutes les analyses du dossier.",
+      "en": "Scope the transaction under study: it will guide all the analyses of the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Création non disponible",
+      "en": "Creation not available",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/nouveau/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dossiers de due diligence",
+      "en": "Due diligence files",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"
+      ]
+    },
+    {
+      "fr": "La mission est clôturée : ses dossiers de due diligence sont figés.",
+      "en": "The engagement is closed: its due diligence files are frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Nouveau dossier",
+      "en": "New file",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouveau dossier de due diligence",
+      "en": "New due diligence file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Aucun dossier de due diligence.",
+      "en": "No due diligence file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Créez un dossier pour cadrer l'opération étudiée : secteur, pays, cible et question d'investissement.",
+      "en": "Create a file to scope the transaction under study: sector, country, target and investment question.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Dossiers de la mission",
+      "en": "Engagement files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Due diligence",
+      "en": "Due diligence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les dossiers apparaîtront ici dès qu'un consultant en aura créé un.",
+      "en": "Files will appear here as soon as a consultant creates one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Les dossiers n'ont pas pu être chargés.",
+      "en": "The files could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Les libellés de secteur ou de pays n'ont pas pu être chargés ; ils s'affichent comme « Libellé indisponible » en attendant.",
+      "en": "The sector or country labels could not be loaded; they are shown as “Label unavailable” in the meantime.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Libellés incomplets",
+      "en": "Incomplete labels",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"
+      ]
+    },
+    {
+      "fr": "Une due diligence analyse une opération d'investissement : cadrage, analyses sourcées, chaîne de valeur, risques, hypothèses à confirmer ou à infirmer, marché, revue environnementale et sociale, plan des 100 jours et note au comité. Chaque affirmation est sourcée ou signalée fragile ; les chiffres viennent des moteurs de CabinetPilot.",
+      "en": "A due diligence analyzes an investment transaction: scoping, sourced analyses, value chain, risks, hypotheses to confirm or refute, market, environmental and social review, 100-day plan and committee memo. Each statement is sourced or flagged weak; the figures come from the CabinetPilot engines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Création du brouillon…",
+      "en": "Creating the draft…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Création impossible",
+      "en": "Creation not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx",
+        "apps/web/src/components/redressement/SuiviCreation.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le brouillon de facture",
+      "en": "Create the invoice draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Facultatif. Devise : {0}.",
+      "en": "Optional. Currency: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Objet de la facture",
+      "en": "Invoice subject",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Rien à facturer : marquez une échéance « à facturer » dans l'échéancier, ou faites valider des débours refacturables.",
+      "en": "Nothing to invoice: mark a due date \"to invoice\" in the schedule, or have re-billable expenses approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Éléments à facturer",
+      "en": "Items to invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx"]
+    },
+    {
+      "fr": "Ajouter une échéance",
+      "en": "Add a due date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Atteinte prévue (%)",
+      "en": "Expected achievement (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Aucun jalon",
+      "en": "No milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Aucun jalon défini (onglet Découpage)",
+      "en": "No milestone defined (Work breakdown tab)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Aucune échéance pour l'instant.",
+      "en": "No due dates yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Budget signé (honoraires)",
+      "en": "Signed budget (fees)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Calcul impossible",
+      "en": "Calculation not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Calculer la régie",
+      "en": "Compute time and materials",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Date de facturation",
+      "en": "Invoicing date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Dépassement : {0}. Faites valider une révision du budget ou réduisez les échéances.",
+      "en": "Overrun: {0}. Get a budget revision approved or reduce the due dates.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Forfait : 30 % à la signature, 70 % à la fin de la mission, calculés sur le budget signé. Ajustez ensuite chaque échéance.",
+      "en": "Fixed fee: 30% at signing, 70% at the end of the engagement, computed on the signed budget. Then adjust each due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Génération impossible",
+      "en": "Generation not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/components/ia/BoutonGenerationIa.tsx",
+        "apps/web/src/components/redressement/ClotureRapportGeneration.tsx"
+      ]
+    },
+    {
+      "fr": "Génération…",
+      "en": "Generating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx",
+        "apps/web/src/components/methodes/ApercuMission.tsx",
+        "apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx",
+        "apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Générer l'échéancier",
+      "en": "Generate the schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Jalon lié",
+      "en": "Linked milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Le montant est calculé par le serveur sur le budget signé.",
+      "en": "The amount is computed by the server on the signed budget.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Le total des échéances est plafonné par le budget signé : toute échéance qui le dépasserait est refusée.",
+      "en": "The total of the due dates is capped by the signed budget: any due date that would exceed it is refused.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Libellé de la part variable",
+      "en": "Variable fee label",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Marquer {0} à facturer",
+      "en": "Mark {0} as to invoice",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Marquer à facturer",
+      "en": "Mark as to invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Modifier l'échéance {0}",
+      "en": "Edit due date {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Montant ({0})",
+      "en": "Amount ({0})",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/plan/SaisiesListes.tsx"
+      ]
+    },
+    {
+      "fr": "Montant exprimé en",
+      "en": "Amount expressed as",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Montant maximum ({0})",
+      "en": "Maximum amount ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Montant par période ({0})",
+      "en": "Amount per period ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Nombre de périodes",
+      "en": "Number of periods",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle échéance",
+      "en": "New due date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Pourcentage (%)",
+      "en": "Percentage (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Pourcentage du budget signé",
+      "en": "Percentage of the signed budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Première échéance",
+      "en": "First due date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Périodicité",
+      "en": "Frequency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Rattachée à une facture en cours",
+      "en": "Linked to an invoice in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Remettre en prévue",
+      "en": "Set back to planned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Remettre {0} en prévue",
+      "en": "Set {0} back to planned",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Reste à planifier",
+      "en": "Left to schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Régie sur les temps validés",
+      "en": "Time and materials on approved time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Régie sur temps validés",
+      "en": "Time and materials on approved time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Supprimer l'échéance {0}",
+      "en": "Delete due date {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Supprimer l'échéance « {0} » ?",
+      "en": "Delete the due date \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Temps validés jusqu'au",
+      "en": "Approved time up to",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Total de l'échéancier",
+      "en": "Schedule total",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Une échéance par mois, sur les temps validés pas encore facturés (calcul du serveur au taux de la mission).",
+      "en": "One due date per month, on approved time not yet invoiced (computed by the server at the engagement rate).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Vide : jusqu'à aujourd'hui.",
+      "en": "Empty: up to today.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "jalon : {0}",
+      "en": "milestone: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "« {0} » est remise en prévue.",
+      "en": "\"{0}\" is set back to planned.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "« {0} » est à facturer.",
+      "en": "\"{0}\" is marked to invoice.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Échéances",
+      "en": "Due dates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Échéances de régie calculées sur les temps validés.",
+      "en": "Time-and-materials due dates computed on approved time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Échéancier au-delà du budget signé",
+      "en": "Schedule exceeds the signed budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Échéancier de facturation",
+      "en": "Billing schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Échéancier généré.",
+      "en": "Schedule generated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Aucune facture pour cette mission.",
+      "en": "No invoices for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Facturation de la mission",
+      "en": "Engagement billing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Factures et avoirs de la mission",
+      "en": "Engagement invoices and credit notes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "L'échéancier et les factures se construisent après la signature de la lettre de mission, qui fige le budget (onglet Fiche).",
+      "en": "The billing schedule and invoices are built after the engagement letter is signed, which locks the budget (Overview tab).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "L'échéancier n'a pas pu être chargé.",
+      "en": "The billing schedule could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Pas encore d'échéancier.",
+      "en": "No billing schedule yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Préparer une facture",
+      "en": "Prepare an invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Valorisation de l'encours réservée aux associés et gestionnaires.",
+      "en": "Work-in-progress valuation is reserved for partners and managers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/page.tsx"]
+    },
+    {
+      "fr": "Chargement du KPI…",
+      "en": "Loading the KPI…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/loading.tsx"]
+    },
+    {
+      "fr": "La mission est clôturée : ses KPI ne se modifient plus.",
+      "en": "The engagement is closed: its KPIs can no longer be edited.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/nouveau/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le KPI n'a pas pu être chargé.",
+      "en": "The KPI could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modification non disponible",
+      "en": "Editing not available",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier un KPI",
+      "en": "Edit a KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier « {0} »",
+      "en": "Edit \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Revenir au KPI",
+      "en": "Back to the KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Seuls le directeur, le chef de mission et les personnes qui modifient toutes les missions modifient les KPI d'une mission.",
+      "en": "Only the engagement director, the engagement manager and the people who edit all engagements edit an engagement's KPIs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/modifier/page.tsx"]
+    },
+    {
+      "fr": ", jusqu'au {0}",
+      "en": ", until {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": ", sans date de fin",
+      "en": ", with no end date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Actifs",
+      "en": "Active",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/components/referentiels/BarreRecherche.tsx"
+      ]
+    },
+    {
+      "fr": "Alertes enregistrées",
+      "en": "Recorded alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Aucun contributeur désigné : seul le cabinet saisit les mesures de ce KPI.",
+      "en": "No contributor designated: only the firm enters the measurements of this KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Aucun dirigeant ni contributeur n'a encore de compte sur le portail de ce client : invitez-les depuis la fiche du client.",
+      "en": "No executive or contributor has an account on this client's portal yet: invite them from the client page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune alerte enregistrée pour ce KPI.",
+      "en": "No alert recorded for this KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune mesure saisie pour ce KPI.",
+      "en": "No measurement entered for this KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Choisir les contributeurs",
+      "en": "Choose the contributors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Cible en vigueur aujourd'hui :",
+      "en": "Target in effect today:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Cibles",
+      "en": "Targets",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Comptes du portail indisponibles",
+      "en": "Portal accounts unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Contributeurs du client",
+      "en": "Client contributors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/components/kpi/ContributeursKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Dirigeants et contributeurs du portail de {0} autorisés à saisir les mesures de ce KPI. Ils ne voient ni la mission, ni l'équipe, ni les alertes internes.",
+      "en": "Executives and contributors of {0}'s portal allowed to enter this KPI's measurements. They see neither the engagement, nor the team, nor internal alerts.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Définition",
+      "en": "Definition",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Désactivation",
+      "en": "Deactivation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Désactivés pour ce KPI",
+      "en": "Disabled for this KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Détectée le {0}",
+      "en": "Detected on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Fiche d'un KPI",
+      "en": "KPI page",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Fréquence",
+      "en": "Frequency",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/CovenantsTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Historique des mesures",
+      "en": "Measurement history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Historique en ajout seul : une mesure n'est jamais modifiée ni supprimée ; une correction ou une annulation ajoute une ligne motivée.",
+      "en": "Append-only history: a measurement is never edited or deleted; a correction or cancellation adds a line with a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "KPI créé",
+      "en": "KPI created",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "KPI désactivé",
+      "en": "KPI disabled",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "KPI désactivé : il n'est plus évalué. Son historique reste consultable ci-dessous.",
+      "en": "KPI disabled: it is no longer assessed. Its history remains available below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "L'historique des mesures n'a pas pu être chargé.",
+      "en": "The measurement history could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "La désignation des contributeurs demande la gestion du portail client.",
+      "en": "Designating contributors requires client portal management.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Les alertes n'ont pas pu être chargées.",
+      "en": "The alerts could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Les mesures saisies par le cabinet ou par les contributeurs du client apparaîtront ici, du plus récent au plus ancien.",
+      "en": "Measurements entered by the firm or by the client's contributors will appear here, from newest to oldest.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Modifications de la définition enregistrées.",
+      "en": "Changes to the definition saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Modifier la définition",
+      "en": "Edit the definition",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Pages de l'historique des mesures",
+      "en": "Measurement history pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Pages des alertes enregistrées",
+      "en": "Recorded alerts pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Pondération",
+      "en": "Weighting",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/lib/methodes-apercu.ts"
+      ]
+    },
+    {
+      "fr": "Propriétaire",
+      "en": "Owner",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Publier une nouvelle version de cible",
+      "en": "Publish a new target version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Rappels de saisie",
+      "en": "Data entry reminders",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Réactivation",
+      "en": "Reactivation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Saisir une mesure",
+      "en": "Enter a measurement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Saisissez maintenant ses premières mesures ; son statut apparaîtra dès la première période close mesurée.",
+      "en": "Now enter its first measurements; its status will appear from the first closed period measured.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Sens de lecture",
+      "en": "Reading direction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Seuils d'alerte",
+      "en": "Alert thresholds",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx"
+      ]
+    },
+    {
+      "fr": "Seuils de statut",
+      "en": "Status thresholds",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Situation au {0}, évaluée par le moteur.",
+      "en": "Situation as of {0}, assessed by the engine.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Situation indisponible",
+      "en": "Situation unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Situation indisponible : rechargez la page.",
+      "en": "Situation unavailable: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Suivi",
+      "en": "Tracking",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Tableau de bord des KPI",
+      "en": "KPI dashboard",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Une alerte est enregistrée une seule fois par période, à la saisie ou lors du contrôle quotidien ; le propriétaire et les responsables de la mission sont notifiés.",
+      "en": "An alert is recorded only once per period, at data entry or during the daily check; the owner and the engagement leads are notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Unité",
+      "en": "Unit",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "au-dessus de {0}",
+      "en": "above {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "en dessous de {0}",
+      "en": "below {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "variation de plus de {0} d'une période à l'autre",
+      "en": "change of more than {0} from one period to the next",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Évolution par période",
+      "en": "Trend by period",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"
+      ]
+    },
+    {
+      "fr": "; après :",
+      "en": "; after:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Action",
+      "en": "Action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/app/(app)/temps/validation/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Action corrective",
+      "en": "Corrective action",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Ajouter un commentaire",
+      "en": "Add a comment",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Auteur",
+      "en": "Author",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Décidée en revue",
+      "en": "Decided in review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Efficacité mesurée sur le KPI",
+      "en": "Effectiveness measured on the KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "En retard",
+      "en": "Overdue",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/components/due-diligence/FrisePlan100j.tsx",
+        "apps/web/src/components/qualite/FroideListeActions.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Faire avancer l'action",
+      "en": "Move the action forward",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Historique de l'action (en ajout seul)",
+      "en": "History of the action (append-only)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "KPI concerné",
+      "en": "KPI concerned",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "L'action n'a pas pu être chargée.",
+      "en": "The action could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Motif de l'abandon",
+      "en": "Reason for abandoning",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Périodes comparées — avant :",
+      "en": "Periods compared — before:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Revenir aux actions",
+      "en": "Back to the actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Situation",
+      "en": "Situation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Voir la revue",
+      "en": "See the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Événement",
+      "en": "Event",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des actions correctives…",
+      "en": "Loading the corrective actions…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/loading.tsx"]
+    },
+    {
+      "fr": "Actions correctives",
+      "en": "Corrective actions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Actions correctives de la mission",
+      "en": "The engagement's corrective actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx"]
+    },
+    {
+      "fr": "Aucune action corrective.",
+      "en": "No corrective action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx"]
+    },
+    {
+      "fr": "Efficacité mesurée",
+      "en": "Measured effectiveness",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrez une action pour suivre ce qui est fait face à une alerte ou un écart.",
+      "en": "Record an action to track what is done in response to an alert or a variance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx"]
+    },
+    {
+      "fr": "KPI indisponibles",
+      "en": "KPIs unavailable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les actions n'ont pas pu être chargées.",
+      "en": "The actions could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle action corrective",
+      "en": "New corrective action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx"
+      ]
+    },
+    {
+      "fr": "N°",
+      "en": "No.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir au tableau de bord",
+      "en": "Back to the dashboard",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/nouveau/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"
+      ]
+    },
+    {
+      "fr": "Une action corrective répond à une alerte ou à une décision de revue. Une fois terminée, le moteur compare le KPI avant et après sa date d'effet : c'est une variation observée, pas une preuve de causalité.",
+      "en": "A corrective action responds to an alert or a review decision. Once completed, the engine compares the KPI before and after its effective date: it is an observed change, not proof of causality.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx"]
+    },
+    {
+      "fr": "Calcul de la décomposition…",
+      "en": "Computing the breakdown…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/loading.tsx"]
+    },
+    {
+      "fr": "Ajouter un levier",
+      "en": "Add a driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Arbre d'indicateurs",
+      "en": "KPI tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Coefficient",
+      "en": "Coefficient",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Combine ses leviers en",
+      "en": "Combines its drivers as",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Contributions entre le {0} et le {1}",
+      "en": "Contributions between {0} and {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Dates incohérentes",
+      "en": "Inconsistent dates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Décomposer",
+      "en": "Break down",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Désactiver",
+      "en": "Disable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "KPI lié",
+      "en": "Linked KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "L'arbre n'a pas pu être chargé.",
+      "en": "The tree could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "La date « avant » doit précéder la date « après ».",
+      "en": "The \"before\" date must precede the \"after\" date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "La décomposition n'a pas pu être calculée.",
+      "en": "The breakdown could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Levier désactivé.",
+      "en": "Driver disabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Levier libre",
+      "en": "Free driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Levier réactivé.",
+      "en": "Driver reactivated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Nœud",
+      "en": "Node",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/components/kpi/ContributionsArbre.tsx"
+      ]
+    },
+    {
+      "fr": "Nœuds de l'arbre",
+      "en": "Tree nodes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Nœuds de l'arbre d'indicateurs",
+      "en": "Nodes of the KPI tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Racine",
+      "en": "Root",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Rang",
+      "en": "Rank",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/kpi/ContributionsArbre.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir aux arbres",
+      "en": "Back to the trees",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Situation",
+      "en": "Status",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Situation « après » (arrêté)",
+      "en": "Situation \"after\" (cut-off)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Situation « avant » (arrêté)",
+      "en": "Situation \"before\" (cut-off)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Sous",
+      "en": "Under",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des arbres d'indicateurs…",
+      "en": "Loading the KPI trees…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/loading.tsx"]
+    },
+    {
+      "fr": "Arbre",
+      "en": "Tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Arbres d'indicateurs",
+      "en": "KPI trees",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Arbres d'indicateurs de la mission",
+      "en": "The engagement's KPI trees",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Aucun arbre d'indicateurs pour cette mission.",
+      "en": "No KPI tree for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Choisissez un KPI à décomposer ci-dessous, puis ajoutez ses leviers.",
+      "en": "Choose a KPI to break down below, then add its drivers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Décomposez un KPI en leviers pour comprendre ce qui a fait bouger le résultat. Les contributions sont calculées par le moteur de CabinetPilot à partir des mesures des KPI liés ; elles décrivent une variation observée, pas une cause démontrée.",
+      "en": "Break a KPI down into drivers to understand what moved the result. Contributions are computed by the CabinetPilot engine from the measurements of the linked KPIs; they describe an observed change, not a proven cause.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Le directeur ou le chef de mission crée les arbres d'indicateurs.",
+      "en": "The engagement director or manager creates the KPI trees.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Les arbres n'ont pas pu être chargés.",
+      "en": "The trees could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Liste incomplète",
+      "en": "Incomplete list",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvel arbre",
+      "en": "New tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Nœuds actifs",
+      "en": "Active nodes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "arbres",
+      "en": "trees",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx"]
+    },
+    {
+      "fr": "Calcul du tableau de bord des KPI…",
+      "en": "Computing the KPI dashboard…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/loading.tsx"]
+    },
+    {
+      "fr": "Nouveau KPI",
+      "en": "New KPI",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/nouveau/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Seuls le directeur, le chef de mission et les personnes qui modifient toutes les missions définissent les KPI d'une mission.",
+      "en": "Only the engagement director, the engagement manager and the people who edit all engagements define an engagement's KPIs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Atteinte retenue",
+      "en": "Attainment retained",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Aucun KPI actif à évaluer.",
+      "en": "No active KPI to assess.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/components/kpi/QualiteDonneesKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun KPI n'est encore suivi pour cette mission.",
+      "en": "No KPI is tracked yet for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Aucune alerte à cette date : ni dégradation continue, ni mesure en retard, ni seuil franchi.",
+      "en": "No alert at this date: no continuous deterioration, no overdue measurement, no threshold crossed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Chaque KPI retenu pèse selon sa pondération ; son atteinte est bornée entre 0 et 100 % (un KPI très en avance ne compense pas un KPI en échec).",
+      "en": "Each retained KPI weighs according to its weighting; its attainment is capped between 0 and 100% (a KPI far ahead does not offset a failing KPI).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Contribution de chaque KPI au score composite",
+      "en": "Contribution of each KPI to the composite score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Date d'arrêté",
+      "en": "Cut-off date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Date d'arrêté du tableau de bord",
+      "en": "Dashboard cut-off date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Date d'arrêté écartée",
+      "en": "Cut-off date discarded",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Du {0} au {1}. Les mesures postérieures sont ignorées.",
+      "en": "From {0} to {1}. Later measurements are ignored.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Définir un premier KPI",
+      "en": "Define a first KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Définissez les indicateurs du client (libellé, unité, sens de lecture, fréquence, cible) : ils apparaîtront ici avec leur statut dès les premières mesures.",
+      "en": "Define the client's indicators (label, unit, reading direction, frequency, target): they will appear here with their status from the first measurements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Détail du score composite",
+      "en": "Composite score detail",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Exclu : non mesuré",
+      "en": "Excluded: not measured",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Exclu : sans cible",
+      "en": "Excluded: no target",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Export des données",
+      "en": "Data export",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Fichier JSON versionné (missionpilot.kpi.v1) : définitions, versions des cibles, historique des mesures (corrections et annulations comprises), séries par période, statuts et alertes à la date d'arrêté. Destiné au rapport KPI ou à un outil d'analyse ; l'export est consigné au journal.",
+      "en": "Versioned JSON file (missionpilot.kpi.v1): definitions, target versions, measurement history (corrections and cancellations included), series by period, statuses and alerts at the cut-off date. Intended for the KPI report or an analysis tool; the export is recorded in the log.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Hors du tableau de bord, du score et des rappels ; leur historique est conservé.",
+      "en": "Outside the dashboard, the score and the reminders; their history is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "KPI de la mission",
+      "en": "Engagement KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "KPI désactivés",
+      "en": "Disabled KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "La qualité des données n'a pas pu être calculée.",
+      "en": "The data quality could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Le directeur ou le chef de mission définit les KPI ; ils apparaîtront ici avec leur statut dès les premières mesures.",
+      "en": "The engagement director or manager defines the KPIs; they will appear here with their status from the first measurements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Le tableau de bord n'a pas pu être calculé.",
+      "en": "The dashboard could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Liste des KPI indisponible",
+      "en": "KPI list unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Perspective",
+      "en": "Perspective",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx"
+      ]
+    },
+    {
+      "fr": "Pilotage augmenté",
+      "en": "Advanced management",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Poids",
+      "en": "Weight",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+      ]
+    },
+    {
+      "fr": "Prise en compte",
+      "en": "Treatment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Qualité des données",
+      "en": "Data quality",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Retenu",
+      "en": "Retained",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Revues de performance",
+      "en": "Performance reviews",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"
+      ]
+    },
+    {
+      "fr": "Réglages du pilotage",
+      "en": "Management settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Score composite",
+      "en": "Composite score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Score par perspective",
+      "en": "Score by perspective",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Situation au {0}",
+      "en": "Situation as of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Statuts, atteintes, tendances, projections, scores et alertes sont calculés par le moteur de CabinetPilot à partir des mesures saisies et des cibles en vigueur ; un statut est toujours écrit, jamais signalé par la seule couleur.",
+      "en": "Statuses, attainments, trends, projections, scores and alerts are computed by the CabinetPilot engine from the measurements entered and the targets in effect; a status is always written out, never signalled by color alone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Tous les KPI de la mission sont désactivés : réactivez-en un depuis sa fiche, ou définissez-en un nouveau.",
+      "en": "All the engagement's KPIs are disabled: reactivate one from its page, or define a new one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Tous les KPI de la mission sont désactivés.",
+      "en": "All the engagement's KPIs are disabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "{0} KPI suivi{1}",
+      "en": "{0} KPI{1} tracked",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Alerte de dégradation",
+      "en": "Deterioration alert",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Ces réglages sont des valeurs de départ (rappels actifs, 5 jours de grâce, dégradation après 3 périodes) qui restent à confirmer par le cabinet.",
+      "en": "These settings are starting values (reminders on, 5 days of grace, deterioration after 3 periods) that remain to be confirmed by the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Ces réglages valent pour toutes les missions du cabinet. Chaque KPI peut en plus désactiver ses propres rappels depuis sa définition.",
+      "en": "These settings apply to all the firm's engagements. Each KPI can also disable its own reminders from its definition.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Délai de grâce",
+      "en": "Grace period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Désactivés pour le cabinet",
+      "en": "Disabled for the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Les réglages du pilotage n'ont pas pu être chargés.",
+      "en": "The management settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Réglages du pilotage par KPI",
+      "en": "KPI management settings",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+        "apps/web/src/components/kpi/FormulaireParametresKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Seul un associé (gestion du cabinet) modifie ces réglages.",
+      "en": "Only a partner (firm management) can edit these settings.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Valeurs de départ",
+      "en": "Starting values",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Valeurs validées par le cabinet",
+      "en": "Values approved by the firm",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+        "apps/web/src/components/kpi/FormulaireParametresKpi.tsx"
+      ]
+    },
+    {
+      "fr": "{0} jour{1} après la fin d'une période",
+      "en": "{0} day{1} after the end of a period",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx"]
+    },
+    {
+      "fr": "Actions correctives décidées en revue",
+      "en": "Corrective actions decided in the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Actions issues de la revue ({0})",
+      "en": "Actions from the review ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Animateur",
+      "en": "Facilitator",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Annuler cette revue ? Une revue annulée ne se rouvre pas.",
+      "en": "Cancel this review? A cancelled review cannot be reopened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Annuler la revue",
+      "en": "Cancel the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Arrêté des KPI examinés",
+      "en": "Cut-off of the KPIs reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Aucun ordre du jour. Le moteur le propose d'après les KPI en rouge ou en dégradation, les actions en retard, les décisions ouvertes et la qualité des données.",
+      "en": "No agenda. The engine proposes one based on red or deteriorating KPIs, overdue actions, open decisions and data quality.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune action rattachée à cette revue. Utilisez « Créer une action » sur une décision, ou le registre des actions.",
+      "en": "No action linked to this review. Use \"Create an action\" on a decision, or the action register.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune décision enregistrée.",
+      "en": "No decision recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    }
+  ]
+}

@@ -179,7 +179,7 @@ export function messageNotation(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en" ? MESSAGE_INTROUVABLE_NOTATION_EN : MESSAGE_INTROUVABLE_NOTATION;
+      return langue !== "fr" ? MESSAGE_INTROUVABLE_NOTATION_EN : MESSAGE_INTROUVABLE_NOTATION;
     }
     // Conflits de l'API : messages métier explicites (version en revue, aucune réponse…).
     if (e.statut === 409) return e.message;

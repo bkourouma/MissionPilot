@@ -64,7 +64,7 @@ async function importer(
       erreur: {
         code: "IMPORT_INVALIDE",
         message:
-          langueDeRequete(request) === "en"
+          langueDeRequete(request) !== "fr"
             ? `${rapport.erreurs.length} row(s) with errors: nothing was imported.`
             : `${rapport.erreurs.length} ligne(s) en erreur : rien n'a été importé.`,
       },

@@ -36,13 +36,13 @@ export const MESSAGE_ORIGINE_REFUSEE_EN =
 
 /** Message réseau (`messageReseau(langue)`) et ses semblables, dans la langue demandée. */
 export const messageReseau = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_RESEAU_EN : MESSAGE_RESEAU;
+  langue !== "fr" ? MESSAGE_RESEAU_EN : MESSAGE_RESEAU;
 export const messageDelai = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_DELAI_EN : MESSAGE_DELAI;
+  langue !== "fr" ? MESSAGE_DELAI_EN : MESSAGE_DELAI;
 export const messageServiceIndisponible = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_SERVICE_INDISPONIBLE_EN : MESSAGE_SERVICE_INDISPONIBLE;
+  langue !== "fr" ? MESSAGE_SERVICE_INDISPONIBLE_EN : MESSAGE_SERVICE_INDISPONIBLE;
 export const messageInattendu = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_INATTENDU_EN : MESSAGE_INATTENDU;
+  langue !== "fr" ? MESSAGE_INATTENDU_EN : MESSAGE_INATTENDU;
 
 export class ErreurApi extends Error {
   readonly code: string;
@@ -69,7 +69,7 @@ export function erreurDepuisReponse(
   corps: unknown,
   langue: Langue = langueNavigateur(),
 ): ErreurApi {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const enveloppe = estObjet(corps) ? corps.erreur : undefined;
   if (estObjet(enveloppe) && typeof enveloppe.code === "string") {
     const message =
@@ -149,7 +149,7 @@ function rendreErreurReseau(e: unknown): ErreurApi {
     return new ErreurApi("DELAI_DEPASSE", messageDelai(langue), 0);
   }
   if (e instanceof DOMException && e.name === "AbortError") {
-    return new ErreurApi("ANNULE", langue === "en" ? "Request cancelled." : "Requête annulée.", 0);
+    return new ErreurApi("ANNULE", langue !== "fr" ? "Request cancelled." : "Requête annulée.", 0);
   }
   return new ErreurApi("RESEAU_INDISPONIBLE", messageReseau(langue), 0);
 }
@@ -236,7 +236,7 @@ export const MESSAGE_ORIGINE_REFUSEE =
  * langue (par défaut celle du cookie du navigateur) est "en".
  */
 export function messageErreur(e: unknown, langue: Langue = langueNavigateur()): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!(e instanceof ErreurApi)) return messageInattendu(langue);
   if (e.code === CODE_TFA_A_CONFIGURER) {
     return en ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER;

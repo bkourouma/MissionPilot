@@ -74,8 +74,8 @@ const ORIGINES_EN: Record<OrigineInitiativeType, string> = {
   cabinet: "Firm-specific",
 };
 export const libelleOrigine = (o: string, langue: Langue = "fr") =>
-  (langue === "en" ? ORIGINES_EN : ORIGINES)[o as OrigineInitiativeType] ??
-  (langue === "en" ? "Unknown origin" : "Origine inconnue");
+  (langue !== "fr" ? ORIGINES_EN : ORIGINES)[o as OrigineInitiativeType] ??
+  (langue !== "fr" ? "Unknown origin" : "Origine inconnue");
 
 const NIVEAUX_EN: Record<SyntheseContexte["niveau"], string> = {
   secteur_taille_pays: "same sector, size and country",
@@ -96,12 +96,12 @@ export function libelleEfficacite(e: EfficaciteObservee, langue: Langue = "fr"):
   const r = e.retenue;
   if (!r) {
     const total = e.niveaux[e.niveaux.length - 1]?.observations ?? 0;
-    if (langue === "en") {
+    if (langue !== "fr") {
       return `Insufficient sample (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} required)`;
     }
     return `Échantillon insuffisant (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} requises)`;
   }
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${r.moyenne}/100 on average (${r.observations} observations, ${NIVEAUX_EN[r.niveau]})`;
   }
   return `${r.moyenne}/100 en moyenne (${r.observations} observations, ${NIVEAUX[r.niveau]})`;
@@ -117,11 +117,11 @@ export const libelleRisque = (
   r: { libelle: string; niveau: NiveauRisque },
   langue: Langue = "fr",
 ) =>
-  `${r.libelle} (${(langue === "en" ? NIVEAU_RISQUE_EN : NIVEAU_RISQUE_INITIATIVE_LIBELLES)[r.niveau] ?? r.niveau})`;
+  `${r.libelle} (${(langue !== "fr" ? NIVEAU_RISQUE_EN : NIVEAU_RISQUE_INITIATIVE_LIBELLES)[r.niveau] ?? r.niveau})`;
 
 /** Durée affichée : « 90 jours ». */
 export const libelleDuree = (jours: number, langue: Langue = "fr") =>
-  langue === "en" ? `${jours} day${jours > 1 ? "s" : ""}` : `${jours} jour${jours > 1 ? "s" : ""}`;
+  langue !== "fr" ? `${jours} day${jours > 1 ? "s" : ""}` : `${jours} jour${jours > 1 ? "s" : ""}`;
 
 /* ----- Création d'une initiative du plan depuis la bibliothèque ----- */
 
@@ -368,7 +368,7 @@ export const optionsTaille = (langue: Langue = "fr") =>
       tpe: "TPE",
       pme: "PME",
       eti: "ETI",
-      grande_entreprise: langue === "en" ? "Large enterprise" : "Grande entreprise",
+      grande_entreprise: langue !== "fr" ? "Large enterprise" : "Grande entreprise",
     }[t],
   }));
 

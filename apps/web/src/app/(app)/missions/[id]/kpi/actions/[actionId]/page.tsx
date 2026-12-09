@@ -159,7 +159,7 @@ export default async function PageActionKpi({
           </p>
         ) : null}
         <p className="mp-texte-doux">
-          {langue === "en" ? AVERTISSEMENT_EFFICACITE_EN : AVERTISSEMENT_EFFICACITE}
+          {langue !== "fr" ? AVERTISSEMENT_EFFICACITE_EN : AVERTISSEMENT_EFFICACITE}
         </p>
       </Carte>
 

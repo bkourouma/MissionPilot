@@ -78,7 +78,7 @@ export const STATUT_CONTENU: Record<
 /** Libellé et aide d'un statut de contenu dans la langue demandée. */
 export function statutContenu(statut: StatutContenu, langue: Langue = "fr") {
   const base = STATUT_CONTENU[statut];
-  if (langue !== "en") return base;
+  if (langue === "fr") return base;
   const en: Record<StatutContenu, { libelle: string; aide: string }> = {
     brouillon_ia: {
       libelle: "AI draft",

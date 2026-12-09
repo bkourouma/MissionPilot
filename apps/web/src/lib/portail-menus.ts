@@ -157,7 +157,7 @@ export function libelleEntreePortail(
   entree: Pick<EntreePortail, "id" | "libelle">,
   langue: Langue = "fr",
 ): string {
-  return langue === "en" ? (LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle) : entree.libelle;
+  return langue !== "fr" ? (LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle) : entree.libelle;
 }
 
 function rolesConnus(roles: readonly string[]): Role[] {

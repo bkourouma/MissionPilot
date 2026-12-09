@@ -98,7 +98,7 @@ export default async function PageDictionnaire({
                 <div className="mp-liste-lignes__texte">
                   <strong>{x.libelle}</strong>
                   <span className="mp-texte-doux mp-texte-petit">
-                    {x.code} · {(langue === "en" ? TYPES_EN : TYPES)[x.type]} ·{" "}
+                    {x.code} · {(langue !== "fr" ? TYPES_EN : TYPES)[x.type]} ·{" "}
                     {t("porté par", "carried by")}{" "}
                     {x.porte_par === "dossier"
                       ? t("le dossier client", "the client file")

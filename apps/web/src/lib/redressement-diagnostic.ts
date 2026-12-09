@@ -131,24 +131,24 @@ const CONFIANCE_CAUSE_EN: Record<RedNiveauConfianceCause, string> = {
 };
 
 export const libelleReponseChecklist = (r: RedChecklistReponse, langue: Langue = "fr") =>
-  (langue === "en" ? REPONSE_CHECKLIST_EN : RED_CHECKLIST_REPONSE_LIBELLES)[r] ?? r;
+  (langue !== "fr" ? REPONSE_CHECKLIST_EN : RED_CHECKLIST_REPONSE_LIBELLES)[r] ?? r;
 export const libelleOrigineChecklist = (o: RedChecklistOrigine, langue: Langue = "fr") =>
-  (langue === "en" ? ORIGINE_CHECKLIST_EN : RED_CHECKLIST_ORIGINE_LIBELLES)[o] ?? o;
+  (langue !== "fr" ? ORIGINE_CHECKLIST_EN : RED_CHECKLIST_ORIGINE_LIBELLES)[o] ?? o;
 export const libelleStatutChecklist = (s: RedChecklistStatut, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CHECKLIST_EN : RED_CHECKLIST_STATUT_LIBELLES)[s] ?? s;
+  (langue !== "fr" ? STATUT_CHECKLIST_EN : RED_CHECKLIST_STATUT_LIBELLES)[s] ?? s;
 export const libelleStatutVersionChecklist = (
   s: RedChecklistStatutVersion,
   langue: Langue = "fr",
 ) =>
-  (langue === "en" ? STATUT_VERSION_CHECKLIST_EN : RED_CHECKLIST_STATUT_VERSION_LIBELLES)[s] ?? s;
+  (langue !== "fr" ? STATUT_VERSION_CHECKLIST_EN : RED_CHECKLIST_STATUT_VERSION_LIBELLES)[s] ?? s;
 export const libelleStatutContenuCauses = (s: StatutContenu, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CONTENU_CAUSES_EN : RED_STATUT_CONTENU_CAUSES_LIBELLES)[s] ?? s;
+  (langue !== "fr" ? STATUT_CONTENU_CAUSES_EN : RED_STATUT_CONTENU_CAUSES_LIBELLES)[s] ?? s;
 export const libelleConfianceCause = (c: RedNiveauConfianceCause | null, langue: Langue = "fr") =>
   c === null
-    ? langue === "en"
+    ? langue !== "fr"
       ? "Confidence not indicated"
       : "Confiance non indiquée"
-    : ((langue === "en" ? CONFIANCE_CAUSE_EN : RED_NIVEAU_CONFIANCE_CAUSE_LIBELLES)[c] ?? c);
+    : ((langue !== "fr" ? CONFIANCE_CAUSE_EN : RED_NIVEAU_CONFIANCE_CAUSE_LIBELLES)[c] ?? c);
 
 export const OPTIONS_REPONSES_CHECKLIST = RED_CHECKLIST_REPONSES.map((r) => ({
   valeur: r,
@@ -219,7 +219,7 @@ export function raisonValidationBloquee(
   langue: Langue = "fr",
 ): string | null {
   if (!acquittementRequis(v) || coche) return null;
-  return langue === "en"
+  return langue !== "fr"
     ? "Tick the attestation for unverified numbers to be able to approve."
     : "Cochez l'attestation des nombres non vérifiés pour pouvoir valider.";
 }
@@ -233,7 +233,7 @@ export function libelleRangHistorique(
   langue: Langue = "fr",
 ): string {
   const statut = libelleStatutContenuCauses(r.statut_contenu, langue);
-  return langue === "en"
+  return langue !== "fr"
     ? `Rank ${r.rang}: ${statut}, by ${r.auteur.nom}`
     : `Rang ${r.rang} : ${statut}, par ${r.auteur.nom}`;
 }
@@ -297,7 +297,7 @@ const MESSAGES_DIAGNOSTIC_EN: Record<string, string> = {
 /** Message d'une erreur d'API de l'onglet Diagnostic ou des modèles de check-lists. */
 export function messageDiagnostic(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const fixe = (langue === "en" ? MESSAGES_DIAGNOSTIC_EN : MESSAGES_DIAGNOSTIC)[e.code];
+    const fixe = (langue !== "fr" ? MESSAGES_DIAGNOSTIC_EN : MESSAGES_DIAGNOSTIC)[e.code];
     if (fixe) return fixe;
   }
   return messageRedressement(e, langue);

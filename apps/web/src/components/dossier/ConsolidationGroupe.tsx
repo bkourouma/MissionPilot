@@ -46,12 +46,12 @@ function TableauIndicateurs({
       colonnes={[
         {
           cle: "libelle",
-          entete: langue === "en" ? "Indicator" : "Indicateur",
+          entete: langue !== "fr" ? "Indicator" : "Indicateur",
           rendu: (l) => l.libelle,
         },
         {
           cle: "valeur",
-          entete: langue === "en" ? "Value" : "Valeur",
+          entete: langue !== "fr" ? "Value" : "Valeur",
           alignement: "droite",
           rendu: (l) => l.valeur,
         },
@@ -68,7 +68,7 @@ function TableauIndicateurs({
  */
 export async function ConsolidationGroupe({ groupe }: { groupe: GroupeApi }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const c = groupe.consolidation;
   return (
     <section aria-labelledby="titre-consolidation" className="mp-groupe">
@@ -86,7 +86,7 @@ export async function ConsolidationGroupe({ groupe }: { groupe: GroupeApi }) {
       <Alerte
         tonalite="attention"
         annonce="aucune"
-        titre={langue === "en" ? AVERTISSEMENT_GROUPE_EN : AVERTISSEMENT_GROUPE}
+        titre={langue !== "fr" ? AVERTISSEMENT_GROUPE_EN : AVERTISSEMENT_GROUPE}
       >
         <ul className="mp-groupe-regles">
           {groupe.regles.textes.map((texte) => (

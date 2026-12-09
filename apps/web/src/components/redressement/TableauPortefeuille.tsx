@@ -58,7 +58,7 @@ function IndicateursLigne({
   i: RedTableauPortefeuilleElementVue["indicateurs"];
   langue: Langue;
 }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const nb = (v: number) => libelleNombre(v, langue);
   const parties = [
     `${en ? "Urgency" : "Urgence"}${en ? ": " : " : "}${i.dernier_voyant_urgence ? libelleVoyant(i.dernier_voyant_urgence, langue) : VALEUR_ABSENTE}`,

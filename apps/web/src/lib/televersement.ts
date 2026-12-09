@@ -88,7 +88,7 @@ export function televerser<T>(
       rejeter(
         new ErreurApi(
           "ANNULE",
-          langueNavigateur() === "en" ? "Upload cancelled." : "Envoi annulé.",
+          langueNavigateur() !== "fr" ? "Upload cancelled." : "Envoi annulé.",
           0,
         ),
       );

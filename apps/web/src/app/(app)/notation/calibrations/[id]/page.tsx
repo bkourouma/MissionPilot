@@ -145,7 +145,7 @@ export default async function PageSessionCalibration({
                     "You can follow progress; your role does not allow rating.",
                   )}{" "}
               {s.cotations === null
-                ? langue === "en"
+                ? langue !== "fr"
                   ? LIBELLE_COTATIONS_MASQUEES_EN
                   : LIBELLE_COTATIONS_MASQUEES
                 : null}

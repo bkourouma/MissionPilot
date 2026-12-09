@@ -60,9 +60,9 @@ async function Objectif({
         {[
           perspectivePlan(o.perspective, langue),
           o.indicateur
-            ? `${t("Indicateur", "Indicator")}${langue === "en" ? ":" : " :"} ${o.indicateur}`
+            ? `${t("Indicateur", "Indicator")}${langue !== "fr" ? ":" : " :"} ${o.indicateur}`
             : null,
-          o.cible ? `${t("Cible", "Target")}${langue === "en" ? ":" : " :"} ${o.cible}` : null,
+          o.cible ? `${t("Cible", "Target")}${langue !== "fr" ? ":" : " :"} ${o.cible}` : null,
           libelleStatutContenu(o.statut_contenu, langue),
           o.retire ? t("Objectif retiré du plan", "Objective removed from the plan") : null,
         ]
@@ -78,7 +78,7 @@ async function Objectif({
             <li key={k.id}>
               <Link href={hrefDetailKpi(missionId, k.id)}>{k.libelle}</Link>{" "}
               <span className="mp-texte-doux mp-texte-petit">
-                {`(${k.unite} · ${(langue === "en" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES)[k.frequence as keyof typeof FREQUENCE_LIBELLES] ?? k.frequence} · ${perspectivePlan(k.perspective, langue)})`}
+                {`(${k.unite} · ${(langue !== "fr" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES)[k.frequence as keyof typeof FREQUENCE_LIBELLES] ?? k.frequence} · ${perspectivePlan(k.perspective, langue)})`}
               </span>{" "}
               {k.actif ? null : (
                 <BadgeStatut tonalite="neutre">{t("Désactivé", "Disabled")}</BadgeStatut>

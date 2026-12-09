@@ -1,0 +1,2187 @@
+{
+  "morceau": 17,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Une condition par ligne ({0} au plus). Obligatoire pour une recommandation « favorable sous conditions ».",
+      "en": "One condition per line ({0} at most). Required for a “favorable with conditions” recommendation.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "« Favorable » est refusée à la soumission si une exclusion n'est pas levée ou si une hypothèse principale est infirmée.",
+      "en": "“Favorable” is refused at submission if an exclusion is not cleared or if a main hypothesis is refuted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Points à examiner (modèle du cabinet pour ce secteur)",
+      "en": "Points to examine (firm template for this sector)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EncartModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Rappels rédigés par le cabinet : ils ne créent aucun point dans le dossier.",
+      "en": "Reminders written by the firm: they do not create any item in the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EncartModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Ajouter le risque",
+      "en": "Add the risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Aucun signal applicable",
+      "en": "No applicable signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Aucun signal de la bibliothèque ne s'applique à ce secteur et à ce pays. La bibliothèque est maintenue par les experts du cabinet (Paramètres, Due diligence).",
+      "en": "No signal in the library applies to this sector and country. The library is maintained by the firm's experts (Settings, Due diligence).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Aucune étape précise",
+      "en": "No specific step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Confirmer : écarté",
+      "en": "Confirm: dismissed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Confirmer : écarté, {0}",
+      "en": "Confirm: dismissed, {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique. Obligatoire pour corriger comme pour retirer le risque.",
+      "en": "Kept in the history. Required to edit as well as to remove the risk.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Constat enregistré.",
+      "en": "Finding saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Constat invalide.",
+      "en": "Invalid finding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Constaté",
+      "en": "Observed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Constaté : {0}",
+      "en": "Observed: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Corriger le risque {0}",
+      "en": "Edit the risk {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Créer le risque",
+      "en": "Create the risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Créer le risque depuis le signal : {0}",
+      "en": "Create the risk from the signal: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Enregistrer la correction",
+      "en": "Save the correction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/transcriptions/ActionsTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Intitulé du risque",
+      "en": "Risk title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Justification du niveau",
+      "en": "Justification of the level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Le niveau choisi diffère de la gravité indicative du signal : l'écart est tracé dans les ajustements.",
+      "en": "The chosen level differs from the signal's indicative severity: the difference is traced in the adjustments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Le niveau diffère de la gravité indicative du signal d'origine : l'écart est tracé.",
+      "en": "The level differs from the indicative severity of the original signal: the difference is traced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Motif de l'écart",
+      "en": "Reason for the difference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Nouveau risque",
+      "en": "New risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Nouvelle version enregistrée ; l'ancienne reste dans l'historique.",
+      "en": "New version saved; the previous one stays in the history.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "Pas encore examiné",
+      "en": "Not yet reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Pourquoi écarter ce signal ?",
+      "en": "Why dismiss this signal?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Question à poser : ",
+      "en": "Question to ask: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Retirer ce risque",
+      "en": "Remove this risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Retirer ce risque ? Le motif saisi est conservé dans l'historique.",
+      "en": "Remove this risk? The reason entered is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Risque ajouté. Reliez-lui des sources depuis la fiche de l'assertion.",
+      "en": "Risk added. Link sources to it from the statement page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Risque créé depuis un signal d'alerte",
+      "en": "Risk created from a warning signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Risque refusé",
+      "en": "Risk refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Risque retiré.",
+      "en": "Risk removed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Signaux d'alerte applicables",
+      "en": "Applicable warning signals",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Signaux d'alerte applicables à ce dossier",
+      "en": "Warning signals applicable to this file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Signaux indisponibles",
+      "en": "Signals unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Un signal écarté se justifie ; le commentaire est conservé.",
+      "en": "A dismissed signal must be justified; the comment is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Une affirmation vérifiable, qui devient une assertion du registre des preuves.",
+      "en": "A verifiable statement, which becomes a statement in the evidence register.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "« {0} » : gravité indicative {1}.",
+      "en": "“{0}”: indicative severity {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "À vérifier : {0}",
+      "en": "To verify: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Écarté",
+      "en": "Dismissed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Écarté : {0}",
+      "en": "Dismissed: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/EspaceRisques.tsx"]
+    },
+    {
+      "fr": "Action ajoutée.",
+      "en": "Action added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Action refusée",
+      "en": "Action refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/notation/ActionsGrille.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/plan-ateliers/ActionsAtelier.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/qualite/RetourAction.tsx"
+      ]
+    },
+    {
+      "fr": "Action retirée du plan.",
+      "en": "Action removed from the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Ajouter l'action",
+      "en": "Add the action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Conservé dans l'historique. Obligatoire pour corriger comme pour retirer l'action.",
+      "en": "Kept in the history. Required to edit as well as to remove the action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Corriger l'action {0}",
+      "en": "Edit the action {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "De 0 à 100 jours après la date d'opération.",
+      "en": "From 0 to 100 days after the transaction date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Indicateur de suivi",
+      "en": "Tracking KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Initiative du plan stratégique",
+      "en": "Strategic plan initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Jour de début",
+      "en": "Start day",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Jour de fin",
+      "en": "End day",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Les listes d'initiatives et d'indicateurs peuvent être incomplètes : seuls les éléments que vous pouvez consulter, des premières missions du client, sont proposés.",
+      "en": "The lists of initiatives and KPIs may be incomplete: only the items you can view, from the client's first engagements, are offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Nouvelle action du plan",
+      "en": "New plan action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Retirer cette action",
+      "en": "Remove this action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Retirer cette action du plan ? Le motif est conservé dans l'historique.",
+      "en": "Remove this action from the plan? The reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Un indicateur du même client.",
+      "en": "A KPI of the same client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Un membre de l'équipe de la mission.",
+      "en": "A member of the engagement team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Une initiative d'un plan du même client.",
+      "en": "An initiative of a plan of the same client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Aucune filière n'est définie pour ce secteur.",
+      "en": "No subsector is defined for this sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Aucune filière précise",
+      "en": "No specific subsector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Cadrage refusé",
+      "en": "Scoping refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Choisissez d'abord le secteur",
+      "en": "Choose the sector first",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique du cadrage.",
+      "en": "Kept in the scoping history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Créer le dossier",
+      "en": "Create the file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Devise du dossier",
+      "en": "File currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Dossier créé.",
+      "en": "File created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Facultatif : l'entreprise ou l'actif visé.",
+      "en": "Optional: the targeted company or asset.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Facultative ; nécessaire pour dater les actions du plan des 100 jours.",
+      "en": "Optional; needed to date the actions of the 100-day plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Filière",
+      "en": "Subsector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "La question à laquelle la note au comité répondra.",
+      "en": "The question the committee memo will answer.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Les montants du marché sont saisis et affichés dans cette devise.",
+      "en": "Market amounts are entered and shown in this currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Les secteurs ou les pays n'ont pas pu être chargés. Rechargez la page ; si le problème persiste, vérifiez que vous pouvez consulter le dictionnaire de données.",
+      "en": "The sectors or countries could not be loaded. Reload the page; if the problem persists, check that you can view the data dictionary.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Motif de la correction",
+      "en": "Reason for the correction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version du cadrage enregistrée ; l'ancienne reste dans l'historique.",
+      "en": "New scoping version saved; the previous one stays in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour une acquisition.",
+      "en": "Required for an acquisition.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Périmètre de l'étude",
+      "en": "Study scope",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Titre du dossier",
+      "en": "File title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "Type d'opération",
+      "en": "Transaction type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireCadrage.tsx"]
+    },
+    {
+      "fr": "1 pour la première étape.",
+      "en": "1 for the first step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Ajouter l'étape",
+      "en": "Add the step",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx"
+      ]
+    },
+    {
+      "fr": "Conservé dans l'historique. Obligatoire pour corriger comme pour retirer l'étape.",
+      "en": "Kept in the history. Required to edit as well as to remove the step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Contraintes",
+      "en": "Constraints",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Corriger l'étape {0}",
+      "en": "Edit the step {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Facultative. Le total des étapes doit tendre vers 100 %.",
+      "en": "Optional. The total across steps should approach 100%.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Nom de l'étape",
+      "en": "Step name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Nouvelle étape",
+      "en": "New step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Part de la marge (%)",
+      "en": "Share of margin (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Part du coût total (%)",
+      "en": "Share of total cost (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Rang dans la chaîne",
+      "en": "Rank in the chain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Retirer cette étape",
+      "en": "Remove this step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Retirer cette étape de la chaîne ? Le motif est conservé dans l'historique.",
+      "en": "Remove this step from the chain? The reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules (12 au plus).",
+      "en": "Separated by commas (12 at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Étape ajoutée.",
+      "en": "Step added.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx"
+      ]
+    },
+    {
+      "fr": "Étape refusée",
+      "en": "Step refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx"
+      ]
+    },
+    {
+      "fr": "Étape retirée de la chaîne.",
+      "en": "Step removed from the chain.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Activités de la cible",
+      "en": "Target's activities",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Ajouter le pays",
+      "en": "Add the country",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireFiltrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter le secteur",
+      "en": "Add the sector",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireFiltrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Analyse en cours…",
+      "en": "Analysis in progress…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Aucune liste d'exclusion",
+      "en": "No exclusion list",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Aucune liste n'est définie pour le cabinet. Un expert peut en créer une depuis Paramètres, Due diligence, Listes d'exclusion.",
+      "en": "No list is defined for the firm. An expert can create one from Settings, Due diligence, Exclusion lists.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Générale ou propre à l'investisseur : la version courante de la liste est appliquée.",
+      "en": "General or specific to the investor: the current version of the list is applied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Huit thèmes de revue",
+      "en": "Eight review themes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Justification",
+      "en": "Justification",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Lancer la revue",
+      "en": "Start the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Libellés propres à CabinetPilot, provisoires, à valider par un expert E&S. Cadre public cité en référence seulement : normes de performance de la SFI (aucun texte reproduit).",
+      "en": "Labels specific to CabinetPilot, provisional, to be validated by an E&S expert. Public framework cited as a reference only: IFC performance standards (no text reproduced).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Liste d'exclusion",
+      "en": "Exclusion list",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Listes d'exclusion indisponibles",
+      "en": "Exclusion lists unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Non évalué",
+      "en": "Not assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Nouvelle revue environnementale et sociale",
+      "en": "New environmental and social review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Obligatoire dès le niveau modéré.",
+      "en": "Required from the moderate level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Pays déclarés",
+      "en": "Declared countries",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Revue enregistrée : les règles touchées sont listées ci-dessus.",
+      "en": "Review saved: the rules hit are listed above.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Revue refusée",
+      "en": "Review refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Secteurs déclarés",
+      "en": "Declared sectors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Une activité par ligne (30 au plus), par exemple « Exploitation d'une plantation de cacao ».",
+      "en": "One activity per line (30 at most), for example “Operating a cocoa plantation”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+    },
+    {
+      "fr": "Ajouter une règle",
+      "en": "Add a rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Corriger la liste {0}",
+      "en": "Edit the list {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Créer la liste",
+      "en": "Create the list",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Investisseur concerné",
+      "en": "Investor concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Le nom d'un document public dont la liste s'inspire (par exemple « Normes de performance de la SFI »). Aucun extrait.",
+      "en": "The name of a public document the list draws on (for example “IFC Performance Standards”). No excerpt.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Liste créée.",
+      "en": "List created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Liste générale (tous les investisseurs)",
+      "en": "General list (all investors)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Liste refusée",
+      "en": "List refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Nom de la liste",
+      "en": "List name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Nouvelle liste d'exclusion",
+      "en": "New exclusion list",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Pays concernés",
+      "en": "Countries concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Retirer la règle",
+      "en": "Remove the rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Retirer la règle {0}",
+      "en": "Remove rule {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Règle {0} : libellé",
+      "en": "Rule {0}: label",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Règles d'exclusion",
+      "en": "Exclusion rules",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Règles à corriger",
+      "en": "Rules to fix",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Secteurs concernés",
+      "en": "Sectors concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules (10 au plus, de 60 caractères au plus). Un mot-clé correspond aussi à ses dérivés (« casino » : « casinos »).",
+      "en": "Separated by commas (10 at most, 60 characters at most each). A keyword also matches its derived forms (“casino”: “casinos”).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"]
+    },
+    {
+      "fr": "Ajouter le modèle",
+      "en": "Add the template",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Ajouter un point",
+      "en": "Add an item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Analyse",
+      "en": "Analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Catégorie du point {0}",
+      "en": "Category of item {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Choisissez d'abord l'analyse",
+      "en": "Choose the analysis first",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Des questions ou des rappels pour l'expert, dans l'ordre où ils seront proposés. Ne saisissez ni affirmation ni chiffre.",
+      "en": "Questions or reminders for the expert, in the order they will be offered. Do not enter any statement or figure.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Descendre le point {0}",
+      "en": "Move item {0} down",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Modèle actif (proposé aux dossiers de ce secteur) : décochez pour le retirer",
+      "en": "Active template (offered to files of this sector): uncheck to remove it",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Modèle ajouté à la bibliothèque.",
+      "en": "Template added to the library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Modèle refusé",
+      "en": "Template refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Monter le point {0}",
+      "en": "Move item {0} up",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Nouveau modèle sectoriel",
+      "en": "New sector template",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Nouvelle version du modèle",
+      "en": "New template version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Point à examiner {0}",
+      "en": "Point to examine {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Points à examiner",
+      "en": "Points to examine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Points à examiner du modèle",
+      "en": "Template points to examine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Retirer le point {0}",
+      "en": "Remove item {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx"]
+    },
+    {
+      "fr": "Un modèle compte {0} points au plus.",
+      "en": "A template has at most {0} items.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/lib/due-diligence-modeles.ts"
+      ]
+    },
+    {
+      "fr": "10 caractères au moins.",
+      "en": "At least 10 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Ajouter un ajustement",
+      "en": "Add an adjustment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Ajustements d'expert (facultatifs)",
+      "en": "Expert adjustments (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Aperçu du moteur",
+      "en": "Engine preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Aperçu indisponible",
+      "en": "Preview unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Calcul en cours…",
+      "en": "Computing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/notation/FormulaireCalcul.tsx"
+      ]
+    },
+    {
+      "fr": "Choisir la source…",
+      "en": "Choose the source…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "De 0,01 à 200.",
+      "en": "From 0.01 to 200.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Dimensionnement enregistré.",
+      "en": "Sizing saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Dimensionnement refusé",
+      "en": "Sizing refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "En",
+      "en": "In",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "En % (de 0 à 100), par exemple 25,5.",
+      "en": "In % (from 0 to 100), for example 25.5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Enregistrer le dimensionnement",
+      "en": "Save the sizing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Facteur (%)",
+      "en": "Factor (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Intitulé du dimensionnement",
+      "en": "Sizing title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Motif de l'avis d'expert : {0}",
+      "en": "Reason for the expert opinion: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Nombre entier.",
+      "en": "Whole number.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/lib/appels-offres-evaluations.ts"
+      ]
+    },
+    {
+      "fr": "Nouvelle version du dimensionnement",
+      "en": "New sizing version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Par exemple « Marché du cacao transformé, hypothèse centrale ».",
+      "en": "For example “Processed cocoa market, central hypothesis”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Paramètres à corriger",
+      "en": "Parameters to fix",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Preuves indisponibles",
+      "en": "Evidence unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Renseignez les trois valeurs de chaque paramètre : le moteur calcule la fourchette, la sensibilité et la couverture des sources. Les sources sont facultatives pour l'aperçu, exigées à l'enregistrement.",
+      "en": "Enter the three values of each parameter: the engine computes the range, the sensitivity and the source coverage. Sources are optional for the preview, required when saving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Retirer l'ajustement {0}",
+      "en": "Remove adjustment {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Seul l'avis d'expert motivé est proposé comme source.",
+      "en": "Only a reasoned expert opinion is offered as a source.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Un facteur multiplicatif appliqué au résultat (90 % réduit de 10 %), motivé. Chaque ajustement est tracé dans l'onglet « Ajustements ».",
+      "en": "A multiplicative factor applied to the result (90% reduces it by 10%), with a reason. Each adjustment is traced in the “Adjustments” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Une preuve de la mission, ou un avis d'expert motivé.",
+      "en": "Evidence from the engagement, or a reasoned expert opinion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Valeur basse",
+      "en": "Low value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Valeur centrale",
+      "en": "Base value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Valeur haute",
+      "en": "High value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireParametres.tsx"]
+    },
+    {
+      "fr": "Ajouter le signal",
+      "en": "Add the signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Corriger le signal {0}",
+      "en": "Edit the signal {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Famille de risque",
+      "en": "Risk family",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Gravité indicative",
+      "en": "Indicative severity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "La question que l'analyste posera au dirigeant ou à la source.",
+      "en": "The question the analyst will ask the executive or the source.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Le nom d'un document public, jamais un extrait.",
+      "en": "The name of a public document, never an excerpt.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Nouveau signal d'alerte",
+      "en": "New warning signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Pays concerné",
+      "en": "Country concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Secteur ou filière concerné",
+      "en": "Sector or subsector concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Signal actif (proposé aux dossiers concernés)",
+      "en": "Active signal (offered to the files concerned)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Signal ajouté à la bibliothèque.",
+      "en": "Signal added to the library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Signal refusé",
+      "en": "Signal refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Titre du signal",
+      "en": "Signal title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Tous les pays",
+      "en": "All countries",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireSignal.tsx"]
+    },
+    {
+      "fr": "Assertions citées à l'appui du verdict",
+      "en": "Statements cited in support of the verdict",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Aucune assertion n'est liée à l'hypothèse : seul un verdict « non concluante » est possible.",
+      "en": "No statement is linked to the hypothesis: only an “inconclusive” verdict is possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Ce verdict s'écarte de l'indication du moteur : un motif détaillé ({0} caractères au moins) est exigé et l'écart est tracé.",
+      "en": "This verdict departs from the engine indication: a detailed reason (at least {0} characters) is required and the difference is traced.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Proposer ce verdict",
+      "en": "Propose this verdict",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Un autre verdict est déjà proposé pour cette hypothèse : il doit être validé ou rejeté avant d'en proposer un nouveau.",
+      "en": "Another verdict is already proposed for this hypothesis: it must be approved or rejected before proposing a new one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Un verdict attend sa validation",
+      "en": "A verdict is awaiting approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Une hypothèse confirmée cite au moins une assertion qui la soutient ; une hypothèse infirmée, au moins une qui la contredit.",
+      "en": "A confirmed hypothesis cites at least one statement that supports it; a refuted hypothesis, at least one that contradicts it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Verdict proposé : il attend la validation d'une autre personne.",
+      "en": "Verdict proposed: it is awaiting approval by another person.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Verdict refusé",
+      "en": "Verdict refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Écart avec l'indication du moteur",
+      "en": "Difference from the engine indication",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulaireVerdict.tsx"]
+    },
+    {
+      "fr": "Ajouter l'hypothèse",
+      "en": "Add the hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Aucune : hypothèse principale",
+      "en": "None: main hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique. Obligatoire pour corriger comme pour retirer l'hypothèse.",
+      "en": "Kept in the history. Required to edit as well as to remove the hypothesis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Corriger l'hypothèse",
+      "en": "Edit the hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Facultatif : ce qui permettra de la confirmer ou de l'infirmer.",
+      "en": "Optional: what will make it possible to confirm or refute it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Hypothèse ajoutée.",
+      "en": "Hypothesis added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Hypothèse parente",
+      "en": "Parent hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Hypothèse refusée",
+      "en": "Hypothesis refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Hypothèse retirée de l'arbre.",
+      "en": "Hypothesis removed from the tree.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "L'arbre compte quatre niveaux au plus.",
+      "en": "The tree has four levels at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Retirer cette hypothèse",
+      "en": "Remove this hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Retirer cette hypothèse de l'arbre ? Le motif est conservé dans l'historique.",
+      "en": "Remove this hypothesis from the tree? The reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Une proposition qui se confirme ou s'infirme : « Le marché croît de plus de 8 % par an ».",
+      "en": "A proposition that can be confirmed or refuted: “The market grows by more than 8% a year”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
+    },
+    {
+      "fr": "Ajouter le point",
+      "en": "Add the item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique. Obligatoire pour corriger comme pour retirer le point.",
+      "en": "Kept in the history. Required to edit as well as to remove the item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Corriger le point",
+      "en": "Edit the item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Facultatif.",
+      "en": "Optional.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Importance",
+      "en": "Importance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Nouveau point : {0}",
+      "en": "New item: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Point ajouté. Reliez-lui des sources depuis le bouton « Ajouter une source ».",
+      "en": "Item added. Link sources to it using the “Add a source” button.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Point refusé",
+      "en": "Item refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Point retiré ; l'assertion est abandonnée.",
+      "en": "Item removed; the statement is abandoned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Retirer ce point",
+      "en": "Remove this item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Retirer ce point ? Son assertion sera abandonnée ; le motif est conservé dans l'historique.",
+      "en": "Remove this item? Its statement will be abandoned; the reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Titre court",
+      "en": "Short title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FormulairesPoint.tsx"]
+    },
+    {
+      "fr": "Aucune action dans cette phase.",
+      "en": "No action in this phase.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "Corriger l'action « {0} »",
+      "en": "Edit the action “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "Initiative du plan",
+      "en": "Plan initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "Jour {0}",
+      "en": "Day {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "Jours {0} à {1}",
+      "en": "Days {0} to {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "non désigné",
+      "en": "not assigned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "utilisateur supprimé",
+      "en": "deleted user",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/FrisePlan100j.tsx"]
+    },
+    {
+      "fr": "Afficher l'historique",
+      "en": "Show history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/HistoriqueModele.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx"
+      ]
+    },
+    {
+      "fr": "Versions, de la plus récente à la plus ancienne",
+      "en": "Versions, from newest to oldest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/HistoriqueModele.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune version enregistrée",
+      "en": "No version saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/HistoriqueVersions.tsx"]
+    },
+    {
+      "fr": "Cette liste n'a aucune version lisible.",
+      "en": "This list has no readable version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/HistoriqueVersions.tsx"]
+    },
+    {
+      "fr": "Charger les règles pour les corriger",
+      "en": "Load the rules to edit them",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/HistoriqueVersions.tsx"]
+    },
+    {
+      "fr": "Gravité : {0}",
+      "en": "Severity: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/HistoriqueVersions.tsx"]
+    },
+    {
+      "fr": "{0} règle{1} : {2}",
+      "en": "{0} rule{1}: {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/HistoriqueVersions.tsx"]
+    },
+    {
+      "fr": "Assertion",
+      "en": "Statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Assertion créée et liée. Reliez-lui des sources depuis sa fiche.",
+      "en": "Statement created and linked. Link sources to it from its page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Assertion liée à l'hypothèse.",
+      "en": "Statement linked to the hypothesis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Assertion refusée",
+      "en": "Statement refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Assertions indisponibles",
+      "en": "Statements unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Assertions liées à l'hypothèse",
+      "en": "Statements linked to the hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Aucune autre assertion de la mission n'est disponible. Créez-en une nouvelle ci-dessous.",
+      "en": "No other statement of the engagement is available. Create a new one below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Créer et lier l'assertion",
+      "en": "Create and link the statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Délier de l'hypothèse",
+      "en": "Unlink from the hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Délier de l'hypothèse : {0}",
+      "en": "Unlink from the hypothesis: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Issue de l'analyse {0} ({1})",
+      "en": "From the {0} analysis ({1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Le moteur n'a rien à évaluer : l'indication est « non concluante ». Liez une assertion existante ou créez-en une ci-dessous.",
+      "en": "The engine has nothing to assess: the indication is “inconclusive”. Link an existing statement or create one below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Lien refusé",
+      "en": "Link refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/LiensHypothese.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "Lier l'assertion",
+      "en": "Link the statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Lier une assertion existante",
+      "en": "Link an existing statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Nouvelle assertion",
+      "en": "New statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Nouvelle assertion pour l'hypothèse",
+      "en": "New statement for the hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Sens",
+      "en": "Direction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/LiensHypothese.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx"
+      ]
+    },
+    {
+      "fr": "Voir l'assertion et ses sources",
+      "en": "View the statement and its sources",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Voir l'assertion et ses sources : {0}",
+      "en": "View the statement and its sources: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/LiensHypothese.tsx"]
+    },
+    {
+      "fr": "Aucun compte investisseur",
+      "en": "No investor account",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Aucun compte investisseur n'existe pour le client de ce dossier. Invitez d'abord l'investisseur dans l'espace client (rôle « Investisseur »).",
+      "en": "No investor account exists for this file's client. First invite the investor in the client space (“Investor” role).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Comptes investisseurs du dossier",
+      "en": "Investor accounts of the file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Inviter",
+      "en": "Invite",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx",
+        "apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Inviter {0}",
+      "en": "Invite {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "L'accès de {0} est retiré.",
+      "en": "{0}'s access has been removed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Retirer l'accès de {0}",
+      "en": "Remove access for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Retirer l'accès de {0} aux notes de ce dossier ?",
+      "en": "Remove {0}'s access to the memos of this file?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "{0} est invité : les notes publiées lui seront visibles.",
+      "en": "{0} is invited: published memos will be visible to them.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx"]
+    },
+    {
+      "fr": "Aucun rapport n'a été généré pour cette version : seule la note (recommandation, synthèse et conditions) sera publiée.",
+      "en": "No report has been generated for this version: only the memo (recommendation, summary and conditions) will be published.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Aucune note publiable",
+      "en": "No publishable memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Choix de rapports invalide.",
+      "en": "Invalid report selection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Note publiée : les investisseurs invités peuvent la consulter.",
+      "en": "Memo published: invited investors can view it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Publier {0}",
+      "en": "Publish {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Rapports à joindre (facultatif)",
+      "en": "Reports to attach (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Une note le devient quand sa dernière version soumise est validée par un tiers.",
+      "en": "A memo becomes publishable when its latest submitted version is approved by a third party.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
+    },
+    {
+      "fr": "Activer le portail investisseur",
+      "en": "Enable the investor portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Activer le portail investisseur ?",
+      "en": "Enable the investor portal?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Désactiver le portail investisseur",
+      "en": "Disable the investor portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Désactiver le portail investisseur ?",
+      "en": "Disable the investor portal?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Le portail investisseur est activé.",
+      "en": "The investor portal is enabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Le portail investisseur est désactivé.",
+      "en": "The investor portal is disabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Oui, activer",
+      "en": "Yes, enable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx"]
+    },
+    {
+      "fr": "Oui, désactiver",
+      "en": "Yes, disable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx",
+        "apps/web/src/components/kpi/ActivationKpi.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun rapport joint.",
+      "en": "No report attached.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Aucune note publiée",
+      "en": "No published memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Publication périmée",
+      "en": "Outdated publication",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Publication retirée.",
+      "en": "Publication withdrawn.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Publiez une note validée pour la rendre visible aux investisseurs invités.",
+      "en": "Publish an approved memo to make it visible to invited investors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Retirer cette publication ? Les investisseurs ne pourront plus la consulter.",
+      "en": "Withdraw this publication? Investors will no longer be able to view it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Retirer la publication {0}",
+      "en": "Withdraw the publication {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Une version plus récente de la note a été soumise. Retirez cette publication puis publiez la nouvelle version une fois validée.",
+      "en": "A more recent version of the memo has been submitted. Withdraw this publication, then publish the new version once approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"]
+    },
+    {
+      "fr": "Ajustements d'expert appliqués",
+      "en": "Expert adjustments applied",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Bas",
+      "en": "Low",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Central",
+      "en": "Base",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Haut",
+      "en": "High",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Influence de {0}",
+      "en": "Influence of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Les deux méthodes donnent le même résultat central.",
+      "en": "Both methods give the same central result.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Les fourchettes ne se recoupent pas",
+      "en": "The ranges do not overlap",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Les fourchettes se recoupent",
+      "en": "The ranges overlap",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Méthodes cohérentes",
+      "en": "Consistent methods",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Paramètres sans source",
+      "en": "Parameters without source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Résultat après ajustements d'expert",
+      "en": "Result after expert adjustments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Résultat du dimensionnement",
+      "en": "Sizing result",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Sensibilité",
+      "en": "Sensitivity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Sensibilité du résultat à chaque paramètre",
+      "en": "Sensitivity of the result to each parameter",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Sources : {0} paramètre(s) sourcé(s) par une preuve, {1} par un avis d'expert, sur {2}.",
+      "en": "Sources: {0} parameter(s) sourced from evidence, {1} from an expert opinion, out of {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Écart important entre les deux méthodes",
+      "en": "Large gap between the two methods",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Étage",
+      "en": "Tier",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ResultatMarche.tsx"]
+    },
+    {
+      "fr": "Confirmer le rejet",
+      "en": "Confirm rejection",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ValidationDecision.tsx"]
+    },
+    {
+      "fr": "Motif du rejet de {0}",
+      "en": "Reason for rejecting {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ValidationDecision.tsx"]
+    },
+    {
+      "fr": "Un rejet se motive ; le motif est conservé.",
+      "en": "A rejection must be explained; the reason is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ValidationDecision.tsx"]
+    },
+    {
+      "fr": "Ancienne référence saisie : {0}. Joignez la photo ou le scan pour la remplacer.",
+      "en": "Previously entered reference: {0}. Attach the photo or scan to replace it.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Choisir la mission…",
+      "en": "Choose the engagement…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Choisissez la mission.",
+      "en": "Choose the engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Date de la dépense",
+      "en": "Expense date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Devise de la mission",
+      "en": "Engagement currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Débours enregistré en brouillon.",
+      "en": "Expense saved as a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Envoi du justificatif…",
+      "en": "Sending the supporting document…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Justificatif (photo ou scan)",
+      "en": "Supporting document (photo or scan)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Justificatif joint",
+      "en": "Supporting document attached",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Justificatif non envoyé",
+      "en": "Supporting document not sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Justificatif retiré du débours.",
+      "en": "Supporting document removed from the expense.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Le débours est enregistré en brouillon, mais le justificatif n'a pas été envoyé. {0}",
+      "en": "The expense is saved as a draft, but the supporting document was not sent. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Photo du reçu ou scan : PDF, PNG, JPG ou WebP, 15 Mo au plus. Facultatif à l'enregistrement, attendu par le valideur.",
+      "en": "Photo of the receipt or scan: PDF, PNG, JPG or WebP, 15 MB at most. Optional when saving, expected by the approver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Refacturable au client",
+      "en": "Re-billable to the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Remplacer le justificatif",
+      "en": "Replace the supporting document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Retirer le justificatif",
+      "en": "Remove the supporting document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Retirer le justificatif de ce débours ?",
+      "en": "Remove the supporting document from this expense?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Un débours refacturable validé peut être ajouté à une facture de la mission.",
+      "en": "An approved re-billable expense can be added to an invoice of the engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/FormulaireDebours.tsx"]
+    },
+    {
+      "fr": "Ancienne référence de justificatif : {0}",
+      "en": "Previous supporting document reference: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Débours soumis à validation.",
+      "en": "Expense submitted for approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Débours validé.",
+      "en": "Expense approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Justificatif",
+      "en": "Supporting document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier le débours {0}",
+      "en": "Edit expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Rejeter le débours",
+      "en": "Reject the expense",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Rejeter le débours {0}",
+      "en": "Reject expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Sans justificatif joint",
+      "en": "No supporting document attached",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Soumettre",
+      "en": "Submit",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    }
+  ]
+}

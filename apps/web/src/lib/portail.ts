@@ -63,7 +63,7 @@ export function statutMission(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return langue === "en"
+  return langue !== "fr"
     ? { ...base, libelle: STATUT_MISSION_PORTAIL_EN[statut as StatutMission] ?? base.libelle }
     : base;
 }
@@ -133,7 +133,7 @@ export function etatPaiement(
     tonalite: "neutre",
   };
   const s =
-    langue === "en"
+    langue !== "fr"
       ? { ...base, libelle: STATUT_PAIEMENT_PORTAIL_EN[f.paiement.statut_paiement] ?? base.libelle }
       : base;
   const retard = f.paiement.jours_retard;
@@ -185,4 +185,4 @@ const TYPES_LIVRABLE_EN: Record<string, string> = {
 };
 
 export const libelleTypeLivrable = (type: string, langue: Langue = "fr") =>
-  (langue === "en" ? TYPES_LIVRABLE_EN : TYPES_LIVRABLE)[type] ?? "Document";
+  (langue !== "fr" ? TYPES_LIVRABLE_EN : TYPES_LIVRABLE)[type] ?? "Document";

@@ -53,7 +53,7 @@ export function groupesParMission(
       cle: l.mission.id,
       intitule:
         l.mission.intitule ??
-        (langue === "en" ? "Engagement not accessible" : "Mission non accessible"),
+        (langue !== "fr" ? "Engagement not accessible" : "Mission non accessible"),
       accessible: l.mission.accessible,
       lignes: [],
     };
@@ -86,7 +86,7 @@ export const TYPE_ABSENCE_LIBELLES_EN: Record<TypeAbsence, string> = {
 export const optionsTypesAbsence = (langue: Langue = "fr") =>
   TYPES_ABSENCE.map((t) => ({
     valeur: t,
-    libelle: (langue === "en" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[t],
+    libelle: (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[t],
   }));
 
 export const OPTIONS_TYPES_ABSENCE = TYPES_ABSENCE.map((t) => ({
@@ -110,7 +110,7 @@ const STATUT_ABSENCE_EN: Record<StatutAbsence, string> = {
 };
 
 export const presentationStatutAbsence = (s: StatutAbsence, langue: Langue = "fr") =>
-  langue === "en" ? { ...STATUT_ABSENCE[s], libelle: STATUT_ABSENCE_EN[s] } : STATUT_ABSENCE[s];
+  langue !== "fr" ? { ...STATUT_ABSENCE[s], libelle: STATUT_ABSENCE_EN[s] } : STATUT_ABSENCE[s];
 
 export interface Absence {
   id: string;
@@ -481,7 +481,7 @@ const ETAT_CHARGE_EN: Record<EtatCharge, { libelle: string; court: string }> = {
 };
 
 export const presentationEtatCharge = (e: EtatCharge, langue: Langue = "fr") =>
-  langue === "en" ? { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] } : ETAT_CHARGE[e];
+  langue !== "fr" ? { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] } : ETAT_CHARGE[e];
 
 export interface CelluleCharge {
   semaine: string;

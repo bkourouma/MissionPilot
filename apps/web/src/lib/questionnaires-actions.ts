@@ -46,7 +46,7 @@ export function actionsEnvoi(
     clore: ecrire && envoi.statut === "envoye",
     modifierReglages: ecrire && envoi.statut !== "clos",
   };
-  if (langue === "en") {
+  if (langue !== "fr") {
     const raisonEn = c.missionCloturee
       ? "Engagement closed: questionnaires remain viewable, but no sending, setting change or reminder is possible."
       : !peutGererQuestionnaires(c.roles)
@@ -106,7 +106,7 @@ export const ROLE_REPONDANT_LIBELLES_EN: Record<(typeof ROLES_REPONDANTS)[number
 
 export function rolesRepondant(c: { roles: readonly string[] }, langue: Langue = "fr"): string {
   return ROLES_REPONDANTS.filter((r) => c.roles.includes(r))
-    .map((r) => (langue === "en" ? ROLE_REPONDANT_LIBELLES_EN : ROLE_REPONDANT_LIBELLES)[r])
+    .map((r) => (langue !== "fr" ? ROLE_REPONDANT_LIBELLES_EN : ROLE_REPONDANT_LIBELLES)[r])
     .join(", ");
 }
 
@@ -115,7 +115,7 @@ export function rolesRepondant(c: { roles: readonly string[] }, langue: Langue =
  * invisible (uniforme), 403 rôle sans `questionnaire.gerer`.
  */
 export function messageRepondantsEligibles(e: unknown, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (!(e instanceof ErreurApi)) return "The list of respondents could not be loaded.";
     if (e.statut === 409) return "Engagement closed: no more questionnaires can be sent.";
     if (e.statut === 404) {
@@ -142,7 +142,7 @@ export const TITRE_AUCUN_REPONDANT_EN = "No eligible respondent: first invite cl
 
 /** Explication de l'état vide, selon le droit d'inviter au portail (`portail.gerer`). */
 export function aideAucunRepondant(peutInviter: boolean, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const rule =
       "Only active executives and contributors of the client portal of a non-archived client can respond; investors and deactivated accounts are not offered.";
     return peutInviter
@@ -187,7 +187,7 @@ export function estRefusRepondant(e: unknown): boolean {
 /** Message d'une création d'envoi refusée (sinon `null` : message générique). */
 export function messageCreationEnvoi(e: unknown, langue: Langue = "fr"): string | null {
   return estRefusRepondant(e)
-    ? langue === "en"
+    ? langue !== "fr"
       ? MESSAGE_REPONDANT_REFUSE_EN
       : MESSAGE_REPONDANT_REFUSE
     : messageQuestionnaire(e, langue);

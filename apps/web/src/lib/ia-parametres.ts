@@ -88,7 +88,7 @@ export const SOURCE_CLE_LIBELLES_EN: Record<SourceCleIa, string> = {
 
 export const libelleSourceCle = (s: SourceCleIa | null, langue: Langue = "fr") =>
   s
-    ? (langue === "en" ? SOURCE_CLE_LIBELLES_EN : SOURCE_CLE_LIBELLES)[s]
+    ? (langue !== "fr" ? SOURCE_CLE_LIBELLES_EN : SOURCE_CLE_LIBELLES)[s]
     : creerTraduire(langue)("Aucune clé disponible", "No key available");
 
 /** « … a répondu avec la clé du cabinet ». */

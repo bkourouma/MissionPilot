@@ -137,7 +137,7 @@ export const LIBELLES_VUES_EN: Record<VueGroupe, string> = {
   client: "From this file",
 };
 export const libelleVue = (v: VueGroupe, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_VUES_EN : LIBELLES_VUES)[v];
+  (langue !== "fr" ? LIBELLES_VUES_EN : LIBELLES_VUES)[v];
 
 const MOTIF_EXCLUSION_EN: Record<MotifExclusionGroupe, string> = {
   ETAT_ABSENT: "No accepted financial statement for the fiscal year",
@@ -147,7 +147,7 @@ const MOTIF_EXCLUSION_EN: Record<MotifExclusionGroupe, string> = {
 };
 
 export function libelleMotifExclusion(motif: MotifExclusionGroupe, langue: Langue = "fr"): string {
-  return (langue === "en" ? MOTIF_EXCLUSION_EN : MOTIF_EXCLUSION_GROUPE_LIBELLES)[motif] ?? motif;
+  return (langue !== "fr" ? MOTIF_EXCLUSION_EN : MOTIF_EXCLUSION_GROUPE_LIBELLES)[motif] ?? motif;
 }
 
 const INDICATEUR_GROUPE_LIBELLES_EN: Record<IndicateurGroupe, string> = {
@@ -160,19 +160,19 @@ const INDICATEUR_GROUPE_LIBELLES_EN: Record<IndicateurGroupe, string> = {
 };
 /** Libellés des six indicateurs de consolidation dans la langue demandée. */
 export const libellesIndicateurs = (langue: Langue = "fr"): Record<IndicateurGroupe, string> =>
-  langue === "en" ? INDICATEUR_GROUPE_LIBELLES_EN : INDICATEUR_GROUPE_LIBELLES;
+  langue !== "fr" ? INDICATEUR_GROUPE_LIBELLES_EN : INDICATEUR_GROUPE_LIBELLES;
 
 /** Nom d'un noeud ou d'une partie ; un dossier non visible n'a jamais de nom. */
 export function libelleNoeud(n: { visible: boolean; nom?: string }, langue: Langue = "fr"): string {
   return n.visible && n.nom
     ? n.nom
-    : langue === "en"
+    : langue !== "fr"
       ? LIBELLE_NON_VISIBLE_EN
       : LIBELLE_NON_VISIBLE;
 }
 
 export function libellePartie(p: PartieParticipation, langue: Langue = "fr"): string {
-  return p.visible ? p.nom : langue === "en" ? LIBELLE_NON_VISIBLE_EN : LIBELLE_NON_VISIBLE;
+  return p.visible ? p.nom : langue !== "fr" ? LIBELLE_NON_VISIBLE_EN : LIBELLE_NON_VISIBLE;
 }
 
 // --- Dates ---------------------------------------------------------------------------------
@@ -222,7 +222,7 @@ export function lirePourcentage(
   saisie: string,
   langue: Langue = "fr",
 ): { ok: true; points: number } | { ok: false; erreur: string } {
-  const message = langue === "en" ? MESSAGE_POURCENTAGE_EN : MESSAGE_POURCENTAGE;
+  const message = langue !== "fr" ? MESSAGE_POURCENTAGE_EN : MESSAGE_POURCENTAGE;
   const n = lireNombre(saisie.replace(/%/g, ""));
   if (n === null)
     return {
@@ -283,7 +283,7 @@ export function lignesIndicateurs(
 /** Indice de fiabilité pondéré (0..1000) → « 640 sur 1 000 ». */
 export function formaterFiabiliteGroupe(points: number | null, langue: Langue = "fr"): string {
   if (points === null) return VALEUR_ABSENTE;
-  return langue === "en"
+  return langue !== "fr"
     ? `${formaterNombre(points, 0, langue)} out of 1,000`
     : `${formaterNombre(points, 0)} sur 1${NNBSP}000`;
 }

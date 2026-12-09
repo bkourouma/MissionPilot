@@ -134,7 +134,7 @@ export async function SyntheseNotation({
                 ? t("non notable", "not rated")
                 : formaterScore(s.score_calcule, langue)}{" "}
               (
-              {langue === "en"
+              {langue !== "fr"
                 ? pluriel(vue.ajustements.length, "reasoned adjustment", "reasoned adjustments")
                 : pluriel(vue.ajustements.length, "ajustement motivé", "ajustements motivés")}
               )
@@ -145,7 +145,7 @@ export async function SyntheseNotation({
           <dt>{t("Questionnaire", "Questionnaire")}</dt>
           <dd>
             {titreQuestionnaire ?? t("Questionnaire de la mission", "Engagement questionnaire")} —{" "}
-            {langue === "en"
+            {langue !== "fr"
               ? pluriel(vue.reponses_utilisees, "submitted answer used", "submitted answers used")
               : pluriel(
                   vue.reponses_utilisees,

@@ -50,7 +50,7 @@ const CODE_LIGNE_GENERE = /^L(\d+)_(\d+)$/;
  * « Poste sans code ».
  */
 export function libellePosteEtat(code: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (typeof code !== "string" || code.trim() === "")
     return en ? "Line without code" : "Poste sans code";
   const m = CODE_LIGNE_GENERE.exec(code.trim());
@@ -76,5 +76,5 @@ export function remplacerCodesLignes(texte: string, langue: Langue = "fr"): stri
 export function libelleCibleControle(cible: string, langue: Langue = "fr"): string {
   const m = CODE_LIGNE_GENERE.exec(cible.trim());
   if (!m) return cible.trim();
-  return langue === "en" ? `page ${m[1]}, row ${m[2]}` : `page ${m[1]}, ligne ${m[2]}`;
+  return langue !== "fr" ? `page ${m[1]}, row ${m[2]}` : `page ${m[1]}, ligne ${m[2]}`;
 }

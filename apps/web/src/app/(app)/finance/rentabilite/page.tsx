@@ -125,7 +125,7 @@ function Resultats({ r, langue }: { r: ReponseRentabilite; langue: Langue }) {
   const m = (v: number) => formaterMontantMineur(v, r.devise, langue);
   const statutTotal = statutMarge(r.total.taux_marge, r.total.marge, langue);
   const niveau = libelleNiveauRentabilite(r.niveau, langue);
-  const raison = (langue === "en" ? RAISON_EXCLUSION_EN : RAISON_EXCLUSION).TAUX_CHANGE_ABSENT;
+  const raison = (langue !== "fr" ? RAISON_EXCLUSION_EN : RAISON_EXCLUSION).TAUX_CHANGE_ABSENT;
   return (
     <>
       <Carte

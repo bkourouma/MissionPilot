@@ -84,11 +84,11 @@ export const OPTIONS_ANALYSE_MODELE = ANALYSES_DD.map((a) => ({
 export const optionsAnalyseModele = (langue: Langue = "fr") =>
   ANALYSES_DD.map((a) => ({
     valeur: a,
-    libelle: (langue === "en" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES)[a],
+    libelle: (langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES)[a],
   }));
 
 const categoriesLibelles = (langue: Langue): Record<string, string> =>
-  (langue === "en" ? CATEGORIE_ANALYSE_DD_LIBELLES_EN : CATEGORIE_ANALYSE_DD_LIBELLES) as Record<
+  (langue !== "fr" ? CATEGORIE_ANALYSE_DD_LIBELLES_EN : CATEGORIE_ANALYSE_DD_LIBELLES) as Record<
     string,
     string
   >;

@@ -38,9 +38,9 @@ const MESSAGE_INTROUVABLE_EN = "This item no longer exists or is not accessible.
 
 export function messagePreuves(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const specifique = (langue === "en" ? MESSAGES_PREUVES_EN : MESSAGES_PREUVES)[e.code];
+    const specifique = (langue !== "fr" ? MESSAGES_PREUVES_EN : MESSAGES_PREUVES)[e.code];
     if (specifique) return specifique;
-    if (e.statut === 404) return langue === "en" ? MESSAGE_INTROUVABLE_EN : MESSAGE_INTROUVABLE;
+    if (e.statut === 404) return langue !== "fr" ? MESSAGE_INTROUVABLE_EN : MESSAGE_INTROUVABLE;
     if (e.statut === 409 || (e.statut === 400 && e.message !== "Données invalides.")) {
       return e.message;
     }

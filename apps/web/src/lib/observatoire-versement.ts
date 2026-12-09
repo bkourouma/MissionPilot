@@ -11,7 +11,7 @@ export const MESSAGE_RIEN_A_VERSER_EN = "Nothing to contribute for now: no ratin
 /** Message de succès d'un versement, véridique selon le nombre d'éléments réellement versés. */
 export function messageVersement(versees: number, langue: Langue = "fr"): string {
   if (!Number.isFinite(versees) || versees <= 0) {
-    return langue === "en" ? MESSAGE_RIEN_A_VERSER_EN : MESSAGE_RIEN_A_VERSER;
+    return langue !== "fr" ? MESSAGE_RIEN_A_VERSER_EN : MESSAGE_RIEN_A_VERSER;
   }
   const t = creerTraduire(langue);
   const un = versees === 1;
@@ -43,7 +43,7 @@ export function messageAgregatsIndisponibles(
   langue: Langue = "fr",
 ): string {
   if (code === CODE_CONTRIBUTION_REQUISE && !peutVerser) {
-    return langue === "en"
+    return langue !== "fr"
       ? MESSAGE_ATTENTE_VERSEMENT_ASSOCIE_EN
       : MESSAGE_ATTENTE_VERSEMENT_ASSOCIE;
   }

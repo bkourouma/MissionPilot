@@ -145,7 +145,7 @@ export function PointMort({
         <dl className="mp-liste-def" aria-live="polite">
           <div>
             <dt>{t("Statut", "Status")}</dt>
-            <dd>{(langue === "en" ? STATUTS_EN : STATUTS)[resultat.statut] ?? resultat.statut}</dd>
+            <dd>{(langue !== "fr" ? STATUTS_EN : STATUTS)[resultat.statut] ?? resultat.statut}</dd>
           </div>
           <div>
             <dt>{t("Marge sur coûts variables", "Contribution margin")}</dt>

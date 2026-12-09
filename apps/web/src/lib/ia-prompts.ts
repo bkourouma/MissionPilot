@@ -49,7 +49,7 @@ export const variablesASaisir = (p: Pick<PromptIa, "variables">) =>
 
 /** Résumé lisible du format de sortie attendu. */
 export function resumeSchemaSortie(s: SchemaSortie, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (s.type === "texte") {
     return s.longueur_max
       ? en

@@ -89,7 +89,7 @@ export const LIMITE_LISTE_SIGNATURES = PLAFONDS_SIGNATURES.listeLimiteMax;
 /** Avertissement fixe de la signature simulée, dans la langue demandée. */
 export const AVERTISSEMENT_SIGNATURE_SIMULEE_EN = "Simulated signature: no legal value";
 export const avertissementSignatureSimulee = (langue: Langue = "fr") =>
-  langue === "en" ? AVERTISSEMENT_SIGNATURE_SIMULEE_EN : AVERTISSEMENT_SIGNATURE_SIMULEE;
+  langue !== "fr" ? AVERTISSEMENT_SIGNATURE_SIMULEE_EN : AVERTISSEMENT_SIGNATURE_SIMULEE;
 
 const LIBELLES_OBJET_SIGNATURE_EN: Record<ObjetSignature, string> = {
   lettre_mission: "Engagement letter",
@@ -143,7 +143,7 @@ const libelleDe = (
   tableEn: Record<string, string>,
   cle: string | null | undefined,
   langue: Langue,
-): string => (cle ? (langue === "en" ? tableEn : table)[cle] : undefined) ?? "—";
+): string => (cle ? (langue !== "fr" ? tableEn : table)[cle] : undefined) ?? "—";
 
 export const libelleObjetSignature = (o: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(LIBELLES_OBJET_SIGNATURE, LIBELLES_OBJET_SIGNATURE_EN, o, langue);
@@ -193,7 +193,7 @@ export function avancement(
   d: { signataires_signes: number; signataires_total: number },
   langue: Langue = "fr",
 ): string {
-  return `${d.signataires_signes} ${langue === "en" ? "of" : "sur"} ${d.signataires_total}`;
+  return `${d.signataires_signes} ${langue !== "fr" ? "of" : "sur"} ${d.signataires_total}`;
 }
 
 /** Avancement en toutes lettres pour lecteur d'écran : « 1 signature sur 2 ». */
@@ -205,7 +205,7 @@ export function avancementAccessible(
   langue: Langue = "fr",
 ): string {
   const n = d.signataires_signes;
-  return langue === "en"
+  return langue !== "fr"
     ? `${n} signature${n > 1 ? "s" : ""} out of ${d.signataires_total}`
     : `${n} signature${n > 1 ? "s" : ""} sur ${d.signataires_total}`;
 }
@@ -217,7 +217,7 @@ export function libelleEcheance(
 ): string {
   return expireLe
     ? dateCourte(expireLe, langue)
-    : langue === "en"
+    : langue !== "fr"
       ? "Set when sent"
       : "Fixée à l'envoi";
 }
@@ -266,7 +266,7 @@ export function libelleDocumentSignable(
   d: Pick<VersionDocument, "nom" | "version">,
   langue: Langue = "fr",
 ): string {
-  return `${d.nom} (${langue === "en" ? "version" : "version"} ${d.version})`;
+  return `${d.nom} (${langue !== "fr" ? "version" : "version"} ${d.version})`;
 }
 
 /** Un signataire proposé dans le formulaire : une personne et sa partie. */
@@ -556,7 +556,7 @@ export function grouperFrise(
 ): EtapeFrise[] {
   const t = creerTraduire(langue);
   const authentifications =
-    langue === "en" ? LIBELLES_AUTHENTIFICATION_EN : LIBELLES_AUTHENTIFICATION;
+    langue !== "fr" ? LIBELLES_AUTHENTIFICATION_EN : LIBELLES_AUTHENTIFICATION;
   const triees = [...preuves].sort((a, b) => a.rang - b.rang);
   const etapes: EtapeFrise[] = [];
   for (let i = 0; i < triees.length; i++) {
@@ -623,7 +623,7 @@ export function libelleVerification(
     };
   }
   const cause =
-    (langue === "en" ? LIBELLES_CAUSE_CHAINE_INVALIDE_EN : LIBELLES_CAUSE_CHAINE_INVALIDE)[
+    (langue !== "fr" ? LIBELLES_CAUSE_CHAINE_INVALIDE_EN : LIBELLES_CAUSE_CHAINE_INVALIDE)[
       v.cause
     ] ?? t("Chaîne incohérente", "Inconsistent chain");
   const causeMin = `${cause.charAt(0).toLowerCase()}${cause.slice(1)}`;

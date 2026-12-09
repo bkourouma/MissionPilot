@@ -76,7 +76,7 @@ export const CATEGORIE_LIBELLES_EN: Record<CategorieDebours, string> = {
 };
 
 export const libelleCategorie = (c: CategorieDebours, langue: Langue = "fr") =>
-  (langue === "en" ? CATEGORIE_LIBELLES_EN : CATEGORIE_LIBELLES)[c];
+  (langue !== "fr" ? CATEGORIE_LIBELLES_EN : CATEGORIE_LIBELLES)[c];
 
 export const OPTIONS_CATEGORIES = CATEGORIES_DEBOURS.map((c) => ({
   valeur: c,
@@ -105,7 +105,7 @@ export const STATUT_DEBOURS_EN: Record<
 };
 
 export const statutDebours = (s: StatutDebours, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_DEBOURS_EN : STATUT_DEBOURS)[s];
+  (langue !== "fr" ? STATUT_DEBOURS_EN : STATUT_DEBOURS)[s];
 
 export const OPTIONS_STATUTS_DEBOURS = STATUTS_DEBOURS.map((s) => ({
   valeur: s,

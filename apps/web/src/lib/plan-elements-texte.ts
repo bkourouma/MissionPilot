@@ -45,12 +45,12 @@ const STATUT_INITIATIVE_LIBELLES_EN: Record<StatutInitiative, string> = {
 };
 /** Perspective d'un objectif dans la langue demandée. */
 export const libellePerspectiveLangue = (p: unknown, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (PERSPECTIVE_LIBELLES_EN[p as PerspectivePlan] ?? "Perspective not specified")
     : libellePerspective(p);
 /** Statut d'une initiative dans la langue demandée. */
 export const libelleStatutInitiativeLangue = (s: unknown, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (STATUT_INITIATIVE_LIBELLES_EN[s as StatutInitiative] ?? "Status not specified")
     : libelleStatutInitiative(s);
 

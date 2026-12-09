@@ -51,7 +51,7 @@ export default async function PageSyntheseDd({
   const langue = await obtenirLangue();
   const t = await obtenirT();
   const L = libellesDd(langue);
-  const methodesCourtes = langue === "en" ? METHODE_COURTE_LIBELLES_EN : METHODE_COURTE_LIBELLES;
+  const methodesCourtes = langue !== "fr" ? METHODE_COURTE_LIBELLES_EN : METHODE_COURTE_LIBELLES;
   await exigerPermission("dd.lire");
   const [dossier, r] = await Promise.all([
     chargerDossier(dossierId),

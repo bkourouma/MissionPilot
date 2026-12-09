@@ -21,7 +21,7 @@ export function formaterValeur(
   langue: Langue = "fr",
 ): string {
   if (typeof valeur !== "number" || !Number.isFinite(valeur)) return VALEUR_ABSENTE;
-  const en = langue === "en";
+  const en = langue !== "fr";
   switch (format) {
     case "montant":
       return formaterMontantMineur(valeur, devise, langue);

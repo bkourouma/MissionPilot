@@ -199,7 +199,7 @@ export default async function PagePortefeuillePlan({
                     >
                       {a.motifs.map((m) => (
                         <li key={m.initiative_id}>
-                          {`${titres.get(m.initiative_id) ?? t("Initiative retirée", "Removed initiative")}${langue === "en" ? ":" : " :"} ${m.motif}`}
+                          {`${titres.get(m.initiative_id) ?? t("Initiative retirée", "Removed initiative")}${langue !== "fr" ? ":" : " :"} ${m.motif}`}
                         </li>
                       ))}
                     </ul>

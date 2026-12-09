@@ -11,7 +11,7 @@ import { classeFiabilite, composantesFiabilite, type Fiabilite } from "../../lib
  */
 export async function CarteFiabilite({ fiabilite }: { fiabilite: Fiabilite }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const classe = classeFiabilite(fiabilite.classe, langue);
   return (
     <Carte

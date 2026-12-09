@@ -53,7 +53,7 @@ export interface NotationsProposees {
 
 /** « Version 2 de « Notation de compétitivité », publiée le 12/03/2027 ». */
 export function libelleNotation(n: NotationPubliee, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const dateEn = n.publiee_le
       ? `, published on ${formaterDate(n.publiee_le, "UTC", langue)}`
       : "";
@@ -74,7 +74,7 @@ export function libelleScoreNotation(
       "Overall score cannot be computed (insufficient answers).",
     );
   }
-  return langue === "en"
+  return langue !== "fr"
     ? `${formaterScore(n.score, langue)} out of 100 — ${libelleClasse(n.classe, langue)}`
     : `${formaterScore(n.score)} sur 100 — ${libelleClasse(n.classe)}`;
 }
@@ -83,7 +83,7 @@ export function libelleScoreNotation(
 export function listeDimensions(d: readonly DimensionNotee[], langue: Langue = "fr"): string {
   return d.length
     ? d.map((x) => `${x.libelle} (${formaterScore(x.score, langue)})`).join(", ")
-    : langue === "en"
+    : langue !== "fr"
       ? "none"
       : "aucune";
 }
@@ -98,7 +98,7 @@ export function optionsNotations(p: Pick<NotationsProposees, "elements">, langue
 
 /** Mention du lien (« Lié par Awa Koné le 12/03/2027 à 10:15 »). */
 export function mentionLien(l: NonNullable<LienNotation["lien"]>, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `Linked by ${l.lie_par.nom} on ${formaterDateHeure(l.lie_le, undefined, langue)}`;
   }
   return `Lié par ${l.lie_par.nom} le ${formaterDateHeure(l.lie_le)}`;

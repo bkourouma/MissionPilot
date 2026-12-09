@@ -157,15 +157,15 @@ const PALIER_RELANCE_EN: Record<PalierRelanceSalle, string> = {
 /** Libellé et tonalité d'un statut de demande, dans la langue demandée. */
 export function statutDemande(s: StatutDemandeSalle, langue: Langue = "fr"): Libelle {
   const base = STATUT_DEMANDE[s];
-  return langue === "en" ? { ...base, libelle: STATUT_DEMANDE_EN[s] } : base;
+  return langue !== "fr" ? { ...base, libelle: STATUT_DEMANDE_EN[s] } : base;
 }
 /** Libellé et tonalité d'un statut de pièce, dans la langue demandée. */
 export function statutPiece(s: StatutPieceSalle, langue: Langue = "fr"): Libelle {
   const base = STATUT_PIECE[s];
-  return langue === "en" ? { ...base, libelle: STATUT_PIECE_EN[s] } : base;
+  return langue !== "fr" ? { ...base, libelle: STATUT_PIECE_EN[s] } : base;
 }
 export const libellePalierRelance = (p: PalierRelanceSalle, langue: Langue = "fr") =>
-  (langue === "en" ? PALIER_RELANCE_EN : PALIER_RELANCE)[p];
+  (langue !== "fr" ? PALIER_RELANCE_EN : PALIER_RELANCE)[p];
 
 export const cheminSalle = (missionId: string) =>
   `/api/missions/${encodeURIComponent(missionId)}/salle`;
@@ -282,7 +282,7 @@ export const MESSAGE_ACCEPTATION_PAR_DEPOSANT =
 export const MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN =
   "You uploaded this file: another team member (or a partner) must accept it. You can reject it.";
 export const messageAcceptationParDeposant = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN : MESSAGE_ACCEPTATION_PAR_DEPOSANT;
+  langue !== "fr" ? MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN : MESSAGE_ACCEPTATION_PAR_DEPOSANT;
 
 /**
  * Un dépôt non retenu (ni accepté, ni versé au dossier) dont le fichier est encore là peut être
@@ -348,7 +348,7 @@ export function erreurEcheanceApi(e: unknown, langue: Langue = "fr"): string | n
 
 /** « 3 sur 7 pièces acceptées » (ou « Aucune pièce »). */
 export function avancement(s: SynthesePieces, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (s.total === 0) return "No documents";
     return `${s.acceptee} of ${s.total} document${s.total > 1 ? "s" : ""} accepted`;
   }
@@ -358,7 +358,7 @@ export function avancement(s: SynthesePieces, langue: Langue = "fr"): string {
 
 /** Détail court : « 2 à examiner · 1 rejetée · 4 attendues ». */
 export function detailAvancement(s: SynthesePieces, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const morceaux = [
     s.recue > 0 ? (en ? `${s.recue} to review` : `${s.recue} à examiner`) : null,
     s.rejetee > 0

@@ -29,7 +29,7 @@ export function validerCleApi(
   saisie: string,
   langue: Langue = "fr",
 ): Resultat<{ cle_api: string }, "cle_api"> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const cle = saisie.trim();
   if (cle === "") {
     return { ok: false, erreurs: { cle_api: en ? ERREUR_CLE_VIDE_EN : ERREUR_CLE_VIDE } };
@@ -55,7 +55,7 @@ export function formaterMicroUsd(micro: number | null | undefined, langue: Langu
     minimumFractionDigits: 2,
     maximumFractionDigits: petit ? 6 : 2,
   }).format(usd);
-  return `${nombre}${NBSP}${langue === "en" ? "USD" : "$US"}`;
+  return `${nombre}${NBSP}${langue !== "fr" ? "USD" : "$US"}`;
 }
 
 /** Plafond de l'API → texte modifiable (« 50 », « 49,9 »). */
@@ -79,7 +79,7 @@ export function lirePlafond(
   saisie: string,
   langue: Langue = "fr",
 ): Resultat<{ plafond_mensuel_micro_usd: number }, "plafond"> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const n = lireNombre(saisie);
   if (n === null) {
     return { ok: false, erreurs: { plafond: en ? ERREUR_PLAFOND_VIDE_EN : ERREUR_PLAFOND_VIDE } };

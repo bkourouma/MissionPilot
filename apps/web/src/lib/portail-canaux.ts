@@ -92,7 +92,7 @@ export function texteMention(
   langue: Langue = "fr",
 ): string {
   // Anglais : traduction d'affichage de la mention du lot (la version envoyée reste celle du français).
-  if (langue === "en") return mentionPourCanal(moi.canal, "en").texte;
+  if (langue !== "fr") return mentionPourCanal(moi.canal, "en").texte;
   return (
     moi.mention?.texte ??
     MENTIONS_CONSENTEMENT[moi.canal === "sms" ? "sms-v1" : "whatsapp-v1"].texte
@@ -255,7 +255,7 @@ export function grouperSynthese(
       const sections = s.sections.filter((x) => x.groupe === groupe && x.nombre > 0);
       return {
         groupe,
-        titre: (langue === "en" ? LIBELLES_GROUPE_SYNTHESE_EN : LIBELLES_GROUPE_SYNTHESE)[groupe],
+        titre: (langue !== "fr" ? LIBELLES_GROUPE_SYNTHESE_EN : LIBELLES_GROUPE_SYNTHESE)[groupe],
         total: groupe === "point_attention" ? s.points_attention : s.decisions_attendues,
         sections,
       };
@@ -281,7 +281,7 @@ export function phraseCompteur(
   groupe: SyntheseDirigeantSectionApi["groupe"],
   langue: Langue = "fr",
 ): string {
-  if (langue === "en")
+  if (langue !== "fr")
     return groupe === "point_attention"
       ? `${n} point${n > 1 ? "s" : ""} of attention`
       : `${n} decision${n > 1 ? "s" : ""} needed`;

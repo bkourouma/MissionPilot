@@ -64,7 +64,7 @@ export function secondesRestantes(modifiableJusquAu: string, maintenant: number)
 /** « Modifiable encore 12 min » / « … 45 s » ; null une fois la fenêtre close. */
 export function libelleDelaiModification(secondes: number, langue: Langue = "fr"): string | null {
   if (secondes <= 0) return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return secondes < 60
       ? `Editable for ${secondes} s more`
       : `Editable for ${Math.ceil(secondes / 60)} min more`;
@@ -108,7 +108,7 @@ export function validerTexteCommentaire(
   texte: string,
   langue: Langue = "fr",
 ): Resultat<string, "texte"> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const t = texte.trim();
   if (t === "") {
     return {
@@ -139,7 +139,7 @@ export function validerTexteCommentaire(
 
 /** Message d'erreur propre aux commentaires (fenêtre dépassée, commentaire figé). */
 export function messageCommentaire(e: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (e instanceof ErreurApi) {
     if (e.code === "DELAI_MODIFICATION_DEPASSE")
       return en

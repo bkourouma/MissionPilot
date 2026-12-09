@@ -132,7 +132,7 @@ async function ExplicationsFeuille({ feuille }: { feuille: Feuille }) {
         {lignes.map(({ i, l }) => (
           <li key={i.id}>
             <strong>{i.titre}</strong>
-            {langue === "en" ? ":" : " :"} {l.join(" ")}
+            {langue !== "fr" ? ":" : " :"} {l.join(" ")}
           </li>
         ))}
       </ul>

@@ -74,7 +74,7 @@ function traduireEn(p: Probleme): [code: string, message: string] {
 }
 
 function traduire(p: Probleme, langue: Langue = "fr"): [code: string, message: string] {
-  if (langue === "en") return traduireEn(p);
+  if (langue !== "fr") return traduireEn(p);
   const dernier = [...p.path].reverse().find((s) => typeof s === "string") as string | undefined;
   switch (p.code) {
     case "too_small":
@@ -182,7 +182,7 @@ export function localiserChemin(
   def: Definition | null,
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (chemin === "") return "Questionnaire";
   const parties: string[] = [];
   let section: Section | undefined;

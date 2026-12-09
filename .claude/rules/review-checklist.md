@@ -699,12 +699,29 @@ ne valent pour `main` qu'après la fusion de cette branche. Détail des mécanis
 ## Interface et textes affichés
 
 - Tout texte affiché, message d'erreur et libellé a sa version française ET
-  anglaise (ADR-014) : `t("…", "…")` par `useT()` (client) ou `await obtenirT()`
+  anglaise (ADR-014, ADR-015) : `t("…", "…")` par `useT()` (client) ou `await obtenirT()`
   (serveur), `<T fr en />` dans un composant partagé ; une bibliothèque de libellés
   prend un dernier paramètre facultatif `langue` (défaut "fr") ; une page serveur
   passe `langue`, jamais `t`, à un composant client. Un nouveau message d'erreur de
-  l'API s'ajoute à `apps/api/src/i18n/messages-en.ts` (sinon il reste en français).
+  l'API s'ajoute à `apps/api/src/i18n/messages-en*.ts` (sinon il reste en français).
   Les identifiants de code restent ceux de CODING_STANDARDS §2.
+- **Interface et textes affichés, suite (ADR-015)** :
+  - le choix d'un texte selon la langue s'écrit `langue !== "fr"`, jamais
+    `langue === "en"` : es et ar retombent sur l'anglais, jamais sur le français
+    (codemod `scripts/i18n-codemod-langue.cjs`). Une comparaison `=== "en"` nouvelle
+    est un écart ;
+  - une table indexée par langue est un `Record<Langue, …>` complet (les quatre
+    clés), pas un `Partial<Record<Langue, …>>` ni un objet `{ fr, en }` qui laisse es
+    et ar sans valeur ;
+  - aucune phrase n'est assemblée à partir de fragments traduits séparément : une
+    phrase se traduit entière. Un gabarit `${…}` reste permis, il devient un motif à
+    placeholders `{0}`, `{1}` ;
+  - les textes es et ar viennent du catalogue généré, jamais d'un ajout à la main
+    dans `apps/web/public/i18n/*.js`, `apps/web/src/i18n/source/**` ou
+    `apps/web/src/i18n/catalogues/*.json` (ni `versions.json`) ;
+  - une position ou une marge physique (`left`, `right`, `margin-left`, flèche
+    orientée) est signalée comme point de vigilance RTL : pas bloquant tant que le
+    lot CSS n'est pas livré.
 - Le navigateur n'appelle l'API que par `/api/*` via `apps/web/src/lib/api.ts`
   (cookie httpOnly, jamais de jeton en JavaScript). Pas de `localStorage` ni
   d'IndexedDB pour un secret ou un jeton ; usages admis : brouillon et file hors

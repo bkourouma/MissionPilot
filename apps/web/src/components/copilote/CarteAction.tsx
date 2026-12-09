@@ -89,7 +89,7 @@ export function CarteAction({
       <div>
         <h3 className="mp-copilote__action-titre">{action.libelle}</h3>
         <BadgeStatut tonalite={TONALITES[etatAffiche]}>
-          {(langue === "en" ? LIBELLES_ETAT_ACTION_EN : LIBELLES_ETAT_ACTION)[etatAffiche]}
+          {(langue !== "fr" ? LIBELLES_ETAT_ACTION_EN : LIBELLES_ETAT_ACTION)[etatAffiche]}
         </BadgeStatut>
       </div>
       <p className="mp-copilote__action-resume">{action.resume}</p>

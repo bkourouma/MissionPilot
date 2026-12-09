@@ -79,7 +79,7 @@ export const LIBELLE_ETAPE_EN: Record<EtapePipeline, string> = {
 
 /** Libellé d'une étape du pipeline dans la langue de l'interface. */
 export const libelleEtape = (e: EtapePipeline, langue: Langue = "fr"): string =>
-  langue === "en" ? LIBELLE_ETAPE_EN[e] : LIBELLE_ETAPE[e];
+  langue !== "fr" ? LIBELLE_ETAPE_EN[e] : LIBELLE_ETAPE[e];
 
 const MOIS_EN = [
   "January",
@@ -115,14 +115,14 @@ const MOIS_FR = [
 export function libelleMois(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
-  return `${(langue === "en" ? MOIS_EN : MOIS_FR)[Number(m[2]) - 1]} ${m[1]}`;
+  return `${(langue !== "fr" ? MOIS_EN : MOIS_FR)[Number(m[2]) - 1]} ${m[1]}`;
 }
 
 /** « 2026-10 » → « oct. 2026 » (colonnes étroites). */
 export function libelleMoisCourt(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
-  if (langue === "en") return `${(MOIS_EN[Number(m[2]) - 1] as string).slice(0, 3)} ${m[1]}`;
+  if (langue !== "fr") return `${(MOIS_EN[Number(m[2]) - 1] as string).slice(0, 3)} ${m[1]}`;
   const nom = MOIS_FR[Number(m[2]) - 1] as string;
   return `${nom.length > 4 ? `${nom.slice(0, 3)}.` : nom} ${m[1]}`;
 }
@@ -139,7 +139,7 @@ export function notesPrevision(
   langue: Langue = "fr",
 ): string[] {
   const notes: string[] = [];
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (r.en_retard.nombre > 0) {
       notes.push(
         `${r.en_retard.nombre} overdue due date(s) (${formater(r.en_retard.montant)}) counted in the first month.`,

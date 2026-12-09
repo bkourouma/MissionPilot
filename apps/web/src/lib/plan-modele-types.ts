@@ -16,7 +16,7 @@ export const SCENARIO_LIBELLES_EN: Record<NomScenario, string> = {
   pessimiste: "Pessimistic",
 };
 export const libelleScenario = (s: NomScenario, langue: Langue = "fr") =>
-  (langue === "en" ? SCENARIO_LIBELLES_EN : SCENARIO_LIBELLES)[s];
+  (langue !== "fr" ? SCENARIO_LIBELLES_EN : SCENARIO_LIBELLES)[s];
 
 export interface CompteResultatPlan {
   chiffreAffaires: number;

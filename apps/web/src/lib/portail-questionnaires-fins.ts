@@ -23,7 +23,7 @@ const pluriel = (n: number, un: string, plusieurs: string) => (n > 1 ? plusieurs
 
 function phrasePerdues(perdues: number, langue: Langue = "fr"): string {
   if (perdues <= 0) return "";
-  if (langue === "en") {
+  if (langue !== "fr") {
     return ` Your latest changes (${perdues} ${pluriel(perdues, "question", "questions")}) could not be saved.`;
   }
   return ` Vos dernières modifications (${perdues} ${pluriel(perdues, "question", "questions")}) n'ont pas pu être enregistrées.`;
@@ -38,7 +38,7 @@ export function finEcheance(
   perdues = 0,
   langue: Langue = "fr",
 ): FinSaisie {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return {
       type: "lecture",
       tonalite: "attention",
@@ -78,7 +78,7 @@ export function finLectureSeule(
   const soumission = texteSoumission(q, undefined, langue);
   if (soumission) {
     const collectif = q.mode === "collectif";
-    if (langue === "en") {
+    if (langue !== "fr") {
       return {
         type: "lecture",
         tonalite: perdues > 0 ? "attention" : "succes",
@@ -103,7 +103,7 @@ export function finLectureSeule(
   ) {
     return finEcheance(q, perdues, langue);
   }
-  if (langue === "en") {
+  if (langue !== "fr") {
     return {
       type: "lecture",
       tonalite: "attention",
@@ -135,7 +135,7 @@ export function finApresEnvoi(
   langue: Langue = "fr",
 ) {
   const fin = finLectureSeule(q, 0, undefined, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     return {
       ...fin,
       titre: "Thank you, your responses have been sent",
@@ -173,7 +173,7 @@ export function finInaccessible(
   perdues = 0,
   langue: Langue = "fr",
 ): FinSaisie {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return {
       type: "inaccessible",
       tonalite: "danger",
@@ -203,7 +203,7 @@ export function messageActualisation(
   e?: unknown,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (issue === "session")
       return messageRefus("session", "collectif", "brouillon", undefined, langue);
     if (issue === "reseau" || issue === "indisponible") {
@@ -224,7 +224,7 @@ export function annonceCollegues(
   conflits: number,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const partiesEn: string[] = [];
     if (misesAJour > 0) {
       partiesEn.push(

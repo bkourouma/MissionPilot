@@ -183,7 +183,7 @@ export function TestConnexionIa({
 }
 
 function phraseTest(r: ResultatTestIa, langue: Langue): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const modele = r.modele_servi ?? r.modele;
   if (en) {
     const quiEn = modele ? `The model ${modele}` : "The model";

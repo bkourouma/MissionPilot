@@ -122,7 +122,7 @@ function FormulaireTrimestre({
         v.corps,
       );
       setConfirmation(
-        langue === "en"
+        langue !== "fr"
           ? `${libTrimestre} saved (version ${r.version}).`
           : `${libTrimestre} enregistré (version ${r.version}).`,
       );

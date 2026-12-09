@@ -165,10 +165,10 @@ export const OPERATEUR_LIBELLES_EN: Record<OperateurMobileMoney, string> = {
 };
 
 export const libelleMode = (m: ModeEncaissement, langue: Langue = "fr") =>
-  (langue === "en" ? MODE_LIBELLES_EN : MODE_LIBELLES)[m];
+  (langue !== "fr" ? MODE_LIBELLES_EN : MODE_LIBELLES)[m];
 
 export const libelleOperateur = (o: OperateurMobileMoney, langue: Langue = "fr") =>
-  (langue === "en" ? OPERATEUR_LIBELLES_EN : OPERATEUR_LIBELLES)[o];
+  (langue !== "fr" ? OPERATEUR_LIBELLES_EN : OPERATEUR_LIBELLES)[o];
 
 export const optionsModes = (langue: Langue = "fr") =>
   MODES_ENCAISSEMENT.map((m) => ({ valeur: m, libelle: libelleMode(m, langue) }));
@@ -179,11 +179,11 @@ export const optionsDevises = (langue: Langue = "fr") =>
     valeur: d,
     libelle:
       d === "XOF"
-        ? langue === "en"
+        ? langue !== "fr"
           ? "XOF (FCFA WAEMU)"
           : "XOF (FCFA UEMOA)"
         : d === "XAF"
-          ? langue === "en"
+          ? langue !== "fr"
             ? "XAF (FCFA CEMAC)"
             : "XAF (FCFA CEMAC)"
           : d,
@@ -223,7 +223,7 @@ export const STATUT_PAIEMENT_LIBELLES_EN: Record<StatutPaiement, string> = {
 };
 
 export const libelleStatutPaiement = (s: StatutPaiement, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_PAIEMENT_LIBELLES_EN[s] : STATUT_PAIEMENT[s].libelle;
+  langue !== "fr" ? STATUT_PAIEMENT_LIBELLES_EN[s] : STATUT_PAIEMENT[s].libelle;
 
 export const STATUT_CONTRE_PASSATION: Record<
   StatutContrePassation,
@@ -241,7 +241,7 @@ export const STATUT_CONTRE_PASSATION_LIBELLES_EN: Record<StatutContrePassation, 
 };
 
 export const libelleStatutContrePassation = (s: StatutContrePassation, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_CONTRE_PASSATION_LIBELLES_EN[s] : STATUT_CONTRE_PASSATION[s].libelle;
+  langue !== "fr" ? STATUT_CONTRE_PASSATION_LIBELLES_EN[s] : STATUT_CONTRE_PASSATION[s].libelle;
 
 export const ORIGINE_IMPUTATION_EN: Record<ImputationEncaissement["origine"], string> = {
   saisie: "At entry",
@@ -252,7 +252,7 @@ export const ORIGINE_IMPUTATION_EN: Record<ImputationEncaissement["origine"], st
 export const libelleOrigineImputation = (
   o: ImputationEncaissement["origine"],
   langue: Langue = "fr",
-) => (langue === "en" ? ORIGINE_IMPUTATION_EN : ORIGINE_IMPUTATION)[o];
+) => (langue !== "fr" ? ORIGINE_IMPUTATION_EN : ORIGINE_IMPUTATION)[o];
 
 export const ORIGINE_IMPUTATION: Record<ImputationEncaissement["origine"], string> = {
   saisie: "À la saisie",

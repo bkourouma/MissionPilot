@@ -31,7 +31,7 @@ export function DemandeAbsence({ aujourdhui }: { aujourdhui: string }) {
 
   async function soumettre(ev: FormEvent<HTMLFormElement>) {
     ev.preventDefault();
-    const typeLibelle = (langue === "en" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[
+    const typeLibelle = (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[
       saisie.type as keyof typeof TYPE_ABSENCE_LIBELLES
     ]?.toLowerCase();
     await f.envoyer(validerAbsence(saisie, langue), (c) => api.post("/api/absences", c), {

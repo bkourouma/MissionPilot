@@ -30,7 +30,7 @@ export async function ResultatSimulation({
   devise: Devise;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const r = simulation.resultat;
   const m = (v: number) => formaterMontantMineur(v, devise, langue);
   const chiffres: [string, string][] = [

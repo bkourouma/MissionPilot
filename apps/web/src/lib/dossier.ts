@@ -268,10 +268,10 @@ export const STATUT_ETAT_EN: Record<
 };
 
 export function statutFait(s: StatutFaitDossier, langue: Langue = "fr") {
-  return (langue === "en" ? STATUT_FAIT_EN : STATUT_FAIT)[s];
+  return (langue !== "fr" ? STATUT_FAIT_EN : STATUT_FAIT)[s];
 }
 export function statutEtat(s: StatutEtatDossier, langue: Langue = "fr") {
-  return (langue === "en" ? STATUT_ETAT_EN : STATUT_ETAT)[s];
+  return (langue !== "fr" ? STATUT_ETAT_EN : STATUT_ETAT)[s];
 }
 
 export const CLASSE_FIABILITE: Record<
@@ -295,7 +295,7 @@ export const CLASSE_FIABILITE_EN: Record<
 };
 
 export function classeFiabilite(c: Fiabilite["classe"], langue: Langue = "fr") {
-  return (langue === "en" ? CLASSE_FIABILITE_EN : CLASSE_FIABILITE)[c];
+  return (langue !== "fr" ? CLASSE_FIABILITE_EN : CLASSE_FIABILITE)[c];
 }
 
 export function composantesFiabilite(langue: Langue = "fr") {
@@ -364,7 +364,7 @@ export function libelleControle(code: ConstatEtat["code"], langue: Langue = "fr"
     RESULTAT_COMPTE: "Income statement result",
     RESULTAT_BILAN: "Balance sheet result",
   };
-  return (langue === "en" ? en : CONTROLE_LIBELLES)[code] ?? code;
+  return (langue !== "fr" ? en : CONTROLE_LIBELLES)[code] ?? code;
 }
 
 export function libelleTypeEvenement(type: EvenementFrise["type"], langue: Langue = "fr"): string {
@@ -375,7 +375,7 @@ export function libelleTypeEvenement(type: EvenementFrise["type"], langue: Langu
     alerte: "Alert",
     fait: "Fact",
   };
-  return (langue === "en" ? en : TYPE_EVENEMENT_LIBELLES)[type];
+  return (langue !== "fr" ? en : TYPE_EVENEMENT_LIBELLES)[type];
 }
 
 export function libelleOrigineEtat(
@@ -388,7 +388,7 @@ export function libelleOrigineEtat(
     excel: "Excel workbook",
     pdf: "PDF",
   };
-  return (langue === "en" ? en : ORIGINE_ETAT_LIBELLES)[origine];
+  return (langue !== "fr" ? en : ORIGINE_ETAT_LIBELLES)[origine];
 }
 
 const CATEGORIE_FAIT_LIBELLES_EN: Record<CategorieFaitDossier, string> = {
@@ -401,7 +401,7 @@ const CATEGORIE_FAIT_LIBELLES_EN: Record<CategorieFaitDossier, string> = {
   parties_prenantes: "Stakeholders",
 };
 export function libelleCategorieFait(c: CategorieFaitDossier, langue: Langue = "fr"): string {
-  return (langue === "en" ? CATEGORIE_FAIT_LIBELLES_EN : CATEGORIE_FAIT_LIBELLES)[c];
+  return (langue !== "fr" ? CATEGORIE_FAIT_LIBELLES_EN : CATEGORIE_FAIT_LIBELLES)[c];
 }
 
 const TYPE_SOURCE_LIBELLES_EN: Record<TypeSourcePreuve, string> = {
@@ -412,7 +412,7 @@ const TYPE_SOURCE_LIBELLES_EN: Record<TypeSourcePreuve, string> = {
   donnee_externe: "External data",
 };
 export function libelleTypeSource(t: TypeSourcePreuve, langue: Langue = "fr"): string {
-  return (langue === "en" ? TYPE_SOURCE_LIBELLES_EN : TYPE_SOURCE_PREUVE_LIBELLES)[t];
+  return (langue !== "fr" ? TYPE_SOURCE_LIBELLES_EN : TYPE_SOURCE_PREUVE_LIBELLES)[t];
 }
 
 const SECTION_ETAT_LIBELLES_EN: Record<SectionEtatDossier, string> = {
@@ -423,7 +423,7 @@ const SECTION_ETAT_LIBELLES_EN: Record<SectionEtatDossier, string> = {
   resultat: "Declared net result",
 };
 export function libelleSectionEtat(s: SectionEtatDossier, langue: Langue = "fr"): string {
-  return (langue === "en" ? SECTION_ETAT_LIBELLES_EN : SECTION_ETAT_LIBELLES)[s];
+  return (langue !== "fr" ? SECTION_ETAT_LIBELLES_EN : SECTION_ETAT_LIBELLES)[s];
 }
 
 export const optionsCategories = (langue: Langue = "fr") =>
@@ -433,7 +433,7 @@ export const optionsSources = (langue: Langue = "fr") =>
 export const optionsFiabilite = (langue: Langue = "fr") =>
   FIABILITES_PREUVE.map((f) => ({
     valeur: f,
-    libelle: (langue === "en"
+    libelle: (langue !== "fr"
       ? { A: "A — very reliable", B: "B — reliable", C: "C — to cross-check", D: "D — unreliable" }
       : { A: "A — très fiable", B: "B — fiable", C: "C — à recouper", D: "D — peu fiable" })[f],
   }));
@@ -566,7 +566,7 @@ export function formaterConstat(c: ConstatEtat, devise: Devise, langue: Langue =
   const remplacer = (texte: string) =>
     texte.replace(/\bL(\d+)_(\d+)\b/g, (code) => {
       const g = /^L(\d+)_(\d+)$/.exec(code);
-      return langue === "en" && g
+      return langue !== "fr" && g
         ? `Line without source code (page ${g[1]}, line ${g[2]})`
         : libellePosteEtat(code);
     });
@@ -884,7 +884,7 @@ export const FACTEURS_CONVENTION: {
 
 /** Facteurs de convention, dans la langue demandée. */
 export function facteursConvention(langue: Langue = "fr"): typeof FACTEURS_CONVENTION {
-  if (langue !== "en") return FACTEURS_CONVENTION;
+  if (langue === "fr") return FACTEURS_CONVENTION;
   return [
     {
       code: "fiabilite_comptes",
@@ -1063,7 +1063,7 @@ export const AIDE_IMPORT_ETAT =
   "(2 Mo au plus, première feuille visible) ou CSV UTF-8 (séparateur « ; » ou « , »).";
 
 export function aideImportEtat(langue: Langue = "fr"): string {
-  if (langue !== "en") return AIDE_IMPORT_ETAT;
+  if (langue === "fr") return AIDE_IMPORT_ETAT;
   return (
     "Columns: section (actif, passif, charges, produits, resultat), code, label, amount, and optional " +
     "parent and role (total, result for the year, net result). .xlsx workbook " +

@@ -133,7 +133,7 @@ export const STATUT_FEUILLE_EN: Record<
 };
 
 export const statutFeuille = (s: StatutFeuille, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_FEUILLE_EN : STATUT_FEUILLE)[s];
+  (langue !== "fr" ? STATUT_FEUILLE_EN : STATUT_FEUILLE)[s];
 
 export const STATUT_PARTIE: Record<StatutPartie, { libelle: string; tonalite: TonaliteStatut }> = {
   en_attente: { libelle: "En attente", tonalite: "attention" },
@@ -149,7 +149,7 @@ export const STATUT_PARTIE_EN: Record<StatutPartie, { libelle: string; tonalite:
   };
 
 export const statutPartie = (s: StatutPartie, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_PARTIE_EN : STATUT_PARTIE)[s];
+  (langue !== "fr" ? STATUT_PARTIE_EN : STATUT_PARTIE)[s];
 
 /** Unité affichée : « j » ou « h ». */
 export const SYMBOLE_UNITE: Record<UniteSaisie, string> = { demi_journee: "j", heure: "h" };
@@ -159,10 +159,10 @@ export const NOM_UNITE: Record<UniteSaisie, string> = {
 };
 
 export const symboleUnite = (u: UniteSaisie, langue: Langue = "fr") =>
-  u === "demi_journee" && langue === "en" ? "d" : SYMBOLE_UNITE[u];
+  u === "demi_journee" && langue !== "fr" ? "d" : SYMBOLE_UNITE[u];
 
 export const nomUnite = (u: UniteSaisie, langue: Langue = "fr") =>
-  langue === "en" ? (u === "heure" ? "hours" : "days (0.5 steps)") : NOM_UNITE[u];
+  langue !== "fr" ? (u === "heure" ? "hours" : "days (0.5 steps)") : NOM_UNITE[u];
 
 // --- Lecture d'une case ---------------------------------------------------------------
 
@@ -226,7 +226,7 @@ export interface Rangee {
 export const GROUPE_INTERNE = "Activités internes";
 /** Libellé affiché d'un groupe de rangées (le nom du groupe interne se traduit). */
 export const libelleGroupe = (groupe: string, langue: Langue = "fr") =>
-  langue === "en" && groupe === GROUPE_INTERNE ? "Internal activities" : groupe;
+  langue !== "fr" && groupe === GROUPE_INTERNE ? "Internal activities" : groupe;
 export const cleTache = (id: string) => `t:${id}`;
 export const cleActivite = (id: string) => `a:${id}`;
 export const cleCase = (rangee: string, date: string) => `${rangee}|${date}`;

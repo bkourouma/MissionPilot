@@ -1,3 +1,4 @@
+import type { Langue } from "@missionpilot/shared";
 import type { Ref } from "react";
 import { useLangue, useT } from "../../components/i18n/FournisseurLangue";
 import { classesBouton } from "../../components/ui/Bouton";
@@ -27,8 +28,8 @@ function nombreAffiches(groupes: { comptes: DemoCompte[] }[]): number {
 }
 
 /** « 1 compte affiché », « 12 comptes affichés ». */
-function libelleAffiches(n: number, langue: "fr" | "en"): string {
-  if (langue === "en") return n === 1 ? `${n} account shown` : `${n} accounts shown`;
+function libelleAffiches(n: number, langue: Langue): string {
+  if (langue !== "fr") return n === 1 ? `${n} account shown` : `${n} accounts shown`;
   return n <= 1 ? `${n} compte affiché` : `${n} comptes affichés`;
 }
 

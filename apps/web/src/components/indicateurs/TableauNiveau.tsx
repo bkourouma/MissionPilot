@@ -152,7 +152,7 @@ export async function TableauNiveau({ reponse: r }: { reponse: ReponseIndicateur
 }
 
 function tableauParNiveau(r: ReponseIndicateurs, t: Traduire, langue: Langue) {
-  const nomNiveau = (langue === "en" ? NIVEAU_LIBELLES_EN : NIVEAU_LIBELLES)[r.niveau];
+  const nomNiveau = (langue !== "fr" ? NIVEAU_LIBELLES_EN : NIVEAU_LIBELLES)[r.niveau];
   const legende = t(
     `Indicateurs par ${nomNiveau.toLowerCase()}`,
     `Indicators by ${nomNiveau.toLowerCase()}`,

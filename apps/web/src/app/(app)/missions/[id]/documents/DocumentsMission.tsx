@@ -396,7 +396,7 @@ function HistoriqueDocument({ id, nom }: { id: string; nom: string }) {
                 {etat.detail.historique_statut.map((s, i) => (
                   <li key={`${s.cree_le}-${i}`}>
                     <span>
-                      {(langue === "en" ? LIBELLE_ETAPE_EN : LIBELLE_ETAPE)[s.statut] ?? s.statut}
+                      {(langue !== "fr" ? LIBELLE_ETAPE_EN : LIBELLE_ETAPE)[s.statut] ?? s.statut}
                     </span>
                     <span className="mp-texte-doux mp-texte-petit">
                       {`${s.par_nom ?? "—"}, ${t("le", "on")} ${formaterDateHeure(s.cree_le, undefined, langue)}`}

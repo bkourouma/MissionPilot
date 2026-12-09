@@ -66,7 +66,7 @@ export function libelleCheminAnomalie(chemin: string, langue: Langue = "fr"): st
     priorite: "Priority",
     dureeSecondes: "Answer time",
   };
-  if (langue === "en") return LIBELLES_EN[chemin] ?? "";
+  if (langue !== "fr") return LIBELLES_EN[chemin] ?? "";
   const LIBELLES: Record<string, string> = {
     code: "Code",
     dimension: "Dimension",

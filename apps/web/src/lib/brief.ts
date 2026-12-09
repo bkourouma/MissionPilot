@@ -87,7 +87,7 @@ const PRESENTATION_FAMILLE_EN: Record<FamilleBriefApi, PresentationFamille> = {
 export const presentationFamille = (
   f: FamilleBriefApi,
   langue: Langue = "fr",
-): PresentationFamille => (langue === "en" ? PRESENTATION_FAMILLE_EN : PRESENTATION_FAMILLE)[f];
+): PresentationFamille => (langue !== "fr" ? PRESENTATION_FAMILLE_EN : PRESENTATION_FAMILLE)[f];
 
 /** Texte de l'état vide du brief entier. */
 export const MESSAGE_BRIEF_VIDE = "Rien à signaler";
@@ -111,7 +111,7 @@ const LIBELLES_GRAVITE_BRIEF_EN: Record<GraviteBriefApi, string> = {
 };
 
 export const libelleGravite = (g: GraviteBriefApi, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_GRAVITE_BRIEF_EN : LIBELLES_GRAVITE_BRIEF)[g];
+  (langue !== "fr" ? LIBELLES_GRAVITE_BRIEF_EN : LIBELLES_GRAVITE_BRIEF)[g];
 
 /**
  * « Aujourd'hui », « Depuis 1 jour », « Depuis 12 jours ». Pour un brief rejoué à une date passée
@@ -183,7 +183,7 @@ const LIBELLES_TYPE_BRIEF_EN: Readonly<Record<ElementBriefApi["type"], string>> 
  * et les gabarits connus de l'élément et de la suite sont traduits (les noms restent tels quels).
  */
 export function libelleElementBrief(element: ElementBriefApi, langue: Langue = "fr"): string {
-  if (langue !== "en") return element.libelle;
+  if (langue === "fr") return element.libelle;
   const base = LIBELLES_TYPE_BRIEF_EN[element.type] ?? element.libelle;
   const i = element.libelle.indexOf(" : ");
   let reste = i >= 0 ? element.libelle.slice(i + 3) : "";

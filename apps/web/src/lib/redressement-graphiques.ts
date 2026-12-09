@@ -133,7 +133,7 @@ export function geometrieSoldes(
     abscisses: points.map((p) => ({
       semaine: p.semaine,
       x: p.x,
-      libelle: `${langue === "en" ? "W" : "S"}${p.semaine}`,
+      libelle: `${langue !== "fr" ? "W" : "S"}${p.semaine}`,
     })),
     traitPrevu: points.map((p) => `${p.x},${p.yPrevu}`).join(" "),
     traitRetenu: points.map((p) => `${p.x},${p.yRetenu}`).join(" "),

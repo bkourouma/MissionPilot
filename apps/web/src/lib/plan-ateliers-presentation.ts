@@ -28,7 +28,7 @@ export const STATUT_ATELIER_LIBELLES_EN: Record<StatutAtelier, string> = {
   clos: "Closed",
 };
 export const libelleStatutAtelier = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ATELIER_LIBELLES_EN : STATUT_ATELIER_LIBELLES)[s as StatutAtelier] ??
+  (langue !== "fr" ? STATUT_ATELIER_LIBELLES_EN : STATUT_ATELIER_LIBELLES)[s as StatutAtelier] ??
   "—";
 export const METHODE_ATELIER_LIBELLES_EN: Record<MethodeAtelier, string> = {
   vote: "Point voting",
@@ -36,7 +36,7 @@ export const METHODE_ATELIER_LIBELLES_EN: Record<MethodeAtelier, string> = {
   matrice: "Impact / effort matrix",
 };
 export const libelleMethode = (m: string, langue: Langue = "fr") =>
-  (langue === "en" ? METHODE_ATELIER_LIBELLES_EN : METHODE_ATELIER_LIBELLES)[m as MethodeAtelier] ??
+  (langue !== "fr" ? METHODE_ATELIER_LIBELLES_EN : METHODE_ATELIER_LIBELLES)[m as MethodeAtelier] ??
   m;
 
 export const QUADRANT_LIBELLES: Record<string, string> = {
@@ -52,15 +52,15 @@ export const QUADRANT_LIBELLES_EN: Record<string, string> = {
   a_ecarter: "To drop",
 };
 export const libelleQuadrant = (q: string | null, langue: Langue = "fr") => {
-  if (q === null) return langue === "en" ? "Not placed" : "Non placée";
-  return (langue === "en" ? QUADRANT_LIBELLES_EN : QUADRANT_LIBELLES)[q] ?? q;
+  if (q === null) return langue !== "fr" ? "Not placed" : "Non placée";
+  return (langue !== "fr" ? QUADRANT_LIBELLES_EN : QUADRANT_LIBELLES)[q] ?? q;
 };
 
 /** Centièmes de pourcent du moteur → « 66,67 % » (présentation seule). */
 export function formaterTauxCentiemes(n: number | null | undefined, langue: Langue = "fr"): string {
   return n === null || n === undefined
     ? "—"
-    : `${formaterNombre(n / 100, 2, langue)}${langue === "en" ? "%" : " %"}`;
+    : `${formaterNombre(n / 100, 2, langue)}${langue !== "fr" ? "%" : " %"}`;
 }
 
 /** Centièmes du moteur (moyenne, rang moyen) → « 4,00 » (présentation seule). */
@@ -70,7 +70,7 @@ export function formaterCentiemes(n: number | null | undefined, langue: Langue =
 
 /** Phrase de participation pendant l'atelier. */
 export function phraseParticipation(p: ParticipationAtelier, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (p.ayant_contribue === null)
       return `${p.invites} ${p.invites > 1 ? "people" : "person"} invited.`;
     return `${p.ayant_contribue} ${p.ayant_contribue > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.taux_centiemes_pourcent, langue)}).`;
@@ -86,7 +86,7 @@ export const libelleOption = (
   langue: Langue = "fr",
 ) =>
   options.find((o) => o.id === id)?.libelle ??
-  (langue === "en" ? "Option removed" : "Option retirée");
+  (langue !== "fr" ? "Option removed" : "Option retirée");
 
 /** Lignes d'un tableau de résultats, dans l'ordre des rangs (le moteur a déjà tranché les égalités). */
 export function lignesParRang<T extends { rang: number }>(lignes: readonly T[]): T[] {

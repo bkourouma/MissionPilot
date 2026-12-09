@@ -33,7 +33,7 @@ export function libelleMode(
   fonction: string | null = null,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (mode === "par_fonction" && fonction) return `Response as ${fonction}`;
     return MODES_EN[mode as ModeEnvoiQuestionnaire] ?? "Individual response";
   }
@@ -60,7 +60,7 @@ export function etatQuestionnaire(
   aujourdhui: string,
   langue: Langue = "fr",
 ): Libelle {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (q.reponse.statut === "soumise") {
       const partage = q.mode === "collectif" && q.reponse.soumission?.par_moi === false;
       return { libelle: partage ? "Sent by your company" : "Sent", tonalite: "succes" };
@@ -94,7 +94,7 @@ export function etatQuestionnaire(
 
 /** « 4 questions obligatoires sur 10 renseignées », d'après la progression calculée par l'API. */
 export function texteProgression(p: ProgressionPortail, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (p.obligatoires_visibles === 0) return "No required question to answer";
     return `${p.obligatoires_repondues} of ${p.obligatoires_visibles} required questions answered`;
   }
@@ -120,7 +120,7 @@ export function texteSoumission(
   const s = q.reponse.soumission;
   if (q.reponse.statut !== "soumise" || !s) return null;
   const quand = formaterDateHeure(s.le, fuseau, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (q.mode === "collectif") {
       return s.par_moi
         ? `You sent your company's response on ${quand}.`

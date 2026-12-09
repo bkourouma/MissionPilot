@@ -60,7 +60,7 @@ export function DemandeCorrection({
             ).values(),
           ].map((l) => ({
             valeur: `t:${l.tache.id}`,
-            libelle: `${l.tache.libelle} — ${l.mission.intitule ?? (langue === "en" ? "Engagement" : "Mission")}`,
+            libelle: `${l.tache.libelle} — ${l.mission.intitule ?? (langue !== "fr" ? "Engagement" : "Mission")}`,
           })),
         ),
       )

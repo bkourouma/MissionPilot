@@ -17,7 +17,7 @@ import { EditionTache } from "./EditionTache";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Task" : "Tâche" };
+  return { title: langue !== "fr" ? "Task" : "Tâche" };
 }
 
 /** Fiche d'une tâche assignée : visible de son créateur et de la personne assignée seulement. */
@@ -29,7 +29,7 @@ export default async function PageTache({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const tr = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const tr = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { id } = await params;
   if (!estIdentifiant(id)) notFound();
   const { utilisateur } = await obtenirSession();

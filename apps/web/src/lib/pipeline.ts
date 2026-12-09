@@ -72,7 +72,7 @@ export const ETAPE_LIBELLES_EN: Record<EtapeOpportunite, string> = {
 };
 
 export const libelleEtape = (e: EtapeOpportunite, langue: Langue = "fr") =>
-  (langue === "en" ? ETAPE_LIBELLES_EN : ETAPE_LIBELLES)[e];
+  (langue !== "fr" ? ETAPE_LIBELLES_EN : ETAPE_LIBELLES)[e];
 
 export const OPTIONS_ETAPES = ETAPES_OPPORTUNITE.map((e) => ({
   valeur: e,
@@ -101,7 +101,7 @@ export const STATUT_OPPORTUNITE_EN: Record<
 };
 
 export const statutOpportunite = (s: StatutOpportunite, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_OPPORTUNITE_EN : STATUT_OPPORTUNITE)[s];
+  (langue !== "fr" ? STATUT_OPPORTUNITE_EN : STATUT_OPPORTUNITE)[s];
 
 export const OPTIONS_DEVISES = DEVISES.map((d) => ({
   valeur: d,
@@ -114,7 +114,7 @@ export const optionsDevises = (langue: Langue = "fr") =>
     valeur: d,
     libelle:
       d === "XOF"
-        ? langue === "en"
+        ? langue !== "fr"
           ? "XOF (FCFA WAEMU)"
           : "XOF (FCFA UEMOA)"
         : d === "XAF"

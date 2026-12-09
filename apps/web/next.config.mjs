@@ -22,6 +22,17 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Catalogues de traduction (es, ar) : la balise script porte `?v=<empreinte>`, donc une
+        // version périmée n'est jamais resservie ; le cache peut être généreux.
+        source: "/i18n/:langue.js",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=3600, stale-while-revalidate=86400",
+          },
+        ],
+      },
+      {
         source: "/:path*",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },

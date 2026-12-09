@@ -28,7 +28,7 @@ import { TAILLE_PAGE_JOURNAL } from "./canaux-journal";
 export function formaterValeurSaisie(valeur: string, langue: Langue = "fr"): string {
   const m = /^(-?)(\d+)(?:\.(\d+))?$/.exec(valeur.trim());
   if (!m) return valeur;
-  const en = langue === "en";
+  const en = langue !== "fr";
   const entier = (m[2] ?? "0").replace(/\B(?=(\d{3})+(?!\d))/g, en ? "," : " ");
   const decimales = (m[3] ?? "").replace(/0+$/, "");
   return `${m[1]}${entier}${decimales ? `${en ? "." : ","}${decimales}` : ""}`;

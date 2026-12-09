@@ -117,7 +117,7 @@ export function EditeurEffectifs({
             return (
               <Ligne
                 key={i}
-                titre={`${t("Catégorie", "Category")} ${i + 1}${e.libelle.trim() ? `${langue === "en" ? ":" : " :"} ${e.libelle.trim()}` : ""}`}
+                titre={`${t("Catégorie", "Category")} ${i + 1}${e.libelle.trim() ? `${langue !== "fr" ? ":" : " :"} ${e.libelle.trim()}` : ""}`}
                 onSupprimer={() => onChange(elements.filter((_, j) => j !== i))}
               >
                 <div className="mp-grille-champs">
@@ -228,7 +228,7 @@ export function EditeurInvestissements({
             return (
               <Ligne
                 key={i}
-                titre={`${t("Investissement", "Investment")} ${i + 1}${x.libelle.trim() ? `${langue === "en" ? ":" : " :"} ${x.libelle.trim()}` : ""}`}
+                titre={`${t("Investissement", "Investment")} ${i + 1}${x.libelle.trim() ? `${langue !== "fr" ? ":" : " :"} ${x.libelle.trim()}` : ""}`}
                 onSupprimer={() => onChange(elements.filter((_, j) => j !== i))}
               >
                 <div className="mp-grille-champs">
@@ -312,7 +312,7 @@ export function EditeurEmprunts({
             return (
               <Ligne
                 key={i}
-                titre={`${t("Emprunt", "Loan")} ${i + 1}${x.libelle.trim() ? `${langue === "en" ? ":" : " :"} ${x.libelle.trim()}` : ""}`}
+                titre={`${t("Emprunt", "Loan")} ${i + 1}${x.libelle.trim() ? `${langue !== "fr" ? ":" : " :"} ${x.libelle.trim()}` : ""}`}
                 onSupprimer={() => onChange(elements.filter((_, j) => j !== i))}
               >
                 <div className="mp-grille-champs">

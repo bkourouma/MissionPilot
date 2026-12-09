@@ -29,7 +29,7 @@ export const AIDE_FICHIER_IMPORT =
   `s'enregistre d'abord au format « Classeur Excel (.xlsx) ».`;
 
 export const aideFichierImport = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? `Excel workbook .xlsx (2 MB maximum) or UTF-8 encoded CSV file (1 MB maximum), ` +
       `${formaterNombre(IMPORT_TEMPS_MAX_LIGNES, 0, "en")} rows maximum. An old .xls workbook ` +
       `must first be saved as "Excel Workbook (.xlsx)".`
@@ -47,11 +47,11 @@ const LIMITES_EN: Record<FormatImport, string> = {
 
 /** Libellé de la limite d'un format, dans la langue demandée. */
 export const libelleLimite = (format: FormatImport, langue: Langue = "fr") =>
-  langue === "en" ? LIMITES_EN[format] : LIMITES[format].libelle;
+  langue !== "fr" ? LIMITES_EN[format] : LIMITES[format].libelle;
 
 /** Taille lisible (ko / Mo en français, KB / MB en anglais). */
 function tailleLisible(octets: number, langue: Langue): string {
-  if (langue !== "en") return formaterTaille(octets);
+  if (langue === "fr") return formaterTaille(octets);
   if (!Number.isFinite(octets) || octets < 0) return "—";
   if (octets < 1024) return `${octets} byte${octets > 1 ? "s" : ""}`;
   if (octets < 1024 * 1024)
@@ -113,8 +113,8 @@ export function controlerFichierImport(
   const t = creerTraduire(langue);
   const format = formatDe(f.name);
   if (!format) {
-    const autres = langue === "en" ? AUTRES_FORMATS_EN : AUTRES_FORMATS;
-    const defaut = langue === "en" ? FORMAT_NON_ACCEPTE_EN : FORMAT_NON_ACCEPTE;
+    const autres = langue !== "fr" ? AUTRES_FORMATS_EN : AUTRES_FORMATS;
+    const defaut = langue !== "fr" ? FORMAT_NON_ACCEPTE_EN : FORMAT_NON_ACCEPTE;
     return { ok: false, message: autres.get(extensionDe(f.name)) ?? defaut };
   }
   if (f.size <= 0)

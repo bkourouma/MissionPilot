@@ -76,7 +76,7 @@ const STATUT_EFFICACITE_LIBELLES_EN: Record<StatutEfficacite, string> = {
 };
 
 export const libelleStatutEfficacite = (s: StatutEfficacite, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_EFFICACITE_LIBELLES_EN : STATUT_EFFICACITE_LIBELLES)[s];
+  (langue !== "fr" ? STATUT_EFFICACITE_LIBELLES_EN : STATUT_EFFICACITE_LIBELLES)[s];
 
 export function tonaliteStatutEfficacite(s: StatutEfficacite): "neutre" | "succes" | "attention" {
   return s === "mise_en_oeuvre" ? "succes" : s === "recommandee" ? "attention" : "neutre";
@@ -85,7 +85,7 @@ export function tonaliteStatutEfficacite(s: StatutEfficacite): "neutre" | "succe
 /** « Formation · Agro-industrie · PME » : le contexte d'un score, dans l'ordre des dimensions. */
 export function libelleContexte(c: Pick<ContexteScore, "valeurs">, langue: Langue = "fr"): string {
   const v = c.valeurs;
-  const tailles = langue === "en" ? TAILLES_EN : TAILLES;
+  const tailles = langue !== "fr" ? TAILLES_EN : TAILLES;
   return [v.type_initiative, v.secteur, v.taille ? (tailles[v.taille] ?? v.taille) : undefined]
     .filter((x): x is string => Boolean(x))
     .join(" · ");
@@ -224,7 +224,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageEfficacite(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue === "en" ? MESSAGES_EN : MESSAGES;
+  const messages = langue !== "fr" ? MESSAGES_EN : MESSAGES;
   if (e instanceof ErreurApi && messages[e.code]) return messages[e.code] as string;
   return messageErreur(e);
 }

@@ -2,7 +2,12 @@
  * Contrats des réponses de l'API du pilotage augmenté des KPI. Voir `kpi-pilotage.ts`, point
  * d'entrée du module.
  */
-import type { StatutActionKpi, StatutDecisionKpi, StatutRevueKpi } from "@missionpilot/shared";
+import type {
+  Langue,
+  StatutActionKpi,
+  StatutDecisionKpi,
+  StatutRevueKpi,
+} from "@missionpilot/shared";
 
 // --- Réponses de l'API ----------------------------------------------------------------------
 
@@ -246,10 +251,10 @@ export interface ListeArbres {
 export function avertissementTronque(
   tronque: boolean | undefined,
   quoi: string,
-  langue: "fr" | "en" = "fr",
+  langue: Langue = "fr",
 ): string | null {
   if (!tronque) return null;
-  return langue === "en"
+  return langue !== "fr"
     ? `The list of ${quoi} is limited to the first 500: the following ones are not shown.`
     : `La liste des ${quoi} est limitée aux 500 premières : les suivantes ne sont pas affichées.`;
 }

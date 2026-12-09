@@ -81,7 +81,7 @@ export const libelleOutil = (
   outil: IdentifiantOutilCopilote | null,
   langue: Langue = "fr",
 ): string | null =>
-  outil ? (langue === "en" ? LIBELLES_OUTILS_EN : LIBELLES_OUTILS)[outil] : null;
+  outil ? (langue !== "fr" ? LIBELLES_OUTILS_EN : LIBELLES_OUTILS)[outil] : null;
 
 /* ----- Suggestions ----- */
 
@@ -125,7 +125,7 @@ export function suggestionsPour(roles: readonly Role[], langue: Langue = "fr"): 
       const liste = typeof s.permission === "string" ? [s.permission] : s.permission;
       if (!liste.some((p) => aPermission(roles, p))) return [];
     }
-    return [langue === "en" ? (SUGGESTIONS_EN[i] ?? s.texte) : s.texte];
+    return [langue !== "fr" ? (SUGGESTIONS_EN[i] ?? s.texte) : s.texte];
   });
 }
 

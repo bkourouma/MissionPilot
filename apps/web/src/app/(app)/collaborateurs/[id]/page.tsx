@@ -22,14 +22,14 @@ import { SectionCouts } from "./SectionCouts";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Team member profile" : "Fiche collaborateur" };
+  return { title: langue !== "fr" ? "Team member profile" : "Fiche collaborateur" };
 }
 
 const liste = (l: string[]) => (l.length ? l.join(", ") : "—");
 
 export default async function PageCollaborateur({ params }: { params: Promise<{ id: string }> }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { id } = await params;
   if (!estIdentifiant(id)) notFound();
   const { utilisateur } = await exigerPermission("collaborateurs.lire");

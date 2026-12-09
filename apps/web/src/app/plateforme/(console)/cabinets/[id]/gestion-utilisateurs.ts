@@ -39,7 +39,7 @@ export function sousTitreUtilisateurs(
   if (n === 0) return libelleNombreUtilisateurs(0, langue);
   const actifs = utilisateurs.filter((u) => u.actif).length;
   return `${libelleNombreUtilisateurs(n, langue)}, ${actifs} ${
-    langue === "en" ? "active" : actifs > 1 ? "actifs" : "actif"
+    langue !== "fr" ? "active" : actifs > 1 ? "actifs" : "actif"
   }`;
 }
 

@@ -106,7 +106,7 @@ export const LIBELLES_ANOMALIE_EN: Readonly<Record<string, string>> = {
 
 export function libelleAnomalie(code: string, langue: Langue = "fr"): string {
   return (
-    (langue === "en" ? LIBELLES_ANOMALIE_EN : LIBELLES_ANOMALIE)[code] ??
+    (langue !== "fr" ? LIBELLES_ANOMALIE_EN : LIBELLES_ANOMALIE)[code] ??
     creerTraduire(langue)(LIBELLE_ANOMALIE_INCONNUE, "Consistency issue")
   );
 }
@@ -223,7 +223,7 @@ export function grouperAnomalies(
   langue: Langue = "fr",
 ): GroupeAnomalies[] {
   return CATEGORIES_COHERENCE.map((base) => {
-    const c = langue === "en" ? { ...base, ...CATEGORIES_COHERENCE_EN[base.categorie] } : base;
+    const c = langue !== "fr" ? { ...base, ...CATEGORIES_COHERENCE_EN[base.categorie] } : base;
     const anomalies = v.anomalies
       .filter((a) => categorieAnomalie(a) === c.categorie)
       .sort((a, b) => Number(b.gravite === "erreur") - Number(a.gravite === "erreur"));

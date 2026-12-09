@@ -66,7 +66,7 @@ export const PAYS: readonly { code: string; nom: string }[] = [
 export function nomPays(code: string | null | undefined, langue: Langue = "fr"): string {
   if (!code) return "—";
   const fr = PAYS.find((p) => p.code === code)?.nom ?? code;
-  if (langue !== "en") return fr;
+  if (langue === "fr") return fr;
   try {
     return new Intl.DisplayNames([LOCALES_INTL[langue]], { type: "region" }).of(code) ?? fr;
   } catch {
@@ -99,7 +99,7 @@ const DEVISE_LIBELLES_EN: Record<Devise, string> = {
 export function optionsDevises(langue: Langue = "fr"): { valeur: Devise; libelle: string }[] {
   return DEVISES.map((d) => ({
     valeur: d,
-    libelle: langue === "en" ? DEVISE_LIBELLES_EN[d] : DEVISE_LIBELLES[d],
+    libelle: langue !== "fr" ? DEVISE_LIBELLES_EN[d] : DEVISE_LIBELLES[d],
   }));
 }
 
@@ -115,7 +115,7 @@ const UNITE_LIBELLES_EN: Record<UniteSaisieTemps, string> = {
 
 /** Unités de saisie proposées, libellées dans la langue de l'interface. */
 export function optionsUnites(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
-  const table = langue === "en" ? UNITE_LIBELLES_EN : UNITE_LIBELLES;
+  const table = langue !== "fr" ? UNITE_LIBELLES_EN : UNITE_LIBELLES;
   return Object.entries(table).map(([valeur, libelle]) => ({ valeur, libelle }));
 }
 
@@ -144,7 +144,7 @@ const JOURS_SEMAINE_EN = [
 export function optionsJours(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
   return JOURS_SEMAINE.map((j) => ({
     valeur: String(j.numero),
-    libelle: langue === "en" ? (JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom) : j.nom,
+    libelle: langue !== "fr" ? (JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom) : j.nom,
   }));
 }
 

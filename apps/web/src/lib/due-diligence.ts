@@ -804,7 +804,7 @@ export const CODE_AVERTISSEMENT_NOTE_LIBELLES_EN: Record<CodeAvertissementNote, 
 
 /** Tables de libellés d'un vocabulaire, dans la langue demandée (français par défaut). */
 export function libellesDd(langue: Langue = "fr") {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return {
     ANALYSE: en ? ANALYSE_DD_LIBELLES_EN : ANALYSE_DD_LIBELLES,
     CATEGORIE: en ? CATEGORIE_ANALYSE_DD_LIBELLES_EN : CATEGORIE_ANALYSE_DD_LIBELLES,
@@ -935,7 +935,7 @@ export const RAISON_VERDICT_LIBELLES: Record<string, string> = {
 };
 
 export const libelleRaisonVerdict = (raison: string, langue: Langue = "fr"): string =>
-  langue === "en"
+  langue !== "fr"
     ? (RAISON_VERDICT_LIBELLES_EN[raison] ?? "Engine indication.")
     : (RAISON_VERDICT_LIBELLES[raison] ?? "Indication du moteur.");
 
@@ -1090,7 +1090,7 @@ export async function chargerVersionCouranteListe(
 /** Phrase de l'écran du filtrage pour les exclusions antérieures non levées (`null` s'il n'y en a pas). */
 export function phraseExclusionsAnterieures(n: number, langue: Langue = "fr"): string | null {
   if (n <= 0) return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return n === 1
       ? "1 exclusion confirmed in an earlier review was not cleared in the latest review: it remains blocking."
       : `${n} exclusions confirmed in an earlier review were not cleared in the latest review: they remain blocking.`;
@@ -1398,7 +1398,7 @@ export function codesManquants(e: unknown): CodeBloquantNote[] {
 
 /** Message français pour un refus de l'API du module (le code sert au test, le texte à l'écran). */
 export function messageDd(e: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const messages = en ? MESSAGES_DD_EN : MESSAGES_DD;
   if (e instanceof ErreurApi) {
     if (e.code === "NOTE_BLOQUEE") {
@@ -1432,7 +1432,7 @@ const NBSP = String.fromCharCode(0xa0);
 /** Points de base → « 25,5 % » (affichage seulement ; les parts viennent des moteurs). */
 export function formaterBp(bp: number | null | undefined, langue: Langue = "fr"): string {
   if (typeof bp !== "number" || !Number.isFinite(bp)) return VALEUR_ABSENTE;
-  return langue === "en"
+  return langue !== "fr"
     ? `${formaterNombre(bp / 100, 2, langue)}%`
     : `${formaterNombre(bp / 100, 2)}${NBSP}%`;
 }
@@ -1610,7 +1610,7 @@ export function messageCoherenceChaine(
 ): string | null {
   if (!s) return null;
   const t = creerTraduire(langue);
-  const coherence = langue === "en" ? COHERENCE_LIBELLES_EN : COHERENCE_LIBELLES;
+  const coherence = langue !== "fr" ? COHERENCE_LIBELLES_EN : COHERENCE_LIBELLES;
   const messages: string[] = [];
   if (s.coherence_cout === "incomplete" || s.coherence_cout === "incoherente") {
     messages.push(

@@ -120,7 +120,7 @@ export function phraseEcartEbe(
   devise: Devise,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") return phraseEcartEbeEn(e, trimestres, devise);
+  if (langue !== "fr") return phraseEcartEbeEn(e, trimestres, devise);
   if (!e) {
     return "La décomposition de l'écart d'EBE n'est pas disponible : le chiffre d'affaires prévu est nul.";
   }

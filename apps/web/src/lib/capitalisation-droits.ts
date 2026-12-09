@@ -83,7 +83,7 @@ export function sousPagesConnaissances(
   return SOUS_PAGES_CONNAISSANCES.filter(
     (p) => aPermission(roles, p.permission) && (!p.aussi || aPermission(roles, p.aussi)),
   ).map((p) =>
-    langue === "en" ? { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle } : p,
+    langue !== "fr" ? { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle } : p,
   );
 }
 

@@ -16,7 +16,7 @@ import { Carte } from "../ui/Carte";
 type Version = RedClotureContenu["renotation"]["premiere"];
 
 function texteVersion(v: Version, langue: Langue): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!v) return en ? "No version" : "Aucune version";
   const classe = v.classe
     ? `${en ? "class" : "classe"} ${v.classe}`

@@ -152,7 +152,7 @@ export function sousPagesRedressement(
   missionId: string,
   langue: Langue = "fr",
 ): { id: string; libelle: string; href: string }[] {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   return [
     { id: "synthese", libelle: t("Synthèse", "Summary"), href: hrefRedressement(missionId) },
     { id: "ratios", libelle: t("Ratios", "Ratios"), href: hrefRedressement(missionId, "ratios") },

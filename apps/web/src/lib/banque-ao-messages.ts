@@ -53,7 +53,7 @@ const CODES_REFUS_EXPLICITES: ReadonlySet<string> = new Set([
 
 export function messageBanqueAo(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const table = langue === "en" ? MESSAGES_EN : MESSAGES;
+    const table = langue !== "fr" ? MESSAGES_EN : MESSAGES;
     if (table[e.code]) return table[e.code] as string;
     if (CODES_REFUS_EXPLICITES.has(e.code) && e.message.trim() !== "") return e.message;
   }

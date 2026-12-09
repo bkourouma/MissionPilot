@@ -187,7 +187,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageCapitalisation(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue === "en" ? MESSAGES_EN : MESSAGES;
+  const messages = langue !== "fr" ? MESSAGES_EN : MESSAGES;
   if (e instanceof ErreurApi && messages[e.code]) return messages[e.code] as string;
   return messageErreur(e);
 }

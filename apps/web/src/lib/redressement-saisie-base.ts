@@ -14,11 +14,11 @@ export const MSG_MONTANT = (devise: Devise) =>
 
 export const MSG_DATE_EN = "Unreadable date: enter a date between 2000 and 2100.";
 export function msgDate(langue: Langue = "fr"): string {
-  return langue === "en" ? MSG_DATE_EN : MSG_DATE;
+  return langue !== "fr" ? MSG_DATE_EN : MSG_DATE;
 }
 /** Message d'un montant illisible, dans la langue demandée. */
 export function msgMontant(devise: Devise, langue: Langue = "fr"): string {
-  if (langue !== "en") return MSG_MONTANT(devise);
+  if (langue === "fr") return MSG_MONTANT(devise);
   return devise === "XOF" || devise === "XAF"
     ? "Unreadable amount: enter a whole number, without decimals (e.g. 1,200,000)."
     : "Unreadable amount: enter a positive number with at most two decimals (e.g. 1,500.50).";

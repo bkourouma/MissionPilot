@@ -102,7 +102,7 @@ export function useSuiviGeneration(
         }
         erreurs += 1;
         setErreur(
-          langue === "en"
+          langue !== "fr"
             ? "Generation tracking interrupted (network): trying again in a moment."
             : "Suivi de la génération interrompu (réseau) : nouvel essai dans un instant.",
         );

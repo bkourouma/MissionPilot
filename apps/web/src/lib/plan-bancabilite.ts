@@ -100,7 +100,7 @@ export const LIBELLES_RATIOS_EN: Record<CleRatio, string> = {
   bfr_jours: "Working capital in days of revenue",
 };
 export const libelleRatio = (cle: CleRatio, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_RATIOS_EN : LIBELLES_RATIOS)[cle];
+  (langue !== "fr" ? LIBELLES_RATIOS_EN : LIBELLES_RATIOS)[cle];
 
 const STATUT_RATIO_LIBELLES_EN: Record<StatutRatio, string> = {
   conforme: "Compliant",
@@ -109,7 +109,7 @@ const STATUT_RATIO_LIBELLES_EN: Record<StatutRatio, string> = {
   non_calculable: "Not computable",
 };
 export const libelleStatutRatio = (s: StatutRatio, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_RATIO_LIBELLES_EN : STATUT_RATIO_LIBELLES)[s];
+  (langue !== "fr" ? STATUT_RATIO_LIBELLES_EN : STATUT_RATIO_LIBELLES)[s];
 
 const DECIMAL = (langue: Langue) =>
   new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 2 });
@@ -119,9 +119,9 @@ const ENTIER = (langue: Langue) =>
 /** Valeur entière du moteur affichée (points de base → « 1,25 x » ou « 3,5 an(s) » ; jours). */
 export function afficherRatio(cle: CleRatio, valeur: number | null, langue: Langue = "fr"): string {
   if (valeur === null) return "—";
-  if (cle === "bfr_jours") return `${ENTIER(langue).format(valeur)} ${langue === "en" ? "d" : "j"}`;
+  if (cle === "bfr_jours") return `${ENTIER(langue).format(valeur)} ${langue !== "fr" ? "d" : "j"}`;
   const decimal = DECIMAL(langue).format(valeur / 10_000);
-  if (cle === "capacite_remboursement") return `${decimal} ${langue === "en" ? "yr(s)" : "an(s)"}`;
+  if (cle === "capacite_remboursement") return `${decimal} ${langue !== "fr" ? "yr(s)" : "an(s)"}`;
   return `${decimal} x`;
 }
 
@@ -145,7 +145,7 @@ const VERDICT_BANCABILITE_LIBELLES_EN: Record<Verdict, string> = {
   defavorable: "Unfavorable",
 };
 export const libelleVerdict = (v: Verdict, langue: Langue = "fr") =>
-  (langue === "en" ? VERDICT_BANCABILITE_LIBELLES_EN : VERDICT_BANCABILITE_LIBELLES)[v] ?? v;
+  (langue !== "fr" ? VERDICT_BANCABILITE_LIBELLES_EN : VERDICT_BANCABILITE_LIBELLES)[v] ?? v;
 
 export const TONALITE_VERDICT: Record<Verdict, TonaliteStatut> = {
   favorable: "succes",
@@ -155,7 +155,7 @@ export const TONALITE_VERDICT: Record<Verdict, TonaliteStatut> = {
 
 /** Phrase des seuils indicatifs appliqués. */
 export function phraseSeuils(s: Bancabilite["seuils"], langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return (
       `Indicative thresholds (to be calibrated with the banks): debt service coverage of at least ` +
       `${afficherRatio("couverture_service_dette", s.couverture_service_dette_min_pb, langue)}, leverage of at most ` +

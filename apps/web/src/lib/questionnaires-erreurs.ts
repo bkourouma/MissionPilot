@@ -39,7 +39,7 @@ export function anomaliesDepuisErreur(e: unknown, langue: Langue = "fr"): Anomal
       code: "FORME_INVALIDE",
       chemin: "",
       message:
-        langue === "en"
+        langue !== "fr"
           ? "Part of the definition was rejected by the server: check the required fields and the lengths."
           : "Une partie de la définition a été refusée par le serveur : vérifiez les champs obligatoires et les longueurs.",
     });
@@ -52,7 +52,7 @@ export function messageQuestionnaire(e: unknown, langue: Langue = "fr"): string 
   if (!(e instanceof ErreurApi)) return null;
   const anomalies = anomaliesDepuisErreur(e, langue);
   if (anomalies) {
-    if (langue === "en") {
+    if (langue !== "fr") {
       return anomalies.length === 1
         ? "The definition contains an issue: fix it, then save again."
         : `The definition contains ${anomalies.length} issues: fix them, then save again.`;
@@ -62,7 +62,7 @@ export function messageQuestionnaire(e: unknown, langue: Langue = "fr"): string 
       : `La définition comporte ${anomalies.length} anomalies : corrigez-les puis enregistrez de nouveau.`;
   }
   if (e.statut === 404) {
-    if (langue === "en") {
+    if (langue !== "fr") {
       return "Questionnaire not found: it was removed, or you no longer have access to it.";
     }
     return "Questionnaire introuvable : il a été retiré, ou vous n'y avez plus accès.";
@@ -76,7 +76,7 @@ export function messageQuestionnaire(e: unknown, langue: Langue = "fr"): string 
 /** Message d'une relance refusée : 409 = déjà relancé il y a moins de 24 h, ou plus en attente. */
 export function messageRelance(e: unknown, langue: Langue = "fr"): string | null {
   if (e instanceof ErreurApi && e.statut === 409) {
-    if (langue === "en") {
+    if (langue !== "fr") {
       const regleEn = /24\s*h/.test(e.message)
         ? ""
         : ` A respondent can only be reminded once per ${DELAI_RELANCE_HEURES}-hour period, and only until they have submitted.`;

@@ -111,7 +111,7 @@ export function EditeurCondition({
           value={forme}
           options={FORMES.map((f) => ({
             valeur: f.valeur,
-            libelle: langue === "en" ? f.en : f.libelle,
+            libelle: langue !== "fr" ? f.en : f.libelle,
             desactivee: f.valeur !== "comparaison" && f.valeur !== forme && !combinaisonOk,
           }))}
           onChange={(e) => changerForme(e.target.value as Forme)}
@@ -321,7 +321,7 @@ function valeursProposees(
   if (q?.type === "likert") {
     return q.libelles.map((l, i) => ({
       valeur: String(i + 1),
-      libelle: `${i + 1} — ${l || (langue === "en" ? "(no label)" : "(sans libellé)")}`,
+      libelle: `${i + 1} — ${l || (langue !== "fr" ? "(no label)" : "(sans libellé)")}`,
     }));
   }
   if (q?.type === "choix_unique" || q?.type === "choix_multiple") {

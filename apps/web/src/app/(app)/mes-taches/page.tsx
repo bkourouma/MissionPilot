@@ -21,7 +21,7 @@ import { CarteTache } from "./CarteTache";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "My tasks" : "Mes tâches" };
+  return { title: langue !== "fr" ? "My tasks" : "Mes tâches" };
 }
 
 /**
@@ -34,7 +34,7 @@ export default async function PageMesTaches({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { utilisateur } = await obtenirSession();
   const filtres = lireFiltresTaches(await searchParams);
   const r = await chargerServeur<PageTaches>(requeteTaches(filtres));

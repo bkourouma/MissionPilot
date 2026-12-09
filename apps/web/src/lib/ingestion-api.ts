@@ -251,9 +251,9 @@ export const TEXTE_TOLERANCE_EN =
   "automatic acceptance: with a positive tolerance, the statement always goes to review.";
 
 export const texteAcceptationAuto = (langue: Langue = "fr") =>
-  langue === "en" ? TEXTE_ACCEPTATION_AUTO_EN : TEXTE_ACCEPTATION_AUTO;
+  langue !== "fr" ? TEXTE_ACCEPTATION_AUTO_EN : TEXTE_ACCEPTATION_AUTO;
 export const texteTolerance = (langue: Langue = "fr") =>
-  langue === "en" ? TEXTE_TOLERANCE_EN : TEXTE_TOLERANCE;
+  langue !== "fr" ? TEXTE_TOLERANCE_EN : TEXTE_TOLERANCE;
 
 /** Lien vers une page citée d'un document : `?page=N` la met en évidence, `#page-N` y fait défiler. */
 export const hrefPageCitee = (hrefDocument: string, numero: number) =>

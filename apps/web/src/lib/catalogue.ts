@@ -55,7 +55,7 @@ export const MODE_LIBELLES_EN: Record<ModeFacturation, string> = {
 };
 
 export const libelleMode = (m: ModeFacturation, langue: Langue = "fr") =>
-  (langue === "en" ? MODE_LIBELLES_EN : MODE_LIBELLES)[m];
+  (langue !== "fr" ? MODE_LIBELLES_EN : MODE_LIBELLES)[m];
 
 export const OPTIONS_MODES = MODES_FACTURATION.map((m) => ({
   valeur: m,
@@ -72,7 +72,7 @@ export const NIVEAU_LIBELLES_EN: Record<number, string> = {
   3: "Task",
 };
 export const libelleNiveau = (n: number, langue: Langue = "fr") =>
-  langue === "en" ? (NIVEAU_LIBELLES_EN[n] ?? "Item") : (NIVEAU_LIBELLES[n] ?? "Élément");
+  langue !== "fr" ? (NIVEAU_LIBELLES_EN[n] ?? "Item") : (NIVEAU_LIBELLES[n] ?? "Élément");
 /** Enfant qu'on peut ajouter sous un élément de ce niveau, avec son article (null : aucun). */
 export function libelleEnfant(n: number, langue: Langue = "fr"): string | null {
   const t = creerTraduire(langue);
@@ -229,10 +229,10 @@ export function propositionDuplication(
   t: Pick<TypeMission, "code" | "libelle">,
   langue: Langue = "fr",
 ) {
-  const suffixe = langue === "en" ? "_copy" : "_copie";
+  const suffixe = langue !== "fr" ? "_copy" : "_copie";
   return {
     code: `${t.code.slice(0, 40 - suffixe.length)}${suffixe}`,
-    libelle: `${t.libelle} (${langue === "en" ? "copy" : "copie"})`.slice(0, 160),
+    libelle: `${t.libelle} (${langue !== "fr" ? "copy" : "copie"})`.slice(0, 160),
   };
 }
 

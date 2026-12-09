@@ -34,7 +34,7 @@ export const MESSAGE_INTROUVABLE_MODELE =
 
 /** Message français d'une erreur du modèle financier (400 du moteur, 403, 404, 409…). */
 export function messageModele(e: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (e instanceof ErreurApi) {
     const titre = (en ? CODES_MOTEUR_EN : CODES_MOTEUR)[e.code];
     if (titre) return `${titre} ${traduireMessageMoteur(e.message, langue)}`;

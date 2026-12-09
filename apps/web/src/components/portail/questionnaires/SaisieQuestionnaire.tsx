@@ -308,7 +308,7 @@ export function SaisieQuestionnaire({
       if (!(await sauvegarde.envoyer())) {
         setConfirmation(false);
         setErreurEnvoi({
-          message: langue === "en" ? MESSAGE_ENVOI_SUSPENDU_EN : MESSAGE_ENVOI_SUSPENDU,
+          message: langue !== "fr" ? MESSAGE_ENVOI_SUSPENDU_EN : MESSAGE_ENVOI_SUSPENDU,
           n: Date.now(),
         });
         return;

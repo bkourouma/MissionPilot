@@ -8,7 +8,7 @@ import { libellePoste } from "./redressement-libelles";
 /** « Il manque des postes dans la correspondance : Stocks, Créances clients. » */
 export function messageBaseIncomplete(manquants: readonly string[], langue: Langue = "fr"): string {
   const liste = manquants.map((p) => libellePoste(p, langue)).join(", ");
-  if (langue === "en") {
+  if (langue !== "fr") {
     return liste === ""
       ? "Items are missing from the mapping."
       : `Items are missing from the mapping: ${liste}.`;

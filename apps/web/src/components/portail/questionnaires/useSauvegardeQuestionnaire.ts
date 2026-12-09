@@ -131,7 +131,7 @@ export function useSauvegardeQuestionnaire(options: OptionsSauvegarde) {
     const enAttente = Object.keys(reste.reponses).length > 0;
     setEtat(reste.invalides.length > 0 ? "refuse" : enAttente ? "modifie" : "a_jour");
     if (enAttente) programmer(DELAI_SAISIE_MS);
-    if (envoye) opts.current.annoncer(langue === "en" ? ANNONCE_BROUILLON_EN : ANNONCE_BROUILLON);
+    if (envoye) opts.current.annoncer(langue !== "fr" ? ANNONCE_BROUILLON_EN : ANNONCE_BROUILLON);
     return { ok: !enAttente, envoye };
   }, [passage, programmer, setEtat, langue]);
 

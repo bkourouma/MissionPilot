@@ -111,7 +111,7 @@ export function echeance(
 ): Echeance | null {
   if (!dateLimite) return null;
   const date = formaterDate(dateLimite, undefined, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (aujourdhui > dateLimite) {
       return {
         texte: `Due date passed (${date}): responses are no longer accepted, unless the firm grants an extension`,

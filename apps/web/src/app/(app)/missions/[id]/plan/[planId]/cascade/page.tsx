@@ -74,9 +74,9 @@ function Noeud({
       </div>
       <p className="mp-texte-doux mp-texte-petit">
         {[
-          `${t("Porteur", "Owner")}${langue === "en" ? ":" : " :"} ${libellePorteur(c, n.porteur_id, langue)}`,
+          `${t("Porteur", "Owner")}${langue !== "fr" ? ":" : " :"} ${libellePorteur(c, n.porteur_id, langue)}`,
           n.echeance
-            ? `${t("Échéance", "Due date")}${langue === "en" ? ":" : " :"} ${formaterDate(n.echeance, "UTC", langue)}`
+            ? `${t("Échéance", "Due date")}${langue !== "fr" ? ":" : " :"} ${formaterDate(n.echeance, "UTC", langue)}`
             : null,
           statut,
         ]
@@ -195,7 +195,7 @@ export default async function PageCascadePlan({
           <div className="mp-plan__badges">
             {(["bloquant", "important", "information"] as const).map((g) => (
               <BadgeStatut key={g} tonalite={cascade.synthese[g] ? TONALITE_GRAVITE[g] : "succes"}>
-                {`${libelleGravite(g, langue)}${langue === "en" ? ":" : " :"} ${cascade.synthese[g]}`}
+                {`${libelleGravite(g, langue)}${langue !== "fr" ? ":" : " :"} ${cascade.synthese[g]}`}
               </BadgeStatut>
             ))}
           </div>

@@ -155,7 +155,7 @@ const STATUT_CONTENU_IA_EN: Record<StatutContenu, PresentationStatut> = {
 export const presentationStatutContenu = (
   statut: StatutContenu,
   langue: Langue = "fr",
-): PresentationStatut => (langue === "en" ? STATUT_CONTENU_IA_EN : STATUT_CONTENU_IA)[statut];
+): PresentationStatut => (langue !== "fr" ? STATUT_CONTENU_IA_EN : STATUT_CONTENU_IA)[statut];
 
 export const STATUT_GENERATION_IA: Record<StatutGeneration, Omit<PresentationStatut, "aide">> = {
   en_file: { libelle: "En file d'attente", tonalite: "neutre", icone: "horloge" },
@@ -178,7 +178,7 @@ export const presentationStatutGeneration = (
   statut: StatutGeneration,
   langue: Langue = "fr",
 ): Omit<PresentationStatut, "aide"> =>
-  (langue === "en" ? STATUT_GENERATION_IA_EN : STATUT_GENERATION_IA)[statut];
+  (langue !== "fr" ? STATUT_GENERATION_IA_EN : STATUT_GENERATION_IA)[statut];
 
 /** Essai fait avec un prompt « exemple » : jamais livrable au client, même validé. */
 export const estEssai = (g: Pick<GenerationIa, "prompt">) => g.prompt.exemple === true;
@@ -260,7 +260,7 @@ export function messageEchecGeneration(
     erreur?.message?.trim() ||
     creerTraduire(langue)("Échec de la génération.", "Generation failed.");
   const conseil = erreur
-    ? (langue === "en" ? CONSEILS_ECHEC_EN : CONSEILS_ECHEC)[erreur.code]
+    ? (langue !== "fr" ? CONSEILS_ECHEC_EN : CONSEILS_ECHEC)[erreur.code]
     : undefined;
   return conseil ? `${base} ${conseil}` : base;
 }
@@ -429,7 +429,7 @@ export function raisonExclusionValidation(
   langue: Langue = "fr",
 ): string | null {
   if (!u || u.roles.includes("associe")) return null;
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (g.demandeur.id === u.id) return en ? RAISON_DEMANDEUR_EN : RAISON_DEMANDEUR;
   return (g.versions ?? []).some((v) => v.auteur_id === u.id)
     ? en
@@ -531,7 +531,7 @@ export function validerAcquittement(
   if (!acquitte) {
     return {
       ok: false,
-      erreurs: { acquittement: langue === "en" ? ERREUR_ACQUITTEMENT_EN : ERREUR_ACQUITTEMENT },
+      erreurs: { acquittement: langue !== "fr" ? ERREUR_ACQUITTEMENT_EN : ERREUR_ACQUITTEMENT },
     };
   }
   return { ok: true, charge: { acquitte_chiffres: true } };

@@ -139,7 +139,7 @@ export const MESSAGES_ERREURS_REVUE: Readonly<Record<string, string>> = {
 
 /** Message français d'une erreur d'appel de contre-analyse. */
 export function messageErreurRevue(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue === "en" ? MESSAGES_ERREURS_REVUE_EN : MESSAGES_ERREURS_REVUE;
+  const messages = langue !== "fr" ? MESSAGES_ERREURS_REVUE_EN : MESSAGES_ERREURS_REVUE;
   if (e instanceof ErreurApi) {
     const fixe = messages[e.code];
     if (fixe) return fixe;

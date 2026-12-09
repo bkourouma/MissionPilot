@@ -34,7 +34,7 @@ export function libelleReponse(
   v: ValeurReponse | null | undefined,
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const SANS_REPONSE = en ? SANS_REPONSE_EN : SANS_REPONSE_FR;
   if (v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0)) {
     return SANS_REPONSE;
@@ -90,7 +90,7 @@ export function texteSauvegarde(
   fuseau = "Africa/Abidjan",
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (etat) {
       case "a_jour":
         return derniereSauvegarde
@@ -144,7 +144,7 @@ export function annonceVisibilite(
   masquees: number,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const partiesEn: string[] = [];
     if (apparues > 0) {
       partiesEn.push(

@@ -1,0 +1,2237 @@
+[
+  {
+    "fichier": "apps/web/src/app/(app)/agents/autonomie/page.tsx",
+    "ligne": 88,
+    "source": "t( `Dernier changement le ${formaterDate(r.donnees.coupe_circuit.modifie_le)} : ${r.donnees.coupe_circuit.motif}`, `Last change on ${formaterDate(r.donnees.coup"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/agents/autonomie/page.tsx",
+    "ligne": 144,
+    "source": "t( ` · limité par : ${libelleRaisonsNiveau(b.autonomie.raisons)}`, ` · limited by: ${libelleRaisonsNiveau(b.autonomie.raisons, \"en\")}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/agents/contribution/page.tsx",
+    "ligne": 113,
+    "source": "t( `${c.mots_brouillon} mots proposés, ${c.mots_valides} validés · revue ${formaterDureeRevue(c.temps_revue_secondes)} · ${formaterDate(c.cree_le)}`, `${c.mots_"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/agents/executions/page.tsx",
+    "ligne": 95,
+    "source": "t( ` · coût ${formaterMicroUsd(e.cout_micro_usd)}`, ` · cost ${formaterMicroUsd(e.cout_micro_usd, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/agents/executions/page.tsx",
+    "ligne": 114,
+    "source": "t( ` — signaux relevés : ${e.signaux_injection.map((s) => libelleSignal(s)).join(\", \")}`, ` — signals detected: ${e.signaux_injection.map((s) => libelleSignal(s"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/agents/page.tsx",
+    "ligne": 148,
+    "source": "t( `Restreint le ${formaterDate(a.restriction.cree_le)} : ${a.restriction.motif}`, `Restricted on ${formaterDate(a.restriction.cree_le, \"UTC\", langue)}: ${a.res"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx",
+    "ligne": 121,
+    "source": "t( `Marge estimée ${formaterPointsDeBase(derniere.entrees.marge_estimee_bp)} pour une cible de ${formaterPointsDeBase(derniere.entrees.marge_cible_bp)}.`, `Esti"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+    "ligne": 102,
+    "source": "t( `${synthese.total} exigence(s) · ${synthese.obligatoiresSatisfaites}/${synthese.obligatoires} obligatoire(s) satisfaite(s) · conformité ${synthese.tauxConfor"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+    "ligne": 138,
+    "source": "t(libelleFr, libelleEn)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+    "ligne": 90,
+    "source": "t( `Date limite : ${formaterDate(f.date_limite)}`, `Deadline: ${formaterDate(f.date_limite, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+    "ligne": 144,
+    "source": "t( `Prévue le ${formaterDate(e.date_prevue)}`, `Due ${formaterDate(e.date_prevue, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+    "ligne": 150,
+    "source": "t( ` · tâche confiée à ${e.tache_assignee_nom ?? \"un collègue\"}`, ` · task assigned to ${e.tache_assignee_nom ?? \"a colleague\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+    "ligne": 62,
+    "source": "t( `${c.titre} — ${cv.annees_experience} an(s) d'expérience au ${moisAffiche(cv.reference)} (version ${cv.courante.version}).`, `${c.titre} — ${cv.annees_experi"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+    "ligne": 169,
+    "source": "t( `Version ${v.version} du ${formaterDate(v.cree_le)}`, `Version ${v.version} of ${formaterDate(v.cree_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+    "ligne": 60,
+    "source": "t( `Version ${v.version} du ${formaterDate(v.cree_le)}`, `Version ${v.version} of ${formaterDate(v.cree_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+    "ligne": 77,
+    "source": "t( `Version ${x.version} du ${formaterDate(x.cree_le)}`, `Version ${x.version} of ${formaterDate(x.cree_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx",
+    "ligne": 118,
+    "source": "t( ` — validée le ${formaterDate(x.validation.valide_le)}`, ` — approved on ${formaterDate(x.validation.valide_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+    "ligne": 124,
+    "source": "t( `Version ${v.version} du ${formaterDate(v.cree_le)}`, `Version ${v.version} of ${formaterDate(v.cree_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx",
+    "ligne": 14,
+    "source": "t(plusieurs, plusieursEn)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx",
+    "ligne": 14,
+    "source": "t(un, unEn)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/charge/page.tsx",
+    "ligne": 173,
+    "source": "t( `Du ${libelleDateCourte(plan.donnees.debut)} au ${libelleDateCourte(plan.donnees.fin)}`, `${libelleDateCourte(plan.donnees.debut, langue)} to ${libelleDateCo"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/charge/page.tsx",
+    "ligne": 258,
+    "source": "t( `Semaine du ${libelleDateCourte(s.semaine)}`, `Week of ${libelleDateCourte(s.semaine, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/charge/page.tsx",
+    "ligne": 265,
+    "source": "t( `${formaterJours(s.jours_affectes)} pour ${formaterJours(s.capacite)}`, `${formaterJours(s.jours_affectes, langue)} for ${formaterJours(s.capacite, langue)}`"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+    "ligne": 151,
+    "source": "t(MESSAGE_CLIENT_NON_GERE, MESSAGE_CLIENT_NON_GERE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+    "ligne": 103,
+    "source": "t( `${formaterPourcentage(c.capacite_pct / 100)} du temps disponible pour les missions`, `${formaterPourcentage(c.capacite_pct / 100, 1, langue)} of time availa"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/derogations/page.tsx",
+    "ligne": 67,
+    "source": "t( `Un groupe devient « fréquent » à partir de ce nombre de missions concernées, de ${SEUIL_DEROGATIONS_MIN} à ${SEUIL_DEROGATIONS_MAX}. Laissez vide pour le se"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/derogations/page.tsx",
+    "ligne": 108,
+    "source": "t( `${libelleNature(g.nature)} de la brique « ${g.brique_code} »`, `${libelleNature(g.nature, \"en\")} of building block \"${g.brique_code}\"`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+    "ligne": 78,
+    "source": "t( `${d.mission.client} · ouvert le ${formaterDate(d.ouvert_le)}`, `${d.mission.client} · opened on ${formaterDate(d.ouvert_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/retours/page.tsx",
+    "ligne": 101,
+    "source": "t( `${x.client} · ouvert le ${formaterDate(x.ouvert_le)}`, `${x.client} · opened on ${formaterDate(x.ouvert_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/retours/page.tsx",
+    "ligne": 106,
+    "source": "t( ` · validé le ${formaterDate(x.valide_le)}`, ` · approved on ${formaterDate(x.valide_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/connaissances/retours/page.tsx",
+    "ligne": 158,
+    "source": "t( `${x.client} · clôturée le ${formaterDate(x.cloturee_le)}`, `${x.client} · closed on ${formaterDate(x.cloturee_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+    "ligne": 119,
+    "source": "t( `${e.ecarts} écart(s) au-delà de la tolérance (${formaterMontantMineur(e.tolerance, e.devise)}), ${e.non_verifiables} contrôle(s) non vérifiable(s). Cet état"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+    "ligne": 348,
+    "source": "t( `${r.libelle} (${pct(r.taux, langue)} sur ${r.base} : ${m(r.assiette)})`, `${r.libelle} (${pct(r.taux, langue)} on ${r.base === \"HT\" ? \"excl. VAT\" : \"incl. V"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/creances/ParametresRelances.tsx",
+    "ligne": 175,
+    "source": "t( `Un délai par niveau, de 1 à 3, strictement croissants (ex. ${DELAIS_DEPART_TEXTE}). Niveaux : ${[1, 2, 3].map((n) => libelleNiveau(n)).join(\", \")}.`, `One d"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/creances/page.tsx",
+    "ligne": 193,
+    "source": "t( `Balance âgée au ${formaterDate(balance.donnees.date, \"UTC\", langue)} en ${libelleDevise(d.devise)}, ancienneté depuis la ${BASE_LIBELLES[balance.donnees.bas"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
+    "ligne": 86,
+    "source": "t( `Demandée ${deMoi ? \"par vous\" : \"par une autre personne\"} le ${formaterDateHeure(d.demandee_le)}`, `Requested ${deMoi ? \"by you\" : \"by someone else\"} on ${f"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/ImputationsFactures.tsx",
+    "ligne": 107,
+    "source": "t( `Échéance ${formaterDate(c.date_echeance)} · reste à payer `, `Due ${formaterDate(c.date_echeance, \"UTC\", langue)} · balance due `, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/ImputationsFactures.tsx",
+    "ligne": 126,
+    "source": "t( `Montant imputé${c.numero ? ` sur ${c.numero}` : \"\"}`, `Amount allocated${c.numero ? ` to ${c.numero}` : \"\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/ImputationsFactures.tsx",
+    "ligne": 144,
+    "source": "t( `Imputer tout le reste à payer${c.numero ? ` de ${c.numero}` : \"\"}`, `Allocate the entire balance due${c.numero ? ` of ${c.numero}` : \"\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+    "ligne": 79,
+    "source": "t( `${e.montant < 0 ? \"Contre-passation\" : \"Encaissement\"} du ${formaterDate(e.date_encaissement)}`, `${e.montant < 0 ? \"Reversal\" : \"Payment\"} of ${formaterDat"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+    "ligne": 221,
+    "source": "t( `Demandée le ${formaterDateHeure(d.demandee_le)}${d.decidee_le ? `, décidée le ${formaterDateHeure(d.decidee_le)}` : \"\"}`, `Requested on ${formaterDateHeure("
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/finance/encours/page.tsx",
+    "ligne": 111,
+    "source": "t( `Cabinet au ${formaterDate(r.donnees.date)}`, `Firm as of ${formaterDate(r.donnees.date, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/finance/encours/page.tsx",
+    "ligne": 173,
+    "source": "t( `Encours par mission au ${formaterDate(r.donnees.date)}`, `Work in progress by engagement as of ${formaterDate(r.donnees.date, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/finance/rentabilite/page.tsx",
+    "ligne": 133,
+    "source": "t( `Total du ${formaterDate(r.du)} au ${formaterDate(r.au)}`, `Total from ${formaterDate(r.du, \"UTC\", langue)} to ${formaterDate(r.au, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/finance/rentabilite/page.tsx",
+    "ligne": 168,
+    "source": "t( `${r.missions_exclues.length} mission(s) exclue(s) : ${RAISON_EXCLUSION.TAUX_CHANGE_ABSENT}.`, `${r.missions_exclues.length} engagement(s) excluded: ${raison"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/finance/rentabilite/page.tsx",
+    "ligne": 193,
+    "source": "t( `Rentabilité par ${libelleNiveauRentabilite(r.niveau).toLowerCase()}, montants en ${libelleDevise(r.devise)}`, `Profitability by ${niveau.toLowerCase()}, amo"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/indicateurs/page.tsx",
+    "ligne": 189,
+    "source": "t( `Détail par ${NIVEAU_LIBELLES[r.donnees.niveau].toLowerCase()}`, `Detail by ${NIVEAU_LIBELLES_EN[r.donnees.niveau].toLowerCase()}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/mes-taches/CarteTache.tsx",
+    "ligne": 63,
+    "source": "t( `Tâche « ${tache.titre} » ${CONFIRMATION[cible][0]}.`, `Task \"${tache.titre}\" ${CONFIRMATION[cible][1]}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/methodes/[id]/page.tsx",
+    "ligne": 161,
+    "source": "t( `Publiée le ${formaterDate(v.publie_le, undefined, langue)}${v.publie_par_nom ? ` par ${v.publie_par_nom}` : \"\"}`, `Published on ${formaterDate(v.publie_le, "
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+    "ligne": 100,
+    "source": "t( `${LIBELLES_FORMAT[d.format]} · ${formaterTaille(d.taille, langue)} · importé par ${d.cree_par.nom}${d.cree_le ? ` le ${formaterDateHeure(d.cree_le, undefine"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx",
+    "ligne": 186,
+    "source": "t( `Débours${natures.includes(\"sous_traitance\") ? \" ou sous-traitance\" : \"\"} prévus, au forfait. ${aideMontant(devise)}`, `Planned expenses${natures.includes(\"s"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+    "ligne": 369,
+    "source": "t( `Supprimer l'affectation (${nom}, ${formaterDate(a.date_debut)} → ${formaterDate(a.date_fin)}) ?`, `Delete the assignment (${nom}, ${formaterDate(a.date_debu"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+    "ligne": 539,
+    "source": "t( `${formaterDate(x.avant.debut)} → ${formaterDate(x.avant.fin)} devient ${formaterDate(x.apres.debut)} → ${formaterDate(x.apres.fin)}`, `${formaterDate(x.avan"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+    "ligne": 555,
+    "source": "t( `Personnes ${r.apercu ? \"qui seront prévenues\" : \"prévenues\"} : ${r.personnes.map((p) => p.nom ?? \"Collaborateur\").join(\", \")}.`, `People ${r.apercu ? \"who w"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx",
+    "ligne": 175,
+    "source": "t( `${formaterJours(a.jours_alloues)} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`, `${formaterJours(a.jours_alloues, langue)} from ${format"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+    "ligne": 107,
+    "source": "t( `Bilan figé à la clôture du ${formaterDate(b.date_cloture)} : il ne change plus, même si des temps ou des factures sont corrigés ensuite.`, `Review locked at"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+    "ligne": 175,
+    "source": "t( `Modifiable jusqu'au ${formaterDateHeure(b.retour_modifiable_jusqu_au)} par le directeur de la mission ou un associé.`, `Editable until ${formaterDateHeure(b"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+    "ligne": 179,
+    "source": "t( `Lecture seule. Date limite de rédaction : ${formaterDateHeure(b.retour_modifiable_jusqu_au)}.`, `Read-only. Writing deadline: ${formaterDateHeure(b.retour_m"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+    "ligne": 186,
+    "source": "t( `Dernière modification le ${formaterDateHeure(b.retour_modifie_le)}.`, `Last modified on ${formaterDateHeure(b.retour_modifie_le, undefined, \"en\")}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+    "ligne": 68,
+    "source": "t( `Valider ${enCoursLibelle ?? \"la révision\"}`, `Approve ${enCoursLibelle ?? \"the revision\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+    "ligne": 42,
+    "source": "t( `Lot « ${lot.libelle} » ${sens < 0 ? \"monté\" : \"descendu\"}.`, `Work package \"${lot.libelle}\" moved ${sens < 0 ? \"up\" : \"down\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+    "ligne": 35,
+    "source": "t( `Phase « ${phase.libelle} » ${sens < 0 ? \"montée\" : \"descendue\"}.`, `Phase \"${phase.libelle}\" moved ${sens < 0 ? \"up\" : \"down\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+    "ligne": 45,
+    "source": "t( `Tâche « ${tache.libelle} » ${sens < 0 ? \"montée\" : \"descendue\"}.`, `Task \"${tache.libelle}\" moved ${sens < 0 ? \"up\" : \"down\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+    "ligne": 106,
+    "source": "t(MESSAGE_IDENTIQUE, MESSAGE_IDENTIQUE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+    "ligne": 208,
+    "source": "t( `Déposé par ${d.auteur_nom ?? \"—\"} le ${formaterDateHeure(d.cree_le)}`, `Uploaded by ${d.auteur_nom ?? \"—\"} on ${formaterDateHeure(d.cree_le, undefined, \"en\""
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+    "ligne": 213,
+    "source": "t( ` · validé le ${formaterDateHeure(d.valide_le)}`, ` · approved on ${formaterDateHeure(d.valide_le, undefined, \"en\")}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx",
+    "ligne": 116,
+    "source": "t( `Thèmes non évalués : ${nomsThemes(s.manquants) || \"aucun\"}.`, `Themes not assessed: ${nomsThemes(s.manquants) || \"none\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx",
+    "ligne": 82,
+    "source": "t( `${resumeOperation(d)} · montants en ${libelleDevise(d.devise)}`, `${resumeOperation(d, langue)} · amounts in ${libelleDevise(d.devise)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+    "ligne": 139,
+    "source": "t( `Soumise le ${formaterDateHeure(n.contenu.soumise_le)}`, `Submitted on ${formaterDateHeure(n.contenu.soumise_le, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+    "ligne": 173,
+    "source": "t( `${d.libelle} : ${formaterMontantMineur(d.resultat.bas, devise)} à ${formaterMontantMineur(d.resultat.haut, devise)} (central ${formaterMontantMineur(d.resul"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx",
+    "ligne": 97,
+    "source": "t( `Créée le ${formaterDate(n.cree_le)}`, `Created on ${formaterDate(n.cree_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx",
+    "ligne": 95,
+    "source": "t( `Date d'opération : ${formaterDate(dateOperation)}.`, `Transaction date: ${formaterDate(dateOperation, \"UTC\", langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/portail/page.tsx",
+    "ligne": 101,
+    "source": "t(EXPLICATION_OPTION_DESACTIVEE, EXPLICATION_OPTION_DESACTIVEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/due-diligence/page.tsx",
+    "ligne": 132,
+    "source": "t( `Opération prévue le ${formaterDate(d.date_operation)}`, `Transaction planned on ${formaterDate(d.date_operation, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx",
+    "ligne": 90,
+    "source": "t( `Échéance prévue le ${formaterDate(e.date_prevue)}`, `Due date planned on ${formaterDate(e.date_prevue, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+    "ligne": 198,
+    "source": "t( `prévue le ${formaterDate(x.date_prevue)}`, `planned on ${formaterDate(x.date_prevue, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+    "ligne": 203,
+    "source": "t( `${formaterNombre(x.pourcentage, 4)} % du budget`, `${formaterNombre(x.pourcentage, 4, langue)}% of the budget`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+    "ligne": 209,
+    "source": "t( `temps du ${formaterDate(x.periode_debut)} au ${formaterDate(x.periode_fin)}`, `time from ${formaterDate(x.periode_debut, \"UTC\", langue)} to ${formaterDate(x"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/page.tsx",
+    "ligne": 168,
+    "source": "t( `Émise le ${formaterDate(f.date_emission)}`, `Issued on ${formaterDate(f.date_emission, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/page.tsx",
+    "ligne": 172,
+    "source": "t( `Créée le ${formaterDate(f.cree_le, \"Africa/Abidjan\")}`, `Created on ${formaterDate(f.cree_le, \"Africa/Abidjan\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/facturation/page.tsx",
+    "ligne": 206,
+    "source": "t( `Encours de production au ${formaterDate(r.date)}`, `Work in progress as of ${formaterDate(r.date, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+    "ligne": 492,
+    "source": "t(`Alerte ${alertes.join(\" ; \")}.`, `Alert ${alertes.join(\"; \")}.`)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+    "ligne": 194,
+    "source": "t(TYPES[x.type][0], TYPES[x.type][1])"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+    "ligne": 107,
+    "source": "t( `Après ${reglages.periodes_degradation} dégradation${reglages.periodes_degradation > 1 ? \"s\" : \"\"} consécutive${reglages.periodes_degradation > 1 ? \"s\" : \"\"}"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+    "ligne": 112,
+    "source": "t( LIBELLES_STATUT_REVUE_TEXTE[v.statut][0], LIBELLES_STATUT_REVUE_TEXTE[v.statut][1], )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/page.tsx",
+    "ligne": 110,
+    "source": "t( `Du ${formaterDate(m.date_debut)} au ${formaterDate(m.date_fin)}`, `From ${formaterDate(m.date_debut, \"UTC\", \"en\")} to ${formaterDate(m.date_fin, \"UTC\", \"en\""
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+    "ligne": 122,
+    "source": "t( ` Vote : ${a.budget_points} points par personne${a.plafond_par_option === null ? \"\" : `, ${a.plafond_par_option} au plus par option`}.`, ` Voting: ${a.budget"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx",
+    "ligne": 102,
+    "source": "t( `${a.nombre_participants} invité${a.nombre_participants > 1 ? \"s\" : \"\"}`, `${a.nombre_participants} invited`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx",
+    "ligne": 129,
+    "source": "t( `Modèle financier version ${d.modele.version}, validé le ${formaterDate(d.modele.validation?.valide_le)} · montants en ${libelleDevise(d.devise)}`, `Financia"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx",
+    "ligne": 142,
+    "source": "t( `Coût type ${formaterMontantMineur(ty.cout_type, ty.devise)} (de ${formaterMontantMineur(ty.cout_min, ty.devise)} à ${formaterMontantMineur(ty.cout_max, ty.d"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx",
+    "ligne": 203,
+    "source": "t( `Trous et taux calculés par le moteur à la date du ${formaterDate(cascade.reference)}. Vision, axes, objectifs et initiatives se rédigent dans l'onglet « Con"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx",
+    "ligne": 131,
+    "source": "t( `${d.valides} contenu${d.valides > 1 ? \"s\" : \"\"} validé${d.valides > 1 ? \"s\" : \"\"} sur ${d.total}`, `${d.valides} of ${d.total} item${d.total > 1 ? \"s\" : \"\"}"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx",
+    "ligne": 102,
+    "source": "t( `${evaluees} initiative${evaluees > 1 ? \"s\" : \"\"} évaluée${evaluees > 1 ? \"s\" : \"\"} sur ${d.initiatives.length}. Une initiative non évaluée reste hors propos"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx",
+    "ligne": 187,
+    "source": "t( `Retenues : ${a.retenues.map((x) => titres.get(x) ?? \"initiative retirée\").join(\", \") || \"aucune\"}`, `Selected: ${a.retenues.map((x) => titres.get(x) ?? \"rem"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/plan/page.tsx",
+    "ligne": 107,
+    "source": "t( `Horizon ${p.horizon} ans · ${libelleDevise(p.devise)} · créé le ${formaterDate(p.cree_le, \"Africa/Abidjan\")}`, `Horizon ${p.horizon} years · ${libelleDevise"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+    "ligne": 76,
+    "source": "t( `Décalage : ${d.decalage > 0 ? \"+\" : \"−\"}${formaterNombre(Math.abs(d.decalage), 0)} jour(s) ouvré(s)`, `Offset: ${d.decalage > 0 ? \"+\" : \"−\"}${formaterNombre"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+    "ligne": 111,
+    "source": "t( `formulée par ${libelleAuteur(a.auteur)}`, `written by ${libelleAuteur(a.auteur, \"en\")}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+    "ligne": 126,
+    "source": "t( `Signé par ${libelleAuteur(a.avis_expert.signe_par)} le ${formaterDateHeure(a.avis_expert.signe_le)}`, `Signed by ${libelleAuteur(a.avis_expert.signe_par, \"e"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/page.tsx",
+    "ligne": 70,
+    "source": "t( `Source citée par le livrable « ${libelleLivrableCitation(livrable)} »`, `Source cited by the deliverable \"${libelleLivrableCitation(livrable, \"en\")}\"`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+    "ligne": 340,
+    "source": "t( `Répondants de ${clientNom} (${choisis} choisi${choisis > 1 ? \"s\" : \"\"})`, `Respondents of ${clientNom} (${choisis} selected)`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 147,
+    "source": "t( `Envoyer « ${envoi.titre} » ? Chaque répondant reçoit une notification et un e-mail${envoi.relances_auto ? \" ; les relances automatiques (J+3, J+7) sont prog"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 171,
+    "source": "t( `Relancer par e-mail ${enAttente > 1 ? `les ${enAttente} répondants` : \"le répondant\"} qui n'${enAttente > 1 ? \"ont\" : \"a\"} pas soumis ? Un répondant relancé"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 180,
+    "source": "t( `${k} relance${k > 1 ? \"s\" : \"\"} envoyée${k > 1 ? \"s\" : \"\"} par e-mail.`, `${k} reminder${k > 1 ? \"s\" : \"\"} sent by email.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 331,
+    "source": "t( `Soumise le ${formaterDateHeure(c.soumise_le)}${c.soumise_par_nom ? ` par ${c.soumise_par_nom}` : \"\"} : elle est verrouillée.`, `Submitted on ${formaterDateH"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 336,
+    "source": "t( `Dernière saisie le ${formaterDateHeure(c.derniere_saisie)}. Le contenu d'une saisie en cours n'est pas visible du cabinet.`, `Last entry on ${formaterDateHe"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 386,
+    "source": "t( `Soumis le ${formaterDateHeure(r.soumise_le)}`, `Submitted on ${formaterDateHeure(r.soumise_le, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 391,
+    "source": "t( `Dernière saisie le ${formaterDateHeure(r.derniere_saisie)}`, `Last entry on ${formaterDateHeure(r.derniere_saisie, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+    "ligne": 400,
+    "source": "t(`, la dernière le ${formaterDateHeure(r.derniere_relance)}`, `, the last on ${formaterDateHeure(r.derniere_relance, undefined, langue)}`)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+    "ligne": 107,
+    "source": "t( `${soumises} sur ${attendues} attendue${attendues > 1 ? \"s\" : \"\"}`, `${soumises} of ${attendues} expected`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+    "ligne": 62,
+    "source": "t(TEXTE_ANALYSES_INDICATIVES, TEXTE_ANALYSES_INDICATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+    "ligne": 66,
+    "source": "t(MENTION_SCORE, MENTION_SCORE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+    "ligne": 108,
+    "source": "t(BANDEAU_CONFIDENTIALITE, BANDEAU_CONFIDENTIALITE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+    "ligne": 69,
+    "source": "t(BANDEAU_CONFIDENTIALITE, BANDEAU_CONFIDENTIALITE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx",
+    "ligne": 154,
+    "source": "t(BANDEAU_CAUSES_IA, BANDEAU_CAUSES_IA_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx",
+    "ligne": 182,
+    "source": "t(TEXTE_CAUSES_AUCUNE, TEXTE_CAUSES_AUCUNE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/leviers/page.tsx",
+    "ligne": 57,
+    "source": "t(TEXTE_LEVIERS, TEXTE_LEVIERS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/page.tsx",
+    "ligne": 77,
+    "source": "t(TEXTE_ANALYSES_INDICATIVES, TEXTE_ANALYSES_INDICATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+    "ligne": 87,
+    "source": "t(TEXTE_PLAN_MODIFIE, TEXTE_PLAN_MODIFIE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+    "ligne": 88,
+    "source": "t(TEXTE_ANALYSES_INDICATIVES, TEXTE_ANALYSES_INDICATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+    "ligne": 111,
+    "source": "t(TEXTE_ETATS_ABSENTS, TEXTE_ETATS_ABSENTS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx",
+    "ligne": 98,
+    "source": "t( `Dossier clos le ${formaterDate(suivi.plan.date_cloture)} ; situation au ${formaterDate(suivi.date_reference)}.`, `File closed on ${formaterDate(suivi.plan.d"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+    "ligne": 90,
+    "source": "t(TEXTE_TENSION, TEXTE_TENSION_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+    "ligne": 124,
+    "source": "t(LIBELLE_BESOIN_FINANCEMENT, LIBELLE_BESOIN_FINANCEMENT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+    "ligne": 129,
+    "source": "t(TEXTE_BESOIN_FINANCEMENT, TEXTE_BESOIN_FINANCEMENT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx",
+    "ligne": 78,
+    "source": "t(TEXTE_URGENCE_INTRO, TEXTE_URGENCE_INTRO_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx",
+    "ligne": 84,
+    "source": "t( `Dernière évaluation, le ${formaterDateHeure(derniere.cree_le)}`, `Latest assessment, on ${formaterDateHeure(derniere.cree_le, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+    "ligne": 159,
+    "source": "t( `${formaterJours(s.en_attente)} saisis attendent une validation : ils ne comptent pas encore dans le réalisé.`, `${formaterJours(s.en_attente, \"en\")} entered"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/page.tsx",
+    "ligne": 230,
+    "source": "t( filtre ? \"1 mission trouvée.\" : \"1 mission.\", filtre ? \"1 engagement found.\" : \"1 engagement.\", )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/page.tsx",
+    "ligne": 234,
+    "source": "t( `${missions.length} missions${filtre ? \" trouvées\" : \"\"}.`, `${missions.length} engagements${filtre ? \" found\" : \"\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+    "ligne": 85,
+    "source": "t( `Échelle de ${s.niveaux} niveaux · tolérance d'accord de ${s.tolerance} niveau${s.tolerance > 1 ? \"x\" : \"\"} · ${s.cas.length} cas`, `Scale of ${s.niveaux} le"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+    "ligne": 138,
+    "source": "t( `Il vous reste ${restants} cas à coter.`, `You have ${restants} case${restants > 1 ? \"s\" : \"\"} left to rate.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/page.tsx",
+    "ligne": 151,
+    "source": "t( `Du ${formaterDate(pilotage.donnees.du)} au ${formaterDate(pilotage.donnees.au)}, montants en ${libelleDevise(pilotage.donnees.devise)}.`, `From ${formaterDa"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/Feries.tsx",
+    "ligne": 110,
+    "source": "t( `Supprimer ${ferie.libelle} du ${formaterDate(ferie.date)}`, `Delete ${ferie.libelle} on ${formaterDate(ferie.date, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/Feries.tsx",
+    "ligne": 199,
+    "source": "t( `Valider ${ferie.libelle} du ${formaterDate(ferie.date)}`, `Approve ${ferie.libelle} on ${formaterDate(ferie.date, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/cloture/page.tsx",
+    "ligne": 91,
+    "source": "t( `Rouvert le ${formaterDateHeure(p.rouverte_le, undefined, langue)}${p.motif_reouverture ? ` : ${p.motif_reouverture}` : \"\"}`, `Reopened on ${formaterDateHeur"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+    "ligne": 103,
+    "source": "t(MESSAGE_AUCUN_MODELE, MESSAGE_AUCUN_MODELE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx",
+    "ligne": 80,
+    "source": "t( `Dernière modification : ${formaterDateHeure(r.donnees.modifie_le)}.`, `Last modified: ${formaterDateHeure(r.donnees.modifie_le, undefined, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx",
+    "ligne": 87,
+    "source": "t(EXPLICATION_OPTION_DESACTIVEE, EXPLICATION_OPTION_DESACTIVEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+    "ligne": 114,
+    "source": "t(l.libelle, l.libelleEn)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+    "ligne": 115,
+    "source": "t(l.aide, l.aideEn ?? l.aide)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+    "ligne": 144,
+    "source": "t( `${p.retenue_libelle} : ${pct(p.retenue_taux, langue)} sur ${BASE_RETENUE_LIBELLES[p.retenue_base]}`, `${p.retenue_libelle}: ${pct(p.retenue_taux, langue)} o"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+    "ligne": 49,
+    "source": "t( `${remplacer ? \"Clé du cabinet remplacée\" : \"Clé du cabinet enregistrée\"}. Les associés en sont avertis.`, `${remplacer ? \"Firm key replaced\" : \"Firm key sav"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+    "ligne": 89,
+    "source": "t( `Enregistrée${parametres.cle_modifiee_le ? ` le ${formaterDateHeure(parametres.cle_modifiee_le)}` : \"\"} ; chiffrée, elle n'est jamais réaffichée.`, `Saved${p"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx",
+    "ligne": 164,
+    "source": "t( `${formaterMicroUsd(c.plafond_effectif_micro_usd)} (borné par l'opérateur pour la clé de la plateforme)`, `${formaterMicroUsd(c.plafond_effectif_micro_usd, l"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx",
+    "ligne": 180,
+    "source": "t( `Coûts estimés d'après les tarifs publiés des modèles (en dollars US). Conversion vers la devise des missions au taux de départ du ${formaterDate(taux.date)}"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx",
+    "ligne": 66,
+    "source": "t( `Actuellement ${formaterMicroUsd(actuel)}. 0 bloque tout appel facturé. Une hausse demande de confirmer votre identité.`, `Currently ${formaterMicroUsd(actue"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+    "ligne": 257,
+    "source": "t( `créée le ${formaterDateHeure(v.cree_le)}`, `created on ${formaterDateHeure(v.cree_le, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/ia/page.tsx",
+    "ligne": 184,
+    "source": "t( `Paramètres modifiés pour la dernière fois le ${formaterDateHeure(p.modifie_le)}.`, `Settings last modified on ${formaterDateHeure(p.modifie_le, undefined, l"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/notation/page.tsx",
+    "ligne": 85,
+    "source": "t( `Planchers imposés : seuil de ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} au moins et ${REPONDANTS_CIBLE_PLANCHER} répondants cibles au moins. Ils empêchent d"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+    "ligne": 194,
+    "source": "t( `${actif ? \"Désactiver\" : \"Réactiver\"} l'activité ${activite.libelle}`, `${actif ? \"Deactivate\" : \"Reactivate\"} the activity ${activite.libelle}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/temps/page.tsx",
+    "ligne": 54,
+    "source": "t( `Unité de saisie : ${UNITE_LIBELLES[p.donnees.unite_saisie_temps]}`, `Entry unit: ${UNITE_EN[p.donnees.unite_saisie_temps]}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+    "ligne": 83,
+    "source": "t( `Étape actuelle : ${libelleEtape(etape, \"fr\")}.`, `Current stage: ${libelleEtape(etape, \"en\")}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/planning/conges/page.tsx",
+    "ligne": 106,
+    "source": "t( `${TYPE_ABSENCE_LIBELLES[a.type]} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`, `${libType(a.type)} from ${formaterDate(a.date_debut, \"UT"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/planning/conges/page.tsx",
+    "ligne": 123,
+    "source": "t( `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`, `From ${formaterDate(a.date_debut, \"UTC\", langue)} to ${formaterDate(a.date_fin, \"UTC\", la"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+    "ligne": 69,
+    "source": "t( `${a.collaborateur_nom}, ${TYPE_ABSENCE_LIBELLES[a.type].toLowerCase()} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`, `${a.collaborateur_"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+    "ligne": 93,
+    "source": "t( `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`, `From ${formaterDate(a.date_debut, \"UTC\", langue)} to ${formaterDate(a.date_fin, \"UTC\", la"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/planning/page.tsx",
+    "ligne": 178,
+    "source": "t( `affectation de ${formaterJours(l.affectation.jours_alloues)} du ${formaterDate(l.affectation.date_debut)} au ${formaterDate(l.affectation.date_fin)}`, `assi"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/previsions/page.tsx",
+    "ligne": 64,
+    "source": "t( `De ${libelleMois(premier)} à ${libelleMois(dernier)}`, `From ${libelleMois(premier, langue)} to ${libelleMois(dernier, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/qualite/[id]/page.tsx",
+    "ligne": 84,
+    "source": "t( `${libelleType(suivi.type_livrable)} · version ${suivi.version} · mission ${d.mission.intitule}`, `${libelleType(suivi.type_livrable, \"en\")} · version ${suiv"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx",
+    "ligne": 58,
+    "source": "t( `Acceptation : ${mission.ok ? mission.donnees.intitule : \"mission\"}`, `Acceptance: ${mission.ok ? mission.donnees.intitule : \"engagement\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx",
+    "ligne": 82,
+    "source": "t( `Client : ${e.mission.client_nom} · campagne ${e.campagne.intitule} · relecteur : ${e.relecteur?.nom ?? \"non affecté\"}`, `Client: ${e.mission.client_nom} · c"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+    "ligne": 53,
+    "source": "t( `Satisfaction : ${mission.ok ? mission.donnees.intitule : \"mission\"}`, `Satisfaction: ${mission.ok ? mission.donnees.intitule : \"engagement\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+    "ligne": 129,
+    "source": "t(o.libelle, o.en[0])"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+    "ligne": 136,
+    "source": "t(o.aide, o.en[1])"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+    "ligne": 67,
+    "source": "t( `Code ${m.code} · ${origineModele(m.origine)} · créé le ${formaterDateHeure(m.cree_le)}`, `Code ${m.code} · ${origineModele(m.origine, langue)} · created on "
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+    "ligne": 102,
+    "source": "t( `La version ${brouillon.version} est un brouillon, modifié le ${formaterDateHeure(brouillon.modifie_le)}. Elle doit être validée pour pouvoir être envoyée.`,"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/page.tsx",
+    "ligne": 126,
+    "source": "t( `Code ${m.code} · ${origineModele(m.origine)} · modifié le ${formaterDateHeure(m.modifie_le)}`, `Code ${m.code} · ${origineModele(m.origine, langue)} · edite"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx",
+    "ligne": 71,
+    "source": "t( `Code ${v.code} · version ${v.version} · ${ v.statut === \"valide\" && v.valide_le ? `validée le ${formaterDateHeure(v.valide_le)}` : `modifiée le ${formaterDa"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/checklists/page.tsx",
+    "ligne": 64,
+    "source": "t(TEXTE_MODELES_LECTURE_SEULE, TEXTE_MODELES_LECTURE_SEULE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/checklists/page.tsx",
+    "ligne": 125,
+    "source": "t(MENTION_CHECKLIST_A_VALIDER, MENTION_CHECKLIST_A_VALIDER_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+    "ligne": 128,
+    "source": "t( `Secteur ${libelleSecteur(secteur)} : version ${enVigueur.version} en vigueur`, `Sector ${libelleSecteur(secteur, langue)}: version ${enVigueur.version} in f"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+    "ligne": 138,
+    "source": "t(TEXTE_SEUILS_AUCUNE_VERSION, TEXTE_SEUILS_AUCUNE_VERSION_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+    "ligne": 139,
+    "source": "t(AVERTISSEMENT_SEUILS_DEFAUT, AVERTISSEMENT_SEUILS_DEFAUT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx",
+    "ligne": 134,
+    "source": "t( `Situation au ${formaterDate(r.donnees.date_calcul)}.`, `Position as of ${formaterDate(r.donnees.date_calcul, \"UTC\", langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+    "ligne": 390,
+    "source": "t( `Temps de la semaine, en ${nomUnite(unite)}`, `Time for the week, in ${nomUnite(unite, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+    "ligne": 458,
+    "source": "t( `${r.libelle} (${libelleGroupe(r.groupe, langue)}), ${libelleJourLong(d, langue)}, en ${nomUnite(unite)}`, `${r.libelle} (${libelleGroupe(r.groupe, langue)})"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+    "ligne": 139,
+    "source": "t( `Nouvelle valeur (${nomUnite(unite)})`, `New value (${nomUnite(unite, langue)})`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx",
+    "ligne": 101,
+    "source": "t( `Soumise le ${formaterDateHeure(f.soumise_le, \"Africa/Abidjan\", langue)}${f.cycle > 1 ? ` (envoi n° ${f.cycle}, après rejet)` : \"\"}.`, `Submitted on ${format"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/temps/page.tsx",
+    "ligne": 135,
+    "source": "t( `Saisie en ${nomUnite(s.unite_saisie_temps)}${s.unite_saisie_temps === \"heure\" ? ` (journée de ${s.heures_par_jour} h)` : \"\"}. Le brouillon s'enregistre tout"
+  },
+  {
+    "fichier": "apps/web/src/app/connexion/ConnexionDemo.tsx",
+    "ligne": 118,
+    "source": "t(MESSAGE_DEMO_REPONSE_INATTENDUE, MESSAGE_DEMO_REPONSE_INATTENDUE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/connexion/ConnexionDemo.tsx",
+    "ligne": 143,
+    "source": "t(MESSAGE_DEMO_REPONSE_INATTENDUE, MESSAGE_DEMO_REPONSE_INATTENDUE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx",
+    "ligne": 64,
+    "source": "t( `${d.mission_intitule} · publié le ${formaterDate(d.valide_le, \"Africa/Abidjan\")}`, `${d.mission_intitule} · published on ${formaterDate(d.valide_le, \"Africa"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/avancement/page.tsx",
+    "ligne": 79,
+    "source": "t( aucunRapportPortail.aide, \"Your firm publishes a weekly update here on the progress of your engagements, once it has reviewed and approved it. It will appear"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/avancement/page.tsx",
+    "ligne": 99,
+    "source": "t( `Avancement : ${formaterAvancement(l.avancement_pourcentage)}`, `Progress: ${formaterAvancement(l.avancement_pourcentage, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/avancement/page.tsx",
+    "ligne": 107,
+    "source": "t( `${l.mission_intitule} · publié le ${formaterDate(l.valide_le, \"Africa/Abidjan\")}`, `${l.mission_intitule} · published on ${formaterDate(l.valide_le, \"Africa"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+    "ligne": 86,
+    "source": "t( `${mentionPublication(d.publie_le)}. Cette note est en lecture seule : elle reflète la version ${d.version} validée par le cabinet.`, `${mentionPublication(d"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+    "ligne": 116,
+    "source": "t( `Télécharger : ${libellePieceDdPortail(p)}`, `Download: ${libellePieceDdPortail(p, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/due-diligence/page.tsx",
+    "ligne": 71,
+    "source": "t(MESSAGE_AUCUNE_NOTE, MESSAGE_AUCUNE_NOTE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/due-diligence/page.tsx",
+    "ligne": 72,
+    "source": "t(AIDE_AUCUNE_NOTE, AIDE_AUCUNE_NOTE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/preferences/page.tsx",
+    "ligne": 43,
+    "source": "t(BANDEAU_SIMULE, BANDEAU_SIMULE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/app/portail/(espace)/signatures/page.tsx",
+    "ligne": 101,
+    "source": "t( `${libelleStatutPortail(d.statut)} · ${avancementPortail(d)} · échéance : ${libelleEcheance(d.expire_le)}`, `${libelleStatutPortail(d.statut, langue)} · ${av"
+  },
+  {
+    "fichier": "apps/web/src/components/appels-offres/ActionsAo.tsx",
+    "ligne": 37,
+    "source": "t( `Passer l'appel d'offres à « ${libelleStatutAo(s)} » ?`, `Change the tender status to “${libelleStatutAo(s, langue)}”?`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/appels-offres/ActionsAo.tsx",
+    "ligne": 45,
+    "source": "t( `Marquer ${libelleStatutAo(s).toLowerCase()}`, `Mark as ${libelleStatutAo(s, langue).toLowerCase()}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/avancement/ChiffresRapport.tsx",
+    "ligne": 269,
+    "source": "t( `${livrables.non_partages} livrable${livrables.non_partages > 1 ? \"s\" : \"\"} non partagé${livrables.non_partages > 1 ? \"s\" : \"\"} avec le client (non détaillé$"
+  },
+  {
+    "fichier": "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+    "ligne": 405,
+    "source": "t(MESSAGE_VALIDATION_IMPOSSIBLE, MESSAGE_VALIDATION_IMPOSSIBLE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/brief/BriefDuJour.tsx",
+    "ligne": 30,
+    "source": "t(MESSAGE_BRIEF_VIDE, MESSAGE_BRIEF_VIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/brief/BriefDuJour.tsx",
+    "ligne": 31,
+    "source": "t(DETAIL_BRIEF_VIDE, DETAIL_BRIEF_VIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/brief/BriefDuJour.tsx",
+    "ligne": 33,
+    "source": "t( `Brief du ${formaterDate(brief.date_reference)}.`, `Brief of ${formaterDate(brief.date_reference, \"UTC\", langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/brief/BriefDuJour.tsx",
+    "ligne": 46,
+    "source": "t( `Brief du ${formaterDate(brief.date_reference)} : ${resumeBrief(brief)}.`, `Brief of ${formaterDate(brief.date_reference, \"UTC\", langue)}: ${resumeBrief(brie"
+  },
+  {
+    "fichier": "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+    "ligne": 127,
+    "source": "t( `Retirer le consentement de ${d.utilisateur_nom} sur ${libelleCanal(d.canal, \"fr\")} ? Plus aucun message ne lui sera envoyé.`, `Withdraw the consent of ${d.u"
+  },
+  {
+    "fichier": "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+    "ligne": 134,
+    "source": "t(MESSAGE_RETRAIT_IMMEDIAT, MESSAGE_RETRAIT_IMMEDIAT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/collaboration/CommentairesElement.tsx",
+    "ligne": 91,
+    "source": "t( `Commentaire supprimé le ${formaterDateHeure(c.supprime_le)}.`, `Comment deleted on ${formaterDateHeure(c.supprime_le, undefined, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/collaboration/CommentairesElement.tsx",
+    "ligne": 121,
+    "source": "t( `Modifier votre commentaire du ${formaterDateHeure(c.cree_le)}`, `Edit your comment from ${formaterDateHeure(c.cree_le, undefined, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/collaboration/CommentairesElement.tsx",
+    "ligne": 134,
+    "source": "t( `Supprimer le commentaire de ${c.auteur_nom} du ${formaterDateHeure(c.cree_le)}`, `Delete the comment by ${c.auteur_nom} from ${formaterDateHeure(c.cree_le, "
+  },
+  {
+    "fichier": "apps/web/src/components/collaboration/SaisieMentions.tsx",
+    "ligne": 102,
+    "source": "t( `${suggestions.length === 1 ? \"1 personne proposée\" : `${suggestions.length} personnes proposées`} : flèches pour choisir, Entrée pour insérer.`, `${suggesti"
+  },
+  {
+    "fichier": "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+    "ligne": 422,
+    "source": "t( `Niveau déclaré : ${libelleNiveauCompetence(niveau)}`, `Declared level: ${libelleNiveauCompetence(niveau, \"en\")}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/copilote/CarteAction.tsx",
+    "ligne": 138,
+    "source": "t(TEXTE_REPRISE, TEXTE_REPRISE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/copilote/Copilote.tsx",
+    "ligne": 259,
+    "source": "t(TEXTE_PROPOSITION_EXPIREE, TEXTE_PROPOSITION_EXPIREE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/copilote/Copilote.tsx",
+    "ligne": 356,
+    "source": "t(MENTION_CONFIDENTIALITE, MENTION_CONFIDENTIALITE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+    "ligne": 46,
+    "source": "t(CLASSE_RISQUE_LIBELLES[c], CLASSE_RISQUE_LIBELLES_EN[c])"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+    "ligne": 126,
+    "source": "t(BANDEAU_BROUILLON_LECTURE, BANDEAU_BROUILLON_LECTURE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+    "ligne": 140,
+    "source": "t( `Motif : ${x.motif_rejet ?? \"non précisé\"}. Rien n'a été repris dans le dossier.`, `Reason: ${x.motif_rejet ?? \"not specified\"}. Nothing was carried into the"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/FormulaireFiltrage.tsx",
+    "ligne": 153,
+    "source": "t( `${l.nom} (${l.client_id ? (l.client_raison_sociale ?? \"investisseur\") : \"générale\"}, ${l.nb_regles} règle${l.nb_regles > 1 ? \"s\" : \"\"})`, `${l.nom} (${l.cli"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+    "ligne": 253,
+    "source": "t( `Conservé dans l'historique des versions. Analyse : ${ANALYSES_MODELE_LIBELLES[modele.analyse]}.`, `Kept in the version history. Analysis: ${ANALYSES_MODELE_"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/FrisePlan100j.tsx",
+    "ligne": 81,
+    "source": "t( `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)} (${plageJours(a).toLowerCase()})`, `From ${formaterDate(a.date_debut, \"UTC\", langue)} to ${f"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/HistoriqueModele.tsx",
+    "ligne": 67,
+    "source": "t( `${v.points.length} point${v.points.length > 1 ? \"s\" : \"\"} à examiner · ${v.actif ? \"actif\" : \"retiré\"}`, `${v.points.length} point${v.points.length > 1 ? \"s"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx",
+    "ligne": 64,
+    "source": "t( `Invité le ${formaterDate(c.invite_le)}`, `Invited on ${formaterDate(c.invite_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx",
+    "ligne": 62,
+    "source": "t( `Version ${note.version} · validée le ${formaterDate(note.valide_le)}`, `Version ${note.version} · approved on ${formaterDate(note.valide_le, \"UTC\", langue)}"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx",
+    "ligne": 87,
+    "source": "t( `${libelleRapport(r)} · généré le ${formaterDate(r.genere_le)}`, `${libelleRapport(r, langue)} · generated on ${formaterDate(r.genere_le, \"UTC\", langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx",
+    "ligne": 57,
+    "source": "t(CONFIRMATION_ACTIVATION, CONFIRMATION_ACTIVATION_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx",
+    "ligne": 58,
+    "source": "t(CONFIRMATION_DESACTIVATION, CONFIRMATION_DESACTIVATION_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx",
+    "ligne": 61,
+    "source": "t( `Version ${pub.version} · validée le ${formaterDate(pub.valide_le)} · publiée le ${formaterDate(pub.publie_le)}`, `Version ${pub.version} · approved on ${for"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx",
+    "ligne": 83,
+    "source": "t( `Rapports joints : ${pub.pieces.map((r) => libelleRapport(r)).join(\", \")}.`, `Attached reports: ${pub.pieces.map((r) => libelleRapport(r, langue)).join(\", \")"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 95,
+    "source": "t( `${formaterBp(p.part_amplitude_bp)} de l'influence maximale`, `${formaterBp(p.part_amplitude_bp, langue)} of the maximum influence`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 103,
+    "source": "t( `${formaterMontantMineur(p.resultat_bas, devise)} à ${formaterMontantMineur(p.resultat_haut, devise)}`, `${formaterMontantMineur(p.resultat_bas, devise, lang"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 183,
+    "source": "t( `Avant ajustement : ${formaterMontantMineur(resultat.avant_ajustement.bas, devise)} à ${formaterMontantMineur(resultat.avant_ajustement.haut, devise)}.`, `Be"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 197,
+    "source": "t( `${a.libelle} : facteur ${formaterBp(a.facteur_bp)}`, `${a.libelle}: factor ${formaterBp(a.facteur_bp, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 229,
+    "source": "t( `Le résultat central le plus élevé vient de la méthode ${recoupement.plus_eleve === \"descendant\" ? \"descendante\" : \"ascendante\"}.`, `The higher central resul"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 248,
+    "source": "t( `Écart relatif des résultats centraux : ${formaterBp(recoupement.ecart_bp)}. ${plusEleve}`, `Relative gap between the central results: ${formaterBp(recoupeme"
+  },
+  {
+    "fichier": "apps/web/src/components/fichiers/ChoixFichier.tsx",
+    "ligne": 89,
+    "source": "t( `${extensionsLisibles(types)}, ${Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024))} Mo au plus.`, `${extensionsLisibles(types, langue)}, ${Math.floor(TAILLE_MAX_"
+  },
+  {
+    "fichier": "apps/web/src/components/finance/BadgePaiement.tsx",
+    "ligne": 15,
+    "source": "<T fr={s.libelle} en={STATUT_PAIEMENT_LIBELLES_EN[statut]} />"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/BadgeContenuIa.tsx",
+    "ligne": 45,
+    "source": "t(MESSAGE_ESSAI, MESSAGE_ESSAI_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/BoutonGenerationIa.tsx",
+    "ligne": 115,
+    "source": "t(AIDE_DEFAUT, AIDE_DEFAUT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/BoutonGenerationIa.tsx",
+    "ligne": 116,
+    "source": "t(AIDE_DEFAUT, AIDE_DEFAUT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/ContreAnalyse.tsx",
+    "ligne": 93,
+    "source": "t( `Contre-analyse terminée : ${resumeRevue(revue.contenu).toLowerCase()}.`, `Counter-analysis completed: ${resumeRevue(revue.contenu, \"en\").toLowerCase()}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/ContreAnalyse.tsx",
+    "ligne": 103,
+    "source": "t(MESSAGE_REVUE_ACTIVE, MESSAGE_REVUE_ACTIVE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/ContreAnalyse.tsx",
+    "ligne": 120,
+    "source": "t( `À votre demande, l'IA relit ce brouillon à la recherche d'objections. ${MENTION_REVUE}`, `At your request, the AI reviews this draft looking for objections."
+  },
+  {
+    "fichier": "apps/web/src/components/ia/PanneauContenuIa.tsx",
+    "ligne": 145,
+    "source": "t( `Prompt « ${g.prompt.nom} » (version ${g.prompt.version}) · ${libelleTache(g.tache)} · demandé par ${g.demandeur.nom} le ${formaterDateHeure(g.cree_le)}`, `P"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/PanneauContenuIa.tsx",
+    "ligne": 173,
+    "source": "t(MESSAGE_GABARIT, MESSAGE_GABARIT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/PanneauContenuIa.tsx",
+    "ligne": 174,
+    "source": "t(AIDE_GABARIT, AIDE_GABARIT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/PanneauContenuIa.tsx",
+    "ligne": 421,
+    "source": "t(MESSAGE_ESSAI, MESSAGE_ESSAI_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/ia/PanneauContenuIa.tsx",
+    "ligne": 546,
+    "source": "t( `Une fois validé, il ne se modifie plus ; ${essai ? \"contenu d'essai, il ne sera jamais transmis au client.\" : \"seul un contenu validé peut être transmis au "
+  },
+  {
+    "fichier": "apps/web/src/components/indicateurs/ModulesAccueil.tsx",
+    "ligne": 90,
+    "source": "t( `${nbDisponibles} module${pluriel(nbDisponibles) ? \"s\" : \"\"} accessible${pluriel(nbDisponibles) ? \"s\" : \"\"} avec votre rôle`, `${nbDisponibles} module${pluri"
+  },
+  {
+    "fichier": "apps/web/src/components/ingestion/CorrectionsOcr.tsx",
+    "ligne": 33,
+    "source": "t(MENTION_CORRECTION_NON_APPLIQUEE, MENTION_CORRECTION_NON_APPLIQUEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/BoutonDossierRevue.tsx",
+    "ligne": 77,
+    "source": "t(libelleFr, libelleEn)"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/ContributeursKpi.tsx",
+    "ligne": 53,
+    "source": "t( `Contributeurs enregistrés : ${choisis.length} personne${choisis.length > 1 ? \"s\" : \"\"} du client peu${choisis.length > 1 ? \"vent\" : \"t\"} saisir ce KPI depui"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/EvolutionKpi.tsx",
+    "ligne": 60,
+    "source": "t( `Évolution chargée : ${kpis.length} KPI, arrêté au ${formaterDate(etat.donnees.date_reference, \"UTC\", langue)}.`, `Trend loaded: ${kpis.length} KPI${kpis.len"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+    "ligne": 268,
+    "source": "t( `Cette action est ${action.statut === \"terminee\" ? \"terminée\" : \"abandonnée\"} : elle ne se rouvre pas. Ajoutez un commentaire si besoin.`, `This action is ${"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+    "ligne": 108,
+    "source": "t( `${periodes.length} période${periodes.length > 1 ? \"s\" : \"\"}${premiere && derniere ? `, de ${libellePeriode(premiere.periode, langue)} à ${libellePeriode(der"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/HistoriqueCibles.tsx",
+    "ligne": 49,
+    "source": "t( `${formaterDateHeure(c.cree_le, undefined, langue)} par ${noms.get(c.cree_par) ?? \"un utilisateur du cabinet\"}`, `${formaterDateHeure(c.cree_le, undefined, l"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+    "ligne": 287,
+    "source": "t( `La correction crée une nouvelle ligne ; l'ancienne reste visible. ${MAX_CORRECTIONS_PAR_MESURE} corrections successives au plus par mesure${rang > 0 ? ` (ce"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/QualiteDonneesKpi.tsx",
+    "ligne": 42,
+    "source": "t( `Au ${formaterDate(qualite.date_reference, \"UTC\", langue)} : ${r.bon} KPI à données de bonne qualité, ${r.moyen} de qualité moyenne, ${r.faible} de qualité f"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/ScoreKpi.tsx",
+    "ligne": 53,
+    "source": "t( ` ${exclus} KPI exclu${exclus > 1 ? \"s\" : \"\"} (non mesuré${exclus > 1 ? \"s\" : \"\"} ou sans cible).`, ` ${exclus} KPI${exclus > 1 ? \"s\" : \"\"} excluded (not mea"
+  },
+  {
+    "fichier": "apps/web/src/components/methodes/AmorcageProposition.tsx",
+    "ligne": 150,
+    "source": "t( `Corrigée par ${x.modifie_par.nom}${x.modifie_le ? ` le ${formaterDateHeure(x.modifie_le, undefined, langue)}` : \"\"}`, `Edited by ${x.modifie_par.nom}${x.mod"
+  },
+  {
+    "fichier": "apps/web/src/components/methodes/AmorcageProposition.tsx",
+    "ligne": 158,
+    "source": "t( `${x.statut === \"rejete\" ? \"Rejetée\" : \"Validée\"} par ${x.valide_par.nom}${x.valide_le ? ` le ${formaterDateHeure(x.valide_le, undefined, langue)}` : \"\"}`, `"
+  },
+  {
+    "fichier": "apps/web/src/components/methodes/AmorcageProposition.tsx",
+    "ligne": 181,
+    "source": "t( `Motif : ${x.motif_rejet ?? \"non précisé\"}. Rien n'a été ajouté à la méthode.`, `Reason: ${x.motif_rejet ?? \"not specified\"}. Nothing was added to the method"
+  },
+  {
+    "fichier": "apps/web/src/components/notation-augmentee/CotationCas.tsx",
+    "ligne": 81,
+    "source": "t( `${evaluateurs} évaluateur${evaluateurs > 1 ? \"s ont\" : \" a\"} coté ce cas.`, `${evaluateurs} rater${evaluateurs > 1 ? \"s have\" : \" has\"} rated this case.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx",
+    "ligne": 77,
+    "source": "t( `Entre ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} (plancher) et 1, quatre décimales au plus. Sous ce seuil, une notation ne se publie pas.`, `Between ${forma"
+  },
+  {
+    "fichier": "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+    "ligne": 56,
+    "source": "t( `${formaterNombre(e.echantillon, 0)} cotations, moyenne ${formaterNombre(e.moyenne, 2)}, écart-type ${formaterNombre(e.ecartType, 2)}`, `${formaterNombre(e.e"
+  },
+  {
+    "fichier": "apps/web/src/components/notation/EditeurGrille.tsx",
+    "ligne": 249,
+    "source": "t( `${d.libelle}, secteur ${s.libelle.trim() || s.secteur} (vide : poids par défaut ${defaut(d.id) || \"non renseigné\"})`, `${d.libelle}, sector ${s.libelle.trim"
+  },
+  {
+    "fichier": "apps/web/src/components/notation/GraphiqueRadar.tsx",
+    "ligne": 45,
+    "source": "t( `${notables} dimension${notables > 1 ? \"s\" : \"\"} notée${notables > 1 ? \"s\" : \"\"} sur ${radar.length}. Anneaux aux seuils des classes : 35, 50, 65, 80 et 100."
+  },
+  {
+    "fichier": "apps/web/src/components/notation/ParcoursRevue.tsx",
+    "ligne": 103,
+    "source": "t(SUCCES[action].fr, SUCCES[action].en)"
+  },
+  {
+    "fichier": "apps/web/src/components/notation/ParcoursRevue.tsx",
+    "ligne": 141,
+    "source": "t(e.fr, e.en)"
+  },
+  {
+    "fichier": "apps/web/src/components/notation/SyntheseNotation.tsx",
+    "ligne": 122,
+    "source": "t( `Version ${vue.numero}, calculée le ${formaterDateHeure(vue.calcule_le, \"Africa/Abidjan\", langue)} par ${vue.calcule_par.nom ?? \"un membre du cabinet\"}`, `Ve"
+  },
+  {
+    "fichier": "apps/web/src/components/observatoire/VuesObservatoire.tsx",
+    "ligne": 245,
+    "source": "t( `${formaterEntier(v.nombre, langue)} entreprise${v.nombre > 1 ? \"s\" : \"\"}, versées le ${formaterDate(v.verse_le, \"UTC\", langue)} (${formaterPeriode(v.periode"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ElementPlanCarte.tsx",
+    "ligne": 219,
+    "source": "t( `Retirer ce contenu du plan ? Il reste dans l'historique ; le retrait crée une nouvelle version à faire valider.${partage ? \" Le partage au client sera retir"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/FeuilleDeRoute.tsx",
+    "ligne": 70,
+    "source": "t( `Recalée ${libelleDecalage(i.decalage_jours)}`, `Rescheduled ${libelleDecalage(i.decalage_jours, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+    "ligne": 426,
+    "source": "t( `Version ${v.version} enregistrée, non validée : un responsable de la mission doit la valider.${partage ? \" Le partage au client a été retiré.\" : \"\"}`, `Vers"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/HistoriqueElement.tsx",
+    "ligne": 132,
+    "source": "t( `${ouvert ? \"Masquer\" : \"Comparer avec\"} la version ${precedente.version}`, `${ouvert ? \"Hide\" : \"Compare with\"} version ${precedente.version}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/NotationDiagnostic.tsx",
+    "ligne": 129,
+    "source": "t( `${mentionLien(courant)}. La notation liée n'est pas accessible avec vos droits actuels.`, `${mentionLien(courant, langue)}. The linked rating is not accessi"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/NotationDiagnostic.tsx",
+    "ligne": 204,
+    "source": "t( `Retirer le lien entre le diagnostic et la notation ?${partage ? \" Le partage au client sera retiré.\" : \"\"}`, `Remove the link between the diagnostic and the"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/PartagePlan.tsx",
+    "ligne": 98,
+    "source": "t( `Partagé le ${formaterDateHeure(partageLe)}. `, `Shared on ${formaterDateHeure(partageLe, undefined, langue)}. `, )"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/PrioritisationPortefeuille.tsx",
+    "ligne": 246,
+    "source": "t( `Score total ${formaterNombre(reponse.proposition.totaux.score)} · coût ${formaterMontantMineur(reponse.proposition.totaux.cout, devise)} · charge ${formater"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/RecalageFeuilleDeRoute.tsx",
+    "ligne": 88,
+    "source": "t( `Enregistrer les dates recalées de ${initiatives.length} initiative${initiatives.length > 1 ? \"s\" : \"\"} ? Chacune reçoit une nouvelle version, à faire valide"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ResultatModele.tsx",
+    "ligne": 198,
+    "source": "<T id={`${idPrefixe}-t-alertes`} className=\"mp-plan__intertitre\">"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ResultatModele.tsx",
+    "ligne": 204,
+    "source": "<T id={`${idPrefixe}-t-cles`} className=\"mp-plan__intertitre\">"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ResultatModele.tsx",
+    "ligne": 210,
+    "source": "<T id={`${idPrefixe}-t-scenarios`} className=\"mp-plan__intertitre\">"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ResultatModele.tsx",
+    "ligne": 216,
+    "source": "<T id={`${idPrefixe}-t-tresorerie`} className=\"mp-plan__intertitre\">"
+  },
+  {
+    "fichier": "apps/web/src/components/plan/ResultatModele.tsx",
+    "ligne": 226,
+    "source": "<T id={`${idPrefixe}-t-etats`} className=\"mp-plan__intertitre\">"
+  },
+  {
+    "fichier": "apps/web/src/components/portail/ListeLivrables.tsx",
+    "ligne": 41,
+    "source": "t( `${libelleTypeLivrable(l.type)} · version ${l.version} · déposé le ${formaterDate(l.depose_le, \"Africa/Abidjan\")}`, `${libelleTypeLivrable(l.type, langue)} ·"
+  },
+  {
+    "fichier": "apps/web/src/components/preuves/BadgeSolidite.tsx",
+    "ligne": 26,
+    "source": "<T fr={libelleLecture(solidite.lecture)} en={libelleLecture(solidite.lecture, \"en\")} />"
+  },
+  {
+    "fichier": "apps/web/src/components/preuves/BadgeSolidite.tsx",
+    "ligne": 50,
+    "source": "<T fr={ligne} en={en[i] ?? ligne} />"
+  },
+  {
+    "fichier": "apps/web/src/components/preuves/PreuveLieeCarte.tsx",
+    "ligne": 36,
+    "source": "t( `Version ${preuve.version} · recueillie par ${libelleAuteur(preuve.auteur)}`, `Version ${preuve.version} · collected by ${libelleAuteur(preuve.auteur, \"en\")}"
+  },
+  {
+    "fichier": "apps/web/src/components/qualite/FormulaireAcceptation.tsx",
+    "ligne": 94,
+    "source": "t( `${libelleFacteurRisque(x.code)} (niveau ${libelleNiveauRisque(x.niveau).toLowerCase()})`, `${libelleFacteurRisque(x.code, \"en\")} (${libelleNiveauRisque(x.ni"
+  },
+  {
+    "fichier": "apps/web/src/components/qualite/GardeEtSignature.tsx",
+    "ligne": 66,
+    "source": "t( `Étape franchie : ${libelleEtape(etape)}.`, `Step completed: ${libelleEtape(etape, \"en\")}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/qualite/GardeEtSignature.tsx",
+    "ligne": 219,
+    "source": "t( `Valider : ${libelleEtape(prochaine)}`, `Approve: ${libelleEtape(prochaine, \"en\")}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+    "ligne": 201,
+    "source": "t( `Affichée seulement si ${decrireCondition(q.condition, questions)}.`, `Displayed only if ${decrireCondition(q.condition, questions, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+    "ligne": 254,
+    "source": "t( `Aperçu de « ${definition.titre.trim() || \"questionnaire sans titre\"} » : les champs sont inactifs, les conditions d'affichage sont décrites sous chaque élém"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+    "ligne": 271,
+    "source": "t( `Section affichée seulement si ${decrireCondition(s.condition, questions)}.`, `Section displayed only if ${decrireCondition(s.condition, questions, langue)}."
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+    "ligne": 160,
+    "source": "t( `Résumé : affichée si ${decrireCondition(condition, questions)}.`, `Summary: displayed if ${decrireCondition(condition, questions, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurDefinition.tsx",
+    "ligne": 200,
+    "source": "t( `Nombres signalés : ${(version.ia?.nombres_non_verifies ?? []).join(\", \") || \"voir le texte des questions\"}.`, `Flagged numbers: ${(version.ia?.nombres_non_v"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurDefinition.tsx",
+    "ligne": 234,
+    "source": "t( `Valider la version ${version.version} ? Elle sera figée : envoyable aux répondants, mais plus modifiable (une nouvelle version la remplacera).${modifie ? \" "
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+    "ligne": 266,
+    "source": "t( `Identifiant de la ${objet}`, `${objet === \"question\" ? \"Question\" : \"Section\"} identifier`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+    "ligne": 273,
+    "source": "t( `Identifiant de la ${objet}`, `${objet === \"question\" ? \"Question\" : \"Section\"} identifier`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+    "ligne": 339,
+    "source": "t( `Facultative : 2 000 par défaut, ${LONGUEUR_TEXTE_PLAFOND.toLocaleString(\"fr-FR\")} au plus.`, `Optional: 2,000 by default, ${LONGUEUR_TEXTE_PLAFOND.toLocaleS"
+  },
+  {
+    "fichier": "apps/web/src/components/rapports/BadgeNiveau.tsx",
+    "ligne": 25,
+    "source": "<T fr={n.libelle} en={niveauRapport(niveau, \"en\").libelle} />"
+  },
+  {
+    "fichier": "apps/web/src/components/rapports/GenerationLivrable.tsx",
+    "ligne": 287,
+    "source": "t( `Réessayer la génération au format ${formatLivrable(echec.format).libelle}`, `Retry generating in ${formatLivrable(echec.format, \"en\").libelle} format`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/rapports/GenerationRapport.tsx",
+    "ligne": 227,
+    "source": "t( `Réessayer la génération au format ${formatRapport(echec.format, \"fr\").court}`, `Retry generating in ${formatRapport(echec.format, \"en\").court} format`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/rapports/GenerationRapport.tsx",
+    "ligne": 248,
+    "source": "t( `${libelleModele(cree.rapport.modele)} au format ${libelleFormatRapport(cree.rapport.format)}, au statut « Brouillon » : relisez-le avant toute diffusion. Il"
+  },
+  {
+    "fichier": "apps/web/src/components/rapports/livrables.ts",
+    "ligne": 262,
+    "source": "t( `${LIVRABLES[type].titre} au format ${format}, ${statut}.`, `${livrable(type, langue).titre} in ${format} format, ${statut}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CarteSynthese.tsx",
+    "ligne": 131,
+    "source": "t(LIBELLE_BESOIN_FINANCEMENT, LIBELLE_BESOIN_FINANCEMENT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CarteSynthese.tsx",
+    "ligne": 203,
+    "source": "t(TEXTE_PLAN_MODIFIE, TEXTE_PLAN_MODIFIE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CausesCartographie.tsx",
+    "ligne": 69,
+    "source": "t(TEXTE_CAUSES_GABARIT_AIDE, TEXTE_CAUSES_GABARIT_AIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CausesCartographie.tsx",
+    "ligne": 104,
+    "source": "t(TEXTE_CAUSES_GABARIT, TEXTE_CAUSES_GABARIT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CausesCartographie.tsx",
+    "ligne": 109,
+    "source": "t( `Proposée par ${v.cree_par.nom}, le ${formaterDateHeure(v.cree_le)}`, `Proposed by ${v.cree_par.nom}, on ${formaterDateHeure(v.cree_le, undefined, langue)}`,"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CausesCartographie.tsx",
+    "ligne": 116,
+    "source": "t( `Validée par ${v.valide_par.nom}, le ${formaterDateHeure(v.valide_le)}`, `Approved by ${v.valide_par.nom}, on ${formaterDateHeure(v.valide_le, undefined, lan"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CausesCartographie.tsx",
+    "ligne": 224,
+    "source": "t(TEXTE_CAUSES_LECTURE_SEULE, TEXTE_CAUSES_LECTURE_SEULE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ChecklistActivation.tsx",
+    "ligne": 84,
+    "source": "t(MENTION_CHECKLIST_A_VALIDER, MENTION_CHECKLIST_A_VALIDER_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ChecklistCarte.tsx",
+    "ligne": 68,
+    "source": "t(MENTION_CHECKLIST_A_VALIDER, MENTION_CHECKLIST_A_VALIDER_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ChecklistCarte.tsx",
+    "ligne": 111,
+    "source": "t(TEXTE_CHECKLISTS_LECTURE_SEULE, TEXTE_CHECKLISTS_LECTURE_SEULE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ChecklistModeles.tsx",
+    "ligne": 146,
+    "source": "t(TEXTE_PUBLICATION_CHECKLIST, TEXTE_PUBLICATION_CHECKLIST_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+    "ligne": 138,
+    "source": "t( `Unité : ${uniteSeuilCovenant(c.ratio)}.`, `Unit: ${uniteSeuilCovenant(c.ratio, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+    "ligne": 158,
+    "source": "t( `Retirer le covenant ${i + 1} (${libelleRatioCovenant(c.ratio)})`, `Remove covenant ${i + 1} (${libelleRatioCovenant(c.ratio, langue)})`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/CovenantsTableau.tsx",
+    "ligne": 105,
+    "source": "t( ` Exercice évalué : ${exercice.exercice} (clôture du ${formaterDate(exercice.date_cloture)})${exercice.accepte_sous_reserve ? \", accepté sous réserve\" : \"\"}."
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+    "ligne": 134,
+    "source": "t(AVERTISSEMENT_CORRESPONDANCE, AVERTISSEMENT_CORRESPONDANCE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+    "ligne": 236,
+    "source": "t( `Retirer la ligne ${i + 1} (${libelleNatureFinancement(l.nature)}, période ${l.periode})`, `Remove line ${i + 1} (${libelleNatureFinancement(l.nature, langue"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+    "ligne": 87,
+    "source": "t( `Version ${version.version} : ${version.nombre_periodes} ${typePeriode} à partir du ${formaterDate(version.date_debut)}.`, `Version ${version.version}: ${ver"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/FormulaireEvenement.tsx",
+    "ligne": 161,
+    "source": "t( `Échéance ${r.rang} du ${formaterDate(r.date)} : ${formaterMontantMineur(r.montant_restant, devise)} restant`, `Installment ${r.rang} of ${formaterDate(r.dat"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+    "ligne": 174,
+    "source": "t( `${aideMontant(devise)} Un solde négatif s'écrit avec « - ».`, `${aideMontant(devise, langue)} A negative balance is written with \"-\".`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+    "ligne": 264,
+    "source": "t( `Retirer la ligne ${i + 1} (${libelleCategorieFlux(l.categorie)}, ${abregerSemaine(Number(l.semaine))})`, `Remove line ${i + 1} (${libelleCategorieFlux(l.cat"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/PointMort.tsx",
+    "ligne": 178,
+    "source": "t( `${formaterNombre(resultat.point_mort_jours, 0)} jours sur ${resultat.periode_jours}`, `${formaterNombre(resultat.point_mort_jours, 0, langue)} days out of $"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/QuestionnaireUrgence.tsx",
+    "ligne": 82,
+    "source": "t(TEXTE_URGENCE_INTRO, TEXTE_URGENCE_INTRO_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ResumePlan.tsx",
+    "ligne": 116,
+    "source": "t( `${evaluation.en_retard.length} action(s) en retard : n° ${evaluation.en_retard.join(\", n° \")}`, `${evaluation.en_retard.length} overdue action(s): no. ${eva"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ScoreAlerte.tsx",
+    "ligne": 45,
+    "source": "t(MENTION_SCORE, MENTION_SCORE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ScoreAlerte.tsx",
+    "ligne": 67,
+    "source": "t(AVERTISSEMENT_SEUILS_DEFAUT, AVERTISSEMENT_SEUILS_DEFAUT_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/ScoreAlerte.tsx",
+    "ligne": 70,
+    "source": "t(MENTION_SCORE, MENTION_SCORE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/SimulateurLevier.tsx",
+    "ligne": 64,
+    "source": "t( `${aideMontant(devise)} Borne indicative du moteur : de ${formaterMontantMineur(p.min, devise)} à ${formaterMontantMineur(p.max, devise)}.`, `${aideMontant(d"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/SimulateurLevier.tsx",
+    "ligne": 68,
+    "source": "t( `En ${UNITES[p.unite]}, de ${p.min} à ${p.max}.`, `In ${UNITES_EN[p.unite]}, from ${p.min} to ${p.max}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/SimulateurLevier.tsx",
+    "ligne": 196,
+    "source": "t(TEXTE_LEVIERS, TEXTE_LEVIERS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/TableauPortefeuille.tsx",
+    "ligne": 42,
+    "source": "t( `dossier(s) au voyant ${libelleVoyantPilotage(v)}`, `file(s) with steering light ${libelleVoyantPilotage(v, langue)}`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/TableauRatios.tsx",
+    "ligne": 127,
+    "source": "t( ` (clôture du ${formaterDate(e.date_cloture)})`, ` (closing on ${formaterDate(e.date_cloture, \"UTC\", langue)})`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/VersionsPlan.tsx",
+    "ligne": 94,
+    "source": "t(TEXTE_VALIDATION_PLAN, TEXTE_VALIDATION_PLAN_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/redressement/VersionsSeuils.tsx",
+    "ligne": 96,
+    "source": "t(TEXTE_PUBLICATION_SEUILS, TEXTE_PUBLICATION_SEUILS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/components/salle-mission/PieceCabinet.tsx",
+    "ligne": 179,
+    "source": "t( `Verser ${d.fichier?.nom ?? \"ce dépôt\"} au dossier de mission`, `Add ${d.fichier?.nom ?? \"this upload\"} to the engagement file`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/salle-mission/PieceCabinet.tsx",
+    "ligne": 361,
+    "source": "t( contexte.documents && verser ? \"Pièce acceptée et versée au dossier de mission.\" : \"Pièce acceptée.\", contexte.documents && verser ? \"Document accepted and a"
+  },
+  {
+    "fichier": "apps/web/src/components/securite/ChampsReconfirmation.tsx",
+    "ligne": 39,
+    "source": "t( `Pour ${motif}, saisissez votre mot de passe et, si votre double authentification est active, le code de votre application.`, `${motifEn ? `To ${motifEn}` : "
+  },
+  {
+    "fichier": "apps/web/src/components/signatures/SignaturePortail.tsx",
+    "ligne": 99,
+    "source": "t( `Signée le ${dateHeureCourte(accuse.signe_le)}.`, `Signed on ${dateHeureCourte(accuse.signe_le, \"en\")}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/components/temps/PreRemplissage.tsx",
+    "ligne": 107,
+    "source": "t( `${etat.appliquees} case(s) remplie(s)${ etat.conservees > 0 ? `, ${etat.conservees} déjà renseignée(s) conservée(s)` : \"\" }. Relisez et ajustez la grille : "
+  },
+  {
+    "fichier": "apps/web/src/components/transcriptions/ChoixAudio.tsx",
+    "ligne": 77,
+    "source": "t( `${extensionsAudioLisibles()}, ${MO_MAX} Mo au plus. En mode simulé, seul un enregistrement de test est accepté.`, `${extensionsAudioLisibles(\"en\")}, ${MO_MA"
+  },
+  {
+    "fichier": "apps/web/src/components/ui/Pagination.tsx",
+    "ligne": 52,
+    "source": "<T fr={libellePlage(plage, \"fr\")} en={libellePlage(plage, \"en\")} />"
+  },
+  {
+    "fichier": "apps/web/src/lib/avancement.ts",
+    "ligne": 345,
+    "source": "t( `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué${k.non_evalue > 1 ? \"s\" : \"\"}`, `${k.vert} on target, $"
+  },
+  {
+    "fichier": "apps/web/src/lib/avancement.ts",
+    "ligne": 354,
+    "source": "t( `${l.partages} partagé${l.partages > 1 ? \"s\" : \"\"} avec le client sur ${l.total}`, `${l.partages} of ${l.total} shared with the client`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/banque-ao-saisie-offres.ts",
+    "ligne": 206,
+    "source": "t( `Ligne ${i + 1} : ${type === \"honoraires\" ? \"clé et libellé\" : \"libellé\"} obligatoires.`, `Line ${i + 1}: ${type === \"honoraires\" ? \"key and label\" : \"label\""
+  },
+  {
+    "fichier": "apps/web/src/lib/banque-ao-saisie-offres.ts",
+    "ligne": 215,
+    "source": "t( `Ligne ${i + 1} : ${type === \"honoraires\" ? \"jours\" : \"quantité\"} invalide.`, `Line ${i + 1}: invalid ${type === \"honoraires\" ? \"days\" : \"quantity\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 244,
+    "source": "t( `${famille.elements.length} affiché${famille.elements.length > 1 ? \"s\" : \"\"} sur ${famille.total} : les plus urgents et les plus anciens d'abord.`, `${famill"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 286,
+    "source": "t(MESSAGE_BRIEF_VIDE, MESSAGE_BRIEF_VIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 294,
+    "source": "t( `${nombreOuMinimum(f.deriver, langue)} ${derive}`, `${nombreOuMinimum(f.deriver, langue)} drifting`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 298,
+    "source": "t( `${nombreOuMinimum(f.envoyer, langue)} prêt${f.envoyer.total > 1 ? \"s\" : \"\"} à envoyer`, `${nombreOuMinimum(f.envoyer, langue)} ready to send`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 330,
+    "source": "t( `Brief du ${formaterDate(date)} (rejeu)`, `Brief of ${formaterDate(date, \"UTC\", langue)} (replay)`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion-comptes.ts",
+    "ligne": 95,
+    "source": "t(TITRE_GROUPE_EQUIPE, TITRE_GROUPE_EQUIPE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion-comptes.ts",
+    "ligne": 98,
+    "source": "t(TITRE_GROUPE_PORTAIL, TITRE_GROUPE_PORTAIL_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 162,
+    "source": "t(TITRE_GROUPE_EQUIPE, TITRE_GROUPE_EQUIPE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 167,
+    "source": "t(TITRE_GROUPE_PORTAIL, TITRE_GROUPE_PORTAIL_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 231,
+    "source": "t(MESSAGE_DEMO_COMPTE_INCONNU, MESSAGE_DEMO_COMPTE_INCONNU_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 233,
+    "source": "t(MESSAGE_DEMO_REFUSEE, MESSAGE_DEMO_REFUSEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 234,
+    "source": "t(MESSAGE_DEMO_DESACTIVEE, MESSAGE_DEMO_DESACTIVEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 236,
+    "source": "t(MESSAGE_DEMO_TROP_DE_TENTATIVES, MESSAGE_DEMO_TROP_DE_TENTATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/demo-connexion.ts",
+    "ligne": 238,
+    "source": "t(MESSAGE_DEMO_REPONSE_INATTENDUE, MESSAGE_DEMO_REPONSE_INATTENDUE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/dossier.ts",
+    "ligne": 502,
+    "source": "t(MARQUEUR_OCR_COURT, \"read by OCR\")"
+  },
+  {
+    "fichier": "apps/web/src/lib/dossier.ts",
+    "ligne": 551,
+    "source": "t(MARQUEUR_OCR_A_VERIFIER, MARQUEUR_OCR_A_VERIFIER_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 102,
+    "source": "t(MESSAGE_SECOURS_INVALIDE, MESSAGE_SECOURS_INVALIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 103,
+    "source": "t(MESSAGE_CODE_INVALIDE, MESSAGE_CODE_INVALIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 105,
+    "source": "t(MESSAGE_TROP_DE_TENTATIVES, MESSAGE_TROP_DE_TENTATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 106,
+    "source": "t(MESSAGE_DEFI_EXPIRE, MESSAGE_DEFI_EXPIRE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 134,
+    "source": "t(MESSAGE_REPONSE_INATTENDUE, MESSAGE_REPONSE_INATTENDUE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 146,
+    "source": "t(MESSAGE_DEFI_EXPIRE, MESSAGE_DEFI_EXPIRE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 197,
+    "source": "t(ERREUR_CODE_TOTP_VIDE, ERREUR_CODE_TOTP_VIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 198,
+    "source": "t(ERREUR_SECOURS_VIDE, ERREUR_SECOURS_VIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 206,
+    "source": "t(ERREUR_CODE_TOTP, ERREUR_CODE_TOTP_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 211,
+    "source": "t(ERREUR_SECOURS, ERREUR_SECOURS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 289,
+    "source": "t(MESSAGE_SECOURS_INVALIDE, MESSAGE_SECOURS_INVALIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 290,
+    "source": "t(MESSAGE_CODE_INVALIDE, MESSAGE_CODE_INVALIDE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/double-authentification.ts",
+    "ligne": 292,
+    "source": "t(MESSAGE_TROP_DE_TENTATIVES, MESSAGE_TROP_DE_TENTATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/ia-contenu.ts",
+    "ligne": 373,
+    "source": "t( `Version ${v.version} · ${statut} · par ${auteur} · ${formaterDateHeure(v.cree_le)}`, `Version ${v.version} · ${statut} · by ${auteur} · ${formaterDateHeure("
+  },
+  {
+    "fichier": "apps/web/src/lib/ia-plafond.ts",
+    "ligne": 129,
+    "source": "t( `Avec la clé de la plateforme, l'opérateur limite le plafond à ${formaterMicroUsd(p.plafond_plateforme_micro_usd)} par mois`, `With the platform key, the ope"
+  },
+  {
+    "fichier": "apps/web/src/lib/ia-plafond.ts",
+    "ligne": 134,
+    "source": "t( `${limite} : le plafond appliqué est donc de ${formaterMicroUsd(p.plafond_effectif_micro_usd)}, quel que soit celui du cabinet.`, `${limite}: the ceiling app"
+  },
+  {
+    "fichier": "apps/web/src/lib/import-temps-erreurs.ts",
+    "ligne": 172,
+    "source": "t( `Le serveur n'a pas pu lire ${format === \"xlsx\" ? \"le classeur\" : \"le CSV\"} : vérifiez son en-tête et son format, puis réessayez.`, `The server could not rea"
+  },
+  {
+    "fichier": "apps/web/src/lib/import-temps-rapport.ts",
+    "ligne": 41,
+    "source": "t(sf, se)"
+  },
+  {
+    "fichier": "apps/web/src/lib/import-temps-rapport.ts",
+    "ligne": 41,
+    "source": "t(pf, pe)"
+  },
+  {
+    "fichier": "apps/web/src/lib/indicateurs-affichage.ts",
+    "ligne": 174,
+    "source": "t( `${c.factures_soldees} facture${c.factures_soldees > 1 ? \"s\" : \"\"} soldée${c.factures_soldees > 1 ? \"s\" : \"\"} sur la période`, `${c.factures_soldees} invoice"
+  },
+  {
+    "fichier": "apps/web/src/lib/ingestion.ts",
+    "ligne": 400,
+    "source": "t( `Fichier trop volumineux : ${mo(plafondTaille(format))} Mo au plus pour un ${ format === \"pdf\" ? \"PDF\" : \"classeur Excel\" } (celui-ci fait ${formaterTaille(f"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-libelles.ts",
+    "ligne": 369,
+    "source": "t( `, sur ${n} période${n > 1 ? \"s\" : \"\"} mesurée${n > 1 ? \"s\" : \"\"}`, `, over ${n} measured period${n > 1 ? \"s\" : \"\"}`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-libelles.ts",
+    "ligne": 400,
+    "source": "t( `${formaterValeurKpi(p.valeur_projetee, unite, langue)} en fin de période (${methode}, ${p.jours_ecoules} jour${s} écoulé${s} sur ${p.jours_total})`, `${form"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-libelles.ts",
+    "ligne": 417,
+    "source": "t( `Vert à partir de ${v} de la cible, orange de ${o} à ${v}, rouge en dessous de ${o}${propres ? \" (seuils propres à ce KPI)\" : \" (seuils par défaut)\"}.`, `Gre"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 231,
+    "source": "t( `Il manque ${manque.join(\" et \")} mesurée(s) et close(s) pour conclure.`, `${manque.join(\" and \")} measured and closed are missing to conclude.`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 267,
+    "source": "t( `${valeur}${u} en fin de période (${methode}, ${p.jours_ecoules} jour${s(p.jours_ecoules)} écoulé${s(p.jours_ecoules)} sur ${p.jours_total})`, `${valeur}${u}"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 373,
+    "source": "t( `Ordre du jour mixte : ${moteur} point${s(moteur)} proposé${s(moteur)} par le moteur, ${manuel} saisi${s(manuel)} à la main`, `Mixed agenda: ${moteur} item${"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 403,
+    "source": "t( `${quoi}${e.auteur_nom ? ` par ${e.auteur_nom}` : \"\"}, le ${date}`, `${quoi}${e.auteur_nom ? ` by ${e.auteur_nom}` : \"\"}, on ${date}`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/methodes-facteurs.ts",
+    "ligne": 96,
+    "source": "t( `Pas de borne ${nom} aujourd'hui : en poser une resserrerait le facteur.`, `There is no ${nom === \"minimale\" ? \"minimum\" : \"maximum\"} bound today: adding one"
+  },
+  {
+    "fichier": "apps/web/src/lib/methodes-facteurs.ts",
+    "ligne": 106,
+    "source": "t( `La borne ${nom} ne peut que s'élargir (actuellement ${String(actuelle).replace(\".\", \",\")}).`, `The ${nom === \"minimale\" ? \"minimum\" : \"maximum\"} bound can o"
+  },
+  {
+    "fichier": "apps/web/src/lib/notation-augmentee-parametres.ts",
+    "ligne": 66,
+    "source": "t( `Seuil de confiance : ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} au moins (plancher qui garde la publication exigeante).`, `Confidence threshold: at least ${"
+  },
+  {
+    "fichier": "apps/web/src/lib/notation-grilles.ts",
+    "ligne": 438,
+    "source": "t( `Sous-total « ${famille} » : ${formaterNombre(total, 2)}.`, `Subtotal \"${famille}\": ${formaterNombre(total, 2, langue)}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/observatoire-versement.ts",
+    "ligne": 18,
+    "source": "t( `${un ? \"1 élément versé\" : `${versees} éléments versés`} ; ${un ? \"il sera retenu\" : \"ils seront retenus\"} le mois suivant.`, `${un ? \"1 item contributed\" :"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-cascade.ts",
+    "ligne": 311,
+    "source": "t(MESSAGE_DATE_HORS_BORNES, MESSAGE_DATE_HORS_BORNES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-hypotheses-lecture.ts",
+    "ligne": 65,
+    "source": "t(`Nombre attendu ${parties.join(\" et \")}.`, `Number expected ${parties.join(\" and \")}.`)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-hypotheses-lecture.ts",
+    "ligne": 142,
+    "source": "t( `Montant invalide${o.signe ? \"\" : \" ou négatif\"}.`, `Invalid amount${o.signe ? \"\" : \" or negative\"}.`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-montecarlo.ts",
+    "ligne": 416,
+    "source": "t( `Entier de 0 à ${formaterNombre(GRAINE_MONTE_CARLO_MAX, 0)}, ou laisser vide.`, `Whole number from 0 to ${formaterNombre(GRAINE_MONTE_CARLO_MAX, 0, langue)},"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-montecarlo.ts",
+    "ligne": 423,
+    "source": "t( `Entier de ${TIRAGES_MONTE_CARLO_MIN} à ${formaterNombre(TIRAGES_MONTE_CARLO_MAX, 0)}.`, `Whole number from ${TIRAGES_MONTE_CARLO_MIN} to ${formaterNombre(TI"
+  },
+  {
+    "fichier": "apps/web/src/lib/plateforme.ts",
+    "ligne": 234,
+    "source": "t(`Saisissez ${libelle}.`, `Enter ${libelleEn}.`)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plateforme.ts",
+    "ligne": 400,
+    "source": "t(MESSAGE_TROP_DE_TENTATIVES, MESSAGE_TROP_DE_TENTATIVES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plateforme.ts",
+    "ligne": 403,
+    "source": "t(MESSAGE_IDENTIFIANTS_INVALIDES, MESSAGE_IDENTIFIANTS_INVALIDES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plateforme.ts",
+    "ligne": 404,
+    "source": "t(MESSAGE_SESSION_EXPIREE, MESSAGE_SESSION_EXPIREE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/plateforme.ts",
+    "ligne": 406,
+    "source": "t(MESSAGE_DERNIER_ASSOCIE, MESSAGE_DERNIER_ASSOCIE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/portail-erreurs.ts",
+    "ligne": 97,
+    "source": "t( `Au moins ${MOT_DE_PASSE_MIN} caractères (${n} saisi${n > 1 ? \"s\" : \"\"})`, `At least ${MOT_DE_PASSE_MIN} characters (${n} entered)`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/portail-gestion-resume.ts",
+    "ligne": 97,
+    "source": "t( `Votre client voit ${pluriel(nm, \"mission\", \"missions\")} et ${pluriel(r.documents, \"document\", \"documents\")}.`, `Your client sees ${nm} engagement${nm > 1 ? "
+  },
+  {
+    "fichier": "apps/web/src/lib/portail-gestion-resume.ts",
+    "ligne": 129,
+    "source": "t(MESSAGE_CLIENT_NON_GERE, MESSAGE_CLIENT_NON_GERE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/rapport-etat-financier.ts",
+    "ligne": 134,
+    "source": "t(MESSAGE_EXERCICES, MESSAGE_EXERCICES_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/rapport-etat-financier.ts",
+    "ligne": 166,
+    "source": "t(MESSAGE_AUCUN_ETAT_ACCEPTE, MESSAGE_AUCUN_ETAT_ACCEPTE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/rapports.ts",
+    "ligne": 517,
+    "source": "t(MESSAGE_LIMITE_RAPPORTS, MESSAGE_LIMITE_RAPPORTS_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/rapports.ts",
+    "ligne": 518,
+    "source": "t(PEUT_ETRE_CREE, PEUT_ETRE_CREE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 81,
+    "source": "t( TEXTE_CLOTURE_INTRO, \"The close-out review compares the state of the file at opening and at the end. It is built by the server from the file's computations; "
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 85,
+    "source": "t( TEXTE_CLOTURE_AUCUN, \"No close-out review yet. Create one from the current state of the file: the completeness checks will show what is still to be filled in"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 89,
+    "source": "t( TEXTE_CLOTURE_EVOLUTION, \"A change is an observation on the gap between opening and end; it does not characterize the client's situation.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 93,
+    "source": "t( TEXTE_CLOTURE_VALIDE, \"Review approved: it is frozen. Close-out reports are generated from this version.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 97,
+    "source": "t( TEXTE_CLOTURE_RAPPORT_NON_VALIDE, \"The close-out report can only be generated from an approved review.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 101,
+    "source": "t( TEXTE_CLOTURE_RAPPORT_CLOTUREE, \"The engagement is closed: generation is disabled. Reports already generated remain available for download.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 105,
+    "source": "t( TEXTE_CLOTURE_PERIMEE, \"The file has changed since this review was built: it can no longer be approved.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 109,
+    "source": "t( TEXTE_CLOTURE_LECTURE_SEULE, \"Read-only: the review can be built as long as the file is not closed.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-cloture.ts",
+    "ligne": 113,
+    "source": "t( TEXTE_RENOTATION_NON_COMPARABLE, \"The comparison requires two published versions of the engagement's rating: without them, no gap is shown.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-diagnostic-saisie.ts",
+    "ligne": 40,
+    "source": "t( `${fr} trop long${fem ? \"ue\" : \"\"} (${max} caractères au plus).`, `${en} too long (${max} characters at most).`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-diagnostic-saisie.ts",
+    "ligne": 100,
+    "source": "t( MSG_COMMENTAIRE_SANS_REPONSE, \"Choose an answer before entering a comment.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-diagnostic-saisie.ts",
+    "ligne": 127,
+    "source": "t(MSG_AUCUNE_REPONSE_MODIFIEE, \"No answer has changed: nothing to save.\")"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement-saisie.ts",
+    "ligne": 165,
+    "source": "t( `Covenant ${numero} : saisissez un seuil lisible (${uniteSeuilCovenant(c.ratio)}, au plus ${pourcent ? \"deux\" : \"quatre\"} décimales).`, `Covenant ${numero}: "
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 202,
+    "source": "t( TEXTE_CONVENTION_MOIS, \"A week belongs to the month of its Monday: a month's figures only cover the weeks whose Monday falls in that month.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 206,
+    "source": "t( TEXTE_MOIS_PARTIEL, \"Partial month: the 13-week window does not cover all the weeks of this month.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 210,
+    "source": "t( TEXTE_MENSUEL_ABSENT, \"No cash forecast: the monthly view appears as soon as a first version of the forecast is saved.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 214,
+    "source": "t( TEXTE_COVENANTS_ABSENTS, \"No covenant entered. Add the quantified commitments of the financing agreement: the assessment is an arithmetic observation on the "
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 218,
+    "source": "t( TEXTE_FINANCEMENT_ABSENT, \"No financing plan. Create one by hand or pre-fill it from the cash forecast and the agreements.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 222,
+    "source": "t( TEXTE_PROPOSITION, \"Pre-filling changes nothing: the proposed lines are added to the form draft, to be reviewed before saving.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-financement.ts",
+    "ligne": 226,
+    "source": "t( TEXTE_EXCEDENT, \"A surplus of resources is not a shortfall: only a period whose resources are lower than its uses is flagged.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 65,
+    "source": "t( TEXTE_SUIVI_NON_CLOS, \"Post-engagement follow-up starts when the file is closed. As long as the file is not closed, there are no milestones or readings: firs"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 69,
+    "source": "t( TEXTE_SUIVI_A_CREER, \"The file is closed and no follow-up is defined yet. Milestones are computed from the close date; by default, a checkpoint at 6 months a"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 73,
+    "source": "t( TEXTE_SUIVI_LECTURE_SEULE, \"Read-only: readings and milestones are managed by the director, the engagement manager and the team, with write access to the tur"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 77,
+    "source": "t( TEXTE_SUIVI_RELEVE_SAISIE, \"Enter at least one ratio. Ratios are written as numbers (1.36); shares as percentages (18.75).\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 81,
+    "source": "t( TEXTE_SUIVI_RELEVE_INSTANTANE, \"The server takes the ratios from the client's last accepted financial statement: nothing to enter.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-suivi.ts",
+    "ligne": 181,
+    "source": "t(n > 1 ? \"jours\" : \"jour\", n > 1 ? \"days\" : \"day\")"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 109,
+    "source": "t( MENTION_TABLEAU, \"The steering light is an internal indicator, computed from the data entered in the file: it helps order priorities and does not characteriz"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 113,
+    "source": "t( TEXTE_TABLEAU_INTERNE, 'Dashboard reserved for firm users: it is not shared with the client portal. It can be presented in a meeting from your workstation (\""
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 117,
+    "source": "t( TEXTE_PORTEFEUILLE_PAGE, \"The summary below only covers the files on the displayed page, not the whole portfolio.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 121,
+    "source": "t( TEXTE_PORTEFEUILLE_VIDE, \"No turnaround file matches these filters among the engagements you can view.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 125,
+    "source": "t( TEXTE_CAUSES_NON_VALIDEES, \"Proposal pending approval: these causes have not yet been approved by an expert.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 129,
+    "source": "t( TEXTE_CAUSES_PLUS_RECENTE, \"A more recent version exists but is not yet approved.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/redressement-tableau.ts",
+    "ligne": 133,
+    "source": "t( TEXTE_COVENANT_CONSTAT, \"Arithmetic observation of the entered ratio against the entered threshold; it does not characterize the client's situation.\", )"
+  },
+  {
+    "fichier": "apps/web/src/lib/salle-mission-portail.ts",
+    "ligne": 183,
+    "source": "t(MESSAGE_ATTENTE_RESEAU, MESSAGE_ATTENTE_RESEAU_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/salle-mission.ts",
+    "ligne": 318,
+    "source": "t(MESSAGE_ECHEANCE_BORNEE, MESSAGE_ECHEANCE_BORNEE_EN)"
+  },
+  {
+    "fichier": "apps/web/src/lib/transcriptions.ts",
+    "ligne": 335,
+    "source": "t( `Fichier trop volumineux (${formaterTaille(f.size)}) : ${MO_MAX} Mo au plus.`, `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/transcriptions.ts",
+    "ligne": 346,
+    "source": "t( `Type de fichier non accepté : choisissez un enregistrement ${extensionsAudioLisibles()}.`, `File type not accepted: choose a ${extensionsAudioLisibles(\"en\")"
+  }
+]

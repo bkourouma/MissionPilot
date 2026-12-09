@@ -1,0 +1,23 @@
+{
+  "exact": {
+    "Connexion requise.": "تسجيل الدخول مطلوب.",
+    "Données invalides.": "بيانات غير صالحة.",
+    "Requête refusée : origine non autorisée.": "تم رفض الطلب: المصدر غير مصرّح به.",
+    "Aucune ligne de données.": "لا توجد أي صفوف بيانات.",
+    "Aucune date ne change.": "لا يتغيّر أي تاريخ.",
+    "Aucun exécutant actif.": "لا يوجد منفّذ نشط.",
+    "Ajoutez au moins une pièce avant d'envoyer.": "أضف مستندًا واحدًا على الأقل قبل الإرسال.",
+    "Assigné inconnu ou inactif.": "المكلَّف غير معروف أو غير نشط.",
+    "Au moins un champ à modifier est requis.": "يلزم تعديل حقل واحد على الأقل.",
+    "30 variables au plus par prompt.": "30 متغيّرًا كحد أقصى لكل موجّه.",
+    "Mission": "المهمة",
+    "Client": "العميل",
+    "Facture": "الفاتورة",
+    "Ressource": "المورد",
+    "Directeur de mission": "مدير المهمة"
+  },
+  "motifs": {
+    "{0} introuvable.": "{0} غير موجود.",
+    "Au plus {0} faits par dossier.": "{0} وقائع كحد أقصى لكل ملف."
+  }
+}

@@ -62,16 +62,16 @@ export const TITRE_SECTION_CITATIONS = "Sources et citations";
 export const TITRE_SECTION_CITATIONS_EN = "Sources and citations";
 
 export const messageVerbatimMasque = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_VERBATIM_MASQUE_EN : MESSAGE_VERBATIM_MASQUE;
+  langue !== "fr" ? MESSAGE_VERBATIM_MASQUE_EN : MESSAGE_VERBATIM_MASQUE;
 export const titreSectionCitations = (langue: Langue = "fr") =>
-  langue === "en" ? TITRE_SECTION_CITATIONS_EN : TITRE_SECTION_CITATIONS;
+  langue !== "fr" ? TITRE_SECTION_CITATIONS_EN : TITRE_SECTION_CITATIONS;
 
 const LIVRABLE_CITATION_LIBELLES_EN: Record<LivrableCitation, string> = {
   notation: "Rating",
   plan: "Strategic plan",
 };
 export const libelleLivrableCitation = (l: LivrableCitation, langue: Langue = "fr") =>
-  (langue === "en" ? LIVRABLE_CITATION_LIBELLES_EN : LIVRABLE_CITATION_LIBELLES)[l];
+  (langue !== "fr" ? LIVRABLE_CITATION_LIBELLES_EN : LIVRABLE_CITATION_LIBELLES)[l];
 
 /** Le segment d'URL désigne-t-il un livrable cité ? */
 export function estLivrableCitation(v: string): v is LivrableCitation {
@@ -88,7 +88,7 @@ export function libelleSoliditeCitee(
   s: AssertionCiteeVue["solidite"],
   langue: Langue = "fr",
 ): string {
-  if (!s) return langue === "en" ? "Not rated" : "Non évaluée";
+  if (!s) return langue !== "fr" ? "Not rated" : "Non évaluée";
   const lecture = libelleLecture(s.lecture, langue);
   return `${lecture} (${formaterIndice(s.indice)})`;
 }
@@ -101,7 +101,7 @@ export function formaterRenvois(numeros: readonly number[]): string {
 /** « contre : [3] » ; chaîne vide sans renvoi. */
 export function formaterRenvoisContre(numeros: readonly number[], langue: Langue = "fr"): string {
   return numeros.length > 0
-    ? `${langue === "en" ? "against" : "contre"} : ${formaterRenvois(numeros)}`
+    ? `${langue !== "fr" ? "against" : "contre"} : ${formaterRenvois(numeros)}`
     : "";
 }
 
@@ -142,7 +142,7 @@ export const hrefLivrableCitant = (missionId: string, livrable: LivrableCitation
   livrable === "plan" ? `/missions/${missionId}/plan` : `/missions/${missionId}/notation`;
 
 export const libelleRetourLivrable = (livrable: LivrableCitation, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? livrable === "plan"
       ? "Back to the strategic plan"
       : "Back to the rating"

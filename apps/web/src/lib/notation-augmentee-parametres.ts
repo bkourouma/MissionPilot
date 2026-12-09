@@ -129,7 +129,7 @@ export function droitsParametres(
   return {
     modifier: true,
     avertissement: roles.includes("expert_metier")
-      ? langue === "en"
+      ? langue !== "fr"
         ? MESSAGE_SEPARATION_PARAMETRES_EN
         : MESSAGE_SEPARATION_PARAMETRES
       : null,

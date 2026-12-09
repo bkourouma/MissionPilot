@@ -237,7 +237,7 @@ export function EvaluationOpenRouter({
     <div className="mp-pile mp-evaluation-or">
       <Alerte tonalite="info" titre={t("Règle en production", "Production rule")} annonce="aucune">
         <ul className="mp-evaluation-or__regle">
-          {(langue === "en" ? REGLE_PRODUCTION_EN : REGLE_PRODUCTION).map((ligne) => (
+          {(langue !== "fr" ? REGLE_PRODUCTION_EN : REGLE_PRODUCTION).map((ligne) => (
             <li key={ligne}>{ligne}</li>
           ))}
         </ul>
@@ -543,7 +543,7 @@ function ResultatsParCas({ resultats }: { resultats: ResultatCasOpenRouter[] | n
               {cout ? <span className="mp-texte-petit mp-texte-doux">{cout}</span> : null}
             </div>
             <BadgeStatut tonalite={TONALITES_ETAT_CAS[e]}>
-              {(langue === "en" ? LIBELLES_ETAT_CAS_EN : LIBELLES_ETAT_CAS)[e]}
+              {(langue !== "fr" ? LIBELLES_ETAT_CAS_EN : LIBELLES_ETAT_CAS)[e]}
             </BadgeStatut>
           </li>
         );

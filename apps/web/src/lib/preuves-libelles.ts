@@ -36,7 +36,7 @@ export const TONALITE_LECTURE: Record<LectureSoliditeApi, TonaliteStatut> = {
 };
 
 export function libelleLecture(lecture: LectureSoliditeApi, langue: Langue = "fr"): string {
-  return (langue === "en" ? LECTURES_EN : LECTURES)[lecture];
+  return (langue !== "fr" ? LECTURES_EN : LECTURES)[lecture];
 }
 
 // --- Libellés en anglais (le français ci-dessus reste la référence) -------------------------
@@ -93,7 +93,7 @@ function choisir(
   cle: string,
   langue: Langue,
 ) {
-  return (langue === "en" ? en : fr)[cle] ?? cle;
+  return (langue !== "fr" ? en : fr)[cle] ?? cle;
 }
 
 export const libelleTypeSourcePreuve = (type: string, langue: Langue = "fr") =>
@@ -122,4 +122,4 @@ const CLASSE_RISQUE_LIBELLES_EN: Record<keyof typeof CLASSE_RISQUE_LIBELLES, str
 export const libelleClasseRisque = (
   c: keyof typeof CLASSE_RISQUE_LIBELLES,
   langue: Langue = "fr",
-) => `${c} · ${(langue === "en" ? CLASSE_RISQUE_LIBELLES_EN : CLASSE_RISQUE_LIBELLES)[c]}`;
+) => `${c} · ${(langue !== "fr" ? CLASSE_RISQUE_LIBELLES_EN : CLASSE_RISQUE_LIBELLES)[c]}`;

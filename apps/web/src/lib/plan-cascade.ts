@@ -88,7 +88,7 @@ export const TYPE_NOEUD_LIBELLES_EN: Record<TypeNoeud, string> = {
 };
 
 export const libelleTypeNoeud = (t: TypeNoeud, langue: Langue = "fr") =>
-  (langue === "en" ? TYPE_NOEUD_LIBELLES_EN : TYPE_NOEUD_LIBELLES)[t];
+  (langue !== "fr" ? TYPE_NOEUD_LIBELLES_EN : TYPE_NOEUD_LIBELLES)[t];
 
 const STATUT_PROJET_LIBELLES_EN: Record<(typeof STATUTS_PROJET)[number], string> = {
   a_lancer: "To launch",
@@ -131,8 +131,8 @@ const TROUS: Record<string, string> = {
 };
 
 export const libelleTrou = (code: string, langue: Langue = "fr") =>
-  (langue === "en" ? TROUS_EN : TROUS)[code] ??
-  (langue === "en" ? "Unrecognized gap" : "Écart non reconnu");
+  (langue !== "fr" ? TROUS_EN : TROUS)[code] ??
+  (langue !== "fr" ? "Unrecognized gap" : "Écart non reconnu");
 
 export const GRAVITE_LIBELLES: Record<Gravite, string> = {
   bloquant: "Bloquant",
@@ -147,7 +147,7 @@ export const GRAVITE_LIBELLES_EN: Record<Gravite, string> = {
 };
 
 export const libelleGravite = (g: Gravite, langue: Langue = "fr") =>
-  (langue === "en" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
+  (langue !== "fr" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
 
 export const TONALITE_GRAVITE: Record<Gravite, TonaliteStatut> = {
   bloquant: "danger",
@@ -166,13 +166,13 @@ export function trousParGravite(c: Pick<CascadePlan, "trous" | "noeuds">, langue
         .map((t) => {
           const n = t.noeud_id ? titres.get(t.noeud_id) : undefined;
           const quoi = n
-            ? langue === "en"
+            ? langue !== "fr"
               ? `${libelleTypeNoeud(n.type, langue)} \u201c${n.titre}\u201d`
               : `${TYPE_NOEUD_LIBELLES[n.type]} « ${n.titre} »`
             : "Plan";
           return {
             ...t,
-            texte: `${quoi}${langue === "en" ? ":" : " :"} ${libelleTrou(t.code, langue)}`,
+            texte: `${quoi}${langue !== "fr" ? ":" : " :"} ${libelleTrou(t.code, langue)}`,
           };
         }),
     }))
@@ -197,7 +197,7 @@ export function libelleStatutNoeud(
   langue: Langue = "fr",
 ): string | null {
   if (!statut) return null;
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (type === "projet") {
     return (
       (en ? STATUT_PROJET_LIBELLES_EN : STATUT_PROJET_LIBELLES)[
@@ -221,7 +221,7 @@ export function resumeCouverture(
   langue: Langue = "fr",
 ): string {
   const k = c.couverture;
-  if (langue === "en") {
+  if (langue !== "fr") {
     const porteursEn =
       k.noeuds_actifs === 0
         ? "No nodes"
@@ -267,7 +267,7 @@ export const SAISIE_NOEUD_VIDE: SaisieNoeud = {
 };
 
 export const optionsStatut = (type: TypeNoeudSaisi, langue: Langue = "fr") => {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return type === "projet"
     ? STATUTS_PROJET.map((s) => ({
         valeur: s,
@@ -354,7 +354,7 @@ export function validerNoeud(
 export function messageCascade(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (e.statut === 404) {
-      return langue === "en"
+      return langue !== "fr"
         ? "This plan or item cannot be found or is no longer accessible to you."
         : "Ce plan ou cet élément est introuvable ou ne vous est plus accessible.";
     }
