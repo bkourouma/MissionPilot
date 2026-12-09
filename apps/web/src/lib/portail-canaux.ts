@@ -11,6 +11,7 @@
  */
 import {
   creerTraduire,
+  type Traduire,
   MENTIONS_CONSENTEMENT,
   type Langue,
   type AccuseSignatureApi,
@@ -284,10 +285,58 @@ export function phraseCompteur(
   groupe: SyntheseDirigeantSectionApi["groupe"],
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr")
-    return groupe === "point_attention"
-      ? `${n} point${n > 1 ? "s" : ""} of attention`
-      : `${n} decision${n > 1 ? "s" : ""} needed`;
-  if (groupe === "point_attention") return `${n} point${n > 1 ? "s" : ""} d'attention`;
-  return `${n} décision${n > 1 ? "s" : ""} attendue${n > 1 ? "s" : ""}`;
+  // Une phrase par accord : es et ar passent par le catalogue (la branche « non français » les
+  // figeait en anglais : « Decisiones esperadas (3 decisions needed) », recette R3).
+  const t = creerTraduire(langue);
+  if (groupe === "point_attention")
+    return n > 1
+      ? t(`${n} points d'attention`, `${n} points of attention`)
+      : t(`${n} point d'attention`, `${n} point of attention`);
+  return n > 1
+    ? t(`${n} décisions attendues`, `${n} decisions needed`)
+    : t(`${n} décision attendue`, `${n} decision needed`);
+}
+
+/**
+ * Libellés des sections de la synthèse, par code et par accord. Le moteur (`packages/engines`,
+ * `composerSyntheseDirigeant`) les compose en français et l'API les sert tels quels : l'écran les
+ * traduit d'après le code ; un code inconnu garde le libellé reçu.
+ */
+const libellesSectionsSynthese = (
+  t: Traduire,
+): Readonly<Record<string, readonly [un: string, plusieurs: string]>> => ({
+  kpi_rouges: [
+    t("Indicateur en rouge", "Indicator in the red"),
+    t("Indicateurs en rouge", "Indicators in the red"),
+  ],
+  kpi_oranges: [
+    t("Indicateur en orange", "Indicator in amber"),
+    t("Indicateurs en orange", "Indicators in amber"),
+  ],
+  jalons_a_valider: [
+    t("Jalon à valider", "Milestone to approve"),
+    t("Jalons à valider", "Milestones to approve"),
+  ],
+  questionnaires_a_completer: [
+    t("Questionnaire à compléter", "Questionnaire to complete"),
+    t("Questionnaires à compléter", "Questionnaires to complete"),
+  ],
+  pieces_attendues: [
+    t("Pièce attendue", "Document expected"),
+    t("Pièces attendues", "Documents expected"),
+  ],
+  documents_a_signer: [
+    t("Document à signer", "Document to sign"),
+    t("Documents à signer", "Documents to sign"),
+  ],
+});
+
+/** Libellé d'une section de la synthèse dans la langue demandée (français : celui de l'API). */
+export function libelleSectionSynthese(
+  s: Pick<SyntheseDirigeantSectionApi, "code" | "libelle" | "nombre">,
+  langue: Langue = "fr",
+): string {
+  if (langue === "fr") return s.libelle;
+  const formes = libellesSectionsSynthese(creerTraduire(langue))[s.code];
+  return formes ? formes[s.nombre === 1 ? 0 : 1] : s.libelle;
 }

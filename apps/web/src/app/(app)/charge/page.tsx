@@ -29,7 +29,7 @@ import {
 import { chargerGradesActifs } from "../../../lib/referentiels-serveur";
 import { ajouterJoursIso, aujourdhuiIso, libelleDateCourte, lundiDe } from "../../../lib/semaine";
 import { exigerPermission } from "../../../lib/session";
-import { creerTraduire } from "@missionpilot/shared";
+import { creerTraduire, LOCALES_INTL } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
@@ -38,9 +38,21 @@ export async function generateMetadata(): Promise<Metadata> {
 
 function Cellule({ c, nom, langue }: { c: CelluleCharge; nom: string; langue: Langue }) {
   const etat = presentationEtatCharge(c.etat, langue);
-  const description = creerTraduire(langue)(
-    `${nom}, semaine du ${libelleDateCourte(c.semaine, langue)} : ${formaterJours(c.jours_affectes, langue)} affectés pour ${formaterJours(c.capacite, langue)} de capacité, ${c.taux_occupation === null ? "taux non calculable" : `taux d'occupation ${formaterPourcentage(c.taux_occupation, 0, langue)}`}, ${etat.libelle.toLowerCase()}.`,
-    `${nom}, week of ${libelleDateCourte(c.semaine, langue)}: ${formaterJours(c.jours_affectes, langue)} assigned for ${formaterJours(c.capacite, langue)} of capacity, ${c.taux_occupation === null ? "rate cannot be calculated" : `utilization rate ${formaterPourcentage(c.taux_occupation, 0, langue)}`}, ${etat.libelle.toLowerCase()}.`,
+  // Morceaux traduits un à un, puis une phrase à placeholders simples : un gabarit à ternaire
+  // imbriqué n'est pas extractible, et le catalogue le rendait à moitié traduit (recette R3).
+  const tr = creerTraduire(langue);
+  const semaine = libelleDateCourte(c.semaine, langue);
+  const affectes = formaterJours(c.jours_affectes, langue);
+  const capacite = formaterJours(c.capacite, langue);
+  const pct = c.taux_occupation === null ? "" : formaterPourcentage(c.taux_occupation, 0, langue);
+  const taux =
+    c.taux_occupation === null
+      ? tr("taux non calculable", "rate cannot be calculated")
+      : tr(`taux d'occupation ${pct}`, `utilization rate ${pct}`);
+  const etatTexte = etat.libelle.toLocaleLowerCase(LOCALES_INTL[langue]);
+  const description = tr(
+    `${nom}, semaine du ${semaine} : ${affectes} affectés pour ${capacite} de capacité, ${taux}, ${etatTexte}.`,
+    `${nom}, week of ${semaine}: ${affectes} assigned for ${capacite} of capacity, ${taux}, ${etatTexte}.`,
   );
   return (
     <td className={`mp-charge__cellule mp-charge__cellule--${c.etat}`}>
@@ -282,22 +294,21 @@ function Legende({ langue, seuils }: { langue: Langue; seuils: PlanDeCharge["seu
   const regle = (e: keyof typeof ETAT_CHARGE): string | null => {
     if (!seuils) return null;
     if (e === "surcharge") {
+      // Sans parenthèse intérieure : la règle est déjà affichée entre parenthèses.
       return creerTraduire(langue)(
-        `au-delà de ${seuils.surcharge_pct} % (strictement), ou jours affectés sur une capacité nulle`,
+        `strictement au-delà de ${seuils.surcharge_pct} %, ou jours affectés sur une capacité nulle`,
         `strictly above ${seuils.surcharge_pct} %, or days assigned with no capacity`,
       );
     }
     if (e === "sous_occupation") {
       return creerTraduire(langue)(
-        `sous ${seuils.sous_occupation_pct} % (strictement)`,
+        `strictement sous ${seuils.sous_occupation_pct} %`,
         `strictly below ${seuils.sous_occupation_pct} %`,
       );
     }
     if (e === "indisponible") {
-      return creerTraduire(langue)(
-        "aucune capacité, rien d'affecté",
-        "no capacity, nothing assigned",
-      );
+      // Le libellé de l'état dit déjà « (aucune capacité) » : la règle ne le répète pas.
+      return creerTraduire(langue)("rien d'affecté", "nothing assigned");
     }
     return creerTraduire(langue)(
       `de ${seuils.sous_occupation_pct} % à ${seuils.surcharge_pct} %`,
@@ -418,10 +429,15 @@ function ListePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
                 </span>
                 {surcharges > 0 ? (
                   <BadgeStatut tonalite="danger">
-                    {creerTraduire(langue)(
-                      `${surcharges} semaine(s) en surcharge`,
-                      `${surcharges} week(s) overloaded`,
-                    )}
+                    {surcharges > 1
+                      ? creerTraduire(langue)(
+                          `${surcharges} semaines en surcharge`,
+                          `${surcharges} weeks overloaded`,
+                        )
+                      : creerTraduire(langue)(
+                          `${surcharges} semaine en surcharge`,
+                          `${surcharges} week overloaded`,
+                        )}
                   </BadgeStatut>
                 ) : null}
               </summary>

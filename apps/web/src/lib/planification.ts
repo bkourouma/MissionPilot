@@ -108,18 +108,17 @@ export const STATUT_ABSENCE: Record<StatutAbsence, { libelle: string; tonalite: 
     annulee: { libelle: "Annulée", tonalite: "neutre" },
   };
 
-const STATUT_ABSENCE_EN: Record<StatutAbsence, string> = {
-  demandee: "Pending approval",
-  validee: "Approved",
-  refusee: "Rejected",
-  annulee: "Cancelled",
+const STATUT_ABSENCE_EN: Record<StatutAbsence, { libelle: string }> = {
+  demandee: { libelle: "Pending approval" },
+  validee: { libelle: "Approved" },
+  refusee: { libelle: "Rejected" },
+  annulee: { libelle: "Cancelled" },
 };
 
-export const presentationStatutAbsence = (s: StatutAbsence, langue: Langue = "fr") =>
-  traduireValeurs(langue, STATUT_ABSENCE[s], {
-    ...STATUT_ABSENCE[s],
-    libelle: STATUT_ABSENCE_EN[s],
-  });
+export const presentationStatutAbsence = (s: StatutAbsence, langue: Langue = "fr") => ({
+  ...STATUT_ABSENCE[s],
+  ...traduireValeurs(langue, STATUT_ABSENCE, STATUT_ABSENCE_EN)[s],
+});
 
 export interface Absence {
   id: string;
@@ -467,7 +466,8 @@ export const ETAT_CHARGE: Record<
   { libelle: string; court: string; icone: NomIcone; tonalite: TonaliteStatut }
 > = {
   surcharge: { libelle: "Surcharge", court: "Surcharge", icone: "flecheHaut", tonalite: "danger" },
-  normal: { libelle: "Charge normale", court: "Normal", icone: "succes", tonalite: "succes" },
+  // « Normale » (la charge) : distinct de l'anglais « Normal », la paire entre au catalogue es / ar.
+  normal: { libelle: "Charge normale", court: "Normale", icone: "succes", tonalite: "succes" },
   sous_occupation: {
     libelle: "Sous-occupation",
     court: "Sous-occ.",
@@ -489,8 +489,10 @@ const ETAT_CHARGE_EN: Record<EtatCharge, { libelle: string; court: string }> = {
   indisponible: { libelle: "Unavailable (no capacity)", court: "Unavail." },
 };
 
-export const presentationEtatCharge = (e: EtatCharge, langue: Langue = "fr") =>
-  traduireValeurs(langue, ETAT_CHARGE[e], { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] });
+export const presentationEtatCharge = (e: EtatCharge, langue: Langue = "fr") => ({
+  ...ETAT_CHARGE[e],
+  ...traduireValeurs(langue, ETAT_CHARGE, ETAT_CHARGE_EN)[e],
+});
 
 export interface CelluleCharge {
   semaine: string;

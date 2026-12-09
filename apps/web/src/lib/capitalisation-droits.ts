@@ -3,7 +3,8 @@ import {
   type Langue,
   type Permission,
   type Role,
-  traduireValeurs,
+  type Traduire,
+  creerTraduire,
 } from "@missionpilot/shared";
 
 /** Sous-pages de la rubrique « Connaissances » et droits d'affichage. */
@@ -73,14 +74,19 @@ export const PERMISSIONS_RUBRIQUE: readonly Permission[] = [
   "standard.gerer",
 ];
 
-const LIBELLES_SOUS_PAGES_EN: Record<string, string> = {
-  recherche: "Search",
-  retours: "Lessons learned",
-  estimation: "Estimation",
-  efficacite: "Effectiveness",
-  competences: "Skills",
-  derogations: "Standard changes",
-};
+/**
+ * Libellés des sous-pages par identifiant, un appel `t(fr, en)` chacun : l'extracteur du catalogue
+ * es / ar les relève tous, « Estimation » compris (une table fr / en écarterait cette paire
+ * identique). Le français reprend celui de `SOUS_PAGES_CONNAISSANCES` (test de cohérence).
+ */
+export const libellesSousPagesConnaissances = (t: Traduire): Record<string, string> => ({
+  recherche: t("Recherche", "Search"),
+  retours: t("Retours d'expérience", "Lessons learned"),
+  estimation: t("Estimation", "Estimation"),
+  efficacite: t("Efficacité", "Effectiveness"),
+  competences: t("Compétences", "Skills"),
+  derogations: t("Évolutions du standard", "Standard changes"),
+});
 
 export function sousPagesConnaissances(
   roles: readonly Role[],
@@ -88,9 +94,10 @@ export function sousPagesConnaissances(
 ): SousPageConnaissances[] {
   return SOUS_PAGES_CONNAISSANCES.filter(
     (p) => aPermission(roles, p.permission) && (!p.aussi || aPermission(roles, p.aussi)),
-  ).map((p) =>
-    traduireValeurs(langue, p, { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle }),
-  );
+  ).map((p) => ({
+    ...p,
+    libelle: libellesSousPagesConnaissances(creerTraduire(langue))[p.id] ?? p.libelle,
+  }));
 }
 
 /** Droits d'affichage (l'API reste la source de vérité). */

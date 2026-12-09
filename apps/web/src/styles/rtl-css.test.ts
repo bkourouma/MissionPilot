@@ -45,6 +45,12 @@ const EXCEPTIONS_CSS: Exception[] = [
       "Reflet du squelette de chargement : dégradé symétrique, animation inversée en RTL (`animation-direction: reverse`).",
   },
   {
+    fichier: "styles/temps.css",
+    declaration: /^mask-image\s*:\s*linear-gradient\(\s*to (right|left),/,
+    raison:
+      'Fondu de défilement de la grille de charge, au bord de fin : « to right » en ltr, « to left » sous `[dir="rtl"]` (un dégradé n\'a pas de direction logique).',
+  },
+  {
     fichier: "styles/missions.css",
     declaration: /^transform\s*:\s*translate\(-50%, -50%\)/,
     raison:

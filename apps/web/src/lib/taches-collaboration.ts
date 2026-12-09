@@ -15,6 +15,7 @@ import {
   type StatutTacheCollaboration,
   type TypeEntiteCollaboration,
   creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -52,15 +53,15 @@ export const STATUT_TACHE: Record<
   fait: { libelle: "Fait", tonalite: "succes" },
 };
 
-const STATUT_TACHE_EN: Record<StatutTacheCollaboration, string> = {
-  a_faire: "To do",
-  en_cours: "In progress",
-  fait: "Done",
+const STATUT_TACHE_EN: Record<StatutTacheCollaboration, { libelle: string }> = {
+  a_faire: { libelle: "To do" },
+  en_cours: { libelle: "In progress" },
+  fait: { libelle: "Done" },
 };
 
 /** Libellé d'un statut de tâche dans la langue de l'interface. */
 export const libelleStatutTache = (s: StatutTacheCollaboration, langue: Langue = "fr"): string =>
-  creerTraduire(langue)(STATUT_TACHE[s].libelle, STATUT_TACHE_EN[s]);
+  traduireValeurs(langue, STATUT_TACHE, STATUT_TACHE_EN)[s].libelle;
 
 export const optionsStatutsTache = (langue: Langue = "fr") =>
   STATUTS_TACHE_COLLABORATION.map((s) => ({ valeur: s, libelle: libelleStatutTache(s, langue) }));

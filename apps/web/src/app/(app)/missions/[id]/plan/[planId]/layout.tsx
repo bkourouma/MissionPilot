@@ -109,7 +109,7 @@ export default async function LayoutPlan({
       href: `${hrefPlan(id, plan.id)}/plan-vivant`,
     },
     ...(aPermission(utilisateur.roles, "kpi.lire")
-      ? [{ id: "kpi", libelle: "KPI", href: hrefKpiPlan(id, plan.id) }]
+      ? [{ id: "kpi", libelle: t("KPI", "KPI"), href: hrefKpiPlan(id, plan.id) }]
       : []),
   ];
   return (

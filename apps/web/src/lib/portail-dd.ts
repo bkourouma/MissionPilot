@@ -64,11 +64,11 @@ const RECOMMANDATIONS: Record<
 };
 
 /** Recommandation de la note ; une valeur inconnue reste neutre (jamais d'identifiant brut). */
-const RECOMMANDATIONS_EN: Record<RecommandationPubliee, string> = {
-  favorable: "Favorable",
-  favorable_sous_conditions: "Favorable subject to conditions",
-  reservee: "Reserved",
-  defavorable: "Unfavorable",
+const RECOMMANDATIONS_EN: Record<RecommandationPubliee, { libelle: string }> = {
+  favorable: { libelle: "Favorable" },
+  favorable_sous_conditions: { libelle: "Favorable subject to conditions" },
+  reservee: { libelle: "Reserved" },
+  defavorable: { libelle: "Unfavorable" },
 };
 
 export function etatRecommandationPortail(
@@ -84,10 +84,12 @@ export function etatRecommandationPortail(
       libelle: creerTraduire(langue)("Recommandation à préciser", "Recommendation to be confirmed"),
       tonalite: "neutre",
     };
-  return traduireValeurs(langue, base, {
+  return {
     ...base,
-    libelle: RECOMMANDATIONS_EN[recommandation as RecommandationPubliee],
-  });
+    ...traduireValeurs(langue, RECOMMANDATIONS, RECOMMANDATIONS_EN)[
+      recommandation as RecommandationPubliee
+    ],
+  };
 }
 
 const VARIANTES: Record<VarianteRapportDd, string> = {

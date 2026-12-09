@@ -26,21 +26,16 @@ export const optionsTypeEntrant = (
 };
 
 export const STATUTS_RECUS_SIMULES = [
-  { valeur: "envoye", libelle: "Envoyé" },
-  { valeur: "livre", libelle: "Livré" },
-  { valeur: "lu", libelle: "Lu" },
-  { valeur: "echec", libelle: "Échec" },
+  { valeur: "envoye", libelle: "Envoyé", libelleEn: "Sent" },
+  { valeur: "livre", libelle: "Livré", libelleEn: "Delivered" },
+  { valeur: "lu", libelle: "Lu", libelleEn: "Read" },
+  { valeur: "echec", libelle: "Échec", libelleEn: "Failed" },
 ] as const;
 
 export const libelleStatutRecuSimule = (valeur: string, langue: Langue = "fr"): string => {
-  const en: Record<string, string> = {
-    envoye: "Sent",
-    livre: "Delivered",
-    lu: "Read",
-    echec: "Failed",
-  };
+  // `libelleEn` à côté du français (paire relevée par l'extracteur du catalogue es / ar).
   const x = STATUTS_RECUS_SIMULES.find((s) => s.valeur === valeur);
-  return creerTraduire(langue)(x?.libelle ?? valeur, en[valeur] ?? valeur);
+  return x ? creerTraduire(langue)(x.libelle, x.libelleEn) : valeur;
 };
 
 export interface SaisieEntrantSimule {

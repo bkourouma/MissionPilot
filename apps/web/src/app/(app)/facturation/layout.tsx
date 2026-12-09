@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { redirect } from "next/navigation";
 import { Onglets } from "../../../components/ui/Onglets";
-import { sousPagesAutorisees } from "../../../lib/navigation";
-import { obtenirT } from "../../../lib/i18n/serveur";
+import { sousPagesTraduites } from "../../../lib/navigation";
+import { obtenirLangue, obtenirT } from "../../../lib/i18n/serveur";
 import { obtenirSession } from "../../../lib/session";
 
 /**
@@ -12,7 +12,8 @@ import { obtenirSession } from "../../../lib/session";
 export default async function LayoutFacturation({ children }: { children: ReactNode }) {
   const { utilisateur } = await obtenirSession();
   const t = await obtenirT();
-  const pages = sousPagesAutorisees("facturation", utilisateur.roles);
+  const langue = await obtenirLangue();
+  const pages = sousPagesTraduites("facturation", utilisateur.roles, langue);
   if (pages.length === 0) redirect("/acces-refuse");
   return (
     <div className="mp-rubrique">

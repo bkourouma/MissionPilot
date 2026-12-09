@@ -2,7 +2,7 @@
  * Lecture des saisies de formulaire (sans React), testée dans `saisie.test.ts`.
  * Ces fonctions convertissent un texte saisi en valeur ; elles ne calculent aucun chiffre métier.
  */
-import type { Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue } from "@missionpilot/shared";
 import type { Devise } from "./format";
 import { langueNavigateur } from "./langue-navigateur";
 
@@ -159,17 +159,29 @@ export function montantVersSaisie(mineur: number | null | undefined, devise: Dev
 /** Message d'aide sur la précision attendue d'un montant. */
 export function aideMontant(devise: Devise, langue: Langue = "fr"): string {
   const entier = FACTEUR_MINEUR[devise] === 1;
+  const t = creerTraduire(langue);
   if (langue === "fr") {
     return entier
       ? "Montant entier, sans décimale (ex. 150 000)."
       : "Deux décimales au plus (ex. 1 500,50).";
   }
-  // es et ar : textes en anglais (repli), exemples dans la convention de la langue.
-  const exemple = langue === "es" ? ["150 000", "1500,50"] : ["150000", "1500.50"];
-  if (langue === "en") exemple.splice(0, 2, "150,000", "1,500.50");
+  // Exemple dans la convention de saisie de la langue (`normaliserNombreSaisi`) ; phrase traduite
+  // par le catalogue en es et en ar (gabarit à placeholder : l'exemple n'est pas un mot).
+  const exemples: Record<Exclude<Langue, "fr">, [string, string]> = {
+    en: ["150,000", "1,500.50"],
+    es: ["150 000", "1500,50"],
+    ar: ["150000", "1500.50"],
+  };
+  const [exempleEntier, exempleDecimal] = exemples[langue];
   return entier
-    ? `Whole amount, no decimals (e.g. ${exemple[0]}).`
-    : `Up to two decimals (e.g. ${exemple[1]}).`;
+    ? t(
+        `Montant entier, sans décimale (ex. ${exempleEntier}).`,
+        `Whole amount, no decimals (e.g. ${exempleEntier}).`,
+      )
+    : t(
+        `Deux décimales au plus (ex. ${exempleDecimal}).`,
+        `Up to two decimals (e.g. ${exempleDecimal}).`,
+      );
 }
 
 /** Supprime les clés dont la valeur est `undefined` (corps de modification partiel). */

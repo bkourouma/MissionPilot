@@ -3,7 +3,8 @@ import {
   type Langue,
   type Permission,
   type Role,
-  traduireValeurs,
+  type Traduire,
+  creerTraduire,
 } from "@missionpilot/shared";
 
 /** Navigation de la rubrique « Agents IA » et droits d'affichage. */
@@ -35,18 +36,25 @@ export const SOUS_PAGES_AGENTS: readonly SousPageAgents[] = [
   },
 ];
 
-const LIBELLES_SOUS_PAGES_EN: Record<string, string> = {
-  equipe: "Agent team",
-  autonomie: "Autonomy",
-  executions: "Executions",
-  evaluations: "Evaluations",
-  contribution: "AI contribution",
-};
+/**
+ * Libellés des sous-pages par identifiant, un appel `t(fr, en)` chacun : l'extracteur du catalogue
+ * es / ar les relève tous (une table fr / en écarterait une paire identique). Le français reprend
+ * celui de `SOUS_PAGES_AGENTS` (test de cohérence).
+ */
+export const libellesSousPagesAgents = (t: Traduire): Record<string, string> => ({
+  equipe: t("Équipe d'agents", "Agent team"),
+  autonomie: t("Autonomie", "Autonomy"),
+  executions: t("Exécutions", "Executions"),
+  evaluations: t("Évaluations", "Evaluations"),
+  contribution: t("Contribution de l'IA", "AI contribution"),
+});
 
 export function sousPagesAgents(roles: readonly Role[], langue: Langue = "fr"): SousPageAgents[] {
-  return SOUS_PAGES_AGENTS.filter((p) => aPermission(roles, p.permission)).map((p) =>
-    traduireValeurs(langue, p, { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle }),
-  );
+  const libelles = libellesSousPagesAgents(creerTraduire(langue));
+  return SOUS_PAGES_AGENTS.filter((p) => aPermission(roles, p.permission)).map((p) => ({
+    ...p,
+    libelle: libelles[p.id] ?? p.libelle,
+  }));
 }
 
 /** Droits d'affichage (l'API reste la source de vérité). */

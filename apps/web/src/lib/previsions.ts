@@ -148,84 +148,81 @@ export function etatMois(m: Pick<MoisPrevision, "etat">, langue: Langue = "fr") 
   return presentationEtatCharge(m.etat, langue);
 }
 
-/** Notes à afficher sous les tableaux : ce qui est écarté, supposé ou hors horizon. */
+/**
+ * Notes à afficher sous les tableaux : ce qui est écarté, supposé ou hors horizon. Chaque note est un
+ * `t(fr, en)` : es et ar passent par le catalogue (une branche « non français » les figeait en anglais).
+ */
 export function notesPrevision(
   r: ReponsePrevisions,
   formater: (v: number) => string,
   langue: Langue = "fr",
 ): string[] {
+  const t = creerTraduire(langue);
   const notes: string[] = [];
-  if (langue !== "fr") {
-    if (r.en_retard.nombre > 0) {
-      notes.push(
-        `${r.en_retard.nombre} overdue due date(s) (${formater(r.en_retard.montant)}) counted in the first month.`,
-      );
-    }
-    if (r.au_dela.ca_carnet > 0 || r.au_dela.ca_pipeline > 0) {
-      notes.push(
-        `Beyond the horizon: ${formater(r.au_dela.ca_carnet)} of signed backlog and ${formater(r.au_dela.ca_pipeline)} of weighted pipeline.`,
-      );
-    }
-    if (r.opportunites_sans_date > 0) {
-      notes.push(
-        `${r.opportunites_sans_date} opportunity(ies) with no expected close date: start assumed in ${r.hypotheses.delai_sans_date_mois} months.`,
-      );
-    }
-    if (r.opportunites_en_retard > 0) {
-      notes.push(
-        `${r.opportunites_en_retard} opportunity(ies) past the expected close date: start assumed in the first month.`,
-      );
-    }
-    if (r.opportunites_sans_charge > 0) {
-      notes.push(
-        `${r.opportunites_sans_charge} opportunity(ies) with no proposal costed in days: no workload estimated.`,
-      );
-    }
-    if (r.exclusions.echeances_sans_taux_change > 0) {
-      notes.push(
-        `${r.exclusions.echeances_sans_taux_change} due date(s) excluded: engagement exchange rate not locked.`,
-      );
-    }
-    if (r.exclusions.opportunites_autre_devise > 0) {
-      notes.push(
-        `${r.exclusions.opportunites_autre_devise} opportunity(ies) excluded: currency differs from the firm's.`,
-      );
-    }
-    return notes;
-  }
   if (r.en_retard.nombre > 0) {
+    const nombre = r.en_retard.nombre;
+    const montant = formater(r.en_retard.montant);
     notes.push(
-      `${r.en_retard.nombre} échéance(s) en retard (${formater(r.en_retard.montant)}) comptée(s) dans le premier mois.`,
+      t(
+        `${nombre} échéance(s) en retard (${montant}) comptée(s) dans le premier mois.`,
+        `${nombre} overdue due date(s) (${montant}) counted in the first month.`,
+      ),
     );
   }
   if (r.au_dela.ca_carnet > 0 || r.au_dela.ca_pipeline > 0) {
+    const carnet = formater(r.au_dela.ca_carnet);
+    const pipeline = formater(r.au_dela.ca_pipeline);
     notes.push(
-      `Hors horizon : ${formater(r.au_dela.ca_carnet)} de carnet signé et ${formater(r.au_dela.ca_pipeline)} de pipeline pondéré.`,
+      t(
+        `Hors horizon : ${carnet} de carnet signé et ${pipeline} de pipeline pondéré.`,
+        `Beyond the horizon: ${carnet} of signed backlog and ${pipeline} of weighted pipeline.`,
+      ),
     );
   }
   if (r.opportunites_sans_date > 0) {
+    const nombre = r.opportunites_sans_date;
+    const mois = r.hypotheses.delai_sans_date_mois;
     notes.push(
-      `${r.opportunites_sans_date} opportunité(s) sans date de clôture prévue : démarrage supposé à ${r.hypotheses.delai_sans_date_mois} mois.`,
+      t(
+        `${nombre} opportunité(s) sans date de clôture prévue : démarrage supposé à ${mois} mois.`,
+        `${nombre} opportunity(ies) with no expected close date: start assumed in ${mois} months.`,
+      ),
     );
   }
   if (r.opportunites_en_retard > 0) {
+    const nombre = r.opportunites_en_retard;
     notes.push(
-      `${r.opportunites_en_retard} opportunité(s) à la clôture prévue dépassée : démarrage supposé le premier mois.`,
+      t(
+        `${nombre} opportunité(s) à la clôture prévue dépassée : démarrage supposé le premier mois.`,
+        `${nombre} opportunity(ies) past the expected close date: start assumed in the first month.`,
+      ),
     );
   }
   if (r.opportunites_sans_charge > 0) {
+    const nombre = r.opportunites_sans_charge;
     notes.push(
-      `${r.opportunites_sans_charge} opportunité(s) sans proposition chiffrée en jours : aucune charge estimée.`,
+      t(
+        `${nombre} opportunité(s) sans proposition chiffrée en jours : aucune charge estimée.`,
+        `${nombre} opportunity(ies) with no proposal costed in days: no workload estimated.`,
+      ),
     );
   }
   if (r.exclusions.echeances_sans_taux_change > 0) {
+    const nombre = r.exclusions.echeances_sans_taux_change;
     notes.push(
-      `${r.exclusions.echeances_sans_taux_change} échéance(s) écartée(s) : taux de change de la mission non figé.`,
+      t(
+        `${nombre} échéance(s) écartée(s) : taux de change de la mission non figé.`,
+        `${nombre} due date(s) excluded: engagement exchange rate not locked.`,
+      ),
     );
   }
   if (r.exclusions.opportunites_autre_devise > 0) {
+    const nombre = r.exclusions.opportunites_autre_devise;
     notes.push(
-      `${r.exclusions.opportunites_autre_devise} opportunité(s) écartée(s) : devise différente de celle du cabinet.`,
+      t(
+        `${nombre} opportunité(s) écartée(s) : devise différente de celle du cabinet.`,
+        `${nombre} opportunity(ies) excluded: currency differs from the firm's.`,
+      ),
     );
   }
   return notes;

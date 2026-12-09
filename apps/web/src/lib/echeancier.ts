@@ -6,6 +6,7 @@
 import {
   aPermission,
   creerTraduire,
+  traduireValeurs,
   type Langue,
   PERIODICITES,
   STATUTS_ECHEANCE,
@@ -88,14 +89,14 @@ export const STATUT_ECHEANCE: Record<
   facturee: { libelle: "Facturée", tonalite: "succes" },
 };
 
-export const STATUT_ECHEANCE_LIBELLES_EN: Record<StatutEcheance, string> = {
-  prevue: "Planned",
-  a_facturer: "To invoice",
-  facturee: "Invoiced",
+export const STATUT_ECHEANCE_LIBELLES_EN: Record<StatutEcheance, { libelle: string }> = {
+  prevue: { libelle: "Planned" },
+  a_facturer: { libelle: "To invoice" },
+  facturee: { libelle: "Invoiced" },
 };
 
 export const libelleStatutEcheance = (s: StatutEcheance, langue: Langue = "fr") =>
-  creerTraduire(langue)(STATUT_ECHEANCE[s].libelle, STATUT_ECHEANCE_LIBELLES_EN[s]);
+  traduireValeurs(langue, STATUT_ECHEANCE, STATUT_ECHEANCE_LIBELLES_EN)[s].libelle;
 
 /** Options des types saisis à la main, dans la langue demandée. */
 export const optionsTypesSaisis = (langue: Langue = "fr") =>

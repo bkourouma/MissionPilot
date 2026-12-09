@@ -110,21 +110,18 @@ export interface PeriodeTemps {
   motif_reouverture?: string | null;
 }
 
-const NOMS_MOIS_EN = new Intl.DateTimeFormat(LOCALES_INTL.en, {
-  month: "long",
-  year: "numeric",
-  timeZone: "UTC",
-});
-// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
-const NOMS_MOIS: Record<Langue, Intl.DateTimeFormat> = {
-  fr: new Intl.DateTimeFormat(LOCALES_INTL.fr, {
+const nomsMoisDe = (langue: Langue) =>
+  new Intl.DateTimeFormat(LOCALES_INTL[langue], {
     month: "long",
     year: "numeric",
     timeZone: "UTC",
-  }),
-  en: NOMS_MOIS_EN,
-  es: NOMS_MOIS_EN,
-  ar: NOMS_MOIS_EN,
+  });
+// Chaque langue a ses noms de mois (ar : chiffres latins, `LOCALES_INTL`), ADR-015.
+const NOMS_MOIS: Record<Langue, Intl.DateTimeFormat> = {
+  fr: nomsMoisDe("fr"),
+  en: nomsMoisDe("en"),
+  es: nomsMoisDe("es"),
+  ar: nomsMoisDe("ar"),
 };
 
 /** « 2026-09 » → « Septembre 2026 ». */

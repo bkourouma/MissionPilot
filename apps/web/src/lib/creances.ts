@@ -11,28 +11,18 @@ import { decouperListe, type Resultat } from "./saisie";
 export type CleTranche = "non_echu" | "j0_30" | "j31_60" | "j61_90" | "plus_90";
 
 /** Tranches de la balance âgée, dans l'ordre d'affichage. */
-export const TRANCHES: readonly { cle: CleTranche; libelle: string }[] = [
-  { cle: "non_echu", libelle: "Non échu" },
-  { cle: "j0_30", libelle: "0 à 30 jours" },
-  { cle: "j31_60", libelle: "31 à 60 jours" },
-  { cle: "j61_90", libelle: "61 à 90 jours" },
-  { cle: "plus_90", libelle: "Plus de 90 jours" },
+export const TRANCHES: readonly { cle: CleTranche; libelle: string; libelleEn: string }[] = [
+  { cle: "non_echu", libelle: "Non échu", libelleEn: "Not yet due" },
+  { cle: "j0_30", libelle: "0 à 30 jours", libelleEn: "0 to 30 days" },
+  { cle: "j31_60", libelle: "31 à 60 jours", libelleEn: "31 to 60 days" },
+  { cle: "j61_90", libelle: "61 à 90 jours", libelleEn: "61 to 90 days" },
+  { cle: "plus_90", libelle: "Plus de 90 jours", libelleEn: "Over 90 days" },
 ];
 
-/** Libellés anglais des tranches (le français reste dans `TRANCHES`). */
-export const TRANCHES_EN: Record<CleTranche, string> = {
-  non_echu: "Not yet due",
-  j0_30: "0 to 30 days",
-  j31_60: "31 to 60 days",
-  j61_90: "61 to 90 days",
-  plus_90: "Over 90 days",
-};
-
+/** Libellé d'une tranche ; `libelleEn` à côté du français : paire relevée par l'extracteur. */
 export function libelleTranche(cle: CleTranche, langue: Langue = "fr"): string {
-  return creerTraduire(langue)(
-    TRANCHES.find((t) => t.cle === cle)?.libelle ?? cle,
-    TRANCHES_EN[cle],
-  );
+  const tranche = TRANCHES.find((t) => t.cle === cle);
+  return tranche ? creerTraduire(langue)(tranche.libelle, tranche.libelleEn) : cle;
 }
 
 export type ValeursBalance = Record<CleTranche | "total", number>;

@@ -6,6 +6,7 @@ import {
   type Permission,
   type Role,
   creerTraduire,
+  type Traduire,
 } from "@missionpilot/shared";
 import type { NomIcone } from "../components/ui/Icone";
 import { CHEMIN_PORTAIL, CHEMIN_SECURITE_PORTAIL } from "./portail-routes";
@@ -137,28 +138,35 @@ export const NAVIGATION_PORTAIL: readonly EntreePortail[] = [
 ];
 
 /** Rôles connus de cette version du web (un rôle inconnu ne donne rien). */
-const LIBELLES_PORTAIL_EN: Record<EntreePortail["id"], string> = {
-  accueil: "Home",
-  missions: "Engagements",
-  questionnaires: "Question\u00adnaires",
-  salle: "Documents",
-  kpi: "KPIs",
-  avancement: "Progress",
-  factures: "Invoices",
-  signatures: "Signatures",
-  ateliers: "Workshops",
-  "due-diligence": "Due diligence",
-  synthese: "Summary",
-  preferences: "Messages",
-  securite: "Security",
-};
+/**
+ * Libellés du menu, une paire `t(fr, en)` chacun (le français reprend `NAVIGATION_PORTAIL`, test à
+ * l'appui). Appels directs : l'extracteur du catalogue es / ar écarte d'une table les paires
+ * identiques (« Documents », « Signatures », « Questionnaires »), qui restaient en anglais.
+ */
+export const libellesEntreesPortail = (
+  t: Traduire,
+): Readonly<Record<EntreePortail["id"], string>> => ({
+  accueil: t("Accueil", "Home"),
+  missions: t("Missions", "Engagements"),
+  questionnaires: t("Question\u00adnaires", "Question\u00adnaires"),
+  salle: t("Documents", "Documents"),
+  kpi: t("KPI", "KPIs"),
+  avancement: t("Avancement", "Progress"),
+  factures: t("Factures", "Invoices"),
+  signatures: t("Signatures", "Signatures"),
+  ateliers: t("Ateliers", "Workshops"),
+  "due-diligence": t("Due diligence", "Due diligence"),
+  synthese: t("Synthèse", "Summary"),
+  preferences: t("Messages", "Messages"),
+  securite: t("Sécurité", "Security"),
+});
 
 /** Libellé d'une entrée du menu du portail dans la langue de l'interface. */
 export function libelleEntreePortail(
   entree: Pick<EntreePortail, "id" | "libelle">,
   langue: Langue = "fr",
 ): string {
-  return creerTraduire(langue)(entree.libelle, LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle);
+  return libellesEntreesPortail(creerTraduire(langue))[entree.id] ?? entree.libelle;
 }
 
 function rolesConnus(roles: readonly string[]): Role[] {

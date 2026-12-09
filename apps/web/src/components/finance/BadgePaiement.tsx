@@ -12,7 +12,7 @@ export function BadgePaiement({
   joursRetard?: number;
 }) {
   const s = STATUT_PAIEMENT[statut];
-  const libelle = <T fr={s.libelle} en={STATUT_PAIEMENT_LIBELLES_EN[statut]} />;
+  const libelle = <T fr={s.libelle} en={STATUT_PAIEMENT_LIBELLES_EN[statut].libelle} />;
   const texte =
     statut === "en_retard" && joursRetard && joursRetard > 0 ? (
       <>

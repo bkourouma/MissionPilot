@@ -3,7 +3,7 @@
  * chaque code d'anomalie, regroupement par catégorie, texte des pastilles. Logique pure, testée
  * dans `methodes-coherence.test.ts`. Le contrôle lui-même est fait par l'API (moteurs).
  */
-import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
+import { creerTraduire, type Langue, type Traduire, traduireValeurs } from "@missionpilot/shared";
 import type { AnomalieVersion, CategorieValidation, ValidationVersion } from "./methodes";
 
 /** Libellé court (expert métier) de chaque code d'anomalie que l'API peut rendre. */
@@ -111,71 +111,81 @@ export function libelleAnomalie(code: string, langue: Langue = "fr"): string {
   );
 }
 
+interface TextesCategorie {
+  libelle: string;
+  consigne: string;
+}
+
+/**
+ * Textes des six catégories, un appel `t(fr, en)` chacun : l'extracteur du catalogue es / ar les
+ * relève tous, « Structure » compris (identique en anglais, une table fr / en l'écarterait). Le
+ * français de `CATEGORIES_COHERENCE` en est tiré : une seule source.
+ */
+const textesCategories = (t: Traduire): Record<CategorieValidation, TextesCategorie> => ({
+  structure: {
+    libelle: t("Structure", "Structure"),
+    consigne: t(
+      "Étapes, briques, moteurs, classes de risque et autonomie de l'IA.",
+      "Steps, building blocks, engines, risk classes and AI autonomy.",
+    ),
+  },
+  references: {
+    libelle: t("Références", "References"),
+    consigne: t(
+      "Ce que les briques, éléments, rubriques et règles désignent doit exister.",
+      "What building blocks, elements, rubrics and rules point to must exist.",
+    ),
+  },
+  regles: {
+    libelle: t("Règles de modulation", "Modulation rules"),
+    consigne: t(
+      "Règles de contexte : forme, conflits, portée réelle.",
+      "Context rules: form, conflicts, actual scope.",
+    ),
+  },
+  rubriques: {
+    libelle: t("Rubriques d'évaluation", "Rating rubrics"),
+    consigne: t(
+      "Cinq niveaux d'ancrage distincts, avec exemples, rattachés à une brique.",
+      "Five distinct anchor levels, with examples, attached to a building block.",
+    ),
+  },
+  heritage: {
+    libelle: t("Héritage", "Inheritance"),
+    consigne: t(
+      "Lien avec la méthode parente et la version du standard dont elle part.",
+      "Link to the parent method and the standard version it starts from.",
+    ),
+  },
+  cas_types: {
+    libelle: t("Cas types", "Test cases"),
+    consigne: t(
+      "Jeux d'essai qui vérifient que les règles font ce qu'on attend d'elles.",
+      "Test sets that check the rules do what is expected of them.",
+    ),
+  },
+});
+
+const ORDRE_CATEGORIES: readonly CategorieValidation[] = [
+  "structure",
+  "references",
+  "regles",
+  "rubriques",
+  "heritage",
+  "cas_types",
+];
+
+const categoriesDans = (langue: Langue) => {
+  const textes = textesCategories(creerTraduire(langue));
+  return ORDRE_CATEGORIES.map((categorie) => ({ categorie, ...textes[categorie] }));
+};
+
 /** Les six catégories, dans l'ordre d'affichage, avec leur libellé et leur consigne. */
 export const CATEGORIES_COHERENCE: readonly {
   categorie: CategorieValidation;
   libelle: string;
   consigne: string;
-}[] = [
-  {
-    categorie: "structure",
-    libelle: "Structure",
-    consigne: "Étapes, briques, moteurs, classes de risque et autonomie de l'IA.",
-  },
-  {
-    categorie: "references",
-    libelle: "Références",
-    consigne: "Ce que les briques, éléments, rubriques et règles désignent doit exister.",
-  },
-  {
-    categorie: "regles",
-    libelle: "Règles de modulation",
-    consigne: "Règles de contexte : forme, conflits, portée réelle.",
-  },
-  {
-    categorie: "rubriques",
-    libelle: "Rubriques d'évaluation",
-    consigne: "Cinq niveaux d'ancrage distincts, avec exemples, rattachés à une brique.",
-  },
-  {
-    categorie: "heritage",
-    libelle: "Héritage",
-    consigne: "Lien avec la méthode parente et la version du standard dont elle part.",
-  },
-  {
-    categorie: "cas_types",
-    libelle: "Cas types",
-    consigne: "Jeux d'essai qui vérifient que les règles font ce qu'on attend d'elles.",
-  },
-];
-
-const CATEGORIES_COHERENCE_EN: Record<CategorieValidation, { libelle: string; consigne: string }> =
-  {
-    structure: {
-      libelle: "Structure",
-      consigne: "Steps, building blocks, engines, risk classes and AI autonomy.",
-    },
-    references: {
-      libelle: "References",
-      consigne: "What building blocks, elements, rubrics and rules point to must exist.",
-    },
-    regles: {
-      libelle: "Modulation rules",
-      consigne: "Context rules: form, conflicts, actual scope.",
-    },
-    rubriques: {
-      libelle: "Rating rubrics",
-      consigne: "Five distinct anchor levels, with examples, attached to a building block.",
-    },
-    heritage: {
-      libelle: "Inheritance",
-      consigne: "Link to the parent method and the standard version it starts from.",
-    },
-    cas_types: {
-      libelle: "Test cases",
-      consigne: "Test sets that check the rules do what is expected of them.",
-    },
-  };
+}[] = categoriesDans("fr");
 
 const CODES_STRUCTURE = new Set([
   "VERSION_SANS_BRIQUE",
@@ -222,11 +232,7 @@ export function grouperAnomalies(
   v: Pick<ValidationVersion, "anomalies">,
   langue: Langue = "fr",
 ): GroupeAnomalies[] {
-  return CATEGORIES_COHERENCE.map((base) => {
-    const c = traduireValeurs(langue, base, {
-      ...base,
-      ...CATEGORIES_COHERENCE_EN[base.categorie],
-    });
+  return categoriesDans(langue).map((c) => {
     const anomalies = v.anomalies
       .filter((a) => categorieAnomalie(a) === c.categorie)
       .sort((a, b) => Number(b.gravite === "erreur") - Number(a.gravite === "erreur"));

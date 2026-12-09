@@ -96,11 +96,11 @@ export const STATUT_PIECE_PORTAIL: Record<StatutPieceSalle, Libelle> = {
   rejetee: { libelle: "À fournir de nouveau", tonalite: "danger" },
 };
 
-const STATUT_PIECE_PORTAIL_EN: Record<StatutPieceSalle, string> = {
-  demandee: "To provide",
-  recue: "Received, under review",
-  acceptee: "Accepted",
-  rejetee: "To provide again",
+const STATUT_PIECE_PORTAIL_EN: Record<StatutPieceSalle, { libelle: string }> = {
+  demandee: { libelle: "To provide" },
+  recue: { libelle: "Received, under review" },
+  acceptee: { libelle: "Accepted" },
+  rejetee: { libelle: "To provide again" },
 };
 
 export function statutPiece(statut: string, langue: Langue = "fr"): Libelle {
@@ -108,10 +108,12 @@ export function statutPiece(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return traduireValeurs(langue, base, {
+  return {
     ...base,
-    libelle: STATUT_PIECE_PORTAIL_EN[statut as StatutPieceSalle] ?? base.libelle,
-  });
+    ...traduireValeurs(langue, STATUT_PIECE_PORTAIL, STATUT_PIECE_PORTAIL_EN)[
+      statut as StatutPieceSalle
+    ],
+  };
 }
 
 /** Le client peut-il déposer sur cette pièce ? (demande ouverte, pièce non acceptée) */

@@ -158,18 +158,14 @@ export const texteJoursRestants = (n: number): string => texteJoursRestantsLangu
 
 /** Même texte dans la langue demandée (fonction à part : `texteJoursRestants` est passée à `.map`). */
 export function texteJoursRestantsLangue(n: number, langue: Langue): string {
-  if (langue !== "fr") {
-    if (n === 0) return "today";
-    if (n === 1) return "tomorrow";
-    if (n > 1) return `in ${n} days`;
-    if (n === -1) return "overdue by 1 day";
-    return `overdue by ${-n} days`;
-  }
-  if (n === 0) return "aujourd'hui";
-  if (n === 1) return "demain";
-  if (n > 1) return `dans ${n} jours`;
-  if (n === -1) return "dépassée d'un jour";
-  return `dépassée de ${-n} jours`;
+  // `t(fr, en)` : es et ar passent par le catalogue (une branche « non français » les figeait en anglais).
+  const t = creerTraduire(langue);
+  if (n === 0) return t("aujourd'hui", "today");
+  if (n === 1) return t("demain", "tomorrow");
+  if (n > 1) return t(`dans ${n} jours`, `in ${n} days`);
+  if (n === -1) return t("dépassée d'un jour", "overdue by 1 day");
+  const retard = -n;
+  return t(`dépassée de ${retard} jours`, `overdue by ${retard} days`);
 }
 
 /** Texte d'une alerte (fiche ou cabinet). */

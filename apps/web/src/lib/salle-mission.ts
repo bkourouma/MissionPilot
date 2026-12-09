@@ -137,16 +137,16 @@ export const PALIER_RELANCE: Record<PalierRelanceSalle, string> = {
 
 // --- Chemins -------------------------------------------------------------------------------
 
-const STATUT_DEMANDE_EN: Record<StatutDemandeSalle, string> = {
-  brouillon: "Draft",
-  envoyee: "Sent to client",
-  close: "Closed",
+const STATUT_DEMANDE_EN: Record<StatutDemandeSalle, { libelle: string }> = {
+  brouillon: { libelle: "Draft" },
+  envoyee: { libelle: "Sent to client" },
+  close: { libelle: "Closed" },
 };
-const STATUT_PIECE_EN: Record<StatutPieceSalle, string> = {
-  demandee: "Requested",
-  recue: "Received, to review",
-  acceptee: "Accepted",
-  rejetee: "Rejected",
+const STATUT_PIECE_EN: Record<StatutPieceSalle, { libelle: string }> = {
+  demandee: { libelle: "Requested" },
+  recue: { libelle: "Received, to review" },
+  acceptee: { libelle: "Accepted" },
+  rejetee: { libelle: "Rejected" },
 };
 const PALIER_RELANCE_EN: Record<PalierRelanceSalle, string> = {
   rappel_j_moins_3: "Reminder three days before the due date",
@@ -157,13 +157,11 @@ const PALIER_RELANCE_EN: Record<PalierRelanceSalle, string> = {
 
 /** Libellé et tonalité d'un statut de demande, dans la langue demandée. */
 export function statutDemande(s: StatutDemandeSalle, langue: Langue = "fr"): Libelle {
-  const base = STATUT_DEMANDE[s];
-  return traduireValeurs(langue, base, { ...base, libelle: STATUT_DEMANDE_EN[s] });
+  return { ...STATUT_DEMANDE[s], ...traduireValeurs(langue, STATUT_DEMANDE, STATUT_DEMANDE_EN)[s] };
 }
 /** Libellé et tonalité d'un statut de pièce, dans la langue demandée. */
 export function statutPiece(s: StatutPieceSalle, langue: Langue = "fr"): Libelle {
-  const base = STATUT_PIECE[s];
-  return traduireValeurs(langue, base, { ...base, libelle: STATUT_PIECE_EN[s] });
+  return { ...STATUT_PIECE[s], ...traduireValeurs(langue, STATUT_PIECE, STATUT_PIECE_EN)[s] };
 }
 export const libellePalierRelance = (p: PalierRelanceSalle, langue: Langue = "fr") =>
   creerTraduire(langue)(PALIER_RELANCE[p], PALIER_RELANCE_EN[p]);

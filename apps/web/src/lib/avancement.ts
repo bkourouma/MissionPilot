@@ -9,7 +9,6 @@
  */
 import {
   creerTraduire,
-  LOCALES_INTL,
   TAILLE_COMMENTAIRE_AVANCEMENT,
   type Langue,
   TAILLE_INTRODUCTION_AVANCEMENT,
@@ -220,20 +219,10 @@ export const libelleSemaineRapport = (
   r: { semaine: string; semaine_fin: string },
   langue: Langue = "fr",
 ): string => {
-  const d = lireDate(r.semaine);
-  const f = lireDate(r.semaine_fin);
-  if (langue === "fr" || !d || !f) return libelleSemaine(r.semaine, r.semaine_fin, langue);
-  const fmt = (o: Intl.DateTimeFormatOptions) =>
-    new Intl.DateTimeFormat(LOCALES_INTL.en, { ...o, timeZone: "UTC" });
-  const memeMois = d.getUTCMonth() === f.getUTCMonth() && d.getUTCFullYear() === f.getUTCFullYear();
-  const memeAnnee = d.getUTCFullYear() === f.getUTCFullYear();
-  const jourMois = fmt({ day: "numeric", month: "long" });
-  const gauche = memeMois
-    ? String(d.getUTCDate())
-    : memeAnnee
-      ? jourMois.format(d)
-      : `${jourMois.format(d)} ${d.getUTCFullYear()}`;
-  return `Week of ${gauche} to ${jourMois.format(f)} ${f.getUTCFullYear()}`;
+  // Horodatage éventuel (« 2026-10-05T00:00:00Z ») ramené à la date : `libelleSemaine` attend AAAA-MM-JJ.
+  const jour = (s: string) => (lireDate(s) && estDateIso(s.slice(0, 10)) ? s.slice(0, 10) : s);
+  // Mois dans la langue demandée (es, ar compris) et phrase traduite par le catalogue (ADR-015).
+  return libelleSemaine(jour(r.semaine), jour(r.semaine_fin), langue);
 };
 
 /** Pourcentage d'avancement fourni par le moteur : « 62 % », ou « Non calculé ». */
@@ -287,11 +276,12 @@ export const STATUT_KPI_AVANCEMENT: Record<
   non_evalue: { libelle: "Non évalué", tonalite: "neutre" },
 };
 
-const LIBELLES_KPI_EN: Record<keyof typeof STATUT_KPI_AVANCEMENT, string> = {
-  vert: "On target",
-  orange: "Watch",
-  rouge: "Off target",
-  non_evalue: "Not rated",
+// Même forme que la table française (libellé seul) : l'extracteur apparie les deux tables clé à clé.
+const LIBELLES_KPI_EN: Record<keyof typeof STATUT_KPI_AVANCEMENT, Pick<Libelle, "libelle">> = {
+  vert: { libelle: "On target" },
+  orange: { libelle: "Watch" },
+  rouge: { libelle: "Off target" },
+  non_evalue: { libelle: "Not rated" },
 };
 
 /** Libellé et tonalité d'un statut de KPI dans la langue demandée. */
@@ -299,8 +289,10 @@ export function statutKpiAvancement(
   statut: keyof typeof STATUT_KPI_AVANCEMENT,
   langue: Langue = "fr",
 ): Libelle {
-  const base = STATUT_KPI_AVANCEMENT[statut];
-  return traduireValeurs(langue, base, { ...base, libelle: LIBELLES_KPI_EN[statut] });
+  return {
+    ...STATUT_KPI_AVANCEMENT[statut],
+    ...traduireValeurs(langue, STATUT_KPI_AVANCEMENT, LIBELLES_KPI_EN)[statut],
+  };
 }
 
 export const LIBELLES_FAIT_SAILLANT: Record<
@@ -344,19 +336,30 @@ export function formaterValeurKpi(
 export function resumeKpis(k: ContenuAvancement["kpis"], langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (k.total === 0) return t("Aucun indicateur suivi", "No KPI tracked");
-  return t(
-    `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué${k.non_evalue > 1 ? "s" : ""}`,
-    `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
-  );
+  // Une phrase par accord : un gabarit au suffixe calculé (« évalué${s} ») n'est pas extractible.
+  return k.non_evalue > 1
+    ? t(
+        `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalués`,
+        `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
+      )
+    : t(
+        `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué`,
+        `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
+      );
 }
 
 export function resumeLivrables(l: ContenuAvancement["livrables"], langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (l.total === 0) return t("Aucun livrable", "No deliverables");
-  return t(
-    `${l.partages} partagé${l.partages > 1 ? "s" : ""} avec le client sur ${l.total}`,
-    `${l.partages} of ${l.total} shared with the client`,
-  );
+  return l.partages > 1
+    ? t(
+        `${l.partages} partagés avec le client sur ${l.total}`,
+        `${l.partages} of ${l.total} shared with the client`,
+      )
+    : t(
+        `${l.partages} partagé avec le client sur ${l.total}`,
+        `${l.partages} of ${l.total} shared with the client`,
+      );
 }
 
 // --- Règles d'édition -----------------------------------------------------------------------
