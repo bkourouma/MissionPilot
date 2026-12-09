@@ -31,10 +31,7 @@ export function formaterValeur(
     case "multiple":
       return formaterNombre(valeur, 2, langue);
     case "annees":
-      return creerTraduire(langue)(
-        `${formaterNombre(valeur, 2, langue)}${NBSP}an${Math.abs(valeur) >= 2 ? "s" : ""}`,
-        `${formaterNombre(valeur, 2, langue)}${NBSP}year${Math.abs(valeur) >= 2 ? "s" : ""}`,
-      );
+      return `${formaterNombre(valeur, 2, langue)}${NBSP}${Math.abs(valeur) >= 2 ? creerTraduire(langue)("ans", "years") : creerTraduire(langue)("an", "year")}`;
     case "jours":
       if (en) {
         return valeur > JOURS_EXERCICE
