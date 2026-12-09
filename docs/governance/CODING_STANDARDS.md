@@ -525,7 +525,9 @@ saisit à la main : l'écran montre un libellé français (par ex.
 `LIBELLES_NIVEAU_DIPLOME` de `packages/shared`) et propose une liste de choix
 plutôt qu'un champ d'identifiant. Un refus de l'API s'affiche avec son message
 précis (le code d'erreur sert au test, pas à l'utilisateur).
-Mise en page de droite à gauche : sans objet.
+Mise en page de droite à gauche (arabe) : propriétés CSS logiques, jamais `left`/`right`/`margin-left`
+(`apps/web/src/styles/rtl-css.test.ts`). Texte ajouté ou modifié : procédure de traduction es / ar dans
+`docs/workflows/RUNBOOK.md` (« Modifier ou ajouter un texte (traductions) »), rappel dans `AGENTS.md`.
 
 ## 7. Tests
 

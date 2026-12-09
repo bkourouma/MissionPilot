@@ -89,6 +89,63 @@ describe("catalogue es/ar", () => {
   });
 });
 
+describe("motifs à suffixe de pluriel (placeholder vide)", () => {
+  const motifs = {
+    "{0} jour{1}": "{0} día{1}",
+    "{0} ({1} mission{2})": "{0} ({1} misión{2})",
+    "Signé{0}": "Firmado{0}",
+    "Mission {0} introuvable": "Misión {0} no encontrada",
+    "Total : {0}": "Total: {0}",
+  };
+  const es = creerTraduire("es", { exact: { s: "s" }, motifs });
+  const ar = creerTraduire("ar", {
+    exact: { s: "" },
+    motifs: {
+      "{0} jour{1}": "{0}{1} يوم",
+      "{0} ({1} mission{2})": "{0} (المهام: {1}{2})",
+    },
+  });
+
+  it("un suffixe vide (singulier) est reconnu, comme le pluriel", () => {
+    expect(es("1 jour", "x")).toBe("1 día");
+    expect(es("3 jours", "x")).toBe("3 días");
+    expect(es("Alpha (1 mission)", "x")).toBe("Alpha (1 misión)");
+    expect(es("Alpha (3 missions)", "x")).toBe("Alpha (3 misións)");
+    expect(es("Signé", "x")).toBe("Firmado");
+  });
+
+  it("en arabe, le suffixe de pluriel capté (« s » ou vide) est neutralisé", () => {
+    expect(ar("1 jour", "x")).toBe("1 يوم");
+    expect(ar("3 jours", "x")).toBe("3 يوم");
+    expect(ar("Alpha (1 mission)", "x")).toBe("Alpha (المهام: 1)");
+    expect(ar("Alpha (3 missions)", "x")).toBe("Alpha (المهام: 3)");
+  });
+
+  it("un placeholder séparé par une espace exige toujours une valeur", () => {
+    expect(es("Mission  introuvable", "x")).toBe("x");
+    expect(es("Mission A introuvable", "x")).toBe("Misión A no encontrada");
+    expect(compilerMotif("Mission {0} introuvable").regex.test("Mission  introuvable")).toBe(false);
+  });
+
+  it("compilerMotif : *? seulement collé à un littéral ou en fin de gabarit", () => {
+    expect(compilerMotif("{0} jour{1}").regex.exec("1 jour")?.slice(1)).toEqual(["1", ""]);
+    expect(compilerMotif("{0} jour{1}").regex.exec("1 jours")?.slice(1)).toEqual(["1", "s"]);
+    expect(compilerMotif("{0}{1}").regex.exec("ab")?.slice(1)).toEqual(["a", "b"]);
+    expect(compilerMotif("{0} jour{1}").regex.test(" jour")).toBe(false);
+  });
+
+  it("priorité conservée : exact avant motif, motif le plus précis avant le plus large", () => {
+    const t = creerTraduire("es", {
+      exact: { "1 jour": "un día" },
+      motifs: { "{0} jour{1}": "{0} día{1}", "{0} jour{1} ouvré{2}": "{0} día{1} hábil{2}" },
+    });
+    expect(t("1 jour", "x")).toBe("un día");
+    expect(t("2 jours", "x")).toBe("2 días");
+    expect(t("1 jour ouvré", "x")).toBe("1 día hábil");
+    expect(t("2 jours ouvrés", "x")).toBe("2 días hábils");
+  });
+});
+
 describe("outils de catalogue", () => {
   it("compilerMotif ancre et capture", () => {
     const { regex, prefixe } = compilerMotif("Total : {0} {1}");

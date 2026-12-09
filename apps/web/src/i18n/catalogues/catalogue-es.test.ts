@@ -10,8 +10,8 @@ import {
 
 /**
  * Non-régression du catalogue espagnol (web et API) : forme, placeholders, scripts, espaces de bord
- * et couverture des chunks sources. Échoue tant que les vrais catalogues (et non la démonstration
- * d'une vingtaine d'entrées) ne sont pas produits par le lot de traduction.
+ * et couverture des chunks sources. Les textes ajoutés depuis l'extraction sont couverts par
+ * `fraicheur.test.ts`.
  */
 const SEUIL_EXACT = 98; // % minimal d'entrées exactes traduites (web et api séparément)
 const SEUIL_MOTIFS = 100; // % minimal de motifs traduits

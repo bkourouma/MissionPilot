@@ -1,0 +1,5 @@
+{
+  "commentaire": "Textes français volontairement non traduits dans le catalogue de la langue (texte identique dans la langue cible, sigle, chiffre). Cliquet : la liste ne doit jamais grandir sans raison ; une entrée devenue traduite doit être retirée. Écart initial mesuré : 0.",
+  "web": { "es": [], "ar": [] },
+  "api": { "es": [], "ar": [] }
+}

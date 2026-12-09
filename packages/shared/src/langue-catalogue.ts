@@ -32,7 +32,14 @@ function echapper(texte: string): string {
   return texte.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** Gabarit français → RegExp ancrée ; les placeholders capturent (paresseux), dans l'ordre du gabarit. */
+/**
+ * Gabarit français → RegExp ancrée ; les placeholders capturent (paresseux), dans l'ordre du gabarit.
+ *
+ * Un placeholder peut capter la chaîne vide (`*?`) quand il est collé à un caractère littéral non
+ * blanc qui le précède (`jour{1}`, `mission{2}` : suffixe de pluriel vide au singulier, « 1 jour »)
+ * ou quand il termine le gabarit ; ailleurs il exige au moins un caractère (`+?`), pour que
+ * `Mission {0} introuvable` ne reconnaisse pas « Mission  introuvable ».
+ */
 export function compilerMotif(gabarit: string): { regex: RegExp; prefixe: string } {
   let source = "";
   let dernier = 0;
@@ -40,8 +47,9 @@ export function compilerMotif(gabarit: string): { regex: RegExp; prefixe: string
   for (const m of gabarit.matchAll(PLACEHOLDER)) {
     const litteral = gabarit.slice(dernier, m.index);
     if (prefixe === null) prefixe = litteral;
-    source += echapper(litteral) + "([\\s\\S]+?)";
     dernier = (m.index ?? 0) + m[0].length;
+    const videPermis = /\S$/.test(litteral) || dernier === gabarit.length;
+    source += echapper(litteral) + (videPermis ? "([\\s\\S]*?)" : "([\\s\\S]+?)");
   }
   source += echapper(gabarit.slice(dernier));
   return { regex: new RegExp(`^${source}$`), prefixe: prefixe ?? gabarit };
