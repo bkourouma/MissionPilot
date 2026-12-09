@@ -41,6 +41,16 @@
   color: var(--mp-sur-nuit);
 }
 
+/* Menu de langue sur l'en-tête sombre : le bouton hérite de la couleur d'en-tête (le style par défaut
+   est un texte sombre sur fond transparent, illisible en nuit). */
+.mp-plateforme__entete .mp-langue__bouton {
+  border-color: var(--mp-sur-nuit-doux);
+  color: var(--mp-sur-nuit);
+}
+.mp-plateforme__entete .mp-langue__bouton:hover {
+  background: var(--mp-nuit-survol);
+}
+
 .mp-plateforme__marque {
   display: inline-flex;
   align-items: center;

@@ -118,7 +118,10 @@
 /* ---------- Tableaux et définitions ---------- */
 .mp-red-valeur {
   font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
+  /* break-word (et non anywhere) : la largeur minimale n'est pas réduite, un montant n'est donc
+     coupé au milieu des chiffres que s'il déborde vraiment ; isolate garde l'ordre en RTL. */
+  overflow-wrap: break-word;
+  unicode-bidi: isolate;
 }
 
 .mp-red-formule {

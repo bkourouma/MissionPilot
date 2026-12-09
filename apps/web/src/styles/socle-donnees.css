@@ -130,7 +130,18 @@
 /* ---------- Tableau ---------- */
 .mp-tableau {
   overflow-x: auto;
-  background: var(--mp-surface);
+  /* Ombres de défilement symétriques (propriétés logiques inutiles) : en RTL le défilement part du bord
+     droit, l'ombre indique qu'il reste des colonnes hors de vue de l'autre côté. */
+  background:
+    linear-gradient(to right, var(--mp-surface) 30%, transparent) 0 0 / 1.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--mp-surface) 30%, transparent) 100% 0 / 1.5rem 100% no-repeat
+      local,
+    radial-gradient(farthest-side at 0 50%, var(--mp-bordure-controle), transparent) 0 0 / 0.5rem
+      100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--mp-bordure-controle), transparent) 100% 0 /
+      0.5rem 100% no-repeat scroll,
+    var(--mp-surface);
+  scrollbar-width: thin;
   border: 1px solid var(--mp-bordure);
   border-radius: var(--mp-rayon-l);
 }

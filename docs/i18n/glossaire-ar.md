@@ -233,7 +233,7 @@ interdits.
 
 | Français | Anglais | Arabe | Note |
 | --- | --- | --- | --- |
-| mission | engagement | مهمة | Une prestation vendue à un client. À éviter : مشروع, تكليف |
+| mission | engagement | مهمة | Une prestation vendue à un client. À éviter : مشروع, تكليف. Pluriel de « mission » : المهمات (et non المهام, qui se lit « tâches » : séparation des tâches = فصل المهام) — décision recette R2, 2026-12-09 |
 | type de mission | engagement type | نوع المهمة | |
 | catalogue des types de missions | engagement catalogue | كتالوج أنواع المهام | |
 | fiche mission | engagement record | بطاقة المهمة | |
@@ -248,7 +248,7 @@ interdits.
 | rouvrir | reopen | إعادة الفتح | |
 | phase | phase | مرحلة | |
 | lot | work package | حزمة عمل | |
-| tâche | task | مهمة فرعية | À éviter : مهمة seul (réservé à « mission ») |
+| tâche | task | مهمة فرعية | À éviter : مهمة seul (réservé à « mission ») ; pluriel : المهام الفرعية (jamais « الالمهام », double article) ; « Mes tâches » : مهامي (libellé de page, recette R2) |
 | sous-tâche | subtask | مهمة فرعية دنيا | |
 | activité (interne) | activity | نشاط | Activité interne : نشاط داخلي |
 | jalon | milestone | محطة | Pluriel : محطات. À éviter : معلم (ambigu : « enseignant ») |
