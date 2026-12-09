@@ -58,7 +58,12 @@ describe("FournisseurLangue + T + useT avec le catalogue de démonstration", () 
     expect(ar).not.toBeNull();
   });
   it("es : texte traduit, motif, repli anglais (jamais le français)", () => {
-    const html = page("es", es);
+    // Le motif « Bienvenue, {0} » n'est pas dans le catalogue es complet : il est ajouté pour ce test.
+    const avecMotif: Catalogue = {
+      exact: es?.exact ?? {},
+      motifs: { ...es?.motifs, "Bienvenue, {0}": "Bienvenido, {0}" },
+    };
+    const html = page("es", avecMotif);
     expect(html).toContain("Guardar");
     expect(html).toContain("Bienvenido, Awa");
     expect(html).toContain("Unknown");
