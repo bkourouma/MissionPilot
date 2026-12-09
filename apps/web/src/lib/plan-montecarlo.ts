@@ -665,20 +665,21 @@ export function messageMonteCarlo(e: unknown, langue: Langue = "fr"): string {
 
 /** Phrase du résultat d'un rejeu : « identique » ou l'écart constaté. */
 export function messageRejeu(r: ReponseRejeu, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (r.identique) {
-      return `Identical replay: with the same seed, the same distributions and the same model version, the engine returns exactly the saved result (fingerprint ${r.empreinte_rejouee}).`;
-    }
-    if (r.empreinte_enregistree === r.empreinte_rejouee) {
-      return `Difference found: the fingerprints match (${r.empreinte_rejouee}) but the detailed replayed result differs from the saved one.`;
-    }
-    return `Difference found: saved fingerprint ${r.empreinte_enregistree}, replayed fingerprint ${r.empreinte_rejouee}.`;
-  }
+  const t = creerTraduire(langue);
   if (r.identique) {
-    return `Rejeu identique : avec la même graine, les mêmes lois et la même version du modèle, le moteur redonne exactement le résultat enregistré (empreinte ${r.empreinte_rejouee}).`;
+    return t(
+      `Rejeu identique : avec la même graine, les mêmes lois et la même version du modèle, le moteur redonne exactement le résultat enregistré (empreinte ${r.empreinte_rejouee}).`,
+      `Identical replay: with the same seed, the same distributions and the same model version, the engine returns exactly the saved result (fingerprint ${r.empreinte_rejouee}).`,
+    );
   }
   if (r.empreinte_enregistree === r.empreinte_rejouee) {
-    return `Écart constaté : les empreintes concordent (${r.empreinte_rejouee}) mais le résultat détaillé rejoué diffère de celui enregistré.`;
+    return t(
+      `Écart constaté : les empreintes concordent (${r.empreinte_rejouee}) mais le résultat détaillé rejoué diffère de celui enregistré.`,
+      `Difference found: the fingerprints match (${r.empreinte_rejouee}) but the detailed replayed result differs from the saved one.`,
+    );
   }
-  return `Écart constaté : empreinte enregistrée ${r.empreinte_enregistree}, empreinte rejouée ${r.empreinte_rejouee}.`;
+  return t(
+    `Écart constaté : empreinte enregistrée ${r.empreinte_enregistree}, empreinte rejouée ${r.empreinte_rejouee}.`,
+    `Difference found: saved fingerprint ${r.empreinte_enregistree}, replayed fingerprint ${r.empreinte_rejouee}.`,
+  );
 }

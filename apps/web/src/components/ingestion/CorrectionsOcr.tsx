@@ -53,7 +53,7 @@ export async function CorrectionsOcr({ corrections, devise = null }: Corrections
             entete: t("Poste", "Line item"),
             rendu: (c) => `${libellePosteEtat(c.code, langue)} — ${c.libelle}`,
           },
-          { cle: "page", entete: "Page", rendu: (c) => `p. ${c.page}` },
+          { cle: "page", entete: t("Page", "Page"), rendu: (c) => `p. ${c.page}` },
           {
             cle: "texte_lu",
             entete: t("Lu dans le document", "Read in the document"),

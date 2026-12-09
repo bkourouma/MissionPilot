@@ -20,14 +20,13 @@ export function libelleValidationModele(
   v: Pick<ResumeModele, "validation">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    if (!v.validation) return "Not approved";
-    const qui = v.validation.valideur_nom ?? "a manager";
-    return `Approved by ${qui} on ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`;
-  }
-  if (!v.validation) return "Non validée";
-  const qui = v.validation.valideur_nom ?? "un responsable";
-  return `Validée par ${qui} le ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`;
+  const t = creerTraduire(langue);
+  if (!v.validation) return t("Non validée", "Not approved");
+  const qui = v.validation.valideur_nom ?? t("un responsable", "a manager");
+  return t(
+    `Validée par ${qui} le ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`,
+    `Approved by ${qui} on ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`,
+  );
 }
 
 /**
@@ -49,15 +48,17 @@ export function messageVersionEnregistree(
   partageRetire: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    const baseEn = `Version ${version} saved: result computed by the engine, frozen and timestamped. ${TEXTE_REGLE_VALIDATION_MODELE_EN}`;
-    return partageRetire
-      ? `${baseEn} Sharing with the client was withdrawn: have everything approved, then share again.`
-      : baseEn;
-  }
-  const base = `Version ${version} enregistrée : résultat calculé par le moteur, figé et horodaté. ${TEXTE_REGLE_VALIDATION_MODELE}`;
+  const t = creerTraduire(langue);
+  const regle = t(TEXTE_REGLE_VALIDATION_MODELE, TEXTE_REGLE_VALIDATION_MODELE_EN);
+  const base = t(
+    `Version ${version} enregistrée : résultat calculé par le moteur, figé et horodaté. ${regle}`,
+    `Version ${version} saved: result computed by the engine, frozen and timestamped. ${regle}`,
+  );
   return partageRetire
-    ? `${base} Le partage au client a été retiré : faites tout valider, puis partagez de nouveau.`
+    ? t(
+        `${base} Le partage au client a été retiré : faites tout valider, puis partagez de nouveau.`,
+        `${base} Sharing with the client was withdrawn: have everything approved, then share again.`,
+      )
     : base;
 }
 

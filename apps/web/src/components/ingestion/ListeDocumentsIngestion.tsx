@@ -141,7 +141,11 @@ export function ListeDocumentsIngestion({
     },
   ];
   if (afficherUsage) {
-    colonnes.push({ cle: "usage", entete: "Usage", rendu: (d) => libelleUsage(d.usage, langue) });
+    colonnes.push({
+      cle: "usage",
+      entete: t("Usage", "Usage"),
+      rendu: (d) => libelleUsage(d.usage, langue),
+    });
   }
   colonnes.push(
     {
@@ -168,14 +172,14 @@ export function ListeDocumentsIngestion({
     },
     {
       cle: "pages",
-      entete: "Pages",
+      entete: t("Pages", "Pages"),
       alignement: "droite",
       rendu: (d) => (d.nb_pages === null ? "—" : String(d.nb_pages)),
     },
     { cle: "auteur", entete: t("Auteur", "Author"), rendu: (d) => d.cree_par.nom },
     {
       cle: "date",
-      entete: "Date",
+      entete: t("Date", "Date"),
       rendu: (d) => (d.cree_le ? formaterDateHeure(d.cree_le, undefined, langue) : "—"),
     },
   );

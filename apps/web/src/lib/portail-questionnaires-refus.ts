@@ -62,78 +62,80 @@ export function messageRefus(
   langue: Langue = "fr",
 ): string {
   const collectif = mode === "collectif";
-  if (langue !== "fr") return messageRefusEn(issue, collectif, moment, e);
+  const t = creerTraduire(langue);
   switch (issue) {
     case "reseau":
       return moment === "brouillon"
-        ? "Connexion perdue : vos réponses restent affichées dans cette page et seront enregistrées dès le retour du réseau. Ne fermez pas la page."
-        : "La connexion a été interrompue : l'envoi n'a peut-être pas abouti. Vérifiez votre réseau puis réessayez.";
+        ? t(
+            "Connexion perdue : vos réponses restent affichées dans cette page et seront enregistrées dès le retour du réseau. Ne fermez pas la page.",
+            "Connection lost: your responses stay displayed on this page and will be saved as soon as the network returns. Do not close the page.",
+          )
+        : t(
+            "La connexion a été interrompue : l'envoi n'a peut-être pas abouti. Vérifiez votre réseau puis réessayez.",
+            "The connection was interrupted: sending may not have succeeded. Check your network, then try again.",
+          );
     case "indisponible":
       return moment === "brouillon"
-        ? "Le service est momentanément indisponible : nouvelle tentative d'enregistrement dans quelques instants. Ne fermez pas la page."
-        : "Le service est momentanément indisponible. Réessayez dans quelques instants.";
+        ? t(
+            "Le service est momentanément indisponible : nouvelle tentative d'enregistrement dans quelques instants. Ne fermez pas la page.",
+            "The service is temporarily unavailable: saving will be retried in a few moments. Do not close the page.",
+          )
+        : t(
+            "Le service est momentanément indisponible. Réessayez dans quelques instants.",
+            "The service is temporarily unavailable. Try again in a few moments.",
+          );
     case "session":
-      return "Votre session a expiré : vos dernières réponses ne sont pas enregistrées. Reconnectez-vous dans un nouvel onglet, puis revenez sur cette page : vos réponses y sont toujours, choisissez « Enregistrer le brouillon ».";
+      return t(
+        "Votre session a expiré : vos dernières réponses ne sont pas enregistrées. Reconnectez-vous dans un nouvel onglet, puis revenez sur cette page : vos réponses y sont toujours, choisissez « Enregistrer le brouillon ».",
+        'Your session has expired: your latest responses are not saved. Sign in again in a new tab, then come back to this page: your responses are still here, choose "Save draft".',
+      );
     case "securite":
-      return "Votre cabinet demande d'activer la double authentification : rendez-vous dans « Sécurité » pour continuer.";
+      return t(
+        "Votre cabinet demande d'activer la double authentification : rendez-vous dans « Sécurité » pour continuer.",
+        'Your firm requires two-factor authentication to be enabled: go to "Security" to continue.',
+      );
     case "interdit":
-      return "Votre accès ne permet pas de répondre à ce questionnaire. Pour toute question, contactez votre interlocuteur au cabinet.";
+      return t(
+        "Votre accès ne permet pas de répondre à ce questionnaire. Pour toute question, contactez votre interlocuteur au cabinet.",
+        "Your access does not allow you to answer this questionnaire. For any question, contact your point of contact at the firm.",
+      );
     case "introuvable":
-      return "Ce questionnaire n'est plus accessible : il a pu être retiré par le cabinet.";
+      return t(
+        "Ce questionnaire n'est plus accessible : il a pu être retiré par le cabinet.",
+        "This questionnaire is no longer accessible: it may have been removed by the firm.",
+      );
     case "verrouille":
       return collectif
-        ? "La réponse de votre entreprise a déjà été envoyée : elle est verrouillée et ne peut plus être modifiée."
-        : "Vos réponses ont déjà été envoyées : elles sont verrouillées et ne peuvent plus être modifiées.";
+        ? t(
+            "La réponse de votre entreprise a déjà été envoyée : elle est verrouillée et ne peut plus être modifiée.",
+            "Your company's response has already been sent: it is locked and can no longer be edited.",
+          )
+        : t(
+            "Vos réponses ont déjà été envoyées : elles sont verrouillées et ne peuvent plus être modifiées.",
+            "Your responses have already been sent: they are locked and can no longer be edited.",
+          );
     case "clos":
-      return "Le cabinet a clos ce questionnaire : il n'accepte plus de réponse.";
+      return t(
+        "Le cabinet a clos ce questionnaire : il n'accepte plus de réponse.",
+        "The firm has closed this questionnaire: it no longer accepts responses.",
+      );
     case "echeance":
-      return "La date limite de ce questionnaire est dépassée : il n'accepte plus de réponse. Contactez votre interlocuteur au cabinet pour demander une prolongation.";
+      return t(
+        "La date limite de ce questionnaire est dépassée : il n'accepte plus de réponse. Contactez votre interlocuteur au cabinet pour demander une prolongation.",
+        "The due date of this questionnaire has passed: it no longer accepts responses. Contact your point of contact at the firm to request an extension.",
+      );
     case "invalide":
       return moment === "brouillon"
-        ? "Certaines réponses ont été refusées : corrigez les questions signalées pour les enregistrer."
-        : "Le questionnaire ne peut pas être envoyé en l'état : vérifiez les questions signalées.";
+        ? t(
+            "Certaines réponses ont été refusées : corrigez les questions signalées pour les enregistrer.",
+            "Some responses were rejected: correct the flagged questions to save them.",
+          )
+        : t(
+            "Le questionnaire ne peut pas être envoyé en l'état : vérifiez les questions signalées.",
+            "The questionnaire cannot be sent as is: check the flagged questions.",
+          );
     case "autre":
-      return e instanceof ErreurApi && e.message ? e.message : messageInattendu();
-  }
-}
-
-function messageRefusEn(
-  issue: IssueRefus,
-  collectif: boolean,
-  moment: "brouillon" | "envoi",
-  e?: unknown,
-): string {
-  switch (issue) {
-    case "reseau":
-      return moment === "brouillon"
-        ? "Connection lost: your responses stay displayed on this page and will be saved as soon as the network returns. Do not close the page."
-        : "The connection was interrupted: sending may not have succeeded. Check your network, then try again.";
-    case "indisponible":
-      return moment === "brouillon"
-        ? "The service is temporarily unavailable: saving will be retried in a few moments. Do not close the page."
-        : "The service is temporarily unavailable. Try again in a few moments.";
-    case "session":
-      return 'Your session has expired: your latest responses are not saved. Sign in again in a new tab, then come back to this page: your responses are still here, choose "Save draft".';
-    case "securite":
-      return 'Your firm requires two-factor authentication to be enabled: go to "Security" to continue.';
-    case "interdit":
-      return "Your access does not allow you to answer this questionnaire. For any question, contact your point of contact at the firm.";
-    case "introuvable":
-      return "This questionnaire is no longer accessible: it may have been removed by the firm.";
-    case "verrouille":
-      return collectif
-        ? "Your company's response has already been sent: it is locked and can no longer be edited."
-        : "Your responses have already been sent: they are locked and can no longer be edited.";
-    case "clos":
-      return "The firm has closed this questionnaire: it no longer accepts responses.";
-    case "echeance":
-      return "The due date of this questionnaire has passed: it no longer accepts responses. Contact your point of contact at the firm to request an extension.";
-    case "invalide":
-      return moment === "brouillon"
-        ? "Some responses were rejected: correct the flagged questions to save them."
-        : "The questionnaire cannot be sent as is: check the flagged questions.";
-    case "autre":
-      return e instanceof ErreurApi && e.message ? e.message : messageInattendu("en");
+      return e instanceof ErreurApi && e.message ? e.message : messageInattendu(langue);
   }
 }
 

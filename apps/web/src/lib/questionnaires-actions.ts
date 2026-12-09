@@ -52,22 +52,22 @@ export function actionsEnvoi(
     clore: ecrire && envoi.statut === "envoye",
     modifierReglages: ecrire && envoi.statut !== "clos",
   };
-  if (langue !== "fr") {
-    const raisonEn = c.missionCloturee
-      ? "Engagement closed: questionnaires remain viewable, but no sending, setting change or reminder is possible."
-      : !peutGererQuestionnaires(c.roles)
-        ? "Your role lets you view questionnaires, not send or remind them."
-        : envoi.statut === "clos"
-          ? "Questionnaire closed: no more entries or reminders."
-          : null;
-    return { ...a, raisonLectureSeule: raisonEn };
-  }
+  const t = creerTraduire(langue);
   const raisonLectureSeule = c.missionCloturee
-    ? "Mission clôturée : les questionnaires restent consultables, plus aucun envoi, réglage ni relance n'est possible."
+    ? t(
+        "Mission clôturée : les questionnaires restent consultables, plus aucun envoi, réglage ni relance n'est possible.",
+        "Engagement closed: questionnaires remain viewable, but no sending, setting change or reminder is possible.",
+      )
     : !peutGererQuestionnaires(c.roles)
-      ? "Votre rôle permet de consulter les questionnaires, pas de les envoyer ni de les relancer."
+      ? t(
+          "Votre rôle permet de consulter les questionnaires, pas de les envoyer ni de les relancer.",
+          "Your role lets you view questionnaires, not send or remind them.",
+        )
       : envoi.statut === "clos"
-        ? "Questionnaire clos : plus aucune saisie ni relance."
+        ? t(
+            "Questionnaire clos : plus aucune saisie ni relance.",
+            "Questionnaire closed: no more entries or reminders.",
+          )
         : null;
   return { ...a, raisonLectureSeule };
 }
@@ -121,23 +121,31 @@ export function rolesRepondant(c: { roles: readonly string[] }, langue: Langue =
  * invisible (uniforme), 403 rôle sans `questionnaire.gerer`.
  */
 export function messageRepondantsEligibles(e: unknown, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (!(e instanceof ErreurApi)) return "The list of respondents could not be loaded.";
-    if (e.statut === 409) return "Engagement closed: no more questionnaires can be sent.";
-    if (e.statut === 404) {
-      return "Engagement not found: it was removed, or you no longer have access to it.";
-    }
-    if (e.statut === 403) return "Your role does not allow preparing a questionnaire to be sent.";
-    return messageErreur(e);
+  const t = creerTraduire(langue);
+  if (!(e instanceof ErreurApi)) {
+    return t(
+      "La liste des répondants n'a pas pu être chargée.",
+      "The list of respondents could not be loaded.",
+    );
   }
-  if (!(e instanceof ErreurApi)) return "La liste des répondants n'a pas pu être chargée.";
   if (e.statut === 409) {
-    return "Mission clôturée : plus aucun envoi de questionnaire n'est possible.";
+    return t(
+      "Mission clôturée : plus aucun envoi de questionnaire n'est possible.",
+      "Engagement closed: no more questionnaires can be sent.",
+    );
   }
   if (e.statut === 404) {
-    return "Mission introuvable : elle a été retirée, ou vous n'y avez plus accès.";
+    return t(
+      "Mission introuvable : elle a été retirée, ou vous n'y avez plus accès.",
+      "Engagement not found: it was removed, or you no longer have access to it.",
+    );
   }
-  if (e.statut === 403) return "Votre rôle ne permet pas de préparer l'envoi d'un questionnaire.";
+  if (e.statut === 403) {
+    return t(
+      "Votre rôle ne permet pas de préparer l'envoi d'un questionnaire.",
+      "Your role does not allow preparing a questionnaire to be sent.",
+    );
+  }
   return messageErreur(e);
 }
 
@@ -148,18 +156,20 @@ export const TITRE_AUCUN_REPONDANT_EN = "No eligible respondent: first invite cl
 
 /** Explication de l'état vide, selon le droit d'inviter au portail (`portail.gerer`). */
 export function aideAucunRepondant(peutInviter: boolean, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    const rule =
-      "Only active executives and contributors of the client portal of a non-archived client can respond; investors and deactivated accounts are not offered.";
-    return peutInviter
-      ? `${rule} Invite them from the "Client portal" tab of the client record, then refresh the list.`
-      : `${rule} Portal invitations are handled by the partner, the engagement director or the engagement manager: ask them to invite the respondents, then refresh the list.`;
-  }
-  const regle =
-    "Seuls les dirigeants et contributeurs actifs du portail d'un client non archivé répondent ; les investisseurs et les comptes désactivés ne sont pas proposés.";
+  const t = creerTraduire(langue);
+  const regle = t(
+    "Seuls les dirigeants et contributeurs actifs du portail d'un client non archivé répondent ; les investisseurs et les comptes désactivés ne sont pas proposés.",
+    "Only active executives and contributors of the client portal of a non-archived client can respond; investors and deactivated accounts are not offered.",
+  );
   return peutInviter
-    ? `${regle} Invitez-les depuis l'onglet « Portail client » de la fiche du client, puis actualisez la liste.`
-    : `${regle} L'invitation au portail revient à l'associé, au directeur ou au chef de mission : demandez-leur d'inviter les répondants, puis actualisez la liste.`;
+    ? t(
+        `${regle} Invitez-les depuis l'onglet « Portail client » de la fiche du client, puis actualisez la liste.`,
+        `${regle} Invite them from the "Client portal" tab of the client record, then refresh the list.`,
+      )
+    : t(
+        `${regle} L'invitation au portail revient à l'associé, au directeur ou au chef de mission : demandez-leur d'inviter les répondants, puis actualisez la liste.`,
+        `${regle} Portal invitations are handled by the partner, the engagement director or the engagement manager: ask them to invite the respondents, then refresh the list.`,
+      );
 }
 
 /** Ne garde de la saisie que les répondants encore proposés (après actualisation de la liste). */

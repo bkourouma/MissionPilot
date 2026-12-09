@@ -170,35 +170,20 @@ export function transitionsStatut(
   s: StatutTacheCollaboration,
   langue: Langue = "fr",
 ): { cible: StatutTacheCollaboration; libelle: string }[] {
-  if (langue !== "fr") {
-    switch (s) {
-      case "a_faire":
-        return [
-          { cible: "en_cours", libelle: "Start" },
-          { cible: "fait", libelle: "Mark as done" },
-        ];
-      case "en_cours":
-        return [
-          { cible: "fait", libelle: "Mark as done" },
-          { cible: "a_faire", libelle: "Back to to do" },
-        ];
-      case "fait":
-        return [{ cible: "a_faire", libelle: "Reopen" }];
-    }
-  }
+  const t = creerTraduire(langue);
   switch (s) {
     case "a_faire":
       return [
-        { cible: "en_cours", libelle: "Commencer" },
-        { cible: "fait", libelle: "Marquer comme faite" },
+        { cible: "en_cours", libelle: t("Commencer", "Start") },
+        { cible: "fait", libelle: t("Marquer comme faite", "Mark as done") },
       ];
     case "en_cours":
       return [
-        { cible: "fait", libelle: "Marquer comme faite" },
-        { cible: "a_faire", libelle: "Remettre à faire" },
+        { cible: "fait", libelle: t("Marquer comme faite", "Mark as done") },
+        { cible: "a_faire", libelle: t("Remettre à faire", "Back to to do") },
       ];
     case "fait":
-      return [{ cible: "a_faire", libelle: "Rouvrir" }];
+      return [{ cible: "a_faire", libelle: t("Rouvrir", "Reopen") }];
   }
 }
 
@@ -369,10 +354,9 @@ export function pastilleTaches(ouvertes: number | null): string | null {
 
 export function libellePastilleTaches(ouvertes: number | null, langue: Langue = "fr"): string {
   if (ouvertes === null || ouvertes <= 0) return "";
-  if (langue !== "fr") {
-    if (ouvertes > 9) return "more than 9 open tasks";
-    return ouvertes === 1 ? "1 open task" : `${ouvertes} open tasks`;
-  }
-  if (ouvertes > 9) return "plus de 9 tâches ouvertes";
-  return ouvertes === 1 ? "1 tâche ouverte" : `${ouvertes} tâches ouvertes`;
+  const t = creerTraduire(langue);
+  if (ouvertes > 9) return t("plus de 9 tâches ouvertes", "more than 9 open tasks");
+  return ouvertes === 1
+    ? t("1 tâche ouverte", "1 open task")
+    : t(`${ouvertes} tâches ouvertes`, `${ouvertes} open tasks`);
 }

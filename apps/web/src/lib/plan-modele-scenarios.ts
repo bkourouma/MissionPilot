@@ -219,12 +219,17 @@ export function libelleAlerte(code: string, langue: Langue = "fr"): string {
 
 /** « Critique — Trésorerie négative en 2028 (année 2) : −1 200 000 FCFA, seuil 0 FCFA. » */
 export function texteAlerte(a: AlertePlan, devise: Devise, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    const graviteEn = GRAVITE_LIBELLES_EN[a.gravite] ?? "Alert";
-    return `${graviteEn} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${formaterMontantMineur(a.montant, devise, langue)}, threshold ${formaterMontantMineur(a.seuil, devise, langue)}.`;
-  }
-  const gravite = GRAVITE_LIBELLES[a.gravite] ?? "Alerte";
-  return `${gravite} — ${libelleAlerte(a.code)} en ${a.exercice} (année ${a.annee}) : ${formaterMontantMineur(a.montant, devise, langue)}, seuil ${formaterMontantMineur(a.seuil, devise, langue)}.`;
+  const t = creerTraduire(langue);
+  const gravite = t(
+    GRAVITE_LIBELLES[a.gravite] ?? "Alerte",
+    GRAVITE_LIBELLES_EN[a.gravite] ?? "Alert",
+  );
+  const montant = formaterMontantMineur(a.montant, devise, langue);
+  const seuil = formaterMontantMineur(a.seuil, devise, langue);
+  return t(
+    `${gravite} — ${libelleAlerte(a.code, langue)} en ${a.exercice} (année ${a.annee}) : ${montant}, seuil ${seuil}.`,
+    `${gravite} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${montant}, threshold ${seuil}.`,
+  );
 }
 
 /** Alertes de chaque scénario, base d'abord (les scénarios sans alerte sont omis). */
@@ -262,11 +267,18 @@ export function resumeAlertes(
 ): string {
   const base = r.base.alertes.length;
   const critiques = r.base.alertes.filter((a) => a.gravite === "critique").length;
-  if (langue !== "fr") {
-    if (base === 0) return "No alerts in the base scenario.";
-    return `${base} alert${base > 1 ? "s" : ""} in the base scenario, including ${critiques} critical.`;
-  }
-  if (base === 0) return "Aucune alerte dans le scénario de base.";
+  const t = creerTraduire(langue);
+  if (base === 0)
+    return t("Aucune alerte dans le scénario de base.", "No alerts in the base scenario.");
   const s = base > 1 ? "s" : "";
-  return `${base} alerte${s} dans le scénario de base, dont ${critiques} critique${critiques > 1 ? "s" : ""}.`;
+  // Plus d'une alerte critique implique plus d'une alerte.
+  return critiques > 1
+    ? t(
+        `${base} alertes dans le scénario de base, dont ${critiques} critiques.`,
+        `${base} alerts in the base scenario, including ${critiques} critical.`,
+      )
+    : t(
+        `${base} alerte${s} dans le scénario de base, dont ${critiques} critique.`,
+        `${base} alert${s} in the base scenario, including ${critiques} critical.`,
+      );
 }

@@ -72,8 +72,14 @@ export const ETAPE_LIBELLES_EN: Record<EtapeOpportunite, string> = {
   negociation: "Negotiation",
 };
 
-export const libelleEtape = (e: EtapeOpportunite, langue: Langue = "fr") =>
-  creerTraduire(langue)(ETAPE_LIBELLES[e], ETAPE_LIBELLES_EN[e]);
+export const libelleEtape = (e: EtapeOpportunite, langue: Langue = "fr") => {
+  const t = creerTraduire(langue);
+  // « Qualification » s'écrit de même en anglais : l'extracteur ignore une paire identique dans une
+  // table ; écrite ici, elle entre au catalogue es / ar.
+  return e === "qualification"
+    ? t("Qualification", "Qualification")
+    : t(ETAPE_LIBELLES[e], ETAPE_LIBELLES_EN[e]);
+};
 
 export const OPTIONS_ETAPES = ETAPES_OPPORTUNITE.map((e) => ({
   valeur: e,

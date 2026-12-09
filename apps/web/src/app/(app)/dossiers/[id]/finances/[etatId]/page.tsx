@@ -170,7 +170,7 @@ export default async function PageEtat({
           colonnes={[
             {
               cle: "section",
-              entete: "Section",
+              entete: t("Section", "Section"),
               rendu: (l) => libelleSectionEtat(l.section, langue),
             },
             {

@@ -125,21 +125,24 @@ function bornesNombre(
   unite?: string,
   langue: Langue = "fr",
 ): string {
+  const t = creerTraduire(langue);
   const u = unite ? `${NBSP}${unite}` : "";
-  if (langue !== "fr") {
-    if (min !== undefined && max !== undefined) {
-      return `The value must be between ${formaterNombre(min, 4, langue)} and ${formaterNombre(max, 4, langue)}${u}.`;
-    }
-    if (min !== undefined)
-      return `The value must be at least ${formaterNombre(min, 4, langue)}${u}.`;
-    return `The value must be at most ${formaterNombre(max, 4, langue)}${u}.`;
-  }
   if (min !== undefined && max !== undefined) {
-    return `La valeur doit être comprise entre ${formaterNombre(min, 4, langue)} et ${formaterNombre(max, 4, langue)}${u}.`;
+    return t(
+      `La valeur doit être comprise entre ${formaterNombre(min, 4, langue)} et ${formaterNombre(max, 4, langue)}${u}.`,
+      `The value must be between ${formaterNombre(min, 4, langue)} and ${formaterNombre(max, 4, langue)}${u}.`,
+    );
   }
-  if (min !== undefined)
-    return `La valeur doit être d'au moins ${formaterNombre(min, 4, langue)}${u}.`;
-  return `La valeur doit être d'au plus ${formaterNombre(max, 4, langue)}${u}.`;
+  if (min !== undefined) {
+    return t(
+      `La valeur doit être d'au moins ${formaterNombre(min, 4, langue)}${u}.`,
+      `The value must be at least ${formaterNombre(min, 4, langue)}${u}.`,
+    );
+  }
+  return t(
+    `La valeur doit être d'au plus ${formaterNombre(max, 4, langue)}${u}.`,
+    `The value must be at most ${formaterNombre(max, 4, langue)}${u}.`,
+  );
 }
 
 function bornesDate(
@@ -147,18 +150,23 @@ function bornesDate(
   max: string | undefined,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    if (min && max) {
-      return `The date must be between ${formaterDate(min, undefined, langue)} and ${formaterDate(max, undefined, langue)}.`;
-    }
-    if (min) return `The date must be ${formaterDate(min, undefined, langue)} or later.`;
-    return `The date must be ${formaterDate(max, undefined, langue)} or earlier.`;
-  }
+  const t = creerTraduire(langue);
   if (min && max) {
-    return `La date doit être comprise entre le ${formaterDate(min, undefined, langue)} et le ${formaterDate(max, undefined, langue)}.`;
+    return t(
+      `La date doit être comprise entre le ${formaterDate(min, undefined, langue)} et le ${formaterDate(max, undefined, langue)}.`,
+      `The date must be between ${formaterDate(min, undefined, langue)} and ${formaterDate(max, undefined, langue)}.`,
+    );
   }
-  if (min) return `La date doit être le ${formaterDate(min, undefined, langue)} ou après.`;
-  return `La date doit être le ${formaterDate(max, undefined, langue)} ou avant.`;
+  if (min) {
+    return t(
+      `La date doit être le ${formaterDate(min, undefined, langue)} ou après.`,
+      `The date must be ${formaterDate(min, undefined, langue)} or later.`,
+    );
+  }
+  return t(
+    `La date doit être le ${formaterDate(max, undefined, langue)} ou avant.`,
+    `The date must be ${formaterDate(max, undefined, langue)} or earlier.`,
+  );
 }
 
 function lireChoixMultiple(
@@ -513,31 +521,30 @@ export function reconcilier(
 // --- Contrôle avant l'envoi ----------------------------------------------------------------
 
 function messageObligatoire(q: QuestionQuestionnaire, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    switch (q.type) {
-      case "likert":
-      case "choix_unique":
-      case "oui_non":
-        return "This question is required: choose a response.";
-      case "choix_multiple":
-        return "This question is required: select at least one choice.";
-      case "date":
-        return "This question is required: enter a date.";
-      default:
-        return "This question is required: enter a response.";
-    }
-  }
+  const t = creerTraduire(langue);
   switch (q.type) {
     case "likert":
     case "choix_unique":
     case "oui_non":
-      return "Cette question est obligatoire : choisissez une réponse.";
+      return t(
+        "Cette question est obligatoire : choisissez une réponse.",
+        "This question is required: choose a response.",
+      );
     case "choix_multiple":
-      return "Cette question est obligatoire : cochez au moins un choix.";
+      return t(
+        "Cette question est obligatoire : cochez au moins un choix.",
+        "This question is required: select at least one choice.",
+      );
     case "date":
-      return "Cette question est obligatoire : indiquez une date.";
+      return t(
+        "Cette question est obligatoire : indiquez une date.",
+        "This question is required: enter a date.",
+      );
     default:
-      return "Cette question est obligatoire : renseignez une réponse.";
+      return t(
+        "Cette question est obligatoire : renseignez une réponse.",
+        "This question is required: enter a response.",
+      );
   }
 }
 
@@ -582,70 +589,72 @@ export function erreursAvantEnvoi(
 
 /** Aide sous un champ, construite d'après la question (bornes, nombre de choix, longueur). */
 export function aideChamp(q: QuestionQuestionnaire, langue: Langue = "fr"): string | null {
-  if (langue !== "fr") return aideChampEn(q);
+  const t = creerTraduire(langue);
   switch (q.type) {
     case "choix_multiple": {
       const min = q.minSelections ?? 1;
       const max = q.maxSelections ?? q.options.length;
-      if (min === max) return `Cochez ${min} choix.`;
-      if (min > 1) return `Cochez entre ${min} et ${max} choix.`;
-      return max < q.options.length ? `Cochez ${max} choix au plus.` : "Plusieurs choix possibles.";
-    }
-    case "numerique": {
-      if (q.min === undefined && q.max === undefined) {
-        const nature = q.entier ? "Nombre entier" : "Nombre, décimales séparées par une virgule";
-        return q.unite ? `${nature} ; unité : ${q.unite}.` : `${nature}.`;
-      }
-      const u = q.unite ? `${NBSP}${q.unite}` : "";
-      if (q.min !== undefined && q.max !== undefined) {
-        return `Entre ${formaterNombre(q.min, 4, langue)} et ${formaterNombre(q.max, 4, langue)}${u}${q.entier ? ", nombre entier" : ""}.`;
-      }
-      return q.min !== undefined
-        ? `Au moins ${formaterNombre(q.min, 4, langue)}${u}.`
-        : `Au plus ${formaterNombre(q.max, 4, langue)}${u}.`;
-    }
-    case "date":
-      if (q.min && q.max)
-        return `Entre le ${formaterDate(q.min, undefined, langue)} et le ${formaterDate(q.max, undefined, langue)}.`;
-      if (q.min) return `À partir du ${formaterDate(q.min, undefined, langue)}.`;
-      if (q.max) return `Jusqu'au ${formaterDate(q.max, undefined, langue)}.`;
-      return null;
-    default:
-      return null;
-  }
-}
-
-function aideChampEn(q: QuestionQuestionnaire): string | null {
-  const l: Langue = "en";
-  switch (q.type) {
-    case "choix_multiple": {
-      const min = q.minSelections ?? 1;
-      const max = q.maxSelections ?? q.options.length;
-      if (min === max) return `Select ${min} choices.`;
-      if (min > 1) return `Select between ${min} and ${max} choices.`;
+      if (min === max) return t(`Cochez ${min} choix.`, `Select ${min} choices.`);
+      if (min > 1)
+        return t(
+          `Cochez entre ${min} et ${max} choix.`,
+          `Select between ${min} and ${max} choices.`,
+        );
       return max < q.options.length
-        ? `Select ${max} choices at most.`
-        : "Several choices possible.";
+        ? t(`Cochez ${max} choix au plus.`, `Select ${max} choices at most.`)
+        : t("Plusieurs choix possibles.", "Several choices possible.");
     }
     case "numerique": {
       if (q.min === undefined && q.max === undefined) {
-        const nature = q.entier ? "Whole number" : "Number, decimals separated by a period";
-        return q.unite ? `${nature}; unit: ${q.unite}.` : `${nature}.`;
+        const nature = q.entier
+          ? t("Nombre entier", "Whole number")
+          : t(
+              "Nombre, décimales séparées par une virgule",
+              "Number, decimals separated by a period",
+            );
+        return q.unite
+          ? t(`${nature} ; unité : ${q.unite}.`, `${nature}; unit: ${q.unite}.`)
+          : `${nature}.`;
       }
       const u = q.unite ? `${NBSP}${q.unite}` : "";
       if (q.min !== undefined && q.max !== undefined) {
-        return `Between ${formaterNombre(q.min, 4, l)} and ${formaterNombre(q.max, 4, l)}${u}${q.entier ? ", whole number" : ""}.`;
+        return q.entier
+          ? t(
+              `Entre ${formaterNombre(q.min, 4, langue)} et ${formaterNombre(q.max, 4, langue)}${u}, nombre entier.`,
+              `Between ${formaterNombre(q.min, 4, langue)} and ${formaterNombre(q.max, 4, langue)}${u}, whole number.`,
+            )
+          : t(
+              `Entre ${formaterNombre(q.min, 4, langue)} et ${formaterNombre(q.max, 4, langue)}${u}.`,
+              `Between ${formaterNombre(q.min, 4, langue)} and ${formaterNombre(q.max, 4, langue)}${u}.`,
+            );
       }
       return q.min !== undefined
-        ? `At least ${formaterNombre(q.min, 4, l)}${u}.`
-        : `At most ${formaterNombre(q.max, 4, l)}${u}.`;
+        ? t(
+            `Au moins ${formaterNombre(q.min, 4, langue)}${u}.`,
+            `At least ${formaterNombre(q.min, 4, langue)}${u}.`,
+          )
+        : t(
+            `Au plus ${formaterNombre(q.max, 4, langue)}${u}.`,
+            `At most ${formaterNombre(q.max, 4, langue)}${u}.`,
+          );
     }
     case "date":
       if (q.min && q.max) {
-        return `Between ${formaterDate(q.min, undefined, l)} and ${formaterDate(q.max, undefined, l)}.`;
+        return t(
+          `Entre le ${formaterDate(q.min, undefined, langue)} et le ${formaterDate(q.max, undefined, langue)}.`,
+          `Between ${formaterDate(q.min, undefined, langue)} and ${formaterDate(q.max, undefined, langue)}.`,
+        );
       }
-      if (q.min) return `From ${formaterDate(q.min, undefined, l)}.`;
-      if (q.max) return `Until ${formaterDate(q.max, undefined, l)}.`;
+      if (q.min)
+        return t(
+          `À partir du ${formaterDate(q.min, undefined, langue)}.`,
+          `From ${formaterDate(q.min, undefined, langue)}.`,
+        );
+      if (q.max)
+        return t(
+          `Jusqu'au ${formaterDate(q.max, undefined, langue)}.`,
+          `Until ${formaterDate(q.max, undefined, langue)}.`,
+        );
       return null;
     default:
       return null;

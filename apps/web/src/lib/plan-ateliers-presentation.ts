@@ -75,14 +75,21 @@ export function formaterCentiemes(n: number | null | undefined, langue: Langue =
 
 /** Phrase de participation pendant l'atelier. */
 export function phraseParticipation(p: ParticipationAtelier, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (p.ayant_contribue === null)
-      return `${p.invites} ${p.invites > 1 ? "people" : "person"} invited.`;
-    return `${p.ayant_contribue} ${p.ayant_contribue > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.taux_centiemes_pourcent, langue)}).`;
+  const t = creerTraduire(langue);
+  const i = p.invites;
+  if (p.ayant_contribue === null) {
+    return i > 1
+      ? t(`${i} personnes invitées.`, `${i} people invited.`)
+      : t(`${i} personne invitée.`, `${i} person invited.`);
   }
-  if (p.ayant_contribue === null)
-    return `${p.invites} personne${p.invites > 1 ? "s" : ""} invitée${p.invites > 1 ? "s" : ""}.`;
-  return `${p.ayant_contribue} participant${p.ayant_contribue > 1 ? "s" : ""} sur ${p.invites} invité${p.invites > 1 ? "s" : ""} (${formaterTauxCentiemes(p.taux_centiemes_pourcent)}).`;
+  const c = p.ayant_contribue;
+  const participants =
+    c > 1 ? t(`${c} participants`, `${c} participants`) : t(`${c} participant`, `${c} participant`);
+  const invites =
+    i > 1
+      ? t(`sur ${i} invités`, `out of ${i} invited`)
+      : t(`sur ${i} invité`, `out of ${i} invited`);
+  return `${participants} ${invites} (${formaterTauxCentiemes(p.taux_centiemes_pourcent, langue)}).`;
 }
 
 export const libelleOption = (

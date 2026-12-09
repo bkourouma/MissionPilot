@@ -53,14 +53,17 @@ export interface NotationsProposees {
 
 /** « Version 2 de « Notation de compétitivité », publiée le 12/03/2027 ». */
 export function libelleNotation(n: NotationPubliee, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    const dateEn = n.publiee_le
-      ? `, published on ${formaterDate(n.publiee_le, "UTC", langue)}`
-      : "";
-    return `Version ${n.numero} of \u201c${n.mission_intitule}\u201d${dateEn}`;
-  }
-  const date = n.publiee_le ? `, publiée le ${formaterDate(n.publiee_le, undefined, langue)}` : "";
-  return `Version ${n.numero} de « ${n.mission_intitule} »${date}`;
+  const t = creerTraduire(langue);
+  const date = n.publiee_le
+    ? t(
+        `, publiée le ${formaterDate(n.publiee_le, undefined, langue)}`,
+        `, published on ${formaterDate(n.publiee_le, undefined, langue)}`,
+      )
+    : "";
+  return t(
+    `Version ${n.numero} de « ${n.mission_intitule} »${date}`,
+    `Version ${n.numero} of \u201c${n.mission_intitule}\u201d${date}`,
+  );
 }
 
 /** « 72,5 sur 100 — Classe B — Avancé », ou « Score non calculable » si non notable. */

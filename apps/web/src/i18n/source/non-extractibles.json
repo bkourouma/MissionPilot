@@ -731,8 +731,8 @@
   },
   {
     "fichier": "apps/web/src/lib/cabinet.ts",
-    "ligne": 148,
-    "source": "creerTraduire(langue)(j.nom, JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom)"
+    "ligne": 138,
+    "source": "creerTraduire(langue)(j.nom, j.nomEn)"
   },
   {
     "fichier": "apps/web/src/lib/canaux-libelles.ts",
@@ -751,8 +751,8 @@
   },
   {
     "fichier": "apps/web/src/lib/copilote.ts",
-    "ligne": 128,
-    "source": "creerTraduire(langue)(s.texte, SUGGESTIONS_EN[i] ?? s.texte)"
+    "ligne": 141,
+    "source": "creerTraduire(langue)(s.texte, s.texteEn)"
   },
   {
     "fichier": "apps/web/src/lib/creances.ts",
@@ -771,17 +771,17 @@
   },
   {
     "fichier": "apps/web/src/lib/evaluations-openrouter.ts",
-    "ligne": 499,
+    "ligne": 493,
     "source": "creerTraduire(langue)( `${formaterNombre(n, 0, langue)} ${pluriel(n, \"cas évalué\", \"cas évalués\")} sur ${formaterNombre(d.cas_total, 0, langue)}`, `${formaterNo"
   },
   {
     "fichier": "apps/web/src/lib/evaluations-openrouter.ts",
-    "ligne": 512,
+    "ligne": 506,
     "source": "creerTraduire(langue)( `${formaterNombre(n, 0, langue)} ${pluriel(n, \"cas réussi\", \"cas réussis\")} sur ${formaterNombre(d.cas_total, 0, langue)}`, `${formaterNo"
   },
   {
     "fichier": "apps/web/src/lib/evaluations-openrouter.ts",
-    "ligne": 524,
+    "ligne": 518,
     "source": "creerTraduire(langue)( `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, \"régression\", \"régressions\")}`, `${formaterNombre(regressions, 0, langu"
   },
   {
@@ -1041,7 +1041,7 @@
   },
   {
     "fichier": "apps/web/src/lib/plan-modele-scenarios.ts",
-    "ligne": 247,
+    "ligne": 252,
     "source": "creerTraduire(langue)( `Scénario ${libelleScenario(scenario, langue).toLowerCase()} : ${n} alerte${n > 1 ? \"s\" : \"\"}${critique ? \", dont des alertes critiques\" "
   },
   {
@@ -1125,11 +1125,6 @@
     "source": "creerTraduire(langue)(l.libelle, l.libelleEn ?? l.libelle)"
   },
   {
-    "fichier": "apps/web/src/lib/questionnaires-libelles.ts",
-    "ligne": 181,
-    "source": "creerTraduire(langue)( [ e.envoye_le ? `envoyé le ${formaterDateHeure(e.envoye_le, undefined, langue)}` : `créé le ${formaterDateHeure(e.cree_le, undefined, lan"
-  },
-  {
     "fichier": "apps/web/src/lib/redressement-cloture.ts",
     "ligne": 178,
     "source": "creerTraduire(langue)( RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code, CONTROLES_EN[code] ?? code, )"
@@ -1166,12 +1161,12 @@
   },
   {
     "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 363,
+    "ligne": 369,
     "source": "creerTraduire(langue)( `${s.rejetee} rejetée${s.rejetee > 1 ? \"s\" : \"\"}`, `${s.rejetee} rejected`, )"
   },
   {
     "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 369,
+    "ligne": 375,
     "source": "creerTraduire(langue)( `${s.demandee} attendue${s.demandee > 1 ? \"s\" : \"\"}`, `${s.demandee} awaited`, )"
   },
   {

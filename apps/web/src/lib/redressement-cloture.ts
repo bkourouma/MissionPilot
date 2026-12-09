@@ -287,14 +287,20 @@ export function messageClotureIncomplete(
   manquants: readonly string[],
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    if (manquants.length === 0)
-      return "The review is incomplete: blocking checks remain to be satisfied.";
-    return `The review is incomplete. Blocking checks to satisfy: ${manquants.map((m) => libelleControle(m, "en")).join("; ")}.`;
-  }
+  const t = creerTraduire(langue);
   if (manquants.length === 0)
-    return "Le bilan est incomplet : des contrôles bloquants restent à satisfaire.";
-  return `Le bilan est incomplet. Contrôles bloquants à satisfaire : ${manquants.map((m) => libelleControle(m)).join(" ; ")}.`;
+    return t(
+      "Le bilan est incomplet : des contrôles bloquants restent à satisfaire.",
+      "The review is incomplete: blocking checks remain to be satisfied.",
+    );
+  // Séparateur de liste : espace avant le point-virgule en français seulement (typographie).
+  const liste = manquants
+    .map((m) => libelleControle(m, langue))
+    .join(langue === "fr" ? " ; " : "; ");
+  return t(
+    `Le bilan est incomplet. Contrôles bloquants à satisfaire : ${liste}.`,
+    `The review is incomplete. Blocking checks to satisfy: ${liste}.`,
+  );
 }
 
 /** Vrai quand le bilan ne reflète plus l'état du dossier (il faut en établir un nouveau). */

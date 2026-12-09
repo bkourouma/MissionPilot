@@ -91,47 +91,44 @@ export function texteSauvegarde(
   fuseau = "Africa/Abidjan",
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    switch (etat) {
-      case "a_jour":
-        return derniereSauvegarde
-          ? `Draft saved on ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`
-          : "No changes to save.";
-      case "modifie":
-        return "Changes waiting to be saved…";
-      case "enregistrement":
-        return "Saving the draft…";
-      case "hors_ligne":
-        return "Connection lost: automatic retry as soon as the network returns.";
-      case "indisponible":
-        return "Service temporarily unavailable: automatic retry.";
-      case "session":
-        return "Session expired: sign in again to save.";
-      case "refuse":
-        return "Some responses are not saved: correct the flagged questions.";
-      case "bloque":
-        return "Entry impossible: this questionnaire no longer accepts changes.";
-    }
-  }
+  const t = creerTraduire(langue);
   switch (etat) {
     case "a_jour":
       return derniereSauvegarde
-        ? `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`
-        : "Aucune modification à enregistrer.";
+        ? t(
+            `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`,
+            `Draft saved on ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`,
+          )
+        : t("Aucune modification à enregistrer.", "No changes to save.");
     case "modifie":
-      return "Modifications en attente d'enregistrement…";
+      return t("Modifications en attente d'enregistrement…", "Changes waiting to be saved…");
     case "enregistrement":
-      return "Enregistrement du brouillon…";
+      return t("Enregistrement du brouillon…", "Saving the draft…");
     case "hors_ligne":
-      return "Connexion perdue : nouvel essai automatique dès le retour du réseau.";
+      return t(
+        "Connexion perdue : nouvel essai automatique dès le retour du réseau.",
+        "Connection lost: automatic retry as soon as the network returns.",
+      );
     case "indisponible":
-      return "Service momentanément indisponible : nouvel essai automatique.";
+      return t(
+        "Service momentanément indisponible : nouvel essai automatique.",
+        "Service temporarily unavailable: automatic retry.",
+      );
     case "session":
-      return "Session expirée : reconnectez-vous pour enregistrer.";
+      return t(
+        "Session expirée : reconnectez-vous pour enregistrer.",
+        "Session expired: sign in again to save.",
+      );
     case "refuse":
-      return "Certaines réponses ne sont pas enregistrées : corrigez les questions signalées.";
+      return t(
+        "Certaines réponses ne sont pas enregistrées : corrigez les questions signalées.",
+        "Some responses are not saved: correct the flagged questions.",
+      );
     case "bloque":
-      return "Saisie impossible : ce questionnaire n'accepte plus de modification.";
+      return t(
+        "Saisie impossible : ce questionnaire n'accepte plus de modification.",
+        "Entry impossible: this questionnaire no longer accepts changes.",
+      );
   }
 }
 
@@ -145,40 +142,29 @@ export function annonceVisibilite(
   masquees: number,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    const partiesEn: string[] = [];
-    if (apparues > 0) {
-      partiesEn.push(
-        apparues === 1 ? "A new question is displayed" : `${apparues} new questions are displayed`,
-      );
-    }
-    if (masquees > 0) {
-      partiesEn.push(
-        masquees === 1
-          ? "a question is no longer displayed"
-          : `${masquees} questions are no longer displayed`,
-      );
-    }
-    if (partiesEn.length === 0) return "";
-    const phraseEn = partiesEn.join(" and ");
-    return `${phraseEn.charAt(0).toUpperCase()}${phraseEn.slice(1)}.`;
-  }
+  const t = creerTraduire(langue);
   const parties: string[] = [];
   if (apparues > 0) {
     parties.push(
       apparues === 1
-        ? "Une nouvelle question est affichée"
-        : `${apparues} nouvelles questions sont affichées`,
+        ? t("Une nouvelle question est affichée", "A new question is displayed")
+        : t(
+            `${apparues} nouvelles questions sont affichées`,
+            `${apparues} new questions are displayed`,
+          ),
     );
   }
   if (masquees > 0) {
     parties.push(
       masquees === 1
-        ? "une question n'est plus affichée"
-        : `${masquees} questions ne sont plus affichées`,
+        ? t("une question n'est plus affichée", "a question is no longer displayed")
+        : t(
+            `${masquees} questions ne sont plus affichées`,
+            `${masquees} questions are no longer displayed`,
+          ),
     );
   }
   if (parties.length === 0) return "";
-  const phrase = parties.join(" et ");
+  const phrase = parties.join(t(" et ", " and "));
   return `${phrase.charAt(0).toUpperCase()}${phrase.slice(1)}.`;
 }

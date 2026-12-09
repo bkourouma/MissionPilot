@@ -53,34 +53,32 @@ export function libelleCheminAnomalie(chemin: string, langue: Langue = "fr"): st
       : t(`Ancrage du niveau ${rang}`, `Anchor of level ${rang}`);
   }
   if (chemin.startsWith("etalonnage")) return t("Étalonnage", "Calibration");
-  const LIBELLES_EN: Record<string, string> = {
-    code: "Code",
-    dimension: "Dimension",
-    pratique: "Practice",
-    intitule: "Title",
-    "echelle.niveaux": "Scale",
-    "echelle.libelles": "Scale labels",
-    ancrages: "Anchors",
-    formulations: "Wordings",
-    poids: "Weight",
-    priorite: "Priority",
-    dureeSecondes: "Answer time",
-  };
-  if (langue !== "fr") return LIBELLES_EN[chemin] ?? "";
-  const LIBELLES: Record<string, string> = {
-    code: "Code",
-    dimension: "Dimension",
-    pratique: "Pratique",
-    intitule: "Intitulé",
-    "echelle.niveaux": "Échelle",
-    "echelle.libelles": "Libellés de l'échelle",
-    ancrages: "Ancrages",
-    formulations: "Formulations",
-    poids: "Poids",
-    priorite: "Priorité",
-    dureeSecondes: "Durée de réponse",
-  };
-  return LIBELLES[chemin] ?? "";
+  switch (chemin) {
+    case "code":
+      return t("Code", "Code");
+    case "dimension":
+      return t("Dimension", "Dimension");
+    case "pratique":
+      return t("Pratique", "Practice");
+    case "intitule":
+      return t("Intitulé", "Title");
+    case "echelle.niveaux":
+      return t("Échelle", "Scale");
+    case "echelle.libelles":
+      return t("Libellés de l'échelle", "Scale labels");
+    case "ancrages":
+      return t("Ancrages", "Anchors");
+    case "formulations":
+      return t("Formulations", "Wordings");
+    case "poids":
+      return t("Poids", "Weight");
+    case "priorite":
+      return t("Priorité", "Priority");
+    case "dureeSecondes":
+      return t("Durée de réponse", "Answer time");
+    default:
+      return "";
+  }
 }
 
 /**

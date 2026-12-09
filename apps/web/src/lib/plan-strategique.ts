@@ -541,29 +541,39 @@ export function messageEcriture(
   partageRetire: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    const statutEn = libelleStatutContenu(e.statut_contenu, langue);
-    const baseEn = {
-      creation: `Content added (version ${e.version}, status \u201c${statutEn}\u201d): it must be approved by an engagement lead.`,
-      version: `Version ${e.version} saved with status \u201c${statutEn}\u201d: it must be approved by an engagement lead.`,
-      retrait: `Content removed from the plan (version ${e.version}): it stays in the history, and this removal must be approved.`,
-      retablissement: `Content restored to the plan (version ${e.version}): to be approved.`,
-      validation: `Version ${e.version} approved.`,
-    }[nature];
-    return partageRetire
-      ? `${baseEn} Sharing with the client was withdrawn: have everything approved, then share again.`
-      : baseEn;
-  }
-  const statut = libelleStatutContenu(e.statut_contenu);
-  const base = {
-    creation: `Contenu ajouté (version ${e.version}, statut « ${statut} ») : il doit être validé par un responsable de la mission.`,
-    version: `Version ${e.version} enregistrée au statut « ${statut} » : elle doit être validée par un responsable de la mission.`,
-    retrait: `Contenu retiré du plan (version ${e.version}) : il reste dans l'historique, et ce retrait doit être validé.`,
-    retablissement: `Contenu rétabli dans le plan (version ${e.version}) : à faire valider.`,
-    validation: `Version ${e.version} validée.`,
-  }[nature];
+  const t = creerTraduire(langue);
+  const statut = libelleStatutContenu(e.statut_contenu, langue);
+  const base = (() => {
+    switch (nature) {
+      case "creation":
+        return t(
+          `Contenu ajouté (version ${e.version}, statut « ${statut} ») : il doit être validé par un responsable de la mission.`,
+          `Content added (version ${e.version}, status “${statut}”): it must be approved by an engagement lead.`,
+        );
+      case "version":
+        return t(
+          `Version ${e.version} enregistrée au statut « ${statut} » : elle doit être validée par un responsable de la mission.`,
+          `Version ${e.version} saved with status “${statut}”: it must be approved by an engagement lead.`,
+        );
+      case "retrait":
+        return t(
+          `Contenu retiré du plan (version ${e.version}) : il reste dans l'historique, et ce retrait doit être validé.`,
+          `Content removed from the plan (version ${e.version}): it stays in the history, and this removal must be approved.`,
+        );
+      case "retablissement":
+        return t(
+          `Contenu rétabli dans le plan (version ${e.version}) : à faire valider.`,
+          `Content restored to the plan (version ${e.version}): to be approved.`,
+        );
+      case "validation":
+        return t(`Version ${e.version} validée.`, `Version ${e.version} approved.`);
+    }
+  })();
   return partageRetire
-    ? `${base} Le partage au client a été retiré : faites tout valider, puis partagez de nouveau.`
+    ? t(
+        `${base} Le partage au client a été retiré : faites tout valider, puis partagez de nouveau.`,
+        `${base} Sharing with the client was withdrawn: have everything approved, then share again.`,
+      )
     : base;
 }
 

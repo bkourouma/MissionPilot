@@ -121,31 +121,21 @@ export function optionsUnites(langue: Langue = "fr"): { valeur: string; libelle:
 }
 
 /** Numérotation ISO : 1 = lundi … 7 = dimanche. */
-export const JOURS_SEMAINE: readonly { numero: number; nom: string }[] = [
-  { numero: 1, nom: "Lundi" },
-  { numero: 2, nom: "Mardi" },
-  { numero: 3, nom: "Mercredi" },
-  { numero: 4, nom: "Jeudi" },
-  { numero: 5, nom: "Vendredi" },
-  { numero: 6, nom: "Samedi" },
-  { numero: 7, nom: "Dimanche" },
-];
-
-const JOURS_SEMAINE_EN = [
-  "Monday",
-  "Tuesday",
-  "Wednesday",
-  "Thursday",
-  "Friday",
-  "Saturday",
-  "Sunday",
+export const JOURS_SEMAINE: readonly { numero: number; nom: string; nomEn: string }[] = [
+  { numero: 1, nom: "Lundi", nomEn: "Monday" },
+  { numero: 2, nom: "Mardi", nomEn: "Tuesday" },
+  { numero: 3, nom: "Mercredi", nomEn: "Wednesday" },
+  { numero: 4, nom: "Jeudi", nomEn: "Thursday" },
+  { numero: 5, nom: "Vendredi", nomEn: "Friday" },
+  { numero: 6, nom: "Samedi", nomEn: "Saturday" },
+  { numero: 7, nom: "Dimanche", nomEn: "Sunday" },
 ];
 
 /** Jours de la semaine proposés, libellés dans la langue de l'interface. */
 export function optionsJours(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
   return JOURS_SEMAINE.map((j) => ({
     valeur: String(j.numero),
-    libelle: creerTraduire(langue)(j.nom, JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom),
+    libelle: creerTraduire(langue)(j.nom, j.nomEn),
   }));
 }
 
