@@ -188,9 +188,9 @@ export function EditeurCorrespondance({
               "Lines of the latest accepted financial statement",
             )}
             colonnes={[
-              { cle: "code", entete: "Code" },
+              { cle: "code", entete: t("Code", "Code") },
               { cle: "libelle", entete: t("Libellé", "Label") },
-              { cle: "section", entete: "Section" },
+              { cle: "section", entete: t("Section", "Section") },
               {
                 cle: "montant",
                 entete: t("Montant", "Amount"),

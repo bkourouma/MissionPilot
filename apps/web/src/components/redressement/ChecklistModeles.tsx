@@ -119,7 +119,7 @@ export async function ChecklistModele({
             },
             {
               cle: "action",
-              entete: "Action",
+              entete: t("Action", "Action"),
               rendu: (v) =>
                 v.statut === "brouillon" && peutParametrer ? (
                   v.peut_publier ? (

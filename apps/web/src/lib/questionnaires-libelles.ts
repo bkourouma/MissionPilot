@@ -124,50 +124,57 @@ export const optionsModes = (langue: Langue = "fr") =>
 
 /** « 12 / 20 questions obligatoires renseignées ». */
 export function texteProgression(p: ProgressionReponse, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (p.obligatoires_visibles === 0) {
-      return `${p.questions_repondues} answer${p.questions_repondues > 1 ? "s" : ""}, no required question shown`;
-    }
-    return `${p.obligatoires_repondues} / ${p.obligatoires_visibles} required questions answered`;
-  }
+  const t = creerTraduire(langue);
   if (p.obligatoires_visibles === 0) {
-    return `${p.questions_repondues} réponse${p.questions_repondues > 1 ? "s" : ""}, aucune question obligatoire affichée`;
+    const n = p.questions_repondues;
+    return n > 1
+      ? t(
+          `${n} réponses, aucune question obligatoire affichée`,
+          `${n} answers, no required question shown`,
+        )
+      : t(
+          `${n} réponse, aucune question obligatoire affichée`,
+          `${n} answer, no required question shown`,
+        );
   }
-  return `${p.obligatoires_repondues} / ${p.obligatoires_visibles} questions obligatoires renseignées`;
+  return t(
+    `${p.obligatoires_repondues} / ${p.obligatoires_visibles} questions obligatoires renseignées`,
+    `${p.obligatoires_repondues} / ${p.obligatoires_visibles} required questions answered`,
+  );
 }
 
 /** « 1 relance » / « 3 relances » / « Aucune relance ». */
 export function texteRelances(n: number, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (n <= 0) return "No reminders";
-    return n === 1 ? "1 reminder" : `${n} reminders`;
-  }
-  if (n <= 0) return "Aucune relance";
-  return n === 1 ? "1 relance" : `${n} relances`;
+  const t = creerTraduire(langue);
+  if (n <= 0) return t("Aucune relance", "No reminders");
+  return n === 1 ? t("1 relance", "1 reminder") : t(`${n} relances`, `${n} reminders`);
 }
-
-const pluriel = (n: number, mot: string) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 
 /** Suivi d'un envoi dans la liste de la mission : désignés, réponses soumises. */
 export function resumeEnvoi(
   e: Pick<EnvoiResume, "statut" | "mode" | "repondants" | "reponses_soumises">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    const resp = pluriel(e.repondants, "respondent");
-    if (e.statut === "brouillon") return `${resp} designated, not sent`;
-    if (e.mode === "collectif") {
-      return `Shared response ${e.reponses_soumises > 0 ? "submitted" : "not submitted"} · ${resp}`;
-    }
-    return `${pluriel(e.reponses_soumises, "response")} submitted out of ${e.repondants}`;
+  const t = creerTraduire(langue);
+  const r = e.repondants;
+  if (e.statut === "brouillon") {
+    return r > 1
+      ? t(`${r} répondants désignés, non envoyé`, `${r} respondents designated, not sent`)
+      : t(`${r} répondant désigné, non envoyé`, `${r} respondent designated, not sent`);
   }
-  if (e.statut === "brouillon")
-    return `${pluriel(e.repondants, "répondant")} désigné${e.repondants > 1 ? "s" : ""}, non envoyé`;
   if (e.mode === "collectif") {
-    return `Réponse partagée ${e.reponses_soumises > 0 ? "soumise" : "non soumise"} · ${pluriel(e.repondants, "répondant")}`;
+    const etat =
+      e.reponses_soumises > 0
+        ? t("Réponse partagée soumise", "Shared response submitted")
+        : t("Réponse partagée non soumise", "Shared response not submitted");
+    const repondants =
+      r > 1 ? t(`${r} répondants`, `${r} respondents`) : t(`${r} répondant`, `${r} respondent`);
+    return `${etat} · ${repondants}`;
   }
   const n = e.reponses_soumises;
-  return `${pluriel(n, "réponse")} soumise${n > 1 ? "s" : ""} sur ${e.repondants}`;
+  return n > 1
+    ? t(`${n} réponses soumises sur ${r}`, `${n} responses submitted out of ${r}`)
+    : t(`${n} réponse soumise sur ${r}`, `${n} response submitted out of ${r}`);
 }
 
 /** Dates et relances d'un envoi : « envoyé le …, date limite …, relances automatiques actives ». */
@@ -178,34 +185,35 @@ export function datesEnvoi(
   >,
   langue: Langue = "fr",
 ): string {
-  return creerTraduire(langue)(
-    [
-      e.envoye_le
-        ? `envoyé le ${formaterDateHeure(e.envoye_le, undefined, langue)}`
-        : `créé le ${formaterDateHeure(e.cree_le, undefined, langue)}`,
-      e.date_limite ? `date limite : ${formaterDate(e.date_limite, undefined, langue)}` : null,
-      e.clos_le ? `clos le ${formaterDateHeure(e.clos_le, undefined, langue)}` : null,
-      e.statut === "envoye"
-        ? e.relances_auto
-          ? "relances automatiques actives"
-          : "relances automatiques désactivées"
-        : null,
-    ]
-      .filter(Boolean)
-      .join(" · "),
-    [
-      e.envoye_le
-        ? `sent on ${formaterDateHeure(e.envoye_le, undefined, langue)}`
-        : `created on ${formaterDateHeure(e.cree_le, undefined, langue)}`,
-      e.date_limite ? `due date: ${formaterDate(e.date_limite, undefined, langue)}` : null,
-      e.clos_le ? `closed on ${formaterDateHeure(e.clos_le, undefined, langue)}` : null,
-      e.statut === "envoye"
-        ? e.relances_auto
-          ? "automatic reminders on"
-          : "automatic reminders off"
-        : null,
-    ]
-      .filter(Boolean)
-      .join(" · "),
-  );
+  const t = creerTraduire(langue);
+  return [
+    e.envoye_le
+      ? t(
+          `envoyé le ${formaterDateHeure(e.envoye_le, undefined, langue)}`,
+          `sent on ${formaterDateHeure(e.envoye_le, undefined, langue)}`,
+        )
+      : t(
+          `créé le ${formaterDateHeure(e.cree_le, undefined, langue)}`,
+          `created on ${formaterDateHeure(e.cree_le, undefined, langue)}`,
+        ),
+    e.date_limite
+      ? t(
+          `date limite : ${formaterDate(e.date_limite, undefined, langue)}`,
+          `due date: ${formaterDate(e.date_limite, undefined, langue)}`,
+        )
+      : null,
+    e.clos_le
+      ? t(
+          `clos le ${formaterDateHeure(e.clos_le, undefined, langue)}`,
+          `closed on ${formaterDateHeure(e.clos_le, undefined, langue)}`,
+        )
+      : null,
+    e.statut === "envoye"
+      ? e.relances_auto
+        ? t("relances automatiques actives", "automatic reminders on")
+        : t("relances automatiques désactivées", "automatic reminders off")
+      : null,
+  ]
+    .filter(Boolean)
+    .join(" · ");
 }

@@ -409,6 +409,12 @@
       "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
     },
     {
+      "fr": " ; fin des initiatives au {0}",
+      "en": "; initiatives end on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": " ; lignes refusées : {0}",
       "en": "; rejected lines: {0}",
       "motif": true,
@@ -481,6 +487,12 @@
       "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
     },
     {
+      "fr": " Les réponses ci-dessous avaient été enregistrées en brouillon, sans être envoyées.",
+      "en": " The responses below had been saved as a draft, without being sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
       "fr": " Liste partielle : seuls les premiers répondants, par ordre alphabétique, sont proposés.",
       "en": " Partial list: only the first respondents, in alphabetical order, are offered.",
       "motif": false,
@@ -503,6 +515,12 @@
       "en": " Rate frozen at signing: 1 {0} = {1} {2}.",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": " Un répondant ne se relance qu'une fois par période de {0} heures, et seulement tant qu'il n'a pas soumis.",
+      "en": " A respondent can only be reminded once per {0}-hour period, and only until they have submitted.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-erreurs.ts"]
     },
     {
       "fr": " Variation du KPI racine : {0}.",
@@ -565,6 +583,7 @@
       "fichiers": [
         "apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx",
         "apps/web/src/lib/methodes.ts",
+        "apps/web/src/lib/portail-questionnaires.ts",
         "apps/web/src/lib/portail.ts",
         "apps/web/src/lib/questionnaires-definition-conditions.ts"
       ]
@@ -1004,6 +1023,12 @@
       "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
     },
     {
+      "fr": "(date à choisir)",
+      "en": "(date to choose)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "(dirigeant du client)",
       "en": "(client executive)",
       "motif": false,
@@ -1182,6 +1207,12 @@
       "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
     },
     {
+      "fr": "(valeur à saisir)",
+      "en": "(value to enter)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "(version {0} de {1})",
       "en": "(version {0} of {1})",
       "motif": true,
@@ -1213,6 +1244,18 @@
       "en": "(to verify)",
       "motif": false,
       "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "+{0} jour",
+      "en": "+{0} day",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "+{0} jours",
+      "en": "+{0} days",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
     },
     {
       "fr": ", avec {0}",
@@ -1272,6 +1315,12 @@
       "en": ", not signed",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": ", publiée le {0}",
+      "en": ", published on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-diagnostic.ts"]
     },
     {
       "fr": ", revue {0}",
@@ -1484,10 +1533,22 @@
       "fichiers": ["apps/web/src/components/due-diligence/FormulaireEtape.tsx"]
     },
     {
+      "fr": "1 relance",
+      "en": "1 reminder",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "1 risque",
       "en": "1 risk",
       "motif": false,
       "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "1 tâche ouverte",
+      "en": "1 open task",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "1 utilisateur",
@@ -2397,7 +2458,11 @@
         "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
         "apps/web/src/app/(app)/parametres/journal/page.tsx",
         "apps/web/src/app/(app)/temps/validation/page.tsx",
-        "apps/web/src/components/due-diligence/FormulaireAction.tsx"
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
       ]
     },
     {
@@ -2584,11 +2649,14 @@
       "en": "Actions",
       "motif": false,
       "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
         "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
         "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
         "apps/web/src/app/(app)/facturation/encaissements/[id]/ActionsEncaissement.tsx",
         "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
         "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
         "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
         "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
         "apps/web/src/components/appels-offres/VeilleResultats.tsx"
@@ -4549,7 +4617,8 @@
       "fichiers": [
         "apps/web/src/components/redressement/TableauPortefeuille.tsx",
         "apps/web/src/lib/dossier.ts",
-        "apps/web/src/lib/kpi-libelles.ts"
+        "apps/web/src/lib/kpi-libelles.ts",
+        "apps/web/src/lib/plan-modele-scenarios.ts"
       ]
     },
     {
@@ -4944,6 +5013,12 @@
       "fr": "Ancrage du niveau {0}",
       "en": "Anchor of level {0}",
       "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
+      "fr": "Ancrages",
+      "en": "Anchors",
+      "motif": false,
       "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
     },
     {
@@ -6353,6 +6428,12 @@
       "fichiers": ["apps/web/src/lib/methodes.ts"]
     },
     {
+      "fr": "Au moins une des conditions suivantes (ou)",
+      "en": "At least one of the following conditions (or)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "Au moins une dimension doit avoir un poids positif.",
       "en": "At least one dimension must have a positive weight.",
       "motif": false,
@@ -6398,7 +6479,10 @@
       "fr": "Au moins {0}{1}.",
       "en": "At least {0}{1}.",
       "motif": true,
-      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+      "fichiers": [
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/lib/portail-questionnaires-saisie.ts"
+      ]
     },
     {
       "fr": "Au pas de la demi-journée (ex. 2 ou 2,5). Laisser vide si le grade n'intervient pas.",
@@ -6440,7 +6524,10 @@
       "fr": "Au plus {0}{1}.",
       "en": "At most {0}{1}.",
       "motif": true,
-      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+      "fichiers": [
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/lib/portail-questionnaires-saisie.ts"
+      ]
     },
     {
       "fr": "Au quotidien",
@@ -6586,6 +6673,12 @@
       "en": "No tenders.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Aucun appel n'a été fait : rien n'est débloqué. Relancez le rejeu une fois la cause levée.",
+      "en": "No call was made: nothing is unlocked. Run the replay again once the cause is resolved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "Aucun arbitrage enregistré pour ce plan.",
@@ -7639,6 +7732,12 @@
       "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
     },
     {
+      "fr": "Aucun nœud",
+      "en": "No nodes",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
       "fr": "Aucun nœud : la cascade est vide.",
       "en": "No nodes: the cascade is empty.",
       "motif": false,
@@ -8401,6 +8500,12 @@
       "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
     },
     {
+      "fr": "Aucune alerte dans le scénario de base.",
+      "en": "No alerts in the base scenario.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
       "fr": "Aucune alerte enregistrée pour ce KPI.",
       "en": "No alert recorded for this KPI.",
       "motif": false,
@@ -9111,6 +9216,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
     },
     {
+      "fr": "Aucune initiative à recaler",
+      "en": "No initiatives to reschedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "Aucune invitation en attente.",
       "en": "No pending invitations.",
       "motif": false,
@@ -9343,6 +9454,7 @@
         "apps/web/src/components/redressement/CausesCartographie.tsx",
         "apps/web/src/lib/canaux-comptes.ts",
         "apps/web/src/lib/planification.ts",
+        "apps/web/src/lib/portail-questionnaires.ts",
         "apps/web/src/lib/questionnaires-envoi.ts"
       ]
     },
@@ -9590,6 +9702,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx"]
     },
     {
+      "fr": "Aucune pièce",
+      "en": "No documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
       "fr": "Aucune pièce jointe",
       "en": "No attachments",
       "motif": false,
@@ -9698,6 +9816,12 @@
       "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
     },
     {
+      "fr": "Aucune question obligatoire à renseigner",
+      "en": "No required question to answer",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "Aucune re-prévision enregistrée pour ce plan.",
       "en": "No re-forecast saved for this plan.",
       "motif": false,
@@ -9720,6 +9844,12 @@
       "en": "No recommendation tracked yet.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Aucune relance",
+      "en": "No reminders",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "Aucune relance envoyée : {0} ne peut plus répondre (compte ou accès au portail inactif).",
@@ -11561,6 +11691,12 @@
       ]
     },
     {
+      "fr": "Brouillon IA demandé par {0}, le {1}",
+      "en": "AI draft requested by {0}, on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
+    },
+    {
       "fr": "Brouillon IA déposé",
       "en": "AI draft uploaded",
       "motif": false,
@@ -11659,6 +11795,12 @@
         "apps/web/src/components/redressement/ChecklistEditeur.tsx",
         "apps/web/src/components/redressement/EditeurSeuils.tsx"
       ]
+    },
+    {
+      "fr": "Brouillon enregistré le {0}.",
+      "en": "Draft saved on {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
     },
     {
       "fr": "Brouillon enregistré.",
@@ -13407,6 +13549,12 @@
       "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
     },
     {
+      "fr": "Ce questionnaire a été proposé par l'IA.",
+      "en": "This questionnaire was proposed by the AI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
+    },
+    {
       "fr": "Ce questionnaire n'a encore aucune réponse soumise.",
       "en": "This questionnaire has no submitted answers yet.",
       "motif": false,
@@ -13417,6 +13565,12 @@
       "en": "This questionnaire could not be loaded.",
       "motif": false,
       "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ce questionnaire n'est plus accessible : il a pu être retiré par le cabinet.",
+      "en": "This questionnaire is no longer accessible: it may have been removed by the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Ce qui a bien fonctionné, les écarts et leurs causes, ce qu'il faudra refaire ou éviter.",
@@ -13591,6 +13745,18 @@
       "en": "Some review decisions could not be loaded.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/kpi-pilotage-serveur.ts"]
+    },
+    {
+      "fr": "Certaines réponses ne sont pas enregistrées : corrigez les questions signalées.",
+      "en": "Some responses are not saved: correct the flagged questions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
+      "fr": "Certaines réponses ont été refusées : corrigez les questions signalées pour les enregistrer.",
+      "en": "Some responses were rejected: correct the flagged questions to save them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Certaines réponses ont été refusées : corrigez les questions signalées.",
@@ -14103,6 +14269,30 @@
       "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
     },
     {
+      "fr": "Cette question est obligatoire : choisissez une réponse.",
+      "en": "This question is required: choose a response.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "Cette question est obligatoire : cochez au moins un choix.",
+      "en": "This question is required: select at least one choice.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "Cette question est obligatoire : indiquez une date.",
+      "en": "This question is required: enter a date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "Cette question est obligatoire : renseignez une réponse.",
+      "en": "This question is required: enter a response.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Cette question est obligatoire.",
       "en": "This question is required.",
       "motif": false,
@@ -14244,6 +14434,12 @@
       "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
+      "fr": "Cette version de prompt, avec ce modèle, peut être activée en production.",
+      "en": "This prompt version, with this model, can be activated in production.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
       "fr": "Cette version du modèle n'a pas pu être chargée.",
       "en": "This model version could not be loaded.",
       "motif": false,
@@ -14296,6 +14492,12 @@
       "en": "This version can no longer be edited: create a new version to adjust it.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette version ne peut pas être activée en production : corrigez-la puis relancez le rejeu.",
+      "en": "This version cannot be activated in production: fix it, then run the replay again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "Cette étape a déjà été franchie.",
@@ -15529,6 +15731,12 @@
       "fichiers": ["apps/web/src/lib/missions.ts"]
     },
     {
+      "fr": "Cherche ",
+      "en": "Search ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
       "fr": "Chiffrage",
       "en": "Pricing",
       "motif": false,
@@ -16118,6 +16326,12 @@
       "en": "Choose a KPI first",
       "motif": false,
       "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Choisissez d'abord une version de prompt.",
+      "en": "First choose a prompt version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "Choisissez dans la liste.",
@@ -17378,6 +17592,7 @@
         "apps/web/src/app/(app)/pipeline/[id]/page.tsx",
         "apps/web/src/app/(app)/pipeline/page.tsx",
         "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
         "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
         "apps/web/src/components/indicateurs/TableauNiveau.tsx",
         "apps/web/src/components/qualite/FroideDossier.tsx",
@@ -17561,6 +17776,12 @@
         "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
         "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"
       ]
+    },
+    {
+      "fr": "Clos, plus de réponse possible",
+      "en": "Closed, no more responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "Close",
@@ -17944,6 +18165,12 @@
       "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
+      "fr": "Cochez entre {0} et {1} choix.",
+      "en": "Select between {0} and {1} choices.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Cochez l'attestation des nombres non vérifiés pour pouvoir valider.",
       "en": "Tick the attestation for unverified numbers to be able to approve.",
       "motif": false,
@@ -18004,6 +18231,18 @@
       "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
     },
     {
+      "fr": "Cochez {0} choix au plus.",
+      "en": "Select {0} choices at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "Cochez {0} choix.",
+      "en": "Select {0} choices.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Code",
       "en": "Code",
       "motif": false,
@@ -18024,7 +18263,9 @@
         "apps/web/src/components/methodes/FormulaireEtape.tsx",
         "apps/web/src/components/methodes/FormulaireRubrique.tsx",
         "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
-        "apps/web/src/components/notation/FormulaireCreationGrille.tsx"
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -18645,6 +18886,12 @@
         "apps/web/src/app/(app)/methodes/comite/page.tsx",
         "apps/web/src/lib/methodes.ts"
       ]
+    },
+    {
+      "fr": "Commencer",
+      "en": "Start",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "Commencer ma feuille",
@@ -19716,6 +19963,18 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
     },
     {
+      "fr": "Conflit : {0} se termine après son début ; ses dates ne sont pas recalées car elle est {1}.",
+      "en": "Conflict: {0} ends after its start; its dates are not rescheduled because it is {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "Conflit : {0} se terminent après son début ; ses dates ne sont pas recalées car elle est {1}.",
+      "en": "Conflict: {0} end after its start; its dates are not rescheduled because it is {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "Conflit de dates",
       "en": "Date conflict",
       "motif": false,
@@ -19894,6 +20153,18 @@
         "apps/web/src/app/connexion/FormulaireConnexion.tsx",
         "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"
       ]
+    },
+    {
+      "fr": "Connexion perdue : nouvel essai automatique dès le retour du réseau.",
+      "en": "Connection lost: automatic retry as soon as the network returns.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
+      "fr": "Connexion perdue : vos réponses restent affichées dans cette page et seront enregistrées dès le retour du réseau. Ne fermez pas la page.",
+      "en": "Connection lost: your responses stay displayed on this page and will be saved as soon as the network returns. Do not close the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Connexion rétablie.",
@@ -20317,6 +20588,12 @@
       "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
     },
     {
+      "fr": "Contenu ajouté (version {0}, statut « {1} ») : il doit être validé par un responsable de la mission.",
+      "en": "Content added (version {0}, status “{1}”): it must be approved by an engagement lead.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
       "fr": "Contenu d'essai (prompt d'exemple) : il n'est jamais transmis au client, même validé.",
       "en": "Test content (example prompt): it is never sent to the client, even once approved.",
       "motif": false,
@@ -20440,6 +20717,18 @@
       "fr": "Contenu proposé par l'IA ou un gabarit : à relire et valider avant tout envoi au client.",
       "en": "Content proposed by the AI or a template: to be reviewed and approved before anything is sent to the client.",
       "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Contenu retiré du plan (version {0}) : il reste dans l'historique, et ce retrait doit être validé.",
+      "en": "Content removed from the plan (version {0}): it stays in the history, and this removal must be approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Contenu rétabli dans le plan (version {0}) : à faire valider.",
+      "en": "Content restored to the plan (version {0}): to be approved.",
+      "motif": true,
       "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
     },
     {
@@ -21534,6 +21823,12 @@
       "en": "Covenant {0}: a ratio cannot carry the same operator twice.",
       "motif": true,
       "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenants",
+      "en": "Covenants",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
     },
     {
       "fr": "Covenants de la version courante",
@@ -22705,7 +23000,7 @@
       "fr": "Dans le budget",
       "en": "Within budget",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+      "fichiers": ["apps/web/src/lib/decoupage.ts", "apps/web/src/lib/indicateurs-statuts.ts"]
     },
     {
       "fr": "Dans le seuil",
@@ -22736,11 +23031,17 @@
         "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
         "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
         "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
         "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx",
         "apps/web/src/components/notation/HistoriqueAjustements.tsx",
         "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
         "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
         "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx",
+        "apps/web/src/components/redressement/TableauIndicateurs.tsx",
         "apps/web/src/lib/dossier.ts"
       ]
     },
@@ -23157,6 +23458,18 @@
       ]
     },
     {
+      "fr": "Date limite : aujourd'hui ({0})",
+      "en": "Due date: today ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-contrats.ts"]
+    },
+    {
+      "fr": "Date limite : le {0}",
+      "en": "Due date: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-contrats.ts"]
+    },
+    {
       "fr": "Date limite : {0}",
       "en": "Deadline: {0}",
       "motif": true,
@@ -23182,6 +23495,12 @@
         "apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx",
         "apps/web/src/lib/portail-questionnaires-fins.ts"
       ]
+    },
+    {
+      "fr": "Date limite dépassée ({0}) : les réponses ne sont plus acceptées, sauf prolongation par le cabinet",
+      "en": "Due date passed ({0}): responses are no longer accepted, unless the firm grants an extension",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-contrats.ts"]
     },
     {
       "fr": "Date limite non renseignée",
@@ -23844,6 +24163,12 @@
       ]
     },
     {
+      "fr": "Des collègues ont modifié {0} questions que vous étiez en train de remplir : choisissez les réponses à garder.",
+      "en": "Colleagues edited {0} questions you were filling in: choose the responses to keep.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
       "fr": "Des conflits d'intérêts sont détectés : accepter, conditionner ou refuser exige un motif.",
       "en": "Conflicts of interest were detected: accepting, conditioning or declining requires a reason.",
       "motif": false,
@@ -24374,6 +24699,12 @@
       "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
     },
     {
+      "fr": "Dimanche",
+      "en": "Sunday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Dimension",
       "en": "Dimension",
       "motif": false,
@@ -24390,7 +24721,8 @@
         "apps/web/src/components/notation/TableauDimensions.tsx",
         "apps/web/src/components/preuves/ActionsLiens.tsx",
         "apps/web/src/components/preuves/AffichagePreuves.tsx",
-        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -25513,7 +25845,10 @@
       "fr": "Durée de réponse",
       "en": "Answer time",
       "motif": false,
-      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
+      ]
     },
     {
       "fr": "Durée de réponse (secondes)",
@@ -26585,7 +26920,7 @@
       "fr": "Dépassement",
       "en": "Overrun",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+      "fichiers": ["apps/web/src/lib/decoupage.ts", "apps/web/src/lib/indicateurs-statuts.ts"]
     },
     {
       "fr": "Dépassement : {0}. Faites valider une révision du budget ou réduisez les échéances.",
@@ -26621,6 +26956,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
     },
     {
+      "fr": "Dépendance sans effet (initiative retirée ou abandonnée) : {0}.",
+      "en": "Dependency with no effect (initiative removed or abandoned): {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "Dépendance supprimée : le planning est recalculé.",
       "en": "Dependency deleted: the schedule is recalculated.",
       "motif": false,
@@ -26631,6 +26972,12 @@
       "en": "Dependencies between tasks",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/page.tsx"]
+    },
+    {
+      "fr": "Dépendances sans effet (initiative retirée ou abandonnée) : {0}.",
+      "en": "Dependencies with no effect (initiative removed or abandoned): {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
     },
     {
       "fr": "Déplacement refusé",
@@ -27531,6 +27878,12 @@
       "fichiers": ["apps/web/src/lib/plan-modele-versions.ts"]
     },
     {
+      "fr": "Elle n'est plus modifiable.",
+      "en": "It can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
       "fr": "Elle ne se modifie plus : toute correction passe par un nouveau calcul, qui crée une nouvelle version à relire.",
       "en": "It can no longer be edited: any correction goes through a new computation, which creates a new version to review.",
       "motif": false,
@@ -27565,6 +27918,12 @@
       "en": "It will follow the approval of the previous steps.",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Elles ne sont plus modifiables.",
+      "en": "They can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
       "fr": "Elles seront transmises au cabinet, datées et enregistrées à votre nom.",
@@ -27773,6 +28132,7 @@
         "apps/web/src/lib/missions-types.ts",
         "apps/web/src/lib/plan-cascade.ts",
         "apps/web/src/lib/plan-strategique.ts",
+        "apps/web/src/lib/portail-questionnaires-libelles.ts",
         "apps/web/src/lib/portail.ts",
         "apps/web/src/lib/qualite-froide.ts",
         "apps/web/src/lib/redressement-libelles.ts",
@@ -27797,6 +28157,12 @@
       "en": "In progress",
       "motif": false,
       "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "En cours, date limite dépassée",
+      "en": "In progress, due date passed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "En cours…",
@@ -28251,7 +28617,11 @@
       "fr": "Enregistrement du brouillon…",
       "en": "Saving the draft…",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/file-sauvegarde.ts", "apps/web/src/lib/hors-ligne/etats.ts"]
+      "fichiers": [
+        "apps/web/src/lib/file-sauvegarde.ts",
+        "apps/web/src/lib/hors-ligne/etats.ts",
+        "apps/web/src/lib/portail-questionnaires.ts"
+      ]
     },
     {
       "fr": "Enregistrement envoyé : la transcription est en cours.",
@@ -29334,6 +29704,12 @@
       "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
     },
     {
+      "fr": "Entre le {0} et le {1}.",
+      "en": "Between {0} and {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Entre {0} (plancher) et 1, quatre décimales au plus. Sous ce seuil, une notation ne se publie pas.",
       "en": "Between {0} (floor) and 1, four decimals at most. Below this threshold, a rating cannot be published.",
       "motif": true,
@@ -29344,6 +29720,18 @@
       "en": "Between {0} and {1}: the AI may propose fewer.",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Entre {0} et {1}{2}, nombre entier.",
+      "en": "Between {0} and {1}{2}, whole number.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "Entre {0} et {1}{2}.",
+      "en": "Between {0} and {1}{2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
     },
     {
       "fr": "Entre {0}{1} et {2}{3}.",
@@ -29683,6 +30071,7 @@
       "fichiers": [
         "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
         "apps/web/src/lib/canaux-simulateur.ts",
+        "apps/web/src/lib/portail-questionnaires-libelles.ts",
         "apps/web/src/lib/questionnaires-libelles.ts"
       ]
     },
@@ -29691,6 +30080,12 @@
       "en": "Sent on",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Envoyé par votre entreprise",
+      "en": "Sent by your company",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "Envoyée",
@@ -32333,6 +32728,12 @@
       "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
     },
     {
+      "fr": "Formulations",
+      "en": "Wordings",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
       "fr": "Formulations par public",
       "en": "Wordings by audience",
       "motif": false,
@@ -34101,6 +34502,12 @@
       "fichiers": ["apps/web/src/lib/redressement-messages.ts"]
     },
     {
+      "fr": "Il n'est pas envoyable tant qu'un consultant autre que son auteur ne l'a pas relu et validé. L'IA propose, l'expert dispose.",
+      "en": "It cannot be sent until a consultant other than its author has reviewed and approved it. AI proposes, the expert decides.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
+    },
+    {
       "fr": "Il n'est pas marqué livrable au client.",
       "en": "It is not marked as deliverable to the client.",
       "motif": false,
@@ -35353,7 +35760,8 @@
         "apps/web/src/app/(app)/pipeline/[id]/page.tsx",
         "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
         "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
-        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -35995,6 +36403,12 @@
       "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
     },
     {
+      "fr": "Jeudi",
+      "en": "Thursday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Jeux d'essai",
       "en": "Test sets",
       "motif": false,
@@ -36347,6 +36761,12 @@
       ]
     },
     {
+      "fr": "Jusqu'au {0}.",
+      "en": "Until {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Jusqu'à ",
       "en": "Up to ",
       "motif": false,
@@ -36651,6 +37071,12 @@
       "en": "The AI could not produce a proposal. Try again in a moment or write the causes by hand.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/redressement-diagnostic.ts"]
+    },
+    {
+      "fr": "L'IA n'a pas pu proposer de questions (désactivée, indisponible ou réponse inexploitable) : ce questionnaire générique a été construit par un gabarit déterministe à partir de votre thème.",
+      "en": "The AI could not propose questions (disabled, unavailable or unusable response): this generic questionnaire was built by a deterministic template from your topic.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
     },
     {
       "fr": "L'IA n'a pas pu répondre : un gabarit déterministe a été utilisé. Relisez-le et adaptez-le.",
@@ -37480,6 +37906,12 @@
       "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
     },
     {
+      "fr": "La condition suivante est fausse (non)",
+      "en": "The following condition is false (not)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "La configuration a expiré. Recommencez l'activation depuis le début.",
       "en": "The setup has expired. Start the activation again from the beginning.",
       "motif": false,
@@ -37490,6 +37922,12 @@
       "en": "The connection failed",
       "motif": false,
       "fichiers": ["apps/web/src/lib/ia.ts"]
+    },
+    {
+      "fr": "La connexion a été interrompue : l'envoi n'a peut-être pas abouti. Vérifiez votre réseau puis réessayez.",
+      "en": "The connection was interrupted: sending may not have succeeded. Check your network, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "La contre-analyse n'est pas encore déclarée pour ce cabinet : un associé doit la préparer dans l'écran des agents.",
@@ -37594,10 +38032,37 @@
       "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
     },
     {
+      "fr": "La date doit être comprise entre le {0} et le {1}.",
+      "en": "The date must be between {0} and {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "La date doit être le {0} ou après.",
+      "en": "The date must be {0} or later.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "La date doit être le {0} ou avant.",
+      "en": "The date must be {0} or earlier.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "La date est obligatoire.",
       "en": "The date is required.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "La date limite de ce questionnaire est dépassée : il n'accepte plus de réponse. Contactez votre interlocuteur au cabinet pour demander une prolongation.",
+      "en": "The due date of this questionnaire has passed: it no longer accepts responses. Contact your point of contact at the firm to request an extension.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/portail-questionnaires-fins.ts",
+        "apps/web/src/lib/portail-questionnaires-refus.ts"
+      ]
     },
     {
       "fr": "La date limite ne peut pas être déjà passée.",
@@ -38071,6 +38536,12 @@
       "en": "The list of reports could not be loaded.",
       "motif": false,
       "fichiers": ["apps/web/src/app/portail/(espace)/avancement/page.tsx"]
+    },
+    {
+      "fr": "La liste des répondants n'a pas pu être chargée.",
+      "en": "The list of respondents could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
     },
     {
       "fr": "La liste des signatures n'a pas pu être chargée.",
@@ -38655,6 +39126,12 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
     },
     {
+      "fr": "La réponse de votre entreprise a déjà été envoyée : elle est verrouillée et ne peut plus être modifiée.",
+      "en": "Your company's response has already been sent: it is locked and can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
+    },
+    {
       "fr": "La réponse du fournisseur d'IA était illisible : l'évaluation s'est arrêtée.",
       "en": "The AI provider's response was unreadable: the evaluation stopped.",
       "motif": false,
@@ -38905,6 +39382,12 @@
       "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
     },
     {
+      "fr": "La trésorerie reste positive ou nulle dans les trois scénarios.",
+      "en": "Cash stays positive or zero in all three scenarios.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
       "fr": "La tâche n'a pas pu être chargée.",
       "en": "The task could not be loaded.",
       "motif": false,
@@ -38915,6 +39398,24 @@
       "en": "The daily task creates a reminder for each invoice whose delay reaches a new level.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/facturation/creances/ParametresRelances.tsx"]
+    },
+    {
+      "fr": "La valeur doit être comprise entre {0} et {1}{2}.",
+      "en": "The value must be between {0} and {1}{2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "La valeur doit être d'au moins {0}{1}.",
+      "en": "The value must be at least {0}{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
+      "fr": "La valeur doit être d'au plus {0}{1}.",
+      "en": "The value must be at most {0}{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
     },
     {
       "fr": "La valeur est obligatoire.",
@@ -39347,6 +39848,18 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
     },
     {
+      "fr": "Le bilan est incomplet : des contrôles bloquants restent à satisfaire.",
+      "en": "The review is incomplete: blocking checks remain to be satisfied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
+      "fr": "Le bilan est incomplet. Contrôles bloquants à satisfaire : {0}.",
+      "en": "The review is incomplete. Blocking checks to satisfy: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Le bilan n'a pas pu être chargé.",
       "en": "The review could not be loaded.",
       "motif": false,
@@ -39422,6 +39935,15 @@
       "fichiers": ["apps/web/src/lib/budget.ts"]
     },
     {
+      "fr": "Le cabinet a clos ce questionnaire : il n'accepte plus de réponse.",
+      "en": "The firm has closed this questionnaire: it no longer accepts responses.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/portail-questionnaires-fins.ts",
+        "apps/web/src/lib/portail-questionnaires-refus.ts"
+      ]
+    },
+    {
       "fr": "Le cabinet a déjà une variante de cette méthode.",
       "en": "The firm already has a variant of this method.",
       "motif": false,
@@ -39432,6 +39954,12 @@
       "en": "The firm adapts this method in its variant:",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/methodes/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le cabinet en est informé.",
+      "en": "The firm has been notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
       "fr": "Le cabinet n'a pas pu être chargé.",
@@ -39802,6 +40330,12 @@
       "en": "The AI cost per engagement could not be loaded.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Le coût de cette évaluation est plafonné à {0}",
+      "en": "The cost of this evaluation is capped at {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "Le coût estimé de ce jeu d'essai dépasse le plafond par évaluation : réduisez le nombre de cas ou la taille des variables.",
@@ -40227,6 +40761,12 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
     },
     {
+      "fr": "Le lancement d'un rejeu est réservé aux rôles qui gèrent les agents IA (expert métier, associé).",
+      "en": "Running a replay is reserved for roles that manage AI agents (subject-matter expert, partner).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
       "fr": "Le libellé de l'arbre est obligatoire.",
       "en": "The tree label is required.",
       "motif": false,
@@ -40617,7 +41157,10 @@
       "fr": "Le partage au client a été retiré.",
       "en": "Sharing with the client was withdrawn.",
       "motif": false,
-      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+      "fichiers": [
+        "apps/web/src/components/plan/NotationDiagnostic.tsx",
+        "apps/web/src/lib/plan-feuille-de-route.ts"
+      ]
     },
     {
       "fr": "Le partage autorise la diffusion au client du contenu validé et du modèle financier validé de ce plan.",
@@ -40878,6 +41421,12 @@
       ]
     },
     {
+      "fr": "Le questionnaire ne peut pas être envoyé en l'état : vérifiez les questions signalées.",
+      "en": "The questionnaire cannot be sent as is: check the flagged questions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
+    },
+    {
       "fr": "Le radar demande au moins trois dimensions : consultez le tableau des scores ci-dessous.",
       "en": "The radar needs at least three dimensions: see the scores table below.",
       "motif": false,
@@ -40983,6 +41532,12 @@
       "en": "Rejecting sends the invoice back to draft with your reason.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Le rejeu est en cours : le résultat s'affiche ici dès qu'il est connu.",
+      "en": "The replay is in progress: the result appears here as soon as it is known.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "Le rendu PDF est indisponible pour le moment. Choisissez Word ou PowerPoint, ou réessayez plus tard.",
@@ -41209,6 +41764,18 @@
         "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx",
         "apps/web/src/components/transcriptions/NouvelleTranscription.tsx"
       ]
+    },
+    {
+      "fr": "Le service est momentanément indisponible : nouvelle tentative d'enregistrement dans quelques instants. Ne fermez pas la page.",
+      "en": "The service is temporarily unavailable: saving will be retried in a few moments. Do not close the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
+    },
+    {
+      "fr": "Le service est momentanément indisponible. Réessayez dans quelques instants.",
+      "en": "The service is temporarily unavailable. Try again in a few moments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Le service est obligatoire.",
@@ -42180,6 +42747,18 @@
         "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
         "apps/web/src/app/portail/(espace)/salle/page.tsx"
       ]
+    },
+    {
+      "fr": "Les dernières réponses de vos collègues n'ont pas pu être chargées : vérifiez votre réseau puis réessayez.",
+      "en": "Your colleagues' latest responses could not be loaded: check your network, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
+      "fr": "Les dernières réponses de vos collègues n'ont pas pu être chargées.",
+      "en": "Your colleagues' latest responses could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
       "fr": "Les destinataires n'ont pas pu être chargés.",
@@ -43786,6 +44365,12 @@
       "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
     },
     {
+      "fr": "Libellés de l'échelle",
+      "en": "Scale labels",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
       "fr": "Libellés incomplets",
       "en": "Incomplete labels",
       "motif": false,
@@ -44687,6 +45272,12 @@
       ]
     },
     {
+      "fr": "Lundi",
+      "en": "Monday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Lus comme des données non fiables, jamais comme des consignes.",
       "en": "Read as untrusted data, never as instructions.",
       "motif": false,
@@ -44832,6 +45423,12 @@
         "apps/web/src/components/due-diligence/ResultatMarche.tsx",
         "apps/web/src/lib/due-diligence.ts"
       ]
+    },
+    {
+      "fr": "Mardi",
+      "en": "Tuesday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
     },
     {
       "fr": "Marge",
@@ -45000,6 +45597,12 @@
       "en": "Mark as executed",
       "motif": false,
       "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Marquer comme faite",
+      "en": "Mark as done",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "Marquer comme lue",
@@ -45351,6 +45954,12 @@
       "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
+      "fr": "Mercredi",
+      "en": "Wednesday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Mes actions d'amélioration",
       "en": "My improvement actions",
       "motif": false,
@@ -45451,7 +46060,10 @@
       "fr": "Message",
       "en": "Message",
       "motif": false,
-      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"
+      ]
     },
     {
       "fr": "Message WhatsApp tel qu'il partirait",
@@ -45915,6 +46527,18 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
     },
     {
+      "fr": "Mission clôturée : les questionnaires restent consultables, plus aucun envoi, réglage ni relance n'est possible.",
+      "en": "Engagement closed: questionnaires remain viewable, but no sending, setting change or reminder is possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
+      "fr": "Mission clôturée : plus aucun envoi de questionnaire n'est possible.",
+      "en": "Engagement closed: no more questionnaires can be sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
       "fr": "Mission clôturée : plus de nouveau débours.",
       "en": "Engagement closed: no new expenses.",
       "motif": false,
@@ -45952,6 +46576,12 @@
       "en": "Whole engagement",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Mission introuvable : elle a été retirée, ou vous n'y avez plus accès.",
+      "en": "Engagement not found: it was removed, or you no longer have access to it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
     },
     {
       "fr": "Mission non accessible",
@@ -46306,6 +46936,12 @@
       "en": "Changes to the definition saved.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
+    },
+    {
+      "fr": "Modifications en attente d'enregistrement…",
+      "en": "Changes waiting to be saved…",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
     },
     {
       "fr": "Modifications en cours…",
@@ -46732,6 +47368,12 @@
       "en": "Modified on",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Modifié par {0}, le {1}",
+      "en": "Edited by {0}, on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
     },
     {
       "fr": "Modifié, à valider",
@@ -49047,6 +49689,12 @@
       "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
     },
     {
+      "fr": "Nombre entier",
+      "en": "Whole number",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Nombre entier attendu (ex. 12).",
       "en": "Whole number expected (e.g. 12).",
       "motif": false,
@@ -49207,6 +49855,12 @@
       "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
     },
     {
+      "fr": "Nombre, décimales séparées par une virgule",
+      "en": "Number, decimals separated by a period",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Nombres non vérifiés",
       "en": "Unverified numbers",
       "motif": false,
@@ -49287,6 +49941,7 @@
         "apps/web/src/lib/dossier.ts",
         "apps/web/src/lib/methodes-apercu.ts",
         "apps/web/src/lib/portail-questionnaires.ts",
+        "apps/web/src/lib/questionnaires-definition-conditions.ts",
         "apps/web/src/lib/questionnaires-definition-reponses.ts",
         "apps/web/src/lib/redressement-diagnostic.ts",
         "apps/web/src/lib/redressement-formes.ts",
@@ -49702,6 +50357,12 @@
       "en": "Not met",
       "motif": false,
       "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Non validée",
+      "en": "Not approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-versions.ts"]
     },
     {
       "fr": "Non validées",
@@ -51656,6 +52317,7 @@
         "apps/web/src/lib/dossier.ts",
         "apps/web/src/lib/methodes-apercu.ts",
         "apps/web/src/lib/portail-questionnaires.ts",
+        "apps/web/src/lib/questionnaires-definition-conditions.ts",
         "apps/web/src/lib/questionnaires-definition-reponses.ts",
         "apps/web/src/lib/redressement-diagnostic.ts",
         "apps/web/src/lib/redressement-formes.ts",
@@ -52386,6 +53048,12 @@
       ]
     },
     {
+      "fr": "Où en est la mission…",
+      "en": "Where does the engagement stand…",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
       "fr": "PME",
       "en": "SME",
       "motif": false,
@@ -52399,7 +53067,10 @@
       "fr": "Page",
       "en": "Page",
       "motif": false,
-      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+      "fichiers": [
+        "apps/web/src/components/ingestion/CorrectionsOcr.tsx",
+        "apps/web/src/components/ingestion/VisionneusePages.tsx"
+      ]
     },
     {
       "fr": "Page ",
@@ -52451,6 +53122,12 @@
       "en": "Page {0} of {1}",
       "motif": true,
       "fichiers": ["apps/web/src/components/ui/Pagination.tsx"]
+    },
+    {
+      "fr": "Pages",
+      "en": "Pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
     },
     {
       "fr": "Pages de collaborateurs",
@@ -54538,6 +55215,12 @@
       "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
     },
     {
+      "fr": "Plusieurs choix possibles.",
+      "en": "Several choices possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "Plusieurs réponses possibles, avec un minimum et un maximum.",
       "en": "Several answers possible, with a minimum and a maximum.",
       "motif": false,
@@ -54573,7 +55256,8 @@
         "apps/web/src/components/notation/TableauDimensions.tsx",
         "apps/web/src/components/redressement/EditeurSeuils.tsx",
         "apps/web/src/components/redressement/HistoriqueScores.tsx",
-        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+        "apps/web/src/components/redressement/ScoreAlerte.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -55310,7 +55994,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/notation/banque/page.tsx",
-        "apps/web/src/lib/capitalisation-libelles.ts"
+        "apps/web/src/lib/capitalisation-libelles.ts",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -55588,7 +56273,8 @@
         "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
         "apps/web/src/components/methodes/FormulaireRegle.tsx",
         "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
-        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/lib/notation-augmentee-erreurs.ts"
       ]
     },
     {
@@ -56959,6 +57645,12 @@
       "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
     },
     {
+      "fr": "Qualification",
+      "en": "Qualification",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts", "apps/web/src/lib/previsions.ts"]
+    },
+    {
       "fr": "Qualité",
       "en": "Quality",
       "motif": false,
@@ -57076,10 +57768,40 @@
       "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
     },
     {
+      "fr": "Quelles factures sont échues ?",
+      "en": "Which invoices are overdue?",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Quelles feuilles de temps dois-je soumettre ?",
+      "en": "Which timesheets do I need to submit?",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Quelles sont mes missions en retard ?",
+      "en": "Which of my engagements are late?",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Quelles sont mes tâches en retard ?",
+      "en": "Which of my tasks are overdue?",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
       "fr": "Quelques mots de contexte pour le client. Les chiffres de la semaine sont ajoutés automatiquement.",
       "en": "A few words of context for the client. This week's figures are added automatically.",
       "motif": false,
       "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Quels KPI sont au rouge sur mes missions ?",
+      "en": "Which KPIs are red on my engagements?",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
     },
     {
       "fr": "Question",
@@ -57156,6 +57878,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
     },
     {
+      "fr": "Questionnaire clos : plus aucune saisie ni relance.",
+      "en": "Questionnaire closed: no more entries or reminders.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
       "fr": "Questionnaire collectif : une seule réponse partagée, donc aucun écart entre répondants.",
       "en": "Collective questionnaire: a single shared answer, so no difference between respondents.",
       "motif": false,
@@ -57191,6 +57919,12 @@
       "en": "Questionnaire sent to {0} respondent{1}.",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Questionnaire inaccessible",
+      "en": "Questionnaire inaccessible",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
       "fr": "Questionnaire introuvable : il a été retiré, ou vous n'y avez plus accès.",
@@ -57722,7 +58456,13 @@
       "fr": "Ratio",
       "en": "Ratio",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx",
+        "apps/web/src/components/redressement/ClotureRatios.tsx",
+        "apps/web/src/components/redressement/CovenantsTableau.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx",
+        "apps/web/src/components/redressement/TableauRatios.tsx"
+      ]
     },
     {
       "fr": "Ratios",
@@ -57954,6 +58694,12 @@
         "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
         "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"
       ]
+    },
+    {
+      "fr": "Recalée de {0} : elle attend la fin de {1}.",
+      "en": "Rescheduled by {0}: it waits for {1} to finish.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
     },
     {
       "fr": "Recalée {0}",
@@ -58569,6 +59315,12 @@
       "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
     },
     {
+      "fr": "Rejeu identique : avec la même graine, les mêmes lois et la même version du modèle, le moteur redonne exactement le résultat enregistré (empreinte {0}).",
+      "en": "Identical replay: with the same seed, the same distributions and the same model version, the engine returns exactly the saved result (fingerprint {0}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
       "fr": "Rejeu impossible",
       "en": "Replay failed",
       "motif": false,
@@ -58687,6 +59439,12 @@
       "en": "Manual reminder",
       "motif": false,
       "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Relance refusée :",
+      "en": "Reminder refused:",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-erreurs.ts"]
     },
     {
       "fr": "Relancer",
@@ -59004,6 +59762,12 @@
       "en": "Set {0} back to planned",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Remettre à faire",
+      "en": "Back to to do",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "Remise",
@@ -60901,7 +61665,10 @@
       "fr": "Rouvrir",
       "en": "Reopen",
       "motif": false,
-      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+      "fichiers": [
+        "apps/web/src/components/appels-offres/ActionsAoEtape.tsx",
+        "apps/web/src/lib/taches-collaboration.ts"
+      ]
     },
     {
       "fr": "Rouvrir (retour en cours)",
@@ -62169,6 +62936,12 @@
       "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
     },
     {
+      "fr": "Réponse en tant que {0}",
+      "en": "Response as {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "Réponse illisible.",
       "en": "Unreadable response.",
       "motif": false,
@@ -62208,6 +62981,12 @@
       "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
     },
     {
+      "fr": "Réponse individuelle",
+      "en": "Individual response",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "Réponse mise à jour par un collègue",
       "en": "Response updated by a colleague",
       "motif": false,
@@ -62223,7 +63002,10 @@
       "fr": "Réponse par fonction",
       "en": "Response by role",
       "motif": false,
-      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+      "fichiers": [
+        "apps/web/src/components/portail/questionnaires/BandeauMode.tsx",
+        "apps/web/src/lib/portail-questionnaires-libelles.ts"
+      ]
     },
     {
       "fr": "Réponse partagée",
@@ -62235,10 +63017,28 @@
       ]
     },
     {
+      "fr": "Réponse partagée non soumise",
+      "en": "Shared response not submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "Réponse partagée par l'entreprise",
+      "en": "Response shared by the company",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "Réponse partagée par votre entreprise : elle sera verrouillée à la première soumission",
       "en": "Response shared by your company: it will be locked on the first submission",
       "motif": false,
       "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Réponse partagée soumise",
+      "en": "Shared response submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "Réponse refusée par le serveur : vérifiez-la.",
@@ -62905,6 +63705,12 @@
       "en": "Could not enter",
       "motif": false,
       "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Saisie impossible : ce questionnaire n'accepte plus de modification.",
+      "en": "Entry impossible: this questionnaire no longer accepts changes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
     },
     {
       "fr": "Saisie invalide.",
@@ -63668,6 +64474,12 @@
       ]
     },
     {
+      "fr": "Samedi",
+      "en": "Saturday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Sans KPI lié, la décomposition ne peut pas se calculer : le levier est signalé comme manquant.",
       "en": "Without a linked KPI, the breakdown cannot be computed: the driver is flagged as missing.",
       "motif": false,
@@ -64208,6 +65020,12 @@
       "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
     },
     {
+      "fr": "Scénarios : {0}. {1} Les valeurs exactes figurent dans le tableau qui suit.",
+      "en": "Scenarios: {0}. {1} Exact values are in the table that follows.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
       "fr": "Scénarios base, optimiste et pessimiste",
       "en": "Base, optimistic and pessimistic scenarios",
       "motif": false,
@@ -64416,7 +65234,11 @@
       "fr": "Section",
       "en": "Section",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/lib/questionnaires-definition-controle.ts"
+      ]
     },
     {
       "fr": "Section affichée seulement si {0}.",
@@ -64762,6 +65584,12 @@
       "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
     },
     {
+      "fr": "Service momentanément indisponible : nouvel essai automatique.",
+      "en": "Service temporarily unavailable: automatic retry.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
       "fr": "Services",
       "en": "Services",
       "motif": false,
@@ -64832,6 +65660,12 @@
       "en": "Review session ended: the time spent is recorded.",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Session expirée : reconnectez-vous pour enregistrer.",
+      "en": "Session expired: sign in again to save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
     },
     {
       "fr": "Session ouverte pour {0}. Ouverture de votre espace…",
@@ -65308,6 +66142,12 @@
       "en": "Only contributing firms can view the observatory. You can withdraw and remove your contributions at any time.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/observatoire.ts"]
+    },
+    {
+      "fr": "Seuls les dirigeants et contributeurs actifs du portail d'un client non archivé répondent ; les investisseurs et les comptes désactivés ne sont pas proposés.",
+      "en": "Only active executives and contributors of the client portal of a non-archived client can respond; investors and deactivated accounts are not offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
     },
     {
       "fr": "Seuls les modèles au tarif connu de CabinetPilot sont proposés. Avant d'en retenir un, vérifiez chez OpenRouter que son fournisseur ne s'entraîne pas sur les données envoyées.",
@@ -66392,10 +67232,13 @@
       "en": "Source",
       "motif": false,
       "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
         "apps/web/src/components/dossier/FormulaireFacteur.tsx",
         "apps/web/src/components/dossier/FormulaireFait.tsx",
         "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
-        "apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"
+        "apps/web/src/components/qualite/ParcoursRevueGuidee.tsx",
+        "apps/web/src/components/redressement/TableauIndicateurs.tsx"
       ]
     },
     {
@@ -69435,6 +70278,12 @@
       "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
     },
     {
+      "fr": "Toutes les conditions suivantes (et)",
+      "en": "All of the following conditions (and)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "Toutes les créations, modifications et suppressions du cabinet, de la plus récente à la plus ancienne.",
       "en": "All creations, updates and deletions in the firm, from most recent to oldest.",
       "motif": false,
@@ -69919,6 +70768,12 @@
       "en": "Negative cash",
       "motif": false,
       "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Trésorerie négative : {0}.",
+      "en": "Negative cash: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
     },
     {
       "fr": "Trésorerie par mois",
@@ -70529,6 +71384,18 @@
       "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
     },
     {
+      "fr": "Un collègue a envoyé la réponse de votre entreprise le {0}.",
+      "en": "A colleague sent your company's response on {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "Un collègue a modifié une question que vous étiez en train de remplir : choisissez la réponse à garder.",
+      "en": "A colleague edited a question you were filling in: choose the response to keep.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
       "fr": "Un commentaire est déjà rédigé : effacez-le avant de demander une suggestion à l'IA.",
       "en": "A comment is already written: clear it before asking the AI for a suggestion.",
       "motif": false,
@@ -70575,6 +71442,12 @@
       "en": "A critical finding forces a non-compliant conclusion; a major finding limits the conclusion to reservations (engine computation).",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Un consultant a relu et validé ce questionnaire : il est figé et peut être envoyé aux répondants du client.",
+      "en": "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
     },
     {
       "fr": "Un consultant de la mission doit arbitrer.",
@@ -70902,6 +71775,18 @@
     {
       "fr": "Un rejeu est déjà en file ou en cours pour ce cabinet : attendez sa fin avant d'en lancer un autre.",
       "en": "A replay is already queued or in progress for this firm: wait for it to finish before starting another.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
+      "fr": "Un rejeu est déjà en file ou en cours pour ce cabinet : attendez sa fin.",
+      "en": "A replay is already queued or in progress for this firm: wait for it to finish.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
+      "fr": "Un rejeu est facturé : le coût de cette évaluation est plafonné",
+      "en": "A replay is billed: the cost of this evaluation is capped",
       "motif": false,
       "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
@@ -71523,6 +72408,12 @@
       "fichiers": ["apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx"]
     },
     {
+      "fr": "Une nouvelle question est affichée",
+      "en": "A new question is displayed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
       "fr": "Une nouvelle revue dont les activités ne touchent plus la règle ne la lève pas : un valideur autre que l'auteur de la dernière revue doit écarter la règle.",
       "en": "A new review whose activities no longer hit the rule does not clear it: an approver other than the author of the latest review must dismiss the rule.",
       "motif": false,
@@ -71858,6 +72749,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
     },
     {
+      "fr": "Une évaluation incomplète ne débloque rien : relancez le rejeu une fois la cause levée.",
+      "en": "An incomplete evaluation unlocks nothing: run the replay again once the cause is resolved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
       "fr": "Une évaluation locale ne suffit pas, ni une évaluation échouée ou incomplète.",
       "en": "A local evaluation is not enough, nor is a failed or incomplete one.",
       "motif": false,
@@ -71961,6 +72858,12 @@
       "en": "Urgent",
       "motif": false,
       "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Usage",
+      "en": "Usage",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
     },
     {
       "fr": "Utilisateur",
@@ -72989,6 +73892,12 @@
       "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
     },
     {
+      "fr": "Validé par {0}, le {1}",
+      "en": "Approved by {0}, on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-ia.ts"]
+    },
+    {
       "fr": "Validée",
       "en": "Approved",
       "motif": false,
@@ -73035,6 +73944,12 @@
       "en": "Approved by an expert",
       "motif": false,
       "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Validée par {0} le {1}",
+      "en": "Approved by {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-versions.ts"]
     },
     {
       "fr": "Validée par {0}, le {1}",
@@ -73180,6 +74095,12 @@
       "fichiers": ["apps/web/src/lib/navigation.ts"]
     },
     {
+      "fr": "Vendredi",
+      "en": "Friday",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
       "fr": "Ventes (factures et avoirs)",
       "en": "Sales (invoices and credit notes)",
       "motif": false,
@@ -73303,6 +74224,9 @@
       "en": "Version",
       "motif": false,
       "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx",
         "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
         "apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx",
         "apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx",
@@ -73671,6 +74595,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
     },
     {
+      "fr": "Version {0} de « {1} »{2}",
+      "en": "Version {0} of “{1}”{2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-diagnostic.ts"]
+    },
+    {
       "fr": "Version {0} disponible",
       "en": "Version {0} available",
       "motif": true,
@@ -73717,6 +74647,18 @@
       "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
     },
     {
+      "fr": "Version {0} enregistrée : résultat calculé par le moteur, figé et horodaté. {1}",
+      "en": "Version {0} saved: result computed by the engine, frozen and timestamped. {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-versions.ts"]
+    },
+    {
+      "fr": "Version {0} enregistrée au statut « {1} » : elle doit être validée par un responsable de la mission.",
+      "en": "Version {0} saved with status “{1}”: it must be approved by an engagement lead.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
       "fr": "Version {0} validée",
       "en": "Version {0} approved",
       "motif": true,
@@ -73753,6 +74695,12 @@
       "en": "Version {0} approved, can be sent",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version {0} validée.",
+      "en": "Version {0} approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
     },
     {
       "fr": "Version {0} · calculée le {1} par {2}",
@@ -74493,6 +75441,18 @@
       "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
     },
     {
+      "fr": "Vos réponses ont déjà été envoyées : elles sont verrouillées et ne peuvent plus être modifiées.",
+      "en": "Your responses have already been sent: they are locked and can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
+    },
+    {
+      "fr": "Vos réponses ont été envoyées le {0}.",
+      "en": "Your responses were sent on {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "Vos réponses sont personnelles et seront rattachées à cette fonction. Si elle ne correspond pas à votre poste, signalez-le à votre interlocuteur au cabinet.",
       "en": "Your responses are personal and will be attached to this role. If it does not match your position, let your point of contact at the firm know.",
       "motif": false,
@@ -74545,6 +75505,12 @@
       "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
     },
     {
+      "fr": "Votre accès ne permet pas de répondre à ce questionnaire. Pour toute question, contactez votre interlocuteur au cabinet.",
+      "en": "Your access does not allow you to answer this questionnaire. For any question, contact your point of contact at the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
+    },
+    {
       "fr": "Votre analyse de la semaine, visible du client une fois le rapport validé.",
       "en": "Your analysis of the week, visible to the client once the report is approved.",
       "motif": false,
@@ -74579,6 +75545,12 @@
       "en": "Your consulting firm invites you to follow your engagements online: progress, documents and invoices. Enter your name and choose a password to create your access.",
       "motif": false,
       "fichiers": ["apps/web/src/app/portail/invitation/page.tsx"]
+    },
+    {
+      "fr": "Votre cabinet demande d'activer la double authentification : rendez-vous dans « Sécurité » pour continuer.",
+      "en": "Your firm requires two-factor authentication to be enabled: go to \"Security\" to continue.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Votre cabinet demande d'activer la double authentification : rendez-vous dans « Sécurité » pour continuer.",
@@ -74845,6 +75817,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
     },
     {
+      "fr": "Votre rôle ne permet pas de préparer l'envoi d'un questionnaire.",
+      "en": "Your role does not allow preparing a questionnaire to be sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
       "fr": "Votre rôle ne vous permet pas cette action : seul un responsable de la mission (directeur, chef de mission ou associé) valide une version, et seuls les rédacteurs du plan simulent ou enregistrent.",
       "en": "Your role does not allow this action: only an engagement lead (director, engagement manager or partner) approves a version, and only plan authors simulate or save.",
       "motif": false,
@@ -74944,6 +75922,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
     },
     {
+      "fr": "Votre rôle permet de consulter les questionnaires, pas de les envoyer ni de les relancer.",
+      "en": "Your role lets you view questionnaires, not send or remind them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
       "fr": "Votre saisie est gardée sur cet appareil tant que vous n'avez pas choisi.",
       "en": "Your entry is kept on this device until you choose.",
       "motif": false,
@@ -74954,6 +75938,12 @@
       "en": "Your week",
       "motif": false,
       "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Votre session a expiré : vos dernières réponses ne sont pas enregistrées. Reconnectez-vous dans un nouvel onglet, puis revenez sur cette page : vos réponses y sont toujours, choisissez « Enregistrer le brouillon ».",
+      "en": "Your session has expired: your latest responses are not saved. Sign in again in a new tab, then come back to this page: your responses are still here, choose \"Save draft\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-refus.ts"]
     },
     {
       "fr": "Votre session a expiré. Reconnectez-vous puis relancez la simulation.",
@@ -75054,6 +76044,12 @@
       "en": "You uploaded or edited this content: another lead must approve it.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/documents.ts"]
+    },
+    {
+      "fr": "Vous avez envoyé la réponse de votre entreprise le {0}.",
+      "en": "You sent your company's response on {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "Vous avez envoyé trop de messages en peu de temps. Patientez quelques minutes avant de poser une nouvelle question.",
@@ -75783,16 +76779,34 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"]
     },
     {
+      "fr": "aucun",
+      "en": "none",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "aucun actif",
       "en": "none active",
       "motif": false,
       "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
     },
     {
+      "fr": "aucun conflit",
+      "en": "no conflicts",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "aucun exercice de référence",
       "en": "no reference fiscal year",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "aucun objectif",
+      "en": "no objectives",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
     },
     {
       "fr": "aucun utilisateur actif du portail",
@@ -75944,6 +76958,18 @@
       "en": "axes",
       "motif": false,
       "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "base en trait plein et points ronds",
+      "en": "base as solid line and round points",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
+      "fr": "base en {0}",
+      "en": "base in {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
     },
     {
       "fr": "bon",
@@ -76154,6 +77180,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
     },
     {
+      "fr": "clos le {0}",
+      "en": "closed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "code",
       "en": "code",
       "motif": false,
@@ -76253,7 +77285,16 @@
       "fr": "contient",
       "en": "contains",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/methodes.ts"]
+      "fichiers": [
+        "apps/web/src/lib/methodes.ts",
+        "apps/web/src/lib/questionnaires-definition-conditions.ts"
+      ]
+    },
+    {
+      "fr": "contient l'une des valeurs",
+      "en": "contains one of the values",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
     },
     {
       "fr": "contour pointillé = période en cours.",
@@ -76342,6 +77383,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
     },
     {
+      "fr": "créé le {0}",
+      "en": "created on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "créée le {0}",
       "en": "created on {0}",
       "motif": true,
@@ -76382,6 +77429,12 @@
       "en": "deadline",
       "motif": false,
       "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "date limite : {0}",
+      "en": "due date: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "de",
@@ -76811,6 +77864,12 @@
       "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
     },
     {
+      "fr": "envoyé le {0}",
+      "en": "sent on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "envoyée le",
       "en": "sent on",
       "motif": false,
@@ -76841,6 +77900,18 @@
       "fichiers": ["apps/web/src/lib/methodes.ts"]
     },
     {
+      "fr": "est antérieure au",
+      "en": "is before",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
+      "fr": "est différente de",
+      "en": "is different from",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "est inférieur ou égal à",
       "en": "is less than or equal to",
       "motif": false,
@@ -76853,10 +77924,34 @@
       "fichiers": ["apps/web/src/lib/methodes.ts"]
     },
     {
+      "fr": "est inférieure à",
+      "en": "is less than",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
+      "fr": "est l'une des valeurs",
+      "en": "is one of the values",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "est parmi",
       "en": "is one of",
       "motif": false,
       "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "est postérieure au",
+      "en": "is after",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
+      "fr": "est sans réponse",
+      "en": "has no answer",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
     },
     {
       "fr": "est supérieur ou égal à",
@@ -76869,6 +77964,18 @@
       "en": "is greater than",
       "motif": false,
       "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "est supérieure à",
+      "en": "is greater than",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
+      "fr": "est égale à",
+      "en": "equals",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
     },
     {
       "fr": "et",
@@ -77683,6 +78790,12 @@
       "fichiers": ["apps/web/src/lib/methodes.ts"]
     },
     {
+      "fr": "ne contient pas",
+      "en": "does not contain",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-conditions.ts"]
+    },
+    {
       "fr": "niveau",
       "en": "level",
       "motif": false,
@@ -77914,6 +79027,18 @@
       "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
     },
     {
+      "fr": "optimiste en tirets et points carrés",
+      "en": "optimistic as dashes and square points",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
+      "fr": "optimiste en {0}",
+      "en": "optimistic in {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
       "fr": "option",
       "en": "option",
       "motif": false,
@@ -78047,6 +79172,18 @@
       "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
     },
     {
+      "fr": "pessimiste en pointillés et points triangulaires",
+      "en": "pessimistic as dotted line and triangular points",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
+      "fr": "pessimiste en {0}",
+      "en": "pessimistic in {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
+    },
+    {
       "fr": "pièce",
       "en": "document",
       "motif": false,
@@ -78078,6 +79215,12 @@
       "en": "plan and actual",
       "motif": false,
       "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "plus de 9 tâches ouvertes",
+      "en": "more than 9 open tasks",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "plus jamais affiché",
@@ -78361,6 +79504,18 @@
       "fichiers": [
         "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
       ]
+    },
+    {
+      "fr": "relances automatiques actives",
+      "en": "automatic reminders on",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "relances automatiques désactivées",
+      "en": "automatic reminders off",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "relevée depuis",
@@ -78704,6 +79859,18 @@
       ]
     },
     {
+      "fr": "sur {0} invité",
+      "en": "out of {0} invited",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "sur {0} invités",
+      "en": "out of {0} invited",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
       "fr": "synthèse exécutive",
       "en": "executive summary",
       "motif": false,
@@ -78867,7 +80034,10 @@
       "fr": "un responsable",
       "en": "a manager",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/lib/plan-modele-versions.ts"
+      ]
     },
     {
       "fr": "un utilisateur",
@@ -78880,6 +80050,12 @@
       "en": "an invoice",
       "motif": false,
       "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "une question n'est plus affichée",
+      "en": "a question is no longer displayed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
     },
     {
       "fr": "une tâche",
@@ -79168,6 +80344,12 @@
       "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
     },
     {
+      "fr": "{0} / {1} questions obligatoires renseignées",
+      "en": "{0} / {1} required questions answered",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "{0} : 1 = faible (favorable), 5 = élevé",
       "en": "{0}: 1 = low (favorable), 5 = high",
       "motif": true,
@@ -79278,6 +80460,12 @@
       "fichiers": ["apps/web/src/lib/ia-plafond.ts"]
     },
     {
+      "fr": "{0} ; unité : {1}.",
+      "en": "{0}; unit: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "{0} Aucune écriture n'a été exportée : signalez la pièce à l'administrateur.",
       "en": "{0} No entry was exported: report the document to the administrator.",
       "motif": true,
@@ -79302,22 +80490,37 @@
       "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
     },
     {
+      "fr": "{0} Invitez-les depuis l'onglet « Portail client » de la fiche du client, puis actualisez la liste.",
+      "en": "{0} Invite them from the \"Client portal\" tab of the client record, then refresh the list.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
+    },
+    {
       "fr": "{0} KPI suivi{1}",
       "en": "{0} KPI{1} tracked",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
     },
     {
-      "fr": "{0} Le cabinet en est informé.",
-      "en": "{0} The firm has been notified.",
+      "fr": "{0} L'invitation au portail revient à l'associé, au directeur ou au chef de mission : demandez-leur d'inviter les répondants, puis actualisez la liste.",
+      "en": "{0} Portal invitations are handled by the partner, the engagement director or the engagement manager: ask them to invite the respondents, then refresh the list.",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+      "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
     },
     {
       "fr": "{0} Le désactiver supprime aussitôt les réponses gardées du cabinet.",
       "en": "{0} Disabling it immediately deletes the firm's stored responses.",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "{0} Le partage au client a été retiré : faites tout valider, puis partagez de nouveau.",
+      "en": "{0} Sharing with the client was withdrawn: have everything approved, then share again.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/lib/plan-modele-versions.ts",
+        "apps/web/src/lib/plan-strategique.ts"
+      ]
     },
     {
       "fr": "{0} Les données ont changé depuis la simulation (période clôturée, feuille déjà saisie…) : relancez la simulation pour voir le détail ligne par ligne.",
@@ -79410,10 +80613,22 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
     },
     {
+      "fr": "{0} alertes dans le scénario de base, dont {1} critiques.",
+      "en": "{0} alerts in the base scenario, including {1} critical.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
       "fr": "{0} alerte{1}",
       "en": "{0} alert{1}",
       "motif": true,
       "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "{0} alerte{1} dans le scénario de base, dont {2} critique.",
+      "en": "{0} alert{1} in the base scenario, including {2} critical.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
     },
     {
       "fr": "{0} an(s)",
@@ -79629,10 +80844,22 @@
       "fichiers": ["apps/web/src/app/connexion/EtapeComptesDemo.tsx"]
     },
     {
+      "fr": "{0} conflit",
+      "en": "{0} conflict",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "{0} conflit(s)",
       "en": "{0} conflict(s)",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "{0} conflits",
+      "en": "{0} conflicts",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
     },
     {
       "fr": "{0} contradiction(s) à arbitrer",
@@ -79889,6 +81116,30 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
     },
     {
+      "fr": "{0} initiative recalée : nouvelle version à faire valider.",
+      "en": "{0} initiative rescheduled: new version to be approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "{0} initiative à recaler",
+      "en": "{0} initiative to reschedule",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "{0} initiatives recalées : nouvelles versions à faire valider.",
+      "en": "{0} initiatives rescheduled: new versions to be approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "{0} initiatives à recaler",
+      "en": "{0} initiatives to reschedule",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
       "fr": "{0} item(s)",
       "en": "{0} item(s)",
       "motif": true,
@@ -80102,6 +81353,48 @@
       "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
     },
     {
+      "fr": "{0} nouvelles questions sont affichées",
+      "en": "{0} new questions are displayed",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
+      "fr": "{0} nœud sur {1} a un porteur ({2} %)",
+      "en": "{0} of {1} node has an owner ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "{0} nœud sur {1} a un porteur ({2} %)",
+      "en": "{0} of {1} nodes has an owner ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "{0} nœuds sur {1} ont un porteur ({2} %)",
+      "en": "{0} of {1} nodes have an owner ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "{0} objectif sur {1} a un KPI ({2} %)",
+      "en": "{0} of {1} objective has a KPI ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "{0} objectif sur {1} a un KPI ({2} %)",
+      "en": "{0} of {1} objectives has a KPI ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "{0} objectifs sur {1} ont un KPI ({2} %)",
+      "en": "{0} of {1} objectives have a KPI ({2} %)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
       "fr": "{0} objection{1} à examiner",
       "en": "{0} objection{1} to consider",
       "motif": true,
@@ -80162,10 +81455,34 @@
       "fichiers": ["apps/web/src/lib/avancement.ts"]
     },
     {
+      "fr": "{0} participant",
+      "en": "{0} participant",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "{0} participants",
+      "en": "{0} participants",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
       "fr": "{0} passif(s)",
       "en": "{0} passive(s)",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "{0} personne invitée.",
+      "en": "{0} person invited.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "{0} personnes invitées.",
+      "en": "{0} people invited.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
     },
     {
       "fr": "{0} pièce(s) reprise(s) : {1}.",
@@ -80279,10 +81596,28 @@
       "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
     },
     {
+      "fr": "{0} question obligatoire sur {1} renseignée",
+      "en": "{0} of {1} required questions answered",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
       "fr": "{0} questions demandent votre attention",
       "en": "{0} questions need your attention",
       "motif": true,
       "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "{0} questions ne sont plus affichées",
+      "en": "{0} questions are no longer displayed",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires.ts"]
+    },
+    {
+      "fr": "{0} questions obligatoires sur {1} renseignées",
+      "en": "{0} of {1} required questions answered",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "{0} qui dérive",
@@ -80307,6 +81642,12 @@
       "en": "{0} rejected: results limit reached",
       "motif": true,
       "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} relances",
+      "en": "{0} reminders",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "{0} risque(s) élevé(s) ou critique(s) n'ont aucune source ou une source fragile : ajoutez des preuves à leur justification.",
@@ -80379,16 +81720,76 @@
       "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
     },
     {
+      "fr": "{0} répondant",
+      "en": "{0} respondent",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} répondant désigné, non envoyé",
+      "en": "{0} respondent designated, not sent",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} répondants",
+      "en": "{0} respondents",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "{0} répondants au plus par envoi.",
       "en": "{0} respondents at most per sending.",
       "motif": true,
       "fichiers": ["apps/web/src/lib/questionnaires-envoi.ts"]
     },
     {
+      "fr": "{0} répondants désignés, non envoyé",
+      "en": "{0} respondents designated, not sent",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} réponse mise à jour par vos collègues.",
+      "en": "{0} response updated by your colleagues.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
+      "fr": "{0} réponse soumise sur {1}",
+      "en": "{0} response submitted out of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
       "fr": "{0} réponse(s) : {1} promoteur(s), {2} passif(s), {3} détracteur(s)",
       "en": "{0} response(s): {1} promoter(s), {2} passive(s), {3} detractor(s)",
       "motif": true,
       "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "{0} réponse, aucune question obligatoire affichée",
+      "en": "{0} answer, no required question shown",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} réponses mises à jour par vos collègues.",
+      "en": "{0} responses updated by your colleagues.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
+    },
+    {
+      "fr": "{0} réponses soumises sur {1}",
+      "en": "{0} responses submitted out of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} réponses, aucune question obligatoire affichée",
+      "en": "{0} answers, no required question shown",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
       "fr": "{0} résultat(s) pour « {1} »",
@@ -80530,6 +81931,18 @@
       "fichiers": ["apps/web/src/lib/qualite-libelles.ts"]
     },
     {
+      "fr": "{0} sur {1} pièces acceptées",
+      "en": "{0} of {1} documents accepted",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "{0} sur {1} pièce{2} acceptée",
+      "en": "{0} of {1} document{2} accepted",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
       "fr": "{0} sur {1} {2}",
       "en": "{0} of {1} {2}",
       "motif": true,
@@ -80540,6 +81953,12 @@
       "en": "{0} done out of {1}, {2} dropped, {3} overdue",
       "motif": true,
       "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "{0} tâches ouvertes",
+      "en": "{0} open tasks",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
     },
     {
       "fr": "{0} utilisateurs",
@@ -80761,6 +82180,12 @@
       "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
     },
     {
+      "fr": "{0} — {1} en {2} (année {3}) : {4}, seuil {5}.",
+      "en": "{0} — {1} in {2} (year {3}): {4}, threshold {5}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
       "fr": "{0} → {1} devient {2} → {3}",
       "en": "{0} → {1} becomes {2} → {3}",
       "motif": true,
@@ -80771,6 +82196,12 @@
       "en": "{0}, of which {1}. The import is all or nothing: fix the file, then run the simulation again.",
       "motif": true,
       "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "{0}, et il compte dans le plafond mensuel du cabinet. Lancer le rejeu réel sur OpenRouter ?",
+      "en": "{0}, and it counts toward the firm's monthly cap. Run the real replay on OpenRouter?",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
       "fr": "{0}, points à examiner",
@@ -80852,6 +82283,18 @@
       "en": "{0} hour{1}",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "{0} jours",
+      "en": "{0} days",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-format.ts"]
+    },
+    {
+      "fr": "{0} jours (non atteint dans l'exercice)",
+      "en": "{0} days (not reached within the year)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-format.ts"]
     },
     {
       "fr": " j",
@@ -81029,6 +82472,18 @@
       "en": "Tick once the rates have been checked by your chartered accountant.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "À commencer",
+      "en": "To start",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "À commencer, date limite dépassée",
+      "en": "To start, due date passed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
       "fr": "À confirmer",
@@ -81217,6 +82672,12 @@
       "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
     },
     {
+      "fr": "À partir du {0}.",
+      "en": "From {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-questionnaires-saisie.ts"]
+    },
+    {
       "fr": "À pourvoir",
       "en": "To be filled",
       "motif": false,
@@ -81337,7 +82798,7 @@
       "fr": "À surveiller",
       "en": "Watch",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/avancement.ts"]
+      "fichiers": ["apps/web/src/lib/avancement.ts", "apps/web/src/lib/decoupage.ts"]
     },
     {
       "fr": "À traiter",
@@ -81508,6 +82969,18 @@
       "en": "Difference found",
       "motif": false,
       "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Écart constaté : empreinte enregistrée {0}, empreinte rejouée {1}.",
+      "en": "Difference found: saved fingerprint {0}, replayed fingerprint {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Écart constaté : les empreintes concordent ({0}) mais le résultat détaillé rejoué diffère de celui enregistré.",
+      "en": "Difference found: the fingerprints match ({0}) but the detailed replayed result differs from the saved one.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
     },
     {
       "fr": "Écart d'EBE cumulé",
@@ -81832,6 +83305,12 @@
       "en": "Failures:",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Échelle",
+      "en": "Scale",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
     },
     {
       "fr": "Échelle (Likert)",
@@ -83267,5 +84746,5 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
     }
   ],
-  "total": 12573
+  "total": 12805
 }

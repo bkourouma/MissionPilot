@@ -148,7 +148,7 @@ export default async function PageFaits({
                 },
                 {
                   cle: "source",
-                  entete: "Source",
+                  entete: t("Source", "Source"),
                   rendu: (f) => `${formaterSource(f.source, langue)} (${f.fiabilite})`,
                 },
                 {
@@ -162,7 +162,7 @@ export default async function PageFaits({
                 },
                 {
                   cle: "actions",
-                  entete: "Actions",
+                  entete: t("Actions", "Actions"),
                   rendu: (f) =>
                     peutEcrire && (f.statut === "propose" || f.statut === "confirme") ? (
                       <ActionsFait clientId={id} fait={f} utilisateurId={utilisateur.id} />

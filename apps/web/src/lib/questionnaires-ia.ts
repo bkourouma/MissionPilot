@@ -87,23 +87,23 @@ export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle
 /** Ligne d'historique : « Brouillon IA proposé par Awa Koné, le 8 oct. 2026 à 09:00 ». */
 export function ligneHistoriqueIa(r: RangHistoriqueIa, langue: Langue = "fr"): string {
   const quand = formaterDateHeure(r.cree_le, undefined, langue);
-  if (langue !== "fr") {
-    switch (r.statut_contenu) {
-      case "brouillon_ia":
-        return `AI draft requested by ${r.auteur.nom}, on ${quand}`;
-      case "modifie":
-        return `Edited by ${r.auteur.nom}, on ${quand}`;
-      case "valide":
-        return `Approved by ${r.auteur.nom}, on ${quand}`;
-    }
-  }
+  const t = creerTraduire(langue);
   switch (r.statut_contenu) {
     case "brouillon_ia":
-      return `Brouillon IA demandé par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Brouillon IA demandé par ${r.auteur.nom}, le ${quand}`,
+        `AI draft requested by ${r.auteur.nom}, on ${quand}`,
+      );
     case "modifie":
-      return `Modifié par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Modifié par ${r.auteur.nom}, le ${quand}`,
+        `Edited by ${r.auteur.nom}, on ${quand}`,
+      );
     case "valide":
-      return `Validé par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Validé par ${r.auteur.nom}, le ${quand}`,
+        `Approved by ${r.auteur.nom}, on ${quand}`,
+      );
   }
 }
 
@@ -112,22 +112,23 @@ export function aideContenuIa(
   ia: Pick<OrigineIa, "statut_contenu" | "gabarit">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    if (ia.statut_contenu === "valide") {
-      return "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.";
-    }
-    const origineEn = ia.gabarit
-      ? "The AI could not propose questions (disabled, unavailable or unusable response): this generic questionnaire was built by a deterministic template from your topic."
-      : "This questionnaire was proposed by the AI.";
-    return `${origineEn} It cannot be sent until a consultant other than its author has reviewed and approved it. AI proposes, the expert decides.`;
-  }
+  const t = creerTraduire(langue);
   if (ia.statut_contenu === "valide") {
-    return "Un consultant a relu et validé ce questionnaire : il est figé et peut être envoyé aux répondants du client.";
+    return t(
+      "Un consultant a relu et validé ce questionnaire : il est figé et peut être envoyé aux répondants du client.",
+      "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.",
+    );
   }
   const origine = ia.gabarit
-    ? "L'IA n'a pas pu proposer de questions (désactivée, indisponible ou réponse inexploitable) : ce questionnaire générique a été construit par un gabarit déterministe à partir de votre thème."
-    : "Ce questionnaire a été proposé par l'IA.";
-  return `${origine} Il n'est pas envoyable tant qu'un consultant autre que son auteur ne l'a pas relu et validé. L'IA propose, l'expert dispose.`;
+    ? t(
+        "L'IA n'a pas pu proposer de questions (désactivée, indisponible ou réponse inexploitable) : ce questionnaire générique a été construit par un gabarit déterministe à partir de votre thème.",
+        "The AI could not propose questions (disabled, unavailable or unusable response): this generic questionnaire was built by a deterministic template from your topic.",
+      )
+    : t("Ce questionnaire a été proposé par l'IA.", "This questionnaire was proposed by the AI.");
+  return `${origine} ${t(
+    "Il n'est pas envoyable tant qu'un consultant autre que son auteur ne l'a pas relu et validé. L'IA propose, l'expert dispose.",
+    "It cannot be sent until a consultant other than its author has reviewed and approved it. AI proposes, the expert decides.",
+  )}`;
 }
 
 // --- Saisie du besoin -------------------------------------------------------------------------

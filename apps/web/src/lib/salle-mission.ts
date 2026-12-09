@@ -347,12 +347,18 @@ export function erreurEcheanceApi(e: unknown, langue: Langue = "fr"): string | n
 
 /** « 3 sur 7 pièces acceptées » (ou « Aucune pièce »). */
 export function avancement(s: SynthesePieces, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    if (s.total === 0) return "No documents";
-    return `${s.acceptee} of ${s.total} document${s.total > 1 ? "s" : ""} accepted`;
-  }
-  if (s.total === 0) return "Aucune pièce";
-  return `${s.acceptee} sur ${s.total} pièce${s.total > 1 ? "s" : ""} acceptée${s.acceptee > 1 ? "s" : ""}`;
+  const t = creerTraduire(langue);
+  if (s.total === 0) return t("Aucune pièce", "No documents");
+  // Plus d'une pièce acceptée implique plus d'une pièce au total.
+  return s.acceptee > 1
+    ? t(
+        `${s.acceptee} sur ${s.total} pièces acceptées`,
+        `${s.acceptee} of ${s.total} documents accepted`,
+      )
+    : t(
+        `${s.acceptee} sur ${s.total} pièce${s.total > 1 ? "s" : ""} acceptée`,
+        `${s.acceptee} of ${s.total} document${s.total > 1 ? "s" : ""} accepted`,
+      );
 }
 
 /** Détail court : « 2 à examiner · 1 rejetée · 4 attendues ». */

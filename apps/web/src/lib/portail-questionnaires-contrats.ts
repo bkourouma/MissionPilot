@@ -1,8 +1,9 @@
 /** Questionnaires du portail : contrats de l'API, chemins et date limite. */
-import type {
-  DefinitionQuestionnaireDonnees,
-  Langue,
-  ModeEnvoiQuestionnaire,
+import {
+  creerTraduire,
+  type DefinitionQuestionnaireDonnees,
+  type Langue,
+  type ModeEnvoiQuestionnaire,
 } from "@missionpilot/shared";
 import { formaterDate } from "./format";
 import { CHEMIN_PORTAIL } from "./portail-routes";
@@ -111,35 +112,26 @@ export function echeance(
 ): Echeance | null {
   if (!dateLimite) return null;
   const date = formaterDate(dateLimite, undefined, langue);
-  if (langue !== "fr") {
-    if (aujourdhui > dateLimite) {
-      return {
-        texte: `Due date passed (${date}): responses are no longer accepted, unless the firm grants an extension`,
-        depassee: true,
-        dernierJour: false,
-      };
-    }
-    if (aujourdhui === dateLimite) {
-      return { texte: `Due date: today (${date})`, depassee: false, dernierJour: true };
-    }
-    return { texte: `Due date: ${date}`, depassee: false, dernierJour: false };
-  }
+  const t = creerTraduire(langue);
   if (aujourdhui > dateLimite) {
     return {
-      texte: `Date limite dépassée (${date}) : les réponses ne sont plus acceptées, sauf prolongation par le cabinet`,
+      texte: t(
+        `Date limite dépassée (${date}) : les réponses ne sont plus acceptées, sauf prolongation par le cabinet`,
+        `Due date passed (${date}): responses are no longer accepted, unless the firm grants an extension`,
+      ),
       depassee: true,
       dernierJour: false,
     };
   }
   if (aujourdhui === dateLimite) {
     return {
-      texte: `Date limite : aujourd'hui (${date})`,
+      texte: t(`Date limite : aujourd'hui (${date})`, `Due date: today (${date})`),
       depassee: false,
       dernierJour: true,
     };
   }
   return {
-    texte: `Date limite : le ${date}`,
+    texte: t(`Date limite : le ${date}`, `Due date: ${date}`),
     depassee: false,
     dernierJour: false,
   };

@@ -38,7 +38,7 @@ export async function CovenantsTableau({ vue }: { vue: RedCovenantsVue }) {
   const colonnes: ColonneTableau<RedCovenantVue>[] = [
     {
       cle: "ratio",
-      entete: "Ratio",
+      entete: t("Ratio", "Ratio"),
       rendu: (c) => (
         <>
           <strong>{libelleRatioCovenant(c.ratio, langue)}</strong>

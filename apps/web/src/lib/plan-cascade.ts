@@ -224,27 +224,48 @@ export function resumeCouverture(
   langue: Langue = "fr",
 ): string {
   const k = c.couverture;
-  if (langue !== "fr") {
-    const porteursEn =
-      k.noeuds_actifs === 0
-        ? "No nodes"
-        : `${k.noeuds_avec_porteur} of ${k.noeuds_actifs} node${k.noeuds_actifs > 1 ? "s" : ""} ${k.noeuds_avec_porteur > 1 ? "have" : "has"} an owner (${k.taux_porteurs} %)`;
-    const kpiEn =
-      k.objectifs === 0
-        ? "no objectives"
-        : `${k.objectifs_avec_kpi} of ${k.objectifs} objective${k.objectifs > 1 ? "s" : ""} ${k.objectifs_avec_kpi > 1 ? "have" : "has"} a KPI (${k.taux_kpi} %)`;
-    return `${porteursEn}; ${kpiEn}.`;
-  }
+  const t = creerTraduire(langue);
   // Plan vide : pas de « 0 sur 0 (100 %) », un taux sans dénominateur ne dit rien.
+  const a = k.noeuds_avec_porteur;
+  const n = k.noeuds_actifs;
   const porteurs =
-    k.noeuds_actifs === 0
-      ? "Aucun nœud"
-      : `${k.noeuds_avec_porteur} nœud${k.noeuds_avec_porteur > 1 ? "s" : ""} sur ${k.noeuds_actifs} ${k.noeuds_avec_porteur > 1 ? "ont" : "a"} un porteur (${k.taux_porteurs} %)`;
+    n === 0
+      ? t("Aucun nœud", "No nodes")
+      : a > 1
+        ? t(
+            `${a} nœuds sur ${n} ont un porteur (${k.taux_porteurs} %)`,
+            `${a} of ${n} nodes have an owner (${k.taux_porteurs} %)`,
+          )
+        : n > 1
+          ? t(
+              `${a} nœud sur ${n} a un porteur (${k.taux_porteurs} %)`,
+              `${a} of ${n} nodes has an owner (${k.taux_porteurs} %)`,
+            )
+          : t(
+              `${a} nœud sur ${n} a un porteur (${k.taux_porteurs} %)`,
+              `${a} of ${n} node has an owner (${k.taux_porteurs} %)`,
+            );
+  const b = k.objectifs_avec_kpi;
+  const o = k.objectifs;
   const kpi =
-    k.objectifs === 0
-      ? "aucun objectif"
-      : `${k.objectifs_avec_kpi} objectif${k.objectifs_avec_kpi > 1 ? "s" : ""} sur ${k.objectifs} ${k.objectifs_avec_kpi > 1 ? "ont" : "a"} un KPI (${k.taux_kpi} %)`;
-  return `${porteurs} ; ${kpi}.`;
+    o === 0
+      ? t("aucun objectif", "no objectives")
+      : b > 1
+        ? t(
+            `${b} objectifs sur ${o} ont un KPI (${k.taux_kpi} %)`,
+            `${b} of ${o} objectives have a KPI (${k.taux_kpi} %)`,
+          )
+        : o > 1
+          ? t(
+              `${b} objectif sur ${o} a un KPI (${k.taux_kpi} %)`,
+              `${b} of ${o} objectives has a KPI (${k.taux_kpi} %)`,
+            )
+          : t(
+              `${b} objectif sur ${o} a un KPI (${k.taux_kpi} %)`,
+              `${b} of ${o} objective has a KPI (${k.taux_kpi} %)`,
+            );
+  // Espace avant le point-virgule en français seulement (typographie).
+  return `${porteurs}${langue === "fr" ? " ; " : "; "}${kpi}.`;
 }
 
 /* ----- Saisie d'un projet ou d'un jalon ----- */

@@ -278,35 +278,34 @@ export function libelleCause(
  * l'activation en production.
  */
 export function consequenceStatut(statut: string, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    switch (statut) {
-      case "reussie":
-        return "This prompt version, with this model, can be activated in production.";
-      case "echouee":
-        return "This version cannot be activated in production: fix it, then run the replay again.";
-      case "incomplete":
-        return "An incomplete evaluation unlocks nothing: run the replay again once the cause is resolved.";
-      case "ignoree":
-        return "No call was made: nothing is unlocked. Run the replay again once the cause is resolved.";
-      case "en_file":
-      case "en_cours":
-        return "The replay is in progress: the result appears here as soon as it is known.";
-      default:
-        return "";
-    }
-  }
+  const t = creerTraduire(langue);
   switch (statut) {
     case "reussie":
-      return "Cette version de prompt, avec ce modèle, peut être activée en production.";
+      return t(
+        "Cette version de prompt, avec ce modèle, peut être activée en production.",
+        "This prompt version, with this model, can be activated in production.",
+      );
     case "echouee":
-      return "Cette version ne peut pas être activée en production : corrigez-la puis relancez le rejeu.";
+      return t(
+        "Cette version ne peut pas être activée en production : corrigez-la puis relancez le rejeu.",
+        "This version cannot be activated in production: fix it, then run the replay again.",
+      );
     case "incomplete":
-      return "Une évaluation incomplète ne débloque rien : relancez le rejeu une fois la cause levée.";
+      return t(
+        "Une évaluation incomplète ne débloque rien : relancez le rejeu une fois la cause levée.",
+        "An incomplete evaluation unlocks nothing: run the replay again once the cause is resolved.",
+      );
     case "ignoree":
-      return "Aucun appel n'a été fait : rien n'est débloqué. Relancez le rejeu une fois la cause levée.";
+      return t(
+        "Aucun appel n'a été fait : rien n'est débloqué. Relancez le rejeu une fois la cause levée.",
+        "No call was made: nothing is unlocked. Run the replay again once the cause is resolved.",
+      );
     case "en_file":
     case "en_cours":
-      return "Le rejeu est en cours : le résultat s'affiche ici dès qu'il est connu.";
+      return t(
+        "Le rejeu est en cours : le résultat s'affiche ici dès qu'il est connu.",
+        "The replay is in progress: the result appears here as soon as it is known.",
+      );
     default:
       return "";
   }
@@ -333,18 +332,21 @@ export function questionConfirmation(
   plafondMicroUsd: number | null | undefined,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    const plafondEn =
-      typeof plafondMicroUsd === "number" && Number.isFinite(plafondMicroUsd)
-        ? `The cost of this evaluation is capped at ${formaterMicroUsd(plafondMicroUsd, langue)}`
-        : "A replay is billed: the cost of this evaluation is capped";
-    return `${plafondEn}, and it counts toward the firm's monthly cap. Run the real replay on OpenRouter?`;
-  }
+  const t = creerTraduire(langue);
   const plafond =
     typeof plafondMicroUsd === "number" && Number.isFinite(plafondMicroUsd)
-      ? `Le coût de cette évaluation est plafonné à ${formaterMicroUsd(plafondMicroUsd)}`
-      : "Un rejeu est facturé : le coût de cette évaluation est plafonné";
-  return `${plafond}, et il compte dans le plafond mensuel du cabinet. Lancer le rejeu réel sur OpenRouter ?`;
+      ? t(
+          `Le coût de cette évaluation est plafonné à ${formaterMicroUsd(plafondMicroUsd, langue)}`,
+          `The cost of this evaluation is capped at ${formaterMicroUsd(plafondMicroUsd, langue)}`,
+        )
+      : t(
+          "Un rejeu est facturé : le coût de cette évaluation est plafonné",
+          "A replay is billed: the cost of this evaluation is capped",
+        );
+  return t(
+    `${plafond}, et il compte dans le plafond mensuel du cabinet. Lancer le rejeu réel sur OpenRouter ?`,
+    `${plafond}, and it counts toward the firm's monthly cap. Run the real replay on OpenRouter?`,
+  );
 }
 
 /** Plafond par évaluation connu : celui de la demande la plus récente qui le porte. */
@@ -368,36 +370,28 @@ export function possibiliteLancement(
   derniere: Pick<DemandeEvaluationOpenRouter, "statut"> | null,
   langue: Langue = "fr",
 ): PossibiliteLancement {
-  if (langue !== "fr") {
-    if (!peutLancer) {
-      return {
-        possible: false,
-        raison:
-          "Running a replay is reserved for roles that manage AI agents (subject-matter expert, partner).",
-      };
-    }
-    if (!promptChoisi) return { possible: false, raison: "First choose a prompt version." };
-    if (derniere && estEnAttente(derniere.statut)) {
-      return {
-        possible: false,
-        raison: "A replay is already queued or in progress for this firm: wait for it to finish.",
-      };
-    }
-    return { possible: true, raison: null };
-  }
+  const t = creerTraduire(langue);
   if (!peutLancer) {
     return {
       possible: false,
-      raison:
+      raison: t(
         "Le lancement d'un rejeu est réservé aux rôles qui gèrent les agents IA (expert métier, associé).",
+        "Running a replay is reserved for roles that manage AI agents (subject-matter expert, partner).",
+      ),
     };
   }
   if (!promptChoisi)
-    return { possible: false, raison: "Choisissez d'abord une version de prompt." };
+    return {
+      possible: false,
+      raison: t("Choisissez d'abord une version de prompt.", "First choose a prompt version."),
+    };
   if (derniere && estEnAttente(derniere.statut)) {
     return {
       possible: false,
-      raison: "Un rejeu est déjà en file ou en cours pour ce cabinet : attendez sa fin.",
+      raison: t(
+        "Un rejeu est déjà en file ou en cours pour ce cabinet : attendez sa fin.",
+        "A replay is already queued or in progress for this firm: wait for it to finish.",
+      ),
     };
   }
   return { possible: true, raison: null };

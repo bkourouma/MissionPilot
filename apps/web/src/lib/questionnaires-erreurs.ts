@@ -76,16 +76,14 @@ export function messageQuestionnaire(e: unknown, langue: Langue = "fr"): string 
 /** Message d'une relance refusée : 409 = déjà relancé il y a moins de 24 h, ou plus en attente. */
 export function messageRelance(e: unknown, langue: Langue = "fr"): string | null {
   if (e instanceof ErreurApi && e.statut === 409) {
-    if (langue !== "fr") {
-      const regleEn = /24\s*h/.test(e.message)
-        ? ""
-        : ` A respondent can only be reminded once per ${DELAI_RELANCE_HEURES}-hour period, and only until they have submitted.`;
-      return `Reminder refused: ${e.message}${regleEn}`;
-    }
+    const t = creerTraduire(langue);
     const regle = /24\s*h/.test(e.message)
       ? ""
-      : ` Un répondant ne se relance qu'une fois par période de ${DELAI_RELANCE_HEURES} heures, et seulement tant qu'il n'a pas soumis.`;
-    return `Relance refusée : ${e.message}${regle}`;
+      : t(
+          ` Un répondant ne se relance qu'une fois par période de ${DELAI_RELANCE_HEURES} heures, et seulement tant qu'il n'a pas soumis.`,
+          ` A respondent can only be reminded once per ${DELAI_RELANCE_HEURES}-hour period, and only until they have submitted.`,
+        );
+    return `${t("Relance refusée :", "Reminder refused:")} ${e.message}${regle}`;
   }
   return messageQuestionnaire(e, langue);
 }

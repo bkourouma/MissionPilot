@@ -22,7 +22,6 @@ export function formaterValeur(
   langue: Langue = "fr",
 ): string {
   if (typeof valeur !== "number" || !Number.isFinite(valeur)) return VALEUR_ABSENTE;
-  const en = langue !== "fr";
   switch (format) {
     case "montant":
       return formaterMontantMineur(valeur, devise, langue);
@@ -32,15 +31,18 @@ export function formaterValeur(
       return formaterNombre(valeur, 2, langue);
     case "annees":
       return `${formaterNombre(valeur, 2, langue)}${NBSP}${Math.abs(valeur) >= 2 ? creerTraduire(langue)("ans", "years") : creerTraduire(langue)("an", "year")}`;
-    case "jours":
-      if (en) {
-        return valeur > JOURS_EXERCICE
-          ? `${formaterNombre(valeur, 0, langue)}${NBSP}days (not reached within the year)`
-          : `${formaterNombre(valeur, 0, langue)}${NBSP}days`;
-      }
+    case "jours": {
+      const t = creerTraduire(langue);
+      const n = formaterNombre(valeur, 0, langue);
+      // Espace insécable écrite dans le littéral (`\u00a0`, et non `${NBSP}`) : le gabarit du catalogue garde
+      // l'unité, « {0} jours », au lieu d'un « {0}{1}jours » trop générique.
       return valeur > JOURS_EXERCICE
-        ? `${formaterNombre(valeur, 0, langue)}${NBSP}jours (non atteint dans l'exercice)`
-        : `${formaterNombre(valeur, 0, langue)}${NBSP}jours`;
+        ? t(
+            `${n}\u00a0jours (non atteint dans l'exercice)`,
+            `${n}\u00a0days (not reached within the year)`,
+          )
+        : t(`${n}\u00a0jours`, `${n}\u00a0days`);
+    }
   }
 }
 

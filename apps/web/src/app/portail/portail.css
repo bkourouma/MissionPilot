@@ -164,8 +164,73 @@
   overflow-wrap: normal;
 }
 @media (max-width: 767px) {
+  /*
+   * Barre basse : chaque onglet est au moins aussi large que son libellé (« Documentos »,
+   * « المستندات », « Cuestionarios ») et jamais moins de 5,75 rem ; il n'est donc jamais rogné, et la
+   * barre défile quand les onglets ne tiennent pas. Avec peu d'entrées, elles se partagent la largeur.
+   */
   .mp-portail__nav .mp-portail__nav-liste {
-    grid-auto-columns: minmax(5.75rem, 1fr);
+    grid-auto-columns: minmax(max-content, 1fr);
+  }
+  .mp-portail__nav-liste > li {
+    min-width: 5.75rem;
+  }
+  .mp-portail__lien span {
+    white-space: nowrap;
+  }
+}
+
+/*
+ * Indice de défilement de la barre (recette n° 3, comme la grille de `/charge`) : les bords
+ * s'estompent tant qu'il reste des entrées hors de vue de ce côté, piloté par la position de
+ * défilement (`animation-timeline`). Sans débordement (chronologie inactive) ou sans cette
+ * fonctionnalité, aucun masque : les ombres de fond de `canaux.css` restent l'indice. Deux dégradés
+ * opposés croisés (`mask-composite: intersect`) : en RTL, seules les longueurs s'échangent, le début
+ * de la barre étant à droite.
+ */
+@property --mp-nav-fondu-debut {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --mp-nav-fondu-fin {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes mp-nav-fondu-defilement {
+  0% {
+    --mp-nav-fondu-debut: 0px;
+    --mp-nav-fondu-fin: 2.5rem;
+  }
+  15% {
+    --mp-nav-fondu-debut: 2.5rem;
+  }
+  85% {
+    --mp-nav-fondu-fin: 2.5rem;
+  }
+  100% {
+    --mp-nav-fondu-debut: 2.5rem;
+    --mp-nav-fondu-fin: 0px;
+  }
+}
+@supports (animation-timeline: scroll()) and (mask-composite: intersect) {
+  .mp-portail__nav-liste {
+    mask-image:
+      linear-gradient(to right, transparent, #000 var(--mp-nav-fondu-debut)),
+      linear-gradient(to left, transparent, #000 var(--mp-nav-fondu-fin));
+    mask-composite: intersect;
+    animation: mp-nav-fondu-defilement linear both;
+    animation-timeline: scroll(self inline);
+  }
+  [dir="rtl"] .mp-portail__nav-liste {
+    mask-image:
+      linear-gradient(to right, transparent, #000 var(--mp-nav-fondu-fin)),
+      linear-gradient(to left, transparent, #000 var(--mp-nav-fondu-debut));
+  }
+  /* Le masque rogne ce qui dépasse de la boîte : contour de focus à l'intérieur. */
+  .mp-portail__lien:focus-visible {
+    outline-offset: -2px;
   }
 }
 

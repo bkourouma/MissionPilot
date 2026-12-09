@@ -141,6 +141,9 @@
 .mp-champ__aide {
   color: var(--mp-texte-doux);
   font-size: var(--mp-taille-s);
+  /* Un jeton long sans espace (en-tête CSV « titre;reference;… », adresse) passe à la ligne au lieu
+     de déborder du champ. */
+  overflow-wrap: anywhere;
 }
 
 .mp-champ__controle {

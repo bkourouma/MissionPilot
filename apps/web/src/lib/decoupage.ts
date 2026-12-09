@@ -106,11 +106,18 @@ export interface NoeudSynthese {
   enfants: NoeudSynthese[];
 }
 
+/** Libellés français des couleurs de pilotage. */
+const COULEUR_LIBELLES: Record<Couleur, string> = {
+  vert: "Dans le budget",
+  orange: "À surveiller",
+  rouge: "Dépassement",
+};
+
 /** Couleur de pilotage → badge : le libellé accompagne toujours la couleur. */
 export const COULEUR_BADGE: Record<Couleur, { tonalite: TonaliteStatut; libelle: string }> = {
-  vert: { tonalite: "succes", libelle: "Dans le budget" },
-  orange: { tonalite: "attention", libelle: "À surveiller" },
-  rouge: { tonalite: "danger", libelle: "Dépassement" },
+  vert: { tonalite: "succes", libelle: COULEUR_LIBELLES.vert },
+  orange: { tonalite: "attention", libelle: COULEUR_LIBELLES.orange },
+  rouge: { tonalite: "danger", libelle: COULEUR_LIBELLES.rouge },
 };
 
 /** Libellés anglais de `COULEUR_BADGE`. */
@@ -126,7 +133,8 @@ export const couleurBadge = (
   langue: Langue = "fr",
 ): { tonalite: TonaliteStatut; libelle: string } | undefined => {
   const b = COULEUR_BADGE[c];
-  return b && langue !== "fr" ? { ...b, libelle: COULEUR_LIBELLES_EN[c] } : b;
+  if (!b) return b;
+  return { ...b, libelle: creerTraduire(langue)(COULEUR_LIBELLES[c], COULEUR_LIBELLES_EN[c]) };
 };
 
 // --- Parcours de l'arbre ------------------------------------------------------------------

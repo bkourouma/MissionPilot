@@ -79,8 +79,14 @@ export const LIBELLE_ETAPE_EN: Record<EtapePipeline, string> = {
 };
 
 /** Libellé d'une étape du pipeline dans la langue de l'interface. */
-export const libelleEtape = (e: EtapePipeline, langue: Langue = "fr"): string =>
-  creerTraduire(langue)(LIBELLE_ETAPE[e], LIBELLE_ETAPE_EN[e]);
+export const libelleEtape = (e: EtapePipeline, langue: Langue = "fr"): string => {
+  const t = creerTraduire(langue);
+  // « Qualification » s'écrit de même en anglais : l'extracteur ignore une paire identique dans une
+  // table ; écrite ici, elle entre au catalogue es / ar.
+  return e === "qualification"
+    ? t("Qualification", "Qualification")
+    : t(LIBELLE_ETAPE[e], LIBELLE_ETAPE_EN[e]);
+};
 
 const MOIS_EN = [
   "January",

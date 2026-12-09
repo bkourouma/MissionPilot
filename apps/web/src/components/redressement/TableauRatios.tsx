@@ -38,7 +38,7 @@ export async function TableauRatios({ ratios }: { ratios: RedRatiosVue }) {
   const colonnes: ColonneTableau<LigneRatio>[] = [
     {
       cle: "ratio",
-      entete: "Ratio",
+      entete: t("Ratio", "Ratio"),
       rendu: (l) => (
         <>
           <strong>{libelleRatioCloture(l.cle, langue)}</strong>
