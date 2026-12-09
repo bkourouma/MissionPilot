@@ -9,9 +9,8 @@ import { changerLangue, useLangue, useT } from "./FournisseurLangue";
  * une liste `role="menu"` d'entrées `menuitemradio` (`aria-checked`). Clavier : Entrée / Espace /
  * flèche bas ouvrent ; flèches, Début et Fin se déplacent ; Échap ferme et rend le focus au bouton ;
  * Tab ferme ; le clic extérieur ferme. Chaque entrée porte son `lang` et son `dir` (l'arabe s'écrit
- * de droite à gauche même dans une page française). Cibles de 40 px au moins (`mp-langue__choix`).
- * Le style propre au menu (`mp-langue__menu`, `mp-langue__bouton`) vient du CSS du lot d'interface ;
- * sans lui, la liste reste lisible.
+ * de droite à gauche même dans une page française). Cibles de 40 px au moins.
+ * Style : section « Menu de langue » de `styles/cadre.css` (`mp-langue__bouton`, `__menu`, `__entree`).
  */
 export function SelecteurLangue({ className }: { className?: string }) {
   const langue = useLangue();
@@ -76,7 +75,7 @@ export function SelecteurLangue({ className }: { className?: string }) {
       <button
         ref={bouton}
         type="button"
-        className="mp-langue__bouton mp-langue__choix"
+        className="mp-langue__bouton"
         aria-haspopup="menu"
         aria-expanded={ouvert}
         aria-controls={ouvert ? idMenu : undefined}
@@ -95,7 +94,6 @@ export function SelecteurLangue({ className }: { className?: string }) {
           role="menu"
           className="mp-langue__menu"
           aria-label={t("Langue de l'interface", "Interface language")}
-          style={{ listStyle: "none", margin: 0, padding: 0 }}
         >
           {LANGUES.map((l, i) => (
             <li key={l} role="none">
@@ -108,8 +106,7 @@ export function SelecteurLangue({ className }: { className?: string }) {
                 aria-checked={l === langue}
                 lang={l}
                 dir={directionDe(l)}
-                className="mp-langue__choix mp-langue__entree"
-                style={{ minHeight: "2.5rem", width: "100%" }}
+                className="mp-langue__entree"
                 tabIndex={-1}
                 onClick={() => {
                   if (l !== langue) changerLangue(l);

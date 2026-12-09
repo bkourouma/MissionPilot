@@ -68,7 +68,7 @@
 
 .mp-clo-liste-def dd {
   margin: 0;
-  text-align: right;
+  text-align: end;
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }

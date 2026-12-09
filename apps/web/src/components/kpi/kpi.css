@@ -359,7 +359,7 @@
   display: inline-block;
   width: 1.5rem;
   height: 0;
-  margin-right: var(--mp-esp-1);
+  margin-inline-end: var(--mp-esp-1);
   vertical-align: middle;
   border-top: 3px solid var(--mp-primaire);
 }

@@ -240,7 +240,8 @@
   flex-shrink: 0;
   width: 1.25rem;
   height: 1.25rem;
-  margin: 0.75rem 0 0 0.25rem;
+  margin: 0.75rem 0 0;
+  margin-inline-start: 0.25rem;
   accent-color: var(--mp-primaire);
   cursor: pointer;
 }
@@ -448,7 +449,7 @@
   cursor: pointer;
 }
 .mp-journal__details ul {
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
   font-size: var(--mp-taille-s);
 }
 
@@ -464,12 +465,12 @@
 
 .mp-arbre .mp-arbre {
   margin-top: var(--mp-esp-2);
-  padding-left: var(--mp-esp-4);
-  border-left: 2px solid var(--mp-bordure);
+  padding-inline-start: var(--mp-esp-4);
+  border-inline-start: 2px solid var(--mp-bordure);
 }
 @media (min-width: 640px) {
   .mp-arbre .mp-arbre {
-    padding-left: var(--mp-esp-5);
+    padding-inline-start: var(--mp-esp-5);
   }
 }
 
@@ -497,7 +498,7 @@
 
 .mp-arbre__niveau {
   display: inline-block;
-  margin-right: var(--mp-esp-1);
+  margin-inline-end: var(--mp-esp-1);
   padding: 0 var(--mp-esp-2);
   color: var(--mp-texte-doux);
   background: var(--mp-surface-2);

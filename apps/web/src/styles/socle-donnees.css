@@ -12,6 +12,9 @@
   background-size: 200% 100%;
   animation: mp-reflet 1.4s ease-in-out infinite;
 }
+[dir="rtl"] .mp-squelette__forme {
+  animation-direction: reverse;
+}
 
 .mp-squelette__titre {
   height: 1.75rem;
@@ -139,14 +142,14 @@
 
 .mp-tableau__legende {
   padding: var(--mp-esp-3) var(--mp-esp-4);
-  text-align: left;
+  text-align: start;
   font-weight: 650;
 }
 
 .mp-tableau th,
 .mp-tableau td {
   padding: var(--mp-esp-3) var(--mp-esp-4);
-  text-align: left;
+  text-align: start;
   /* Les liens de 44 px et le texte d'une même ligne se centrent sur le même axe. */
   vertical-align: middle;
   border-bottom: 1px solid var(--mp-bordure);
@@ -163,7 +166,7 @@
 }
 
 .mp-tableau .mp-aligne-droite {
-  text-align: right;
+  text-align: end;
 }
 
 .mp-tableau .mp-aligne-centre {
@@ -230,13 +233,13 @@
     justify-content: space-between;
     gap: var(--mp-esp-3);
     padding: var(--mp-esp-2) var(--mp-esp-3);
-    text-align: right;
+    text-align: end;
   }
   .mp-tableau td::before {
     content: attr(data-libelle);
     color: var(--mp-texte-doux);
     font-weight: 600;
-    text-align: left;
+    text-align: start;
   }
   .mp-tableau tbody tr td:last-child {
     border-bottom: 0;
@@ -446,7 +449,7 @@
     background: var(--mp-surface-2);
     font-size: var(--mp-taille-m);
     font-weight: 650;
-    text-align: left;
+    text-align: start;
   }
   .mp-tableau--fiche-titre tbody td:first-child::before {
     display: none;
@@ -830,4 +833,18 @@ a.mp-pagination__lien[aria-current="page"]:hover {
   .mp-etat-erreur__actions > * {
     justify-content: center;
   }
+}
+
+/* ---------- Cellules numériques en écriture RTL (ADR-015) ----------
+   Montants, FCFA, pourcentages et dates se mêlent à du texte arabe : on les isole du texte voisin
+   (`unicode-bidi: isolate`) pour que leur ordre interne ne soit jamais réarrangé. La direction de la
+   cellule reste celle de la page, l'alignement reste logique (`text-align: end`). */
+.mp-aligne-droite,
+.mp-feuille__case,
+.mp-feuille__total,
+.mp-plan-etat td,
+.mp-red-grille__table td,
+.mp-charge__table td,
+.mp-tdb-kpi__valeur {
+  unicode-bidi: isolate;
 }

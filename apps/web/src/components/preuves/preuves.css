@@ -78,7 +78,7 @@
 
 .mp-solidite-explication {
   margin: 0;
-  padding-left: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-4);
   display: flex;
   flex-direction: column;
   gap: var(--mp-esp-1);
@@ -95,7 +95,7 @@
 .mp-triangulation td {
   padding: var(--mp-esp-2) var(--mp-esp-3);
   border: 1px solid var(--mp-bordure);
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 
@@ -140,7 +140,7 @@
 
 .mp-liste-simple {
   margin: 0;
-  padding-left: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-4);
 }
 
 /* ---------- Citations des livrables (PRV-06) ---------- */

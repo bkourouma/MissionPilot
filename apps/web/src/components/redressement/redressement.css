@@ -233,7 +233,7 @@
 .mp-red-grille__table th,
 .mp-red-grille__table td {
   padding: var(--mp-esp-2);
-  text-align: right;
+  text-align: end;
   white-space: nowrap;
   border-bottom: 1px solid var(--mp-bordure);
 }
@@ -241,8 +241,8 @@
 .mp-red-grille__table th[scope="row"],
 .mp-red-grille__table thead th:first-child {
   position: sticky;
-  left: 0;
-  text-align: left;
+  inset-inline-start: 0;
+  text-align: start;
   background: var(--mp-surface);
   white-space: normal;
   min-width: 11rem;
@@ -327,7 +327,7 @@
 .mp-red-semaine dd {
   margin: 0;
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: end;
   overflow-wrap: anywhere;
 }
 
@@ -421,7 +421,7 @@
   display: inline-block;
   width: 1.5rem;
   height: 0;
-  margin-right: var(--mp-esp-1);
+  margin-inline-end: var(--mp-esp-1);
   vertical-align: middle;
   border-top: 3px solid var(--mp-primaire);
 }
@@ -619,7 +619,7 @@
 .mp-red-ouverture {
   width: 100%;
   max-width: 36rem;
-  text-align: left;
+  text-align: start;
 }
 
 .mp-red-ouverture .mp-grille-champs {
