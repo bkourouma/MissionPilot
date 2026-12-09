@@ -61,8 +61,8 @@
 .mp-portail__espace {
   max-width: 14rem;
   overflow: hidden;
-  padding-left: var(--mp-esp-3);
-  border-left: 1px solid var(--mp-nuit-actif);
+  padding-inline-start: var(--mp-esp-3);
+  border-inline-start: 1px solid var(--mp-nuit-actif);
   color: var(--mp-sur-nuit-doux);
   font-size: var(--mp-taille-s);
   font-weight: 500;
@@ -325,7 +325,7 @@
   gap: 0;
   margin: 0;
   max-width: 34rem;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 100%;
 }
 .mp-portail-paiement > div {

@@ -168,7 +168,7 @@
   padding: var(--mp-esp-3);
   font: inherit;
   color: var(--mp-texte);
-  text-align: left;
+  text-align: start;
   background: var(--mp-surface);
   border: 2px solid var(--mp-bordure-controle);
   border-radius: var(--mp-rayon-l);
@@ -265,9 +265,9 @@
 
 .mp-arbre-dd ul {
   margin-top: var(--mp-esp-2);
-  margin-left: var(--mp-esp-4);
-  padding-left: var(--mp-esp-3);
-  border-left: 2px solid var(--mp-bordure);
+  margin-inline-start: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-3);
+  border-inline-start: 2px solid var(--mp-bordure);
 }
 
 .mp-arbre-dd__noeud {
@@ -465,7 +465,8 @@
   justify-content: center;
   min-width: var(--mp-cible);
   min-height: var(--mp-cible);
-  margin: calc(var(--mp-esp-2) * -1) calc(var(--mp-esp-2) * -1) calc(var(--mp-esp-2) * -1) 0;
+  margin-block: calc(var(--mp-esp-2) * -1);
+  margin-inline: 0 calc(var(--mp-esp-2) * -1);
   font: inherit;
   color: inherit;
   background: none;
@@ -516,7 +517,7 @@
 .mp-dd-tableau-defilant th,
 .mp-dd-tableau-defilant td {
   padding: var(--mp-esp-2) var(--mp-esp-3);
-  text-align: left;
+  text-align: start;
   vertical-align: top;
   border: 1px solid var(--mp-bordure);
 }

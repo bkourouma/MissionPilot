@@ -719,9 +719,15 @@ ne valent pour `main` qu'après la fusion de cette branche. Détail des mécanis
   - les textes es et ar viennent du catalogue généré, jamais d'un ajout à la main
     dans `apps/web/public/i18n/*.js`, `apps/web/src/i18n/source/**` ou
     `apps/web/src/i18n/catalogues/*.json` (ni `versions.json`) ;
-  - une position ou une marge physique (`left`, `right`, `margin-left`, flèche
-    orientée) est signalée comme point de vigilance RTL : pas bloquant tant que le
-    lot CSS n'est pas livré.
+  - propriétés CSS logiques obligatoires (RTL, arabe) : `margin-inline-start`,
+    `padding-inline`, `inset-inline-end`, `text-align: start / end`,
+    `border-start-end-radius`, `float: inline-start`, jamais `left`, `right`,
+    `margin-left`, `text-align: right`, `translateX` ni dégradé `to right` en dur
+    (décalage dépendant du sens : `var(--mp-sens)` et `var(--mp-vers-fin)` de
+    `tokens.css`). Une flèche ou un chevron directionnel passe par `Icone`
+    (`mp-icone--sens`, miroir en RTL). Le test
+    `apps/web/src/styles/rtl-css.test.ts` échoue sur tout écart ; une exception
+    (axe des temps d'un graphique, par exemple) s'y inscrit avec sa raison.
 - Le navigateur n'appelle l'API que par `/api/*` via `apps/web/src/lib/api.ts`
   (cookie httpOnly, jamais de jeton en JavaScript). Pas de `localStorage` ni
   d'IndexedDB pour un secret ou un jeton ; usages admis : brouillon et file hors

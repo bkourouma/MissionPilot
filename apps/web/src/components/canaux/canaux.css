@@ -159,9 +159,11 @@
   display: flex;
   flex-direction: column;
   gap: var(--mp-esp-1);
-  padding: 0 0 var(--mp-esp-4) var(--mp-esp-5);
-  border-left: 2px solid var(--mp-bordure);
-  margin-left: var(--mp-esp-2);
+  padding: 0;
+  padding-block-end: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-5);
+  border-inline-start: 2px solid var(--mp-bordure);
+  margin-inline-start: var(--mp-esp-2);
 }
 
 .mp-frise__etape:last-child {
@@ -171,7 +173,7 @@
 .mp-frise__etape::before {
   content: "";
   position: absolute;
-  left: -7px;
+  inset-inline-start: -7px;
   top: 4px;
   width: 12px;
   height: 12px;

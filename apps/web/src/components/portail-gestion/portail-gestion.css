@@ -52,12 +52,12 @@
 
 .mp-partage-mission--partagee {
   border-color: var(--mp-primaire);
-  box-shadow: inset 4px 0 0 var(--mp-primaire);
+  box-shadow: inset calc(4px * var(--mp-sens)) 0 0 var(--mp-primaire);
 }
 
 /* Légende dans le cadre (et non sur la bordure) : astuce float, puis dégagement. */
 .mp-partage-mission > legend {
-  float: left;
+  float: inline-start;
   width: 100%;
   padding: 0;
   margin: 0 0 var(--mp-esp-1);
@@ -80,8 +80,8 @@
   display: flex;
   flex-direction: column;
   gap: var(--mp-esp-1);
-  padding-left: var(--mp-esp-4);
-  border-left: 1px solid var(--mp-bordure);
+  padding-inline-start: var(--mp-esp-4);
+  border-inline-start: 1px solid var(--mp-bordure);
 }
 
 .mp-partage-mission__documents {

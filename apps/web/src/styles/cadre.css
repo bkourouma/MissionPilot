@@ -4,7 +4,7 @@
 .mp-lien-evitement {
   position: fixed;
   top: max(var(--mp-esp-2), env(safe-area-inset-top));
-  left: max(var(--mp-esp-2), env(safe-area-inset-left));
+  inset-inline-start: max(var(--mp-esp-2), env(safe-area-inset-left), env(safe-area-inset-right));
   z-index: var(--mp-z-toast);
   display: inline-flex;
   align-items: center;
@@ -42,8 +42,8 @@
 .mp-contenu {
   flex: 1;
   min-width: 0;
-  padding: var(--mp-esp-5) max(var(--mp-esp-4), env(safe-area-inset-right)) var(--mp-esp-5)
-    max(var(--mp-esp-4), env(safe-area-inset-left));
+  padding-block: var(--mp-esp-5);
+  padding-inline: max(var(--mp-esp-4), env(safe-area-inset-left), env(safe-area-inset-right));
   /* Place pour la barre basse sur téléphone. */
   padding-bottom: calc(
     var(--mp-hauteur-barre-basse) + var(--mp-esp-5) + env(safe-area-inset-bottom)
@@ -91,8 +91,8 @@
   justify-content: space-between;
   gap: var(--mp-esp-3);
   min-height: var(--mp-hauteur-entete);
-  padding: var(--mp-esp-2) max(var(--mp-esp-4), env(safe-area-inset-right)) var(--mp-esp-2)
-    max(var(--mp-esp-4), env(safe-area-inset-left));
+  padding-block: var(--mp-esp-2);
+  padding-inline: max(var(--mp-esp-4), env(safe-area-inset-left), env(safe-area-inset-right));
   padding-top: calc(var(--mp-esp-2) + env(safe-area-inset-top));
   background: var(--mp-nuit);
   color: var(--mp-sur-nuit);
@@ -128,7 +128,7 @@
 }
 .mp-entete .mp-cloche__pastille {
   top: 1px;
-  right: -1px;
+  inset-inline-end: -1px;
   min-width: 1.375rem;
   height: 1.375rem;
   border-color: var(--mp-nuit);
@@ -193,7 +193,7 @@
   font-weight: 500;
   cursor: pointer;
   width: 100%;
-  text-align: left;
+  text-align: start;
   transition: background-color var(--mp-duree) var(--mp-sortie);
 }
 
@@ -226,7 +226,8 @@ button.mp-nav__lien:hover {
   z-index: var(--mp-z-entete);
   background: var(--mp-surface);
   border-top: 1px solid var(--mp-bordure);
-  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  padding-block: 0 env(safe-area-inset-bottom);
+  padding-inline: max(env(safe-area-inset-left), env(safe-area-inset-right));
 }
 
 .mp-barre-basse__liste {
@@ -286,7 +287,11 @@ button.mp-nav__lien:hover {
     grid-template-areas:
       "entete contenu"
       "rail contenu";
-    background: linear-gradient(to right, var(--mp-nuit) var(--mp-largeur-nav), transparent 0);
+    background: linear-gradient(
+      var(--mp-vers-fin),
+      var(--mp-nuit) var(--mp-largeur-nav),
+      transparent 0
+    );
   }
   .mp-lien-evitement {
     grid-area: entete;
@@ -297,7 +302,8 @@ button.mp-nav__lien:hover {
   .mp-entete {
     grid-area: entete;
     min-height: 72px;
-    padding: 0 var(--mp-esp-3) 0 var(--mp-esp-4);
+    padding-block: 0;
+    padding-inline: var(--mp-esp-4) var(--mp-esp-3);
   }
   .mp-contenu {
     grid-area: contenu;
@@ -345,11 +351,12 @@ button.mp-nav__lien:hover {
   .mp-nav-laterale .mp-nav__lien[aria-current="page"]::before {
     content: "";
     position: absolute;
-    left: 0;
+    inset-inline-start: 0;
     top: 18%;
     bottom: 18%;
     width: 3px;
-    border-radius: 0 3px 3px 0;
+    border-start-end-radius: 3px;
+    border-end-end-radius: 3px;
     background: var(--mp-or);
   }
   .mp-nav-laterale .mp-nav__lien--indisponible {
@@ -436,7 +443,8 @@ button.mp-nav__lien:hover {
   max-width: 100%;
   height: 100dvh;
   max-height: 100dvh;
-  margin: 0 0 0 auto;
+  margin: 0;
+  margin-inline-start: auto;
   padding: 0;
   border: 0;
   background: var(--mp-surface);
@@ -452,7 +460,7 @@ button.mp-nav__lien:hover {
 
 @keyframes mp-tiroir-entree {
   from {
-    transform: translateX(1rem);
+    translate: calc(1rem * var(--mp-sens)) 0;
     opacity: 0;
   }
 }
@@ -484,9 +492,8 @@ html[data-menu-ouvert] {
   flex-direction: column;
   gap: var(--mp-esp-4);
   min-height: 100%;
-  padding: var(--mp-esp-4) max(var(--mp-esp-4), env(safe-area-inset-right))
-    calc(var(--mp-esp-4) + env(safe-area-inset-bottom))
-    max(var(--mp-esp-4), env(safe-area-inset-left));
+  padding-block: var(--mp-esp-4) calc(var(--mp-esp-4) + env(safe-area-inset-bottom));
+  padding-inline: max(var(--mp-esp-4), env(safe-area-inset-left), env(safe-area-inset-right));
   padding-top: calc(var(--mp-esp-4) + env(safe-area-inset-top));
 }
 
@@ -872,8 +879,8 @@ html[data-menu-ouvert] {
   .mp-connexion__trajectoire {
     display: block;
     position: absolute;
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     bottom: 0;
     width: 100%;
     height: 42%;
@@ -1016,7 +1023,7 @@ html[data-menu-ouvert] {
 
 /* Entrée pas encore disponible : mention visible en plus de l'infobulle. */
 .mp-nav__bientot {
-  margin-left: auto;
+  margin-inline-start: auto;
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -1030,62 +1037,143 @@ html[data-menu-ouvert] {
   transform: rotate(90deg);
 }
 
-/* Sélecteur de langue (FR / EN) : deux boutons serrés, l'actif plein. */
+/* Menu de langue : un bouton (code + autonyme) ouvre une liste d'entrées `menuitemradio`. */
 .mp-entete__actions {
   display: flex;
   align-items: center;
   gap: var(--mp-esp-2);
 }
 .mp-langue {
-  display: inline-flex;
+  position: relative;
+  display: inline-block;
   flex: none;
+}
+.mp-langue__bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mp-esp-2);
+  min-height: 2.5rem;
+  padding-block: 0;
+  padding-inline: var(--mp-esp-3);
   border: 1px solid var(--mp-bordure-controle);
   border-radius: var(--mp-rayon);
-  overflow: hidden;
-}
-.mp-langue__choix {
-  min-width: 2.5rem;
-  min-height: 2.5rem;
-  padding: 0 var(--mp-esp-2);
-  border: 0;
   background: transparent;
   color: var(--mp-texte);
   font: inherit;
   font-size: var(--mp-taille-xs);
   font-weight: 600;
-  letter-spacing: 0.04em;
+  white-space: nowrap;
   cursor: pointer;
 }
-.mp-langue__choix[aria-pressed="true"] {
-  background: var(--mp-primaire);
-  color: var(--mp-sur-primaire);
+.mp-langue__bouton > span:first-child {
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
-/* Le conteneur rogne l'anneau de focus : il se dessine en dedans, d'une couleur qui tranche. */
-.mp-langue__choix:focus-visible {
-  outline-offset: -3px;
+/* Chevron en CSS pur. */
+.mp-langue__bouton::after {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-block-start: -0.2rem;
+  border-inline-end: 2px solid currentcolor;
+  border-block-end: 2px solid currentcolor;
+  transform: rotate(45deg);
 }
-.mp-langue__choix[aria-pressed="true"]:focus-visible {
-  outline-color: var(--mp-sur-primaire);
+.mp-langue__bouton[aria-expanded="true"]::after {
+  margin-block: 0.2rem 0;
+  transform: rotate(-135deg);
 }
-.mp-langue__choix:not([aria-pressed="true"]):hover {
+.mp-langue__bouton:hover {
   background: var(--mp-primaire-pale);
 }
-.mp-langue--nuit {
+.mp-langue--nuit .mp-langue__bouton {
   border-color: var(--mp-sur-nuit-doux);
-}
-.mp-langue--nuit .mp-langue__choix {
   color: var(--mp-sur-nuit);
 }
-.mp-langue--nuit .mp-langue__choix[aria-pressed="true"] {
-  background: var(--mp-sur-nuit);
-  color: var(--mp-nuit);
-}
-.mp-langue--nuit .mp-langue__choix[aria-pressed="true"]:focus-visible {
-  outline-color: var(--mp-nuit);
-}
-.mp-langue--nuit .mp-langue__choix:not([aria-pressed="true"]):hover {
+.mp-langue--nuit .mp-langue__bouton:hover {
   background: var(--mp-nuit-actif);
+}
+.mp-langue__menu {
+  position: absolute;
+  inset-block-start: calc(100% + 4px);
+  inset-inline-end: 0;
+  z-index: var(--mp-z-tiroir);
+  min-width: 10rem;
+  max-width: min(16rem, calc(100vw - 2rem));
+  margin: 0;
+  padding: var(--mp-esp-1);
+  list-style: none;
+  background: var(--mp-surface);
+  color: var(--mp-texte);
+  border: 1px solid var(--mp-bordure);
+  border-radius: var(--mp-rayon);
+  box-shadow: var(--mp-ombre-l);
+}
+/* Pied du rail : le menu s'ouvre vers le haut, aligné sur le début du rail. */
+.mp-rail__langue .mp-langue__menu {
+  inset-block: auto calc(100% + 4px);
+  inset-inline: 0 auto;
+}
+.mp-langue__entree {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mp-esp-2);
+  width: 100%;
+  min-height: 2.5rem;
+  padding-block: 0;
+  padding-inline: var(--mp-esp-3);
+  border: 0;
+  border-radius: calc(var(--mp-rayon) - 2px);
+  background: transparent;
+  color: var(--mp-texte);
+  font: inherit;
+  font-size: var(--mp-taille-s);
+  text-align: start;
+  cursor: pointer;
+}
+.mp-langue__entree:hover,
+.mp-langue__entree[aria-checked="true"] {
+  background: var(--mp-primaire-pale);
+}
+.mp-langue__entree[aria-checked="true"] {
+  font-weight: 700;
+}
+/* Chevron et coche sont dessinés par deux bordures d'un coin : en écriture de droite à gauche, la
+   bordure « de fin » passe à gauche, donc on prend la bordure « de début » pour garder le même dessin
+   (`:dir()` suit le sens réel de l'élément, entrées de langue ltr comprises). */
+.mp-langue__bouton:dir(rtl)::after,
+.mp-langue__entree:dir(rtl)[aria-checked="true"]::after {
+  border-inline-end: 0;
+  border-inline-start: 2px solid currentcolor;
+}
+.mp-langue__entree:dir(rtl)[aria-checked="true"]::after {
+  border-inline-start-color: var(--mp-primaire);
+}
+/* Coche de l'entrée active, côté fin. */
+.mp-langue__entree[aria-checked="true"]::after {
+  content: "";
+  flex: none;
+  width: 0.35rem;
+  height: 0.7rem;
+  border-inline-end: 2px solid var(--mp-primaire);
+  border-block-end: 2px solid var(--mp-primaire);
+  transform: rotate(45deg);
+}
+.mp-langue__bouton:focus-visible,
+.mp-langue__entree:focus-visible {
+  outline: var(--mp-focus-largeur) solid var(--mp-focus);
+  outline-offset: -3px;
+}
+.mp-langue--nuit .mp-langue__bouton:focus-visible {
+  outline-color: var(--mp-focus-nuit);
+  outline-offset: var(--mp-focus-decalage);
+}
+@media (pointer: coarse) {
+  .mp-langue__bouton,
+  .mp-langue__entree {
+    min-height: var(--mp-cible);
+  }
 }
 .mp-connexion__langue {
   display: flex;
