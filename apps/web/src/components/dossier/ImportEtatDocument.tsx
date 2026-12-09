@@ -58,7 +58,7 @@ export function ImportEtatDocument({ clientId }: { clientId: string }) {
         annonce="aucune"
       >
         <p>{texteAcceptationAuto(langue)}</p>
-        <p>{langue === "en" ? TEXTE_SCAN_OCR_EN : TEXTE_SCAN_OCR}</p>
+        <p>{langue !== "fr" ? TEXTE_SCAN_OCR_EN : TEXTE_SCAN_OCR}</p>
       </Alerte>
       <TeleversementDocument
         usage="etat_financier"

@@ -323,7 +323,7 @@ function FormulaireEnvoi({
               <label htmlFor={`envoi-mode-${o.valeur}`} className="mp-case__libelle">
                 {o.libelle}
                 <span id={`envoi-mode-${o.valeur}-aide`} className="mp-case__aide">
-                  {(langue === "en" ? AIDE_MODE_EN : AIDE_MODE)[o.valeur]}
+                  {(langue !== "fr" ? AIDE_MODE_EN : AIDE_MODE)[o.valeur]}
                 </span>
               </label>
             </div>
@@ -463,7 +463,7 @@ function ChoixRepondants({
     return (
       <Alerte
         tonalite="attention"
-        titre={langue === "en" ? TITRE_AUCUN_REPONDANT_EN : TITRE_AUCUN_REPONDANT}
+        titre={langue !== "fr" ? TITRE_AUCUN_REPONDANT_EN : TITRE_AUCUN_REPONDANT}
       >
         <p>{aideAucunRepondant(hrefPortail !== null, langue)}</p>
         <div className="mp-barre-actions mp-barre-actions--compacte">

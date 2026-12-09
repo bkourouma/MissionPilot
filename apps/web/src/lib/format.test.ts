@@ -137,3 +137,32 @@ describe("libelleUnite", () => {
     expect(libelleUnite("")).toBe("");
   });
 });
+
+describe("formats espagnol et arabe", () => {
+  it("es : virgule décimale, pas de séparateur de milliers sur 4 chiffres (es-ES)", () => {
+    expect(lisible(formaterNombre(1234.5, 2, "es"))).toBe("1234,5");
+    expect(lisible(formaterNombre(12345.5, 2, "es"))).toBe("12.345,5");
+    expect(lisible(formaterMontantMineur(123_450, "EUR", "es"))).toBe("1234,50 €");
+    expect(lisible(formaterMontantMineur(12_345_000, "EUR", "es"))).toBe("123.450,00 €");
+    expect(lisible(formaterMontantMineur(1_500_000, "XOF", "es"))).toBe("1.500.000 FCFA");
+    expect(lisible(formaterPourcentage(0.125, 1, "es"))).toBe("12,5 %");
+  });
+  it("es : date et petits mots en anglais pour les durées et l'heure", () => {
+    expect(formaterDate("2027-01-12", "UTC", "es")).toMatch(/^12 ene\.? 2027$/);
+    expect(lisible(formaterJours(2.5, "es"))).toBe("2,5 d");
+    expect(formaterDateHeure("2027-01-12T14:05:00Z", "Africa/Abidjan", "es")).toMatch(
+      /^12 ene\.? 2027 at 14:05$/,
+    );
+  });
+  it("ar : chiffres latins (0-9) et séparateurs anglais", () => {
+    expect(lisible(formaterNombre(1234567.891, 2, "ar"))).toBe("1,234,567.89");
+    expect(lisible(formaterMontantMineur(123_450, "EUR", "ar"))).toBe("1,234.50 €");
+    expect(lisible(formaterMontantMineur(1_500_000, "XOF", "ar"))).toBe("1,500,000 FCFA");
+    expect(formaterDate("2027-01-12", "UTC", "ar")).toMatch(/2027/);
+    expect(formaterDate("2027-01-12", "UTC", "ar")).not.toMatch(/[٠-٩]/);
+    expect(lisible(formaterJours(2.5, "ar"))).toBe("2.5 d");
+    expect(formaterDateHeure("2027-01-12T14:05:00Z", "Africa/Abidjan", "ar")).toMatch(
+      / at \d{2}:05/,
+    );
+  });
+});

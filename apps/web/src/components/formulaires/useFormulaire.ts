@@ -73,7 +73,7 @@ export function useFormulaire<K extends string>() {
           Object.fromEntries(
             refuses.map((c) => [
               c,
-              langue === "en" ? MESSAGE_CHAMP_REFUSE_EN : MESSAGE_CHAMP_REFUSE,
+              langue !== "fr" ? MESSAGE_CHAMP_REFUSE_EN : MESSAGE_CHAMP_REFUSE,
             ]),
           ) as Partial<Record<K, string>>,
         );

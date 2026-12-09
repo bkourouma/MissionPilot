@@ -51,7 +51,7 @@ export function erreurDateLimite(
   aujourdhui: string,
   langue: Langue = "fr",
 ): string | null {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (v.trim() === "") return null;
   if (!dateIsoSchema.safeParse(v).success)
     return en
@@ -71,7 +71,7 @@ export function validerEnvoi(
   aujourdhui: string,
   langue: Langue = "fr",
 ): Resultat<ChargeEnvoi, ChampEnvoi> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const erreurs: Partial<Record<ChampEnvoi, string>> = {};
   if (s.version_id === "") {
     erreurs.version_id = en
@@ -158,7 +158,7 @@ export function validerReglages(
       ok: false,
       erreurs: {
         relances_auto:
-          langue === "en" ? "No changes to save." : "Aucune modification à enregistrer.",
+          langue !== "fr" ? "No changes to save." : "Aucune modification à enregistrer.",
       },
     };
   }
@@ -188,7 +188,7 @@ export function validerModele(
   s: SaisieModele,
   langue: Langue = "fr",
 ): Resultat<ModeleQuestionnaireCreation, ChampModele> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const erreurs: Partial<Record<ChampModele, string>> = {};
   const code = s.code.trim();
   const titre = s.titre.trim();

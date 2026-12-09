@@ -132,7 +132,7 @@ export default async function PageComite({
                   <div className="mp-badges">
                     <BadgeStatut tonalite={TONALITES[p.statut]}>
                       {
-                        (langue === "en"
+                        (langue !== "fr"
                           ? STATUT_PROPOSITION_LIBELLES_EN
                           : STATUT_PROPOSITION_LIBELLES)[p.statut]
                       }

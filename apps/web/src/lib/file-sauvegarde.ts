@@ -139,4 +139,4 @@ export const MESSAGE_SYNCHRO_EN: Record<EtatSynchro, string> = {
 };
 
 export const messageSynchro = (e: EtatSynchro, langue: Langue = "fr") =>
-  (langue === "en" ? MESSAGE_SYNCHRO_EN : MESSAGE_SYNCHRO)[e];
+  (langue !== "fr" ? MESSAGE_SYNCHRO_EN : MESSAGE_SYNCHRO)[e];

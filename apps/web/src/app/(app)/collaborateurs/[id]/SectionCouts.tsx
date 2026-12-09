@@ -19,7 +19,7 @@ export async function SectionCouts({
   peutSaisir: boolean;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const r = await chargerServeur<CoutsCollaborateur>(
     `/api/collaborateurs/${collaborateur.id}/couts`,
   );

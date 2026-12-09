@@ -30,7 +30,7 @@ import { exigerPermission } from "../../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "My schedule" : "Mon planning" };
+  return { title: langue !== "fr" ? "My schedule" : "Mon planning" };
 }
 
 export default async function PageMonPlanning({
@@ -39,7 +39,7 @@ export default async function PageMonPlanning({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { utilisateur } = await exigerPermission("temps.saisir");
   const semaine = lireSemaine((await searchParams).semaine);
   const r = await chargerServeur<MonPlanning>(
@@ -248,7 +248,7 @@ export default async function PageMonPlanning({
                           key={a.id}
                           tonalite={presentationStatutAbsence(a.statut, langue).tonalite}
                         >
-                          {`${(langue === "en" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[a.type]} (${presentationStatutAbsence(a.statut, langue).libelle.toLowerCase()})`}
+                          {`${(langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[a.type]} (${presentationStatutAbsence(a.statut, langue).libelle.toLowerCase()})`}
                         </BadgeStatut>
                       ))}
                       {feries.length === 0 && absences.length === 0 ? (

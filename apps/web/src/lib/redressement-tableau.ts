@@ -253,7 +253,7 @@ const BLOCS_VIDES_EN: Record<BlocTableau, { titre: string; texte: string; lien: 
 /** Bloc vide d'un onglet, dans la langue demandée. */
 export function blocVide(bloc: BlocTableau, langue: Langue = "fr"): BlocVide {
   const fr = BLOCS_VIDES[bloc];
-  return langue === "en" ? { ...fr, ...BLOCS_VIDES_EN[bloc] } : fr;
+  return langue !== "fr" ? { ...fr, ...BLOCS_VIDES_EN[bloc] } : fr;
 }
 
 // --- Libellés et tonalités ----------------------------------------------------------------------------------
@@ -271,9 +271,9 @@ const GRAVITE_MOTIF_EN: Record<string, string> = {
 };
 
 export const libelleVoyantPilotage = (v: RedVoyantPilotage, langue: Langue = "fr") =>
-  langue === "en" ? (VOYANT_PILOTAGE_EN[v] ?? v) : (RED_VOYANT_PILOTAGE_LIBELLES[v] ?? v);
+  langue !== "fr" ? (VOYANT_PILOTAGE_EN[v] ?? v) : (RED_VOYANT_PILOTAGE_LIBELLES[v] ?? v);
 export const libelleGravite = (g: RedGraviteMotif, langue: Langue = "fr") =>
-  langue === "en" ? (GRAVITE_MOTIF_EN[g] ?? g) : (RED_GRAVITE_MOTIF_LIBELLES[g] ?? g);
+  langue !== "fr" ? (GRAVITE_MOTIF_EN[g] ?? g) : (RED_GRAVITE_MOTIF_LIBELLES[g] ?? g);
 
 export function tonaliteVoyantPilotage(v: RedVoyantPilotage): TonaliteStatut {
   if (v === "rouge") return "danger";
@@ -296,13 +296,13 @@ const STATUT_CLOTURE_DOSSIER_EN: Record<string, string> = {
 
 /** Statut du bilan de clôture résumé dans le tableau de bord. */
 export const libelleStatutClotureDossier = (s: string, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (STATUT_CLOTURE_DOSSIER_EN[s] ?? s)
     : ((RED_STATUT_CLOTURE_DOSSIER_LIBELLES as Record<string, string>)[s] ?? s);
 
 /** Texte alternatif du voyant : état en toutes lettres, jamais la couleur seule. */
 export const texteAlternatifVoyant = (v: RedVoyantPilotage, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? `Steering light: ${libelleVoyantPilotage(v, langue).toLowerCase()} (indicative)`
     : `Voyant de pilotage : ${libelleVoyantPilotage(v).toLowerCase()} (indicatif)`;
 

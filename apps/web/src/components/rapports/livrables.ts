@@ -46,7 +46,7 @@ const VARIANTES_LIVRABLE_LIBELLES_EN: Record<VarianteLivrable, { libelle: string
 
 /** Libellé et aide d'une variante dans la langue demandée. */
 export const varianteLivrable = (v: VarianteLivrable, langue: Langue = "fr") =>
-  (langue === "en" ? VARIANTES_LIVRABLE_LIBELLES_EN : VARIANTES_LIVRABLE_LIBELLES)[v];
+  (langue !== "fr" ? VARIANTES_LIVRABLE_LIBELLES_EN : VARIANTES_LIVRABLE_LIBELLES)[v];
 
 export const estVarianteLivrable = (v: unknown): v is VarianteLivrable =>
   typeof v === "string" && (VARIANTES_LIVRABLE as readonly string[]).includes(v);
@@ -178,7 +178,7 @@ const LIVRABLES_EN: Record<
 
 /** Textes d'un type de livrable (titre, bouton, explication, version) dans la langue demandée. */
 export const livrable = (type: TypeLivrable, langue: Langue = "fr") =>
-  langue === "en" ? { ...LIVRABLES[type], ...LIVRABLES_EN[type] } : LIVRABLES[type];
+  langue !== "fr" ? { ...LIVRABLES[type], ...LIVRABLES_EN[type] } : LIVRABLES[type];
 
 const FORMATS_LIVRABLE_LIBELLES_EN: Record<FormatLivrable, { libelle: string; aide: string }> = {
   pdf: { libelle: "PDF", aide: "For reading and printing. Longer rendering: up to 30 seconds." },
@@ -187,7 +187,7 @@ const FORMATS_LIVRABLE_LIBELLES_EN: Record<FormatLivrable, { libelle: string; ai
 
 /** Libellé et aide d'un format dans la langue demandée. */
 export const formatLivrable = (f: FormatLivrable, langue: Langue = "fr") =>
-  (langue === "en" ? FORMATS_LIVRABLE_LIBELLES_EN : FORMATS_LIVRABLE_LIBELLES)[f];
+  (langue !== "fr" ? FORMATS_LIVRABLE_LIBELLES_EN : FORMATS_LIVRABLE_LIBELLES)[f];
 
 export const FORMATS_LIVRABLE_LIBELLES: Record<FormatLivrable, { libelle: string; aide: string }> =
   {
@@ -238,11 +238,11 @@ export function hrefFacturePdf(factureId: string): string {
 const STATUTS: Record<string, string> = { brouillon: "Brouillon", valide: "Validé" };
 const STATUTS_EN: Record<string, string> = { brouillon: "Draft", valide: "Approved" };
 export const libelleStatutLivrable = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? STATUTS_EN : STATUTS)[s] ??
-  (langue === "en" ? "Unrecognized status" : "Statut non reconnu");
+  (langue !== "fr" ? STATUTS_EN : STATUTS)[s] ??
+  (langue !== "fr" ? "Unrecognized status" : "Statut non reconnu");
 
 export const libelleFormatLivrable = (f: string, langue: Langue = "fr") =>
-  estFormatLivrable(f) ? formatLivrable(f, langue).libelle : langue === "en" ? "File" : "Fichier";
+  estFormatLivrable(f) ? formatLivrable(f, langue).libelle : langue !== "fr" ? "File" : "Fichier";
 
 /** Phrase de succès après génération. */
 export function messageLivrableCree(

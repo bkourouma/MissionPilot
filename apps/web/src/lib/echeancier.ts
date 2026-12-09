@@ -71,7 +71,7 @@ export const TYPE_ECHEANCE_LIBELLES_EN: Record<TypeEcheance, string> = {
 };
 
 export const libelleTypeEcheance = (t: TypeEcheance, langue: Langue = "fr") =>
-  (langue === "en" ? TYPE_ECHEANCE_LIBELLES_EN : TYPE_ECHEANCE_LIBELLES)[t];
+  (langue !== "fr" ? TYPE_ECHEANCE_LIBELLES_EN : TYPE_ECHEANCE_LIBELLES)[t];
 
 /** Types saisis à la main (la régie se calcule sur les temps validés). */
 export const OPTIONS_TYPES_SAISIS = TYPES_ECHEANCE.filter((t) => t !== "regie").map((t) => ({
@@ -95,7 +95,7 @@ export const STATUT_ECHEANCE_LIBELLES_EN: Record<StatutEcheance, string> = {
 };
 
 export const libelleStatutEcheance = (s: StatutEcheance, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_ECHEANCE_LIBELLES_EN[s] : STATUT_ECHEANCE[s].libelle;
+  langue !== "fr" ? STATUT_ECHEANCE_LIBELLES_EN[s] : STATUT_ECHEANCE[s].libelle;
 
 /** Options des types saisis à la main, dans la langue demandée. */
 export const optionsTypesSaisis = (langue: Langue = "fr") =>
@@ -129,7 +129,7 @@ export const PERIODICITE_LIBELLES_EN: Record<(typeof PERIODICITES)[number], stri
 };
 
 export const libellePeriodicite = (p: (typeof PERIODICITES)[number], langue: Langue = "fr") =>
-  (langue === "en" ? PERIODICITE_LIBELLES_EN : PERIODICITE_LIBELLES)[p];
+  (langue !== "fr" ? PERIODICITE_LIBELLES_EN : PERIODICITE_LIBELLES)[p];
 
 /**
  * Gérer l'échéancier (miroir de `peutGererEcheancier`) : « facture.emettre », ou

@@ -29,7 +29,7 @@ export const TRANCHES_EN: Record<CleTranche, string> = {
 };
 
 export function libelleTranche(cle: CleTranche, langue: Langue = "fr"): string {
-  if (langue === "en") return TRANCHES_EN[cle];
+  if (langue !== "fr") return TRANCHES_EN[cle];
   return TRANCHES.find((t) => t.cle === cle)?.libelle ?? cle;
 }
 
@@ -107,7 +107,7 @@ export const NIVEAU_RELANCE_LIBELLES_EN: Record<number, string> = {
 };
 
 export const libelleNiveau = (n: number, langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? (NIVEAU_RELANCE_LIBELLES_EN[n] ?? `Level ${n} reminder`)
     : (NIVEAU_RELANCE_LIBELLES[n] ?? `Relance de niveau ${n}`);
 
@@ -120,7 +120,7 @@ export const DELAIS_DEPART_TEXTE = DELAIS_RELANCE_DEPART.join(", ");
 
 /** « 7, 15, 30 » → [7, 15, 30] : 1 à 3 délais entiers de 1 à 365, strictement croissants. */
 export function lireDelais(texte: string, langue: Langue = "fr"): number[] | string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const morceaux = decouperListe(texte.replace(/j\s*\+?/gi, ""));
   if (morceaux.length === 0)
     return en
@@ -190,7 +190,7 @@ export function validerRelanceManuelle(
     return {
       ok: false,
       erreurs: {
-        message: langue === "en" ? "1,000 characters at most." : "1 000 caractères au plus.",
+        message: langue !== "fr" ? "1,000 characters at most." : "1 000 caractères au plus.",
       },
     };
   return { ok: true, charge: { envoyer_email: s.envoyer_email, message: message || null } };
@@ -201,7 +201,7 @@ export function messageRelance(e: unknown, langue: Langue = "fr"): string | null
   if (!(e instanceof ErreurApi)) return null;
   if (e.code === "CONFLIT") return e.message;
   if (e.code === "RELANCE_DEJA_ENVOYEE")
-    return langue === "en"
+    return langue !== "fr"
       ? "A reminder email has already been sent to the client today for this invoice. Untick the email option to record the reminder only, or try again tomorrow."
       : "Un e-mail de relance est déjà parti chez le client aujourd'hui pour cette facture. Décochez l'envoi de l'e-mail pour enregistrer la relance seule, ou réessayez demain.";
   if (e.code === "REQUETE_INVALIDE" && e.message !== "Données invalides.") return e.message;

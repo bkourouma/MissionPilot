@@ -39,7 +39,7 @@ export async function preparerSource(
         ok: false,
         champ: "fichier",
         message:
-          langue === "en"
+          langue !== "fr"
             ? "Choose an .xlsx or .csv file, or paste the content of a CSV."
             : "Choisissez un fichier .xlsx ou .csv, ou collez le contenu d'un CSV.",
       };
@@ -64,7 +64,7 @@ export async function preparerSource(
     return {
       ok: false,
       champ: "fichier",
-      message: langue === "en" ? LECTURE_IMPOSSIBLE_EN : LECTURE_IMPOSSIBLE,
+      message: langue !== "fr" ? LECTURE_IMPOSSIBLE_EN : LECTURE_IMPOSSIBLE,
     };
   }
 }

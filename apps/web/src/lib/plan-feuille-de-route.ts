@@ -20,7 +20,7 @@ export const PAS_FEUILLE_DE_ROUTE: readonly { valeur: PasFeuilleDeRoute; libelle
 ];
 
 export const optionsPasFeuilleDeRoute = (langue: Langue = "fr") =>
-  langue === "en"
+  langue !== "fr"
     ? [
         { valeur: "trimestre" as PasFeuilleDeRoute, libelle: "By quarter" },
         { valeur: "semestre" as PasFeuilleDeRoute, libelle: "By half-year" },
@@ -86,13 +86,13 @@ export function lirePas(v: string | string[] | undefined): PasFeuilleDeRoute {
 export function libellePeriodeFeuille(cle: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-([TS])(\d)$/.exec(cle);
   if (!m) return cle;
-  const lettre = langue === "en" ? (m[2] === "T" ? "Q" : "H") : m[2];
+  const lettre = langue !== "fr" ? (m[2] === "T" ? "Q" : "H") : m[2];
   return `${lettre}${m[3]} ${m[1]}`;
 }
 
 /** « +46 jours », « +1 jour », « aucun ». */
 export function libelleDecalage(jours: number, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return jours <= 0 ? "none" : `+${formaterNombre(jours, 0, langue)} day${jours > 1 ? "s" : ""}`;
   }
   if (jours <= 0) return "aucun";
@@ -104,7 +104,7 @@ export function periodeInitiative(
   i: Pick<InitiativeFeuilleDeRoute, "debut_recale" | "echeance_recalee">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return i.debut_recale
       ? `From ${formaterDate(i.debut_recale, "UTC", langue)} to ${formaterDate(i.echeance_recalee, "UTC", langue)}`
       : `Milestone on ${formaterDate(i.echeance_recalee, "UTC", langue)}`;
@@ -120,7 +120,7 @@ export function datesPrevues(
   langue: Langue = "fr",
 ): string | null {
   if (!i.recalee) return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return i.debut
       ? `planned from ${formaterDate(i.debut, "UTC", langue)} to ${formaterDate(i.echeance, "UTC", langue)}`
       : `planned on ${formaterDate(i.echeance, "UTC", langue)}`;
@@ -138,7 +138,7 @@ export function titreInitiative(
 ): string {
   return (
     f.initiatives.find((i) => i.id === id)?.titre ??
-    (langue === "en" ? "initiative removed from the plan" : "initiative retirée du plan")
+    (langue !== "fr" ? "initiative removed from the plan" : "initiative retirée du plan")
   );
 }
 
@@ -149,7 +149,7 @@ export function explicationsInitiative(
   langue: Langue = "fr",
 ): string[] {
   const lignes: string[] = [];
-  if (langue === "en") {
+  if (langue !== "fr") {
     const nomEn = (id: string) => `\u201c${titreInitiative(id, f, langue)}\u201d`;
     if (i.recalee && i.contrainte_par) {
       lignes.push(
@@ -206,7 +206,7 @@ export function initiativesARecaler(f: Pick<FeuilleDeRoute, "initiatives">): str
 /** Résumé du recalage (« 2 initiatives recalées, 1 conflit ; fin du plan au 17/05/2027 »). */
 export function resumeRecalage(f: Pick<FeuilleDeRoute, "recalage">, langue: Langue = "fr"): string {
   const r = f.recalage;
-  if (langue === "en") {
+  if (langue !== "fr") {
     const recaleesEn =
       r.nombre_recalees === 0
         ? "No initiatives to reschedule"
@@ -237,7 +237,7 @@ export function messageRecalage(
   langue: Langue = "fr",
 ): string {
   const n = r.appliquees.length;
-  if (langue === "en") {
+  if (langue !== "fr") {
     const baseEn = `${n} initiative${n > 1 ? "s" : ""} rescheduled: new version${n > 1 ? "s" : ""} to be approved.`;
     return partage ? `${baseEn} Sharing with the client was withdrawn.` : baseEn;
   }

@@ -44,7 +44,7 @@ export const hrefContradictions = (missionId: string) => `${base(missionId)}/con
 
 /** Sous-pages de l'onglet « Preuves » (l'onglet actif est celui dont le href est le plus long). */
 export function sousPagesPreuves(missionId: string, langue: Langue = "fr") {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return [
     { id: "registre", libelle: en ? "Register" : "Registre", href: base(missionId) },
     {

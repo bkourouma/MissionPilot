@@ -84,7 +84,7 @@ export function etatRecommandationPortail(
       libelle: creerTraduire(langue)("Recommandation à préciser", "Recommendation to be confirmed"),
       tonalite: "neutre",
     };
-  return langue === "en"
+  return langue !== "fr"
     ? { ...base, libelle: RECOMMANDATIONS_EN[recommandation as RecommandationPubliee] }
     : base;
 }
@@ -105,7 +105,7 @@ export function libellePieceDdPortail(
   p: Pick<DdPortailPiece, "variante" | "format">,
   langue: Langue = "fr",
 ): string {
-  const variante = (langue === "en" ? VARIANTES_EN : VARIANTES)[p.variante] ?? "Document";
+  const variante = (langue !== "fr" ? VARIANTES_EN : VARIANTES)[p.variante] ?? "Document";
   const format = FORMATS[p.format] ?? String(p.format).toUpperCase();
   return `${variante} (${format})`;
 }

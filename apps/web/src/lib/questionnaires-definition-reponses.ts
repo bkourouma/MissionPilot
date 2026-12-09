@@ -26,10 +26,10 @@ export function formaterReponse(q: Question, v: unknown, langue: Langue = "fr"):
     case "oui_non":
       return typeof v === "boolean"
         ? v
-          ? langue === "en"
+          ? langue !== "fr"
             ? "Yes"
             : "Oui"
-          : langue === "en"
+          : langue !== "fr"
             ? "No"
             : "Non"
         : String(v);

@@ -100,12 +100,12 @@ const LIBELLES_ECARTS: Record<keyof EcartsScenario, (v: string) => string> = {
 
 /** « croissance du chiffre d'affaires +5 pts ; marge brute +2 pts ; charges fixes −5 % ». */
 export function descriptionEcarts(e: EcartsScenario | undefined, langue: Langue = "fr"): string {
-  const table = langue === "en" ? LIBELLES_ECARTS_EN : LIBELLES_ECARTS;
+  const table = langue !== "fr" ? LIBELLES_ECARTS_EN : LIBELLES_ECARTS;
   const parties = (Object.keys(LIBELLES_ECARTS) as (keyof EcartsScenario)[])
     .filter((k) => typeof e?.[k] === "number" && e[k] !== 0)
     .map((k) => table[k](formaterSigne(e?.[k] as number, langue)));
   return parties.length === 0
-    ? langue === "en"
+    ? langue !== "fr"
       ? "No deviation: identical to the base scenario."
       : "Aucun écart : identique au scénario de base."
     : parties.join(" ; ");
@@ -194,7 +194,7 @@ export const ALERTES_PLAN_EN: Record<CodeAlertePlan, { libelle: string; explicat
 };
 
 export const alertePlan = (code: CodeAlertePlan, langue: Langue = "fr") =>
-  (langue === "en" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code];
+  (langue !== "fr" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code];
 
 export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
   critique: "Critical",
@@ -202,7 +202,7 @@ export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
 };
 
 export const libelleGravite = (g: AlertePlan["gravite"], langue: Langue = "fr") =>
-  (langue === "en" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
+  (langue !== "fr" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
 
 export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
   critique: "Critique",
@@ -211,14 +211,14 @@ export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
 
 export function libelleAlerte(code: string, langue: Langue = "fr"): string {
   return (
-    (langue === "en" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code as CodeAlertePlan]?.libelle ??
-    (langue === "en" ? "Model alert" : "Alerte du modèle")
+    (langue !== "fr" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code as CodeAlertePlan]?.libelle ??
+    (langue !== "fr" ? "Model alert" : "Alerte du modèle")
   );
 }
 
 /** « Critique — Trésorerie négative en 2028 (année 2) : −1 200 000 FCFA, seuil 0 FCFA. » */
 export function texteAlerte(a: AlertePlan, devise: Devise, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const graviteEn = GRAVITE_LIBELLES_EN[a.gravite] ?? "Alert";
     return `${graviteEn} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${formaterMontantMineur(a.montant, devise, langue)}, threshold ${formaterMontantMineur(a.seuil, devise, langue)}.`;
   }
@@ -243,7 +243,7 @@ export function titreAlertesScenario(
 ): string {
   const n = alertes.length;
   const critique = alertes.some((a) => a.gravite === "critique");
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${libelleScenario(scenario, langue)} scenario: ${n} alert${n > 1 ? "s" : ""}${critique ? ", including critical alerts" : ""}`;
   }
   return `Scénario ${libelleScenario(scenario).toLowerCase()} : ${n} alerte${n > 1 ? "s" : ""}${critique ? ", dont des alertes critiques" : ""}`;
@@ -261,7 +261,7 @@ export function resumeAlertes(
 ): string {
   const base = r.base.alertes.length;
   const critiques = r.base.alertes.filter((a) => a.gravite === "critique").length;
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (base === 0) return "No alerts in the base scenario.";
     return `${base} alert${base > 1 ? "s" : ""} in the base scenario, including ${critiques} critical.`;
   }

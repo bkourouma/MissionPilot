@@ -52,7 +52,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export default async function PageMatrice({ params }: { params: Promise<{ id: string }> }) {
   const t = await obtenirT();
   const langue = await obtenirLangue();
-  const signaux = langue === "en" ? LIBELLES_SIGNAUX_EN : LIBELLES_SIGNAUX;
+  const signaux = langue !== "fr" ? LIBELLES_SIGNAUX_EN : LIBELLES_SIGNAUX;
   const session = await exigerLectureAo();
   const droits = droitsAppelsOffres(session.utilisateur.roles);
   const { id } = await params;

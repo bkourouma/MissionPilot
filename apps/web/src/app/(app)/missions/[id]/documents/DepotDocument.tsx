@@ -151,7 +151,7 @@ export function DepotDocument({
         const m = messageDocument(e, langue);
         // Rappel court sous le champ ; le détail est dans l'alerte (focalisée).
         if (e instanceof ErreurApi && e.code in RAPPELS_FICHIER)
-          setErreurFichier((langue === "en" ? RAPPELS_FICHIER_EN : RAPPELS_FICHIER)[e.code]!);
+          setErreurFichier((langue !== "fr" ? RAPPELS_FICHIER_EN : RAPPELS_FICHIER)[e.code]!);
         return m;
       },
       apres: (d) => {

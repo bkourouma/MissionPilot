@@ -26,7 +26,7 @@ import {
 function messageErreur(e: unknown, langue: Langue): string {
   if (!(e instanceof ErreurApi)) return messageErreurLangue(e, langue);
   if (e.code === "REQUETE_INVALIDE")
-    return langue === "en"
+    return langue !== "fr"
       ? "Check the email address and password you entered."
       : "Vérifiez l'adresse e-mail et le mot de passe saisis.";
   return messageErreurLangue(e, langue);

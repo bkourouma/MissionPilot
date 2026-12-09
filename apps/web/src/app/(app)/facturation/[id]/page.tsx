@@ -217,7 +217,7 @@ function Bandeaux({
   langue: Langue;
 }) {
   const t: Traduire = creerTraduire(langue);
-  const approbateurs = langue === "en" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES;
+  const approbateurs = langue !== "fr" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES;
   return (
     <>
       {f.statut === "brouillon" && f.motif_rejet ? (

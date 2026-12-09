@@ -27,11 +27,11 @@ export interface EtatFinancier {
 }
 
 export const libelleLigne = (l: LigneEtat, langue: Langue = "fr") =>
-  langue === "en" ? (l.libelleEn ?? l.libelle) : l.libelle;
+  langue !== "fr" ? (l.libelleEn ?? l.libelle) : l.libelle;
 export const groupeLigne = (l: LigneEtat, langue: Langue = "fr") =>
-  langue === "en" ? (l.groupeEn ?? l.groupe) : l.groupe;
+  langue !== "fr" ? (l.groupeEn ?? l.groupe) : l.groupe;
 export const titreEtat = (e: EtatFinancier, langue: Langue = "fr") =>
-  langue === "en" ? (e.titreEn ?? e.titre) : e.titre;
+  langue !== "fr" ? (e.titreEn ?? e.titre) : e.titre;
 
 export const cr = (a: ExercicePlan) => a.compteResultat;
 export const bi = (a: ExercicePlan) => a.bilan;

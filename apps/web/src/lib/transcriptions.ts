@@ -74,7 +74,7 @@ export const LIMITE_LISTE_TRANSCRIPTIONS = PLAFONDS_TRANSCRIPTION.listeLimiteMax
 export const AVERTISSEMENT_TRANSCRIPTION_EN =
   "Draft to review: a transcription that has not been approved is used nowhere else.";
 export const avertissementTranscription = (langue: Langue = "fr") =>
-  langue === "en" ? AVERTISSEMENT_TRANSCRIPTION_EN : AVERTISSEMENT_TRANSCRIPTION;
+  langue !== "fr" ? AVERTISSEMENT_TRANSCRIPTION_EN : AVERTISSEMENT_TRANSCRIPTION;
 
 const LIBELLES_STATUT_TRANSCRIPTION_EN: Record<string, string> = {
   en_file: "Queued",
@@ -111,7 +111,7 @@ const LIBELLES_NIVEAU_CONFIANCE_EN: Record<string, string> = {
 export const libelleStatutTranscription = (s: string | null | undefined, langue: Langue = "fr") =>
   (s
     ? (
-        (langue === "en"
+        (langue !== "fr"
           ? LIBELLES_STATUT_TRANSCRIPTION_EN
           : LIBELLES_STATUT_TRANSCRIPTION) as Record<string, string>
       )[s]
@@ -120,7 +120,7 @@ export const libelleStatutTranscription = (s: string | null | undefined, langue:
 export const libelleLangue = (l: string | null | undefined, langue: Langue = "fr") =>
   (l
     ? (
-        (langue === "en"
+        (langue !== "fr"
           ? LIBELLES_LANGUE_TRANSCRIPTION_EN
           : LIBELLES_LANGUE_TRANSCRIPTION) as Record<string, string>
       )[l]
@@ -129,7 +129,7 @@ export const libelleLangue = (l: string | null | undefined, langue: Langue = "fr
 export const libelleOrigineVersion = (o: string | null | undefined, langue: Langue = "fr") =>
   (o
     ? (
-        (langue === "en"
+        (langue !== "fr"
           ? LIBELLES_ORIGINE_VERSION_TRANSCRIPTION_EN
           : LIBELLES_ORIGINE_VERSION_TRANSCRIPTION) as Record<string, string>
       )[o]
@@ -138,11 +138,11 @@ export const libelleOrigineVersion = (o: string | null | undefined, langue: Lang
 export const libelleErreurTranscription = (c: string | null | undefined, langue: Langue = "fr") =>
   (c
     ? (
-        (langue === "en"
+        (langue !== "fr"
           ? LIBELLES_ERREUR_TRANSCRIPTION_EN
           : LIBELLES_ERREUR_TRANSCRIPTION) as Record<string, string>
       )[c]
-    : undefined) ?? (langue === "en" ? "The transcription failed." : "La transcription a échoué.");
+    : undefined) ?? (langue !== "fr" ? "The transcription failed." : "La transcription a échoué.");
 
 export const OPTIONS_LANGUE_TRANSCRIPTION = LANGUES_DEMANDEES_TRANSCRIPTION.map((l) => ({
   valeur: l,
@@ -201,8 +201,8 @@ export function niveauConfiancePm(pm: number | null | undefined): NiveauConfianc
 }
 
 export function libelleNiveauConfiance(n: NiveauConfiance | null, langue: Langue = "fr"): string {
-  if (!n) return langue === "en" ? "Unknown confidence" : "Confiance inconnue";
-  return langue === "en" ? LIBELLES_NIVEAU_CONFIANCE_EN[n]! : LIBELLES_NIVEAU_CONFIANCE[n];
+  if (!n) return langue !== "fr" ? "Unknown confidence" : "Confiance inconnue";
+  return langue !== "fr" ? LIBELLES_NIVEAU_CONFIANCE_EN[n]! : LIBELLES_NIVEAU_CONFIANCE[n];
 }
 
 export function tonaliteConfiance(n: NiveauConfiance | null): TonaliteStatut {
@@ -218,7 +218,7 @@ export function formaterConfiance(pm: number | null | undefined, langue: Langue 
   const nombre = new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 1 }).format(
     pm / 10,
   );
-  return langue === "en" ? `${nombre}%` : `${nombre} %`;
+  return langue !== "fr" ? `${nombre}%` : `${nombre} %`;
 }
 
 // --- Versions --------------------------------------------------------------------------------
@@ -305,7 +305,7 @@ export function acceptAudio(): string {
 /** « OGG, OGA, OPUS, MP3, M4A ou WAV ». */
 export function extensionsAudioLisibles(langue: Langue = "fr"): string {
   const ext = TYPES_AUDIO.flatMap((t) => EXTENSIONS_AUDIO[t]).map((e) => e.toUpperCase());
-  return `${ext.slice(0, -1).join(", ")} ${langue === "en" ? "or" : "ou"} ${ext[ext.length - 1]}`;
+  return `${ext.slice(0, -1).join(", ")} ${langue !== "fr" ? "or" : "ou"} ${ext[ext.length - 1]}`;
 }
 
 const MO_MAX = Math.floor(PLAFONDS_TRANSCRIPTION.tailleAudioMaxOctets / (1024 * 1024));

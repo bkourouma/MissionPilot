@@ -23,7 +23,7 @@ const TACHE_IA_LIBELLES_EN: Record<TacheIa, string> = {
 };
 
 export const libelleTache = (t: TacheIa, langue: Langue = "fr") =>
-  (langue === "en" ? TACHE_IA_LIBELLES_EN : TACHE_IA_LIBELLES)[t] ?? t;
+  (langue !== "fr" ? TACHE_IA_LIBELLES_EN : TACHE_IA_LIBELLES)[t] ?? t;
 
 export const saisiesModeles = (modeles: readonly ModeleTacheIa[]): SaisieModele[] =>
   modeles.map((m) => ({ tache: m.tache, recommande: !m.personnalise, modele: m.modele }));
@@ -58,7 +58,7 @@ export function chargeModeles(
     if (inchange) continue;
     if (!autorises.includes(s.modele)) {
       erreurs[`modele_${s.tache}`] =
-        langue === "en" ? ERREUR_MODELE_NON_AUTORISE_EN : ERREUR_MODELE_NON_AUTORISE;
+        langue !== "fr" ? ERREUR_MODELE_NON_AUTORISE_EN : ERREUR_MODELE_NON_AUTORISE;
       continue;
     }
     modeles[s.tache] = s.modele;

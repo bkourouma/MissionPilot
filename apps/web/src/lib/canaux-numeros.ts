@@ -21,7 +21,7 @@ export const AIDE_NUMERO_SIMULE = `Numéro de test seulement (par exemple ${EXEM
 
 /** Aide sous le champ du numéro, dans la langue demandée. */
 export function aideNumeroSimule(langue: Langue = "fr"): string {
-  if (langue === "en")
+  if (langue !== "fr")
     return `Test number only (for example ${EXEMPLE_NUMERO_TEST}): no real number is accepted in simulated mode. It is never shown in full again.`;
   return AIDE_NUMERO_SIMULE;
 }
@@ -118,7 +118,7 @@ export function mentionPourCanal(
   texte: string;
 } {
   const version = MENTION_COURANTE[canal];
-  if (langue === "en") {
+  if (langue !== "fr") {
     // Traduction d'affichage seulement : la version envoyée au serveur reste celle du texte français.
     const texte =
       canal === "whatsapp"

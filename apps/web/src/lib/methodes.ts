@@ -380,15 +380,15 @@ const NATURE_DEROGATION_LIBELLES_EN: Record<NatureDerogation, string> = {
 };
 
 export const libelleOrigine = (o: OrigineMethode, langue: Langue = "fr") =>
-  langue === "en" ? ORIGINE_METHODE_LIBELLES_EN[o] : ORIGINE_METHODE_LIBELLES[o];
+  langue !== "fr" ? ORIGINE_METHODE_LIBELLES_EN[o] : ORIGINE_METHODE_LIBELLES[o];
 export const libelleClasse = (c: ClasseRisque, langue: Langue = "fr") =>
-  `${c} · ${langue === "en" ? CLASSE_RISQUE_LIBELLES_EN[c] : CLASSE_RISQUE_LIBELLES[c]}`;
+  `${c} · ${langue !== "fr" ? CLASSE_RISQUE_LIBELLES_EN[c] : CLASSE_RISQUE_LIBELLES[c]}`;
 export const libelleNiveau = (n: NiveauAutonomie, langue: Langue = "fr") =>
-  `${n} · ${langue === "en" ? NIVEAU_AUTONOMIE_LIBELLES_EN[n] : NIVEAU_AUTONOMIE_LIBELLES[n]}`;
+  `${n} · ${langue !== "fr" ? NIVEAU_AUTONOMIE_LIBELLES_EN[n] : NIVEAU_AUTONOMIE_LIBELLES[n]}`;
 export const libelleEtapeGarde = (e: EtapeGardeDerogation, langue: Langue = "fr") =>
-  langue === "en" ? ETAPE_GARDE_DEROGATION_LIBELLES_EN[e] : ETAPE_GARDE_DEROGATION_LIBELLES[e];
+  langue !== "fr" ? ETAPE_GARDE_DEROGATION_LIBELLES_EN[e] : ETAPE_GARDE_DEROGATION_LIBELLES[e];
 export const libelleNature = (n: NatureDerogation, langue: Langue = "fr") =>
-  langue === "en" ? NATURE_DEROGATION_LIBELLES_EN[n] : NATURE_DEROGATION_LIBELLES[n];
+  langue !== "fr" ? NATURE_DEROGATION_LIBELLES_EN[n] : NATURE_DEROGATION_LIBELLES[n];
 
 export const STATUT_DEROGATION: Record<
   StatutDerogation,
@@ -404,7 +404,7 @@ export const STATUT_DEROGATION_EN: Record<StatutDerogation, string> = {
   refusee: "Refused",
 };
 export const libelleStatutDerogation = (s: StatutDerogation, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_DEROGATION_EN[s] : STATUT_DEROGATION[s].libelle;
+  langue !== "fr" ? STATUT_DEROGATION_EN[s] : STATUT_DEROGATION[s].libelle;
 
 export const ORIGINE_ETAT_LIBELLES = {
   methode: "Méthode",
@@ -417,7 +417,7 @@ export const ORIGINE_ETAT_LIBELLES_EN = {
   derogation: "Waiver",
 } as const;
 export const libelleOrigineEtat = (o: keyof typeof ORIGINE_ETAT_LIBELLES, langue: Langue = "fr") =>
-  langue === "en" ? ORIGINE_ETAT_LIBELLES_EN[o] : ORIGINE_ETAT_LIBELLES[o];
+  langue !== "fr" ? ORIGINE_ETAT_LIBELLES_EN[o] : ORIGINE_ETAT_LIBELLES[o];
 
 export const COMPARATEUR_LIBELLES: Record<ComparateurModulation, string> = {
   egal: "est",
@@ -440,7 +440,7 @@ export const COMPARATEUR_LIBELLES_EN: Record<ComparateurModulation, string> = {
   contient: "contains",
 };
 export const libelleComparateur = (c: ComparateurModulation, langue: Langue = "fr") =>
-  langue === "en" ? COMPARATEUR_LIBELLES_EN[c] : COMPARATEUR_LIBELLES[c];
+  langue !== "fr" ? COMPARATEUR_LIBELLES_EN[c] : COMPARATEUR_LIBELLES[c];
 
 /** Comparateurs admis par type de facteur (même règle que le moteur). */
 export const COMPARATEURS_PAR_TYPE: Record<TypeFacteurContexte, readonly ComparateurModulation[]> =
@@ -500,7 +500,7 @@ export const EFFET_LIBELLES_EN: Record<TypeEffetEditeur, string> = {
   relever_classe_risque: "Raise the risk class of",
 };
 export const libelleEffet = (e: TypeEffetEditeur, langue: Langue = "fr") =>
-  langue === "en" ? EFFET_LIBELLES_EN[e] : EFFET_LIBELLES[e];
+  langue !== "fr" ? EFFET_LIBELLES_EN[e] : EFFET_LIBELLES[e];
 
 // --- Chemins ---------------------------------------------------------------------------------
 
@@ -612,7 +612,7 @@ export function decrireCondition(
 export function decrireEffet(e: EffetModulationApi, langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   const lib = libelleEffet(e.type, langue);
-  const g = (x: string) => (langue === "en" ? `"${x}"` : `« ${x} »`);
+  const g = (x: string) => (langue !== "fr" ? `"${x}"` : `« ${x} »`);
   const deux = t(" : ", ": ");
   switch (e.type) {
     case "activer_brique":
@@ -627,7 +627,7 @@ export function decrireEffet(e: EffetModulationApi, langue: Langue = "fr"): stri
       return `${lib} ${g(e.cible)} ${t("à", "to")} ${e.classe}`;
     case "ponderation":
     case "seuil":
-      return `${lib} ${g(e.cible)}${deux}${langue === "en" ? String(e.valeur) : String(e.valeur).replace(".", ",")}`;
+      return `${lib} ${g(e.cible)}${deux}${langue !== "fr" ? String(e.valeur) : String(e.valeur).replace(".", ",")}`;
     default:
       return `${lib} ${g(e.cible)}${deux}${e.choix}`;
   }
@@ -1016,7 +1016,7 @@ const COLLECTION_LIBELLES_EN = {
 export function resumeDifferences(d: Differences, langue: Langue = "fr"): string[] {
   if (d.identique) return [];
   const t = creerTraduire(langue);
-  const libelles = langue === "en" ? COLLECTION_LIBELLES_EN : COLLECTION_LIBELLES;
+  const libelles = langue !== "fr" ? COLLECTION_LIBELLES_EN : COLLECTION_LIBELLES;
   return (Object.keys(COLLECTION_LIBELLES) as (keyof typeof COLLECTION_LIBELLES)[])
     .filter((c) => d[c].ajoutes.length + d[c].retires.length + d[c].modifies.length > 0)
     .map((c) => {

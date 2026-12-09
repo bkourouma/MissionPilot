@@ -121,7 +121,7 @@ const pluriel = (n: number, mot: string) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 
 /** « 3 mots ajoutés, 1 mot retiré » ; « Texte identique » sans changement. */
 export function libelleResumeDiff(segments: readonly SegmentDiff[], langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const { ajouts, retraits } = resumeDiff(segments);
   const changementEspaces = segments.some((s) => s.nature !== "egal");
   if (ajouts === 0 && retraits === 0) {

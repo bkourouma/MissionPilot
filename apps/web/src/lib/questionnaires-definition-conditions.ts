@@ -105,7 +105,7 @@ export function libelleOperateur(
   q?: Question,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (q?.type === "choix_multiple") {
       if (op === "egal") return "contains";
       if (op === "different") return "does not contain";
@@ -248,7 +248,7 @@ export function decrireValeur(
   v: ValeurConditionAffichage,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (q?.type === "likert" && typeof v === "number") {
       const l = q.libelles[v - 1];
       return l ? `${l} (${v})` : String(v);
@@ -286,7 +286,7 @@ export function decrireCondition(
   questions: ReadonlyMap<string, Question>,
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   switch (c.op) {
     case "et":
     case "ou": {

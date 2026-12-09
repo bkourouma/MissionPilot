@@ -39,7 +39,7 @@ const LIBELLES_SOUS_PAGES_EN: Record<string, string> = {
 
 export function sousPagesAgents(roles: readonly Role[], langue: Langue = "fr"): SousPageAgents[] {
   return SOUS_PAGES_AGENTS.filter((p) => aPermission(roles, p.permission)).map((p) =>
-    langue === "en" ? { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle } : p,
+    langue !== "fr" ? { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle } : p,
   );
 }
 

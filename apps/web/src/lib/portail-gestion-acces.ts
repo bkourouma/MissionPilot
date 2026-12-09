@@ -122,7 +122,7 @@ export function optionsRolesPortail(langue: Langue = "fr") {
   return ROLES_CLIENT.map((r) => ({
     valeur: r,
     libelle: libelleRole(r, langue),
-    aide: (langue === "en" ? ROLE_PORTAIL_DESCRIPTIONS_EN : ROLE_PORTAIL_DESCRIPTIONS)[r],
+    aide: (langue !== "fr" ? ROLE_PORTAIL_DESCRIPTIONS_EN : ROLE_PORTAIL_DESCRIPTIONS)[r],
   }));
 }
 
@@ -160,7 +160,7 @@ export function statutUtilisateurPortail(
       libelle: creerTraduire(langue)("Statut inconnu", "Unknown status"),
       tonalite: "neutre",
     };
-  return langue === "en"
+  return langue !== "fr"
     ? { ...base, libelle: STATUT_UTILISATEUR_PORTAIL_EN[statut as StatutUtilisateurPortail] }
     : base;
 }

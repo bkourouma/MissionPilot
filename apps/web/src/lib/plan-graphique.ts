@@ -138,13 +138,13 @@ export const TRAITS_EN: Record<NomScenario, string> = {
 };
 
 export const libelleTrait = (s: NomScenario, langue: Langue = "fr") =>
-  (langue === "en" ? TRAITS_EN : TRAITS)[s];
+  (langue !== "fr" ? TRAITS_EN : TRAITS)[s];
 
 export function descriptionGraphique(
   r: Pick<ResultatScenarios, NomScenario>,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const negatifsEn = SCENARIOS.map((s) => ({ s, annees: exercicesTresorerieNegative(r[s]) }))
       .filter((x) => x.annees.length > 0)
       .map((x) => `${libelleScenario(x.s, langue).toLowerCase()} in ${x.annees.join(", ")}`);

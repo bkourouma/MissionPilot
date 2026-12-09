@@ -29,7 +29,7 @@ export const MENTION_CORRECTION_NON_APPLIQUEE_EN =
 export async function CorrectionsOcr({ corrections, devise = null }: CorrectionsOcrProps) {
   if (!corrections || corrections.length === 0) return null;
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const mention = t(MENTION_CORRECTION_NON_APPLIQUEE, MENTION_CORRECTION_NON_APPLIQUEE_EN);
   return (
     <Carte titre={t("Corrections proposées", "Proposed corrections")}>

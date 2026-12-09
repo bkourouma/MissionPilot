@@ -92,7 +92,7 @@ export const STATUT_PROPOSITION_EN: Record<
 };
 
 export const statutProposition = (s: StatutProposition, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_PROPOSITION_EN : STATUT_PROPOSITION)[s];
+  (langue !== "fr" ? STATUT_PROPOSITION_EN : STATUT_PROPOSITION)[s];
 
 /** Transitions autorisées par l'API et permission exigée (miroir de `routes/propositions.ts`). */
 export const TRANSITIONS_PROPOSITION: Record<
@@ -138,7 +138,7 @@ export function actionsStatutProposition(
   roles: readonly Role[],
   langue: Langue = "fr",
 ): ActionStatut[] {
-  const libelles = langue === "en" ? LIBELLES_ACTION_EN : LIBELLES_ACTION;
+  const libelles = langue !== "fr" ? LIBELLES_ACTION_EN : LIBELLES_ACTION;
   return Object.entries(TRANSITIONS_PROPOSITION[statut])
     .filter(([, permission]) => aPermission(roles, permission as Permission))
     .map(([cible]) => ({

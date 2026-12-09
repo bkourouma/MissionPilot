@@ -44,7 +44,7 @@ export function libelleDimension(
  * élément (source retenue, plafond, contradiction, seuils) ; aucun chiffre n'est calculé ici.
  */
 export function expliquerSolidite(s: SoliditeVue, langue: Langue = "fr"): string[] {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const lignes: string[] = [];
   if (s.fiabilites_retenues.length === 0) {
     lignes.push(
@@ -130,7 +130,7 @@ export function etatDimension(
   libelle: string;
   tonalite: TonaliteStatut;
 } {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!d.couverte) return { libelle: en ? "Not covered" : "Non couverte", tonalite: "danger" };
   if (!d.triangulee)
     return { libelle: en ? "Single source" : "Une seule source", tonalite: "attention" };
@@ -141,5 +141,5 @@ export function libelleAuteur(
   auteur: { nom: string | null } | null | undefined,
   langue: Langue = "fr",
 ): string {
-  return auteur?.nom ?? (langue === "en" ? "Deleted user" : "Utilisateur supprimé");
+  return auteur?.nom ?? (langue !== "fr" ? "Deleted user" : "Utilisateur supprimé");
 }

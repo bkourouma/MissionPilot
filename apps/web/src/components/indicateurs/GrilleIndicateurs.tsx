@@ -62,7 +62,7 @@ export function GrilleIndicateurs({
   return (
     <ul
       className="mp-grille-indicateurs"
-      aria-label={langue === "en" ? "Indicators" : "Indicateurs"}
+      aria-label={langue !== "fr" ? "Indicators" : "Indicateurs"}
     >
       {indicateurs.map((i) => (
         <li key={i.definition.id}>

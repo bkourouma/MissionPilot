@@ -89,7 +89,7 @@ const LIBELLES_ETAT_ITEM_EN: Record<EtatItemCloture, string> = {
 
 /** Libellé de l'état d'un item dans la langue demandée. */
 export const libelleEtatItemCloture = (etat: EtatItemCloture, langue: Langue = "fr"): string =>
-  langue === "en" ? LIBELLES_ETAT_ITEM_EN[etat] : ETAT_ITEM_CLOTURE[etat].libelle;
+  langue !== "fr" ? LIBELLES_ETAT_ITEM_EN[etat] : ETAT_ITEM_CLOTURE[etat].libelle;
 
 /** Libellé court des écarts d'un item, ou `null` s'il n'y a rien à dire. */
 export function libelleEcarts(
@@ -150,7 +150,7 @@ const CONTROLE_CLOTURE_LIBELLES_EN: Record<ControleCloture, string> = {
 };
 
 export const libelleControle = (controle: ControleCloture, langue: Langue = "fr"): string =>
-  langue === "en" ? CONTROLE_CLOTURE_LIBELLES_EN[controle] : CONTROLE_CLOTURE_LIBELLES[controle];
+  langue !== "fr" ? CONTROLE_CLOTURE_LIBELLES_EN[controle] : CONTROLE_CLOTURE_LIBELLES[controle];
 
 // --- Droits d'affichage ----------------------------------------------------------------------
 

@@ -34,7 +34,7 @@ export const MESSAGE_SAISIE_EN: Record<EtatSaisie, string> = {
 
 /** Message annoncé pour un état de la saisie, dans la langue demandée. */
 export const messageSaisie = (e: EtatSaisie, langue: Langue = "fr") =>
-  (langue === "en" ? MESSAGE_SAISIE_EN : MESSAGE_SAISIE)[e];
+  (langue !== "fr" ? MESSAGE_SAISIE_EN : MESSAGE_SAISIE)[e];
 
 /** Avertissement quand le navigateur ne permet de garder la saisie qu'en mémoire. */
 export const MESSAGE_MEMOIRE =
@@ -44,7 +44,7 @@ export const MESSAGE_MEMOIRE_EN =
   "This browser cannot keep the entry on the device: do not close this tab before the network returns.";
 
 export const messageMemoire = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_MEMOIRE_EN : MESSAGE_MEMOIRE;
+  langue !== "fr" ? MESSAGE_MEMOIRE_EN : MESSAGE_MEMOIRE;
 
 /** Classe de style existante (`temps.css`) associée à l'état. */
 export function classeSaisie(e: EtatSaisie): string {
@@ -65,7 +65,7 @@ export function messageReseau(
   vientDeRevenir: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (!enLigne) {
       return "Offline. Pages already open remain available; your time entries are kept on this device and will be sent when the network returns.";
     }
@@ -79,7 +79,7 @@ export function messageReseau(
 
 /** « 1 saisie en attente d'envoi », « 2 saisies en attente d'envoi ». */
 export function libelleNombreEnAttente(n: number, langue: Langue = "fr"): string {
-  if (langue === "en")
+  if (langue !== "fr")
     return n === 1 ? `${n} entry waiting to be sent` : `${n} entries waiting to be sent`;
   return n <= 1 ? `${n} saisie en attente d'envoi` : `${n} saisies en attente d'envoi`;
 }

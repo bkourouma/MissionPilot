@@ -19,7 +19,7 @@ export function ResultatFinancier({
 }) {
   const t = creerTraduire(langue);
   const m = (v: number) => formaterMontantMineur(v, r.devise, langue);
-  const unite = langue === "en" ? "d" : "j";
+  const unite = langue !== "fr" ? "d" : "j";
   const lignes = [
     ...r.honoraires.map((l, i) => ({
       id: `h${i}`,

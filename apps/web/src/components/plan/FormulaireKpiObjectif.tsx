@@ -58,7 +58,7 @@ export function FormulaireKpiObjectif({
 }: FormulaireKpiObjectifProps) {
   const t = useT();
   const langue = useLangue();
-  const en = langue === "en";
+  const en = langue !== "fr";
   const f = useFormulaire<ChampKpiObjectif>();
   const [ouvert, setOuvert] = useState(false);
   const [s, setS] = useState<SaisieKpiObjectif>(() =>

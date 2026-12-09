@@ -139,11 +139,11 @@ const MESSAGE_INTROUVABLE_KPI_EN =
 /** Message affichable (français par défaut) pour une erreur des écrans KPI. */
 export function messageKpi(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const specifique = (langue === "en" ? MESSAGES_KPI_EN : MESSAGES_KPI)[e.code];
+    const specifique = (langue !== "fr" ? MESSAGES_KPI_EN : MESSAGES_KPI)[e.code];
     if (specifique) return specifique;
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en" ? MESSAGE_INTROUVABLE_KPI_EN : MESSAGE_INTROUVABLE_KPI;
+      return langue !== "fr" ? MESSAGE_INTROUVABLE_KPI_EN : MESSAGE_INTROUVABLE_KPI;
     }
     // Conflits explicites de l'API : déjà corrigée ou annulée, mission clôturée, plafond de KPI.
     if (e.statut === 409) return e.message;

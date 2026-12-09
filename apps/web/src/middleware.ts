@@ -52,6 +52,6 @@ export const config = {
   // Exclut l'API relayée, les fichiers de Next et les ressources publiques (PWA, icônes, service
   // worker `/sw.js` : chemin exact, pour pouvoir l'enregistrer et le mettre à jour sans session).
   matcher: [
-    "/((?!api/|_next/static|_next/image|manifest\\.webmanifest|icon\\.svg|icones/|favicon\\.ico|robots\\.txt|sw\\.js$).*)",
+    "/((?!api/|_next/static|_next/image|manifest\\.webmanifest|icon\\.svg|icones/|i18n/|favicon\\.ico|robots\\.txt|sw\\.js$).*)",
   ],
 };

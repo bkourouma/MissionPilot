@@ -1,0 +1,23 @@
+{
+  "exact": {
+    "Connexion requise.": "Se requiere iniciar sesión.",
+    "Données invalides.": "Datos no válidos.",
+    "Requête refusée : origine non autorisée.": "Solicitud rechazada: origen no autorizado.",
+    "Aucune ligne de données.": "Ninguna fila de datos.",
+    "Aucune date ne change.": "Ninguna fecha cambia.",
+    "Aucun exécutant actif.": "Ningún ejecutor activo.",
+    "Ajoutez au moins une pièce avant d'envoyer.": "Añada al menos un documento antes de enviar.",
+    "Assigné inconnu ou inactif.": "Responsable desconocido o inactivo.",
+    "Au moins un champ à modifier est requis.": "Se requiere al menos un campo que modificar.",
+    "30 variables au plus par prompt.": "Máximo 30 variables por prompt.",
+    "Mission": "Misión",
+    "Client": "Cliente",
+    "Facture": "Factura",
+    "Ressource": "Recurso",
+    "Directeur de mission": "Director de misión"
+  },
+  "motifs": {
+    "{0} introuvable.": "{0} no encontrado.",
+    "Au plus {0} faits par dossier.": "Máximo {0} hechos por expediente."
+  }
+}

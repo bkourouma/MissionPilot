@@ -1,0 +1,2165 @@
+{
+  "morceau": 18,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Soumettre le débours {0}",
+      "en": "Submit expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Supprimer le débours {0}",
+      "en": "Delete expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Supprimer le débours « {0} » ?",
+      "en": "Delete the expense \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Valider le débours {0}",
+      "en": "Approve expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "Visible par l'auteur, qui pourra corriger et soumettre à nouveau.",
+      "en": "Visible to the author, who can correct and resubmit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "du débours {0}",
+      "en": "of expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "le débours {0}",
+      "en": "expense {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "non refacturable",
+      "en": "non-re-billable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "refacturable",
+      "en": "re-billable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/facturation/LigneDebours.tsx"]
+    },
+    {
+      "fr": "(obligatoire)",
+      "en": "(required)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/fichiers/ChoixFichier.tsx",
+        "apps/web/src/components/plan/ChampParAnnee.tsx",
+        "apps/web/src/components/portail-gestion/ChoixRolePortail.tsx",
+        "apps/web/src/components/transcriptions/ChoixAudio.tsx",
+        "apps/web/src/components/ui/CaseACocher.tsx",
+        "apps/web/src/components/ui/Champ.tsx"
+      ]
+    },
+    {
+      "fr": "Aperçu du fichier choisi",
+      "en": "Preview of the chosen file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Choisir un autre fichier",
+      "en": "Choose another file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Choisir un fichier",
+      "en": "Choose a file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Envoi du fichier",
+      "en": "Uploading file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Prendre une photo",
+      "en": "Take a photo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Reprendre la photo",
+      "en": "Retake photo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "Retirer le fichier choisi {0}",
+      "en": "Remove the chosen file {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
+    },
+    {
+      "fr": "En retard de",
+      "en": "Overdue by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/finance/BadgePaiement.tsx"]
+    },
+    {
+      "fr": "Abandonner ma saisie",
+      "en": "Abandon my entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Cette saisie attend votre décision.",
+      "en": "This entry is waiting for your decision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Confirmer l'abandon",
+      "en": "Confirm abandoning",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Faire une demande de correction",
+      "en": "Make a correction request",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Ouvrir la semaine",
+      "en": "Open the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Renvoyer ma saisie",
+      "en": "Resend my entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Saisie non appliquée",
+      "en": "Entry not applied",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Saisie refusée",
+      "en": "Entry refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Voir ma saisie ({0} case{1})",
+      "en": "View my entry ({0} cell{1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Votre saisie est gardée sur cet appareil tant que vous n'avez pas choisi.",
+      "en": "Your entry is kept on this device until you choose.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "{0} — semaine du {1}",
+      "en": "{0} — week of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/hors-ligne/DecisionSaisie.tsx"]
+    },
+    {
+      "fr": "Saisies gardées sur cet appareil",
+      "en": "Entries kept on this device",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/hors-ligne/SaisiesEnAttente.tsx"]
+    },
+    {
+      "fr": "Semaine(s) du {0} : envoi automatique au retour du réseau.",
+      "en": "Week(s) of {0}: sent automatically when the network returns.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/hors-ligne/SaisiesEnAttente.tsx"]
+    },
+    {
+      "fr": "Langue de l'interface",
+      "en": "Interface language",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/i18n/SelecteurLangue.tsx"]
+    },
+    {
+      "fr": "Essai, hors client",
+      "en": "Test, not for clients",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BadgeContenuIa.tsx"]
+    },
+    {
+      "fr": "Gabarit, sans IA",
+      "en": "Template, no AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BadgeContenuIa.tsx"]
+    },
+    {
+      "fr": "Ces nombres ne viennent pas des moteurs de calcul de CabinetPilot. Vérifiez chacun d'eux à la source ; corrigez ou retirez ceux qui sont faux en modifiant le texte, puis attestez-les pour pouvoir valider.",
+      "en": "These numbers do not come from CabinetPilot's calculation engines. Check each one against its source; correct or remove any that are wrong by editing the text, then attest them to be able to approve.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BandeauChiffresNonVerifies.tsx"]
+    },
+    {
+      "fr": "Chiffres non vérifiés : validation bloquée",
+      "en": "Unverified figures: approval blocked",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BandeauChiffresNonVerifies.tsx"]
+    },
+    {
+      "fr": "J'ai vérifié chacun de ces nombres et j'atteste leur exactitude.",
+      "en": "I have checked each of these numbers and attest to their accuracy.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BandeauChiffresNonVerifies.tsx"]
+    },
+    {
+      "fr": "Nombres signalés",
+      "en": "Flagged numbers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BandeauChiffresNonVerifies.tsx"]
+    },
+    {
+      "fr": "Envoi de la demande…",
+      "en": "Sending the request…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BoutonGenerationIa.tsx"]
+    },
+    {
+      "fr": "Générer un brouillon",
+      "en": "Generate a draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BoutonGenerationIa.tsx"]
+    },
+    {
+      "fr": "Produire avec le gabarit",
+      "en": "Produce with the template",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/BoutonGenerationIa.tsx"]
+    },
+    {
+      "fr": "Actualiser",
+      "en": "Refresh",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/ia/ContreAnalyse.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/transcriptions/ActualiserPage.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune contre-analyse demandée pour l'instant.",
+      "en": "No counter-analysis requested yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Aucune objection relevée.",
+      "en": "No objection raised.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Aucune.",
+      "en": "None.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Contre-analyse",
+      "en": "Counter-analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Contre-analyse demandée.",
+      "en": "Counter-analysis requested.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Contre-analyse en cours…",
+      "en": "Counter-analysis in progress…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Contre-analyse impossible",
+      "en": "Counter-analysis not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Demander une contre-analyse",
+      "en": "Request a counter-analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "L'historique des contre-analyses est indisponible.",
+      "en": "The counter-analysis history is unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Nombres non vérifiés dans cette revue (ils ne viennent pas des moteurs de calcul) : {0}.",
+      "en": "Unverified numbers in this review (they do not come from the calculation engines): {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Revues précédentes ({0})",
+      "en": "Previous reviews ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": "Une contre-analyse est déjà en cours.",
+      "en": "A counter-analysis is already running.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/ContreAnalyse.tsx"]
+    },
+    {
+      "fr": " [fin d'ajout]",
+      "en": " [end of addition]",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": " [fin de retrait]",
+      "en": " [end of removal]",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": "Ajouts soulignés, retraits barrés.",
+      "en": "Additions underlined, removals struck through.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": "Textes trop longs et trop différents pour être comparés à l'écran : consultez chaque version séparément.",
+      "en": "Texts too long and too different to be compared on screen: view each version separately.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": "[début d'ajout] ",
+      "en": "[start of addition] ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": "[début de retrait] ",
+      "en": "[start of removal] ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/DiffTexteIa.tsx"]
+    },
+    {
+      "fr": "Afficher le texte",
+      "en": "Show the text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Chiffres attestés par le valideur",
+      "en": "Figures attested by the approver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Comparer avec la version {0}",
+      "en": "Compare with version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Historique des versions ({0})",
+      "en": "Version history ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Masquer la version {0}",
+      "en": "Hide version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Masquer le texte",
+      "en": "Hide the text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/HistoriqueVersionsIa.tsx"]
+    },
+    {
+      "fr": "Abandonner la modification",
+      "en": "Discard the changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Annuler la génération",
+      "en": "Cancel the generation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Aucun contenu n'a été produit ni enregistré : relancez une génération depuis l'écran d'origine.",
+      "en": "No content was produced or saved: start a new generation from the original screen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Aucun contenu n'a été produit.",
+      "en": "No content was produced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Cet écran se met à jour tout seul ; vous pouvez le quitter et revenir plus tard.",
+      "en": "This screen updates by itself; you can leave it and come back later.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Contenu d'essai à relire",
+      "en": "Test content to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Contenu généré",
+      "en": "Generated content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Contenu structuré (JSON) : gardez la structure et les noms des champs.",
+      "en": "Structured content (JSON): keep the structure and the field names.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Contenu validé",
+      "en": "Content approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "En attente de traitement…",
+      "en": "Waiting to be processed…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Enregistrer la version modifiée",
+      "en": "Save the edited version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Génération annulée",
+      "en": "Generation cancelled",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Génération annulée.",
+      "en": "Generation cancelled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "La génération a échoué",
+      "en": "The generation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Modifier le texte",
+      "en": "Edit the text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Progression de la génération",
+      "en": "Generation progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Sources citées",
+      "en": "Sources cited",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Texte du contenu",
+      "en": "Content text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Traçabilité",
+      "en": "Traceability",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Une nouvelle version « Modifié » est enregistrée ; l'historique est conservé.",
+      "en": "A new \"Edited\" version is saved; the history is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Valider définitivement ce contenu ?",
+      "en": "Approve this content for good?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Valider le contenu",
+      "en": "Approve the content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Version {0} enregistrée : contenu modifié, en attente de validation.",
+      "en": "Version {0} saved: content edited, pending approval.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "contenu : {0}",
+      "en": "content: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "des chiffres non vérifiés sont à attester avant validation",
+      "en": "unverified figures must be attested before approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "produit par un gabarit, sans IA",
+      "en": "produced by a template, no AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "À relire avant tout envoi au client",
+      "en": "To review before anything is sent to the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Atterrissage {0} pour {1} budgétés · écart {2}",
+      "en": "Landing {0} for {1} budgeted · variance {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/indicateurs/GrilleIndicateurs.tsx"]
+    },
+    {
+      "fr": "Aucune mission ne dépasse son budget à l'atterrissage.",
+      "en": "No engagement exceeds its budget at landing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/GrilleIndicateurs.tsx"]
+    },
+    {
+      "fr": "Lecture",
+      "en": "Level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/GrilleIndicateurs.tsx"]
+    },
+    {
+      "fr": "Missions en dérive",
+      "en": "Engagements drifting",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/GrilleIndicateurs.tsx"]
+    },
+    {
+      "fr": "Voir les {0} missions en dérive",
+      "en": "See the {0} engagements drifting",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/indicateurs/GrilleIndicateurs.tsx"]
+    },
+    {
+      "fr": "Aucun indicateur à afficher.",
+      "en": "No indicator to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ListeIndicateurs.tsx"]
+    },
+    {
+      "fr": "Aucune mission en vol sur la période",
+      "en": "No engagement in flight this period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Changer de période",
+      "en": "Change the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Les missions actives de la période apparaissent ici, classées par écart de cap. Élargissez la période pour en voir.",
+      "en": "Active engagements of the period appear here, ranked by course variance. Widen the period to see some.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Missions en vol",
+      "en": "Engagements in flight",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Missions en vol, classées par écart de cap",
+      "en": "Engagements in flight, ranked by course variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Réalisés / budgétés",
+      "en": "Worked / budgeted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Trajectoire",
+      "en": "Trajectory",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Voir toutes les missions dans les indicateurs",
+      "en": "See all engagements in the indicators",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "{0} missions sur {1}. ",
+      "en": "{0} engagements out of {1}. ",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Écart de cap",
+      "en": "Course variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/MissionsEnVol.tsx"]
+    },
+    {
+      "fr": "Au quotidien",
+      "en": "Every day",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Aucun module pour votre rôle",
+      "en": "No module for your role",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Ces modules seront ouverts au fil des livraisons.",
+      "en": "These modules will open as releases are delivered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Pas encore disponibles",
+      "en": "Not yet available",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Vos modules",
+      "en": "Your modules",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Votre rôle ne donne accès à aucun module pour l'instant. Demandez à un administrateur du cabinet d'ajuster vos droits.",
+      "en": "Your role does not give access to any module yet. Ask a firm administrator to adjust your access.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/ModulesAccueil.tsx"]
+    },
+    {
+      "fr": "Associé ou directeur",
+      "en": "Partner or director",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Aucun client sur la période.",
+      "en": "No client in the period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur interne actif.",
+      "en": "No active internal consultant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Aucun grade à afficher.",
+      "en": "No grade to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Aucune mission sur la période.",
+      "en": "No engagement in the period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Carnet (signé − facturé)",
+      "en": "Order book (signed − invoiced)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Carnet de commandes",
+      "en": "Order book",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Collaborateur",
+      "en": "Consultant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Collaborateurs",
+      "en": "Consultants",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Encours",
+      "en": "Work in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Facturabilité",
+      "en": "Billability",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Indicateurs par {0}",
+      "en": "Indicators by {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Jours disponibles",
+      "en": "Available days",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Non disponible",
+      "en": "Not available",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Occupation",
+      "en": "Utilization",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Respect des jalons",
+      "en": "Milestone compliance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Réalisation",
+      "en": "Realization",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Écart à terminaison",
+      "en": "Variance at completion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/indicateurs/TableauNiveau.tsx"]
+    },
+    {
+      "fr": "Lecture en cours : la page se met à jour automatiquement toutes les 3 secondes.",
+      "en": "Reading in progress: the page updates automatically every 3 seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ActualisationAuto.tsx"]
+    },
+    {
+      "fr": "Lecture relancée : le statut se met à jour tout seul.",
+      "en": "Reading restarted: the status updates on its own.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/BoutonRelance.tsx"]
+    },
+    {
+      "fr": "Relance en cours…",
+      "en": "Restarting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/BoutonRelance.tsx"]
+    },
+    {
+      "fr": "Relance impossible",
+      "en": "Could not restart",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/BoutonRelance.tsx"]
+    },
+    {
+      "fr": "(unités mineures)",
+      "en": "(minor units)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Confusions probables",
+      "en": "Likely confusions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Corrections proposées",
+      "en": "Proposed corrections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Corrections proposées pour les lignes lues par reconnaissance de caractères",
+      "en": "Corrections proposed for lines read by character recognition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "La lecture a rejeté ces lignes ; une confusion classique de caractères pourrait expliquer le montant lu.",
+      "en": "Reading rejected these lines; a classic character confusion could explain the amount read.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Lu dans le document",
+      "en": "Read in the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Montant proposé",
+      "en": "Proposed amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/CorrectionsOcr.tsx"]
+    },
+    {
+      "fr": "Brouillon rejeté.",
+      "en": "Draft rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Brouillon validé.",
+      "en": "Draft approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Des éléments ne sont pas retrouvés dans la source",
+      "en": "Some elements were not found in the source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Décision refusée",
+      "en": "Decision rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Décision sur le brouillon",
+      "en": "Decision on the draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "J'ai relu les éléments non retrouvés dans la source",
+      "en": "I have reviewed the elements not found in the source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Motif du rejet (obligatoire pour rejeter)",
+      "en": "Reason for rejection (required to reject)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Rejet en cours…",
+      "en": "Rejecting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Relisez chaque élément marqué « NON retrouvé dans la page » avant de valider : corrigez-le, retirez-le ou confirmez-le en connaissance de cause.",
+      "en": "Review each element marked \"NOT found in the page\" before approving: correct it, remove it or confirm it knowingly.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/DecisionExtraction.tsx"]
+    },
+    {
+      "fr": "Validation en cours…",
+      "en": "Approving…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/ingestion/DecisionExtraction.tsx",
+        "apps/web/src/components/portail/LigneJalon.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun document importé.",
+      "en": "No documents imported.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
+    },
+    {
+      "fr": "L'actualisation automatique a échoué ; nouvel essai dans quelques secondes.",
+      "en": "Automatic refresh failed; trying again in a few seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
+    },
+    {
+      "fr": "La lecture des documents est terminée.",
+      "en": "Reading of the documents is complete.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
+    },
+    {
+      "fr": "Lecture en cours : la liste se met à jour automatiquement toutes les 3 secondes.",
+      "en": "Reading in progress: the list updates automatically every 3 seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"]
+    },
+    {
+      "fr": "Document reçu",
+      "en": "Document received",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/TeleversementDocument.tsx"]
+    },
+    {
+      "fr": "Envoi en cours",
+      "en": "Uploading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/TeleversementDocument.tsx"]
+    },
+    {
+      "fr": "Envoi refusé",
+      "en": "Upload rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/TeleversementDocument.tsx"]
+    },
+    {
+      "fr": "Fichier (PDF ou Excel)",
+      "en": "File (PDF or Excel)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/TeleversementDocument.tsx"]
+    },
+    {
+      "fr": "« {0} » est reçu. Sa lecture se fait en arrière-plan : le statut se met à jour tout seul.",
+      "en": "\"{0}\" has been received. It is read in the background: the status updates on its own.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ingestion/TeleversementDocument.tsx"]
+    },
+    {
+      "fr": "(page citée)",
+      "en": "(cited page)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Le texte de ce document a été purgé le {0} conformément à la durée de conservation ; les références de page restent valables.",
+      "en": "The text of this document was purged on {0} in line with the retention period; page references remain valid.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Masquer le texte de la page {0}",
+      "en": "Hide the text of page {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Page",
+      "en": "Page",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Pages du document",
+      "en": "Document pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Voir le texte de la page {0}",
+      "en": "View the text of page {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ingestion/VisionneusePages.tsx"]
+    },
+    {
+      "fr": "Ce KPI est désactivé : il n'est plus évalué et n'accepte aucune mesure. Son historique est conservé.",
+      "en": "This KPI is disabled: it is no longer assessed and accepts no measurement. Its history is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Désactivation impossible",
+      "en": "Could not disable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Désactiver ce KPI",
+      "en": "Disable this KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Désactiver retire ce KPI du tableau de bord, du score composite et des rappels, et bloque la saisie. Rien n'est supprimé.",
+      "en": "Disabling removes this KPI from the dashboard, the composite score and the reminders, and blocks data entry. Nothing is deleted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Désactiver « {0} » ?",
+      "en": "Disable \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "KPI désactivé : il ne figure plus au tableau de bord et n'accepte plus de mesure.",
+      "en": "KPI disabled: it no longer appears on the dashboard and no longer accepts measurements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "KPI réactivé : il figure de nouveau au tableau de bord.",
+      "en": "KPI reactivated: it appears on the dashboard again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Oui, réactiver",
+      "en": "Yes, reactivate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/ActivationKpi.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Réactivation impossible",
+      "en": "Could not reactivate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Réactiver ce KPI",
+      "en": "Reactivate this KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Réactiver « {0} » ?",
+      "en": "Reactivate \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ActivationKpi.tsx"]
+    },
+    {
+      "fr": "Dossier téléchargé.",
+      "en": "File downloaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/BoutonDossierRevue.tsx"]
+    },
+    {
+      "fr": "Téléchargement impossible",
+      "en": "Could not download",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/BoutonDossierRevue.tsx"]
+    },
+    {
+      "fr": "Export impossible",
+      "en": "Could not export",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/BoutonExportKpi.tsx"]
+    },
+    {
+      "fr": "Export téléchargé (format {0}, arrêté au {1}, {2} KPI).",
+      "en": "Export downloaded (format {0}, as of {1}, {2} KPIs).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/BoutonExportKpi.tsx"]
+    },
+    {
+      "fr": "Exporter les données (JSON)",
+      "en": "Export data (JSON)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/BoutonExportKpi.tsx"]
+    },
+    {
+      "fr": "Préparation de l'export…",
+      "en": "Preparing the export…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/BoutonExportKpi.tsx"]
+    },
+    {
+      "fr": "(en vigueur)",
+      "en": "(in effect)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Atteinte",
+      "en": "Attainment",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/CarteKpi.tsx",
+        "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune cible en vigueur",
+      "en": "No target in effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Aucune cible pour cette période",
+      "en": "No target for this period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Aucune période close mesurée à cette date.",
+      "en": "No closed period measured at this date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Projection :",
+      "en": "Projection:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Réalisé à date :",
+      "en": "Actual to date:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Statut projeté : ",
+      "en": "Projected status: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Tendance",
+      "en": "Trend",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "aucune mesure",
+      "en": "no measurement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "en",
+      "en": "in",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/CarteKpi.tsx",
+        "apps/web/src/components/temps/TableauLignes.tsx"
+      ]
+    },
+    {
+      "fr": "flux (somme de la période)",
+      "en": "flow (sum of the period)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "stock (dernière valeur)",
+      "en": "stock (last value)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "{0} ({1} mesure{2})",
+      "en": "{0} ({1} measurement{2})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": "Écart à la cible",
+      "en": "Gap to target",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/CarteKpi.tsx"]
+    },
+    {
+      "fr": " (compte désactivé)",
+      "en": " (account disabled)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": "Comptes du portail du client",
+      "en": "Client portal accounts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": "Contributeurs refusés",
+      "en": "Contributors refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": "Enregistrer les contributeurs",
+      "en": "Save contributors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": "Plus aucun contributeur du client ne peut saisir ce KPI.",
+      "en": "No client contributor can enter this KPI anymore.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": "au plus",
+      "en": "at most",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributeursKpi.tsx"]
+    },
+    {
+      "fr": " Variation du KPI racine : {0}.",
+      "en": " Change in the root KPI: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Arbre d'indicateurs : valeurs et contributions de chaque nœud",
+      "en": "KPI tree: values and contributions of each node",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Ces leviers n'ont pas de valeur aux deux dates : liez-les à un KPI mesuré ou désactivez-les.",
+      "en": "These drivers have no value at both dates: link them to a measured KPI or disable them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Ces leviers sont additionnés à un nœud dont l'unité est différente : leur contribution n'est pas interprétable. Liez un KPI de même unité, ou faites combiner le nœud parent par un produit.",
+      "en": "These drivers are added to a node whose unit is different: their contribution cannot be interpreted. Link a KPI with the same unit, or have the parent node combined by a product.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Contribution au parent",
+      "en": "Contribution to parent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Contribution à la racine",
+      "en": "Contribution to root",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Décomposition incomplète",
+      "en": "Incomplete breakdown",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Effet sur le KPI racine",
+      "en": "Effect on the root KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Entre le {0} et le {1}, sur la dernière période close mesurée de chaque KPI à ces dates.",
+      "en": "Between {0} and {1}, over the last closed measured period of each KPI at these dates.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Levier",
+      "en": "Driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Leviers classés par contribution à la variation du KPI racine",
+      "en": "Drivers ranked by contribution to the change in the root KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Non expliqué par l'arbre",
+      "en": "Not explained by the tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Part de la variation",
+      "en": "Share of the change",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Unités différentes : la somme n'a pas de sens",
+      "en": "Different units: the sum makes no sense",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Variation",
+      "en": "Change",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/ContributionsArbre.tsx",
+        "apps/web/src/components/redressement/ClotureEvolutions.tsx"
+      ]
+    },
+    {
+      "fr": "« {0} » est en « {1} » sous « {2} » ({3})",
+      "en": "\"{0}\" is in \"{1}\" under \"{2}\" ({3})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ContributionsArbre.tsx"]
+    },
+    {
+      "fr": "Afficher l'évolution par période",
+      "en": "Show the trend by period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "Aucun KPI actif à cette date : aucune série à afficher.",
+      "en": "No active KPI at this date: no series to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "Chargement de l'évolution par période…",
+      "en": "Loading the trend by period…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "Les {0} dernières périodes sont affichées, sur {1} depuis le début du suivi.",
+      "en": "The last {0} periods are shown, out of {1} since the start of tracking.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "Valeurs agrégées et cibles par période (36 dernières périodes au plus), avec le statut calculé par le moteur. Le chargement peut prendre quelques secondes.",
+      "en": "Aggregated values and targets by period (last 36 periods at most), with the status computed by the engine. Loading may take a few seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "Évolution indisponible",
+      "en": "Trend unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/EvolutionKpi.tsx"]
+    },
+    {
+      "fr": "15 chiffres significatifs et 6 décimales au plus.",
+      "en": "15 significant digits and 6 decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Applicable à partir du",
+      "en": "Effective from",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Cible refusée",
+      "en": "Target refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Facultatif : révision budgétaire, nouvel objectif du comité… Conservé dans l'historique.",
+      "en": "Optional: budget revision, new committee objective… Kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Les périodes concernées passent au statut « Sans cible » et sortent du score composite.",
+      "en": "The periods concerned move to the \"No target\" status and leave the composite score.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de cible",
+      "en": "New target version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de cible enregistrée : le moteur réévalue les périodes concernées.",
+      "en": "New target version saved: the engine reassesses the periods concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Publier cette version de cible",
+      "en": "Publish this target version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Ramenée au premier jour de sa période ({0}) ; pas avant le {1}.",
+      "en": "Moved back to the first day of its period ({0}); not before {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "Sans cible à partir de cette date",
+      "en": "No target from this date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireCible.tsx"]
+    },
+    {
+      "fr": "(figé)",
+      "en": "(frozen)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Alerte si la valeur dépasse",
+      "en": "Alert if the value exceeds",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Alerte si la valeur passe sous",
+      "en": "Alert if the value falls below",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Aucun propriétaire",
+      "en": "No owner",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Aucune modification à enregistrer.",
+      "en": "No change to save.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/kpi/FormulaireParametresKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Ces quatre réglages sont figés une fois le KPI créé : ils déterminent le calcul de chaque période.",
+      "en": "These four settings are frozen once the KPI is created: they determine the calculation of each period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Cible et pondération",
+      "en": "Target and weighting",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Cible initiale",
+      "en": "Initial target",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Création refusée",
+      "en": "Creation refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireCreationPlan.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le KPI",
+      "en": "Create the KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Début du suivi",
+      "en": "Tracking start",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx"
+      ]
+    },
+    {
+      "fr": "Définir un KPI",
+      "en": "Define a KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Définition, source et mode de calcul de la valeur saisie.",
+      "en": "Definition, source and calculation method of the entered value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "En pourcentage d'atteinte de la cible. Sans seuils propres : vert dès 95 %, orange de 80 % à 95 %, rouge en dessous.",
+      "en": "As a percentage of target attainment. Without own thresholds: green from 95%, orange from 80% to 95%, red below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Ex. 20 : alerte si la valeur varie de plus de 20 % (à la hausse ou à la baisse).",
+      "en": "E.g. 20: alert if the value changes by more than 20% (up or down).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Ex. FCFA, kFCFA, %, jours, clients.",
+      "en": "E.g. FCFA, kFCFA, %, days, clients.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Facultative : après cette date, plus aucune mesure n'est attendue.",
+      "en": "Optional: after this date, no more measurements are expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Facultative ; 15 chiffres significatifs et 6 décimales au plus. Les cibles suivantes se versionnent depuis la fiche du KPI.",
+      "en": "Optional; 15 significant digits and 6 decimals at most. Later targets are versioned from the KPI page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Fin du suivi",
+      "en": "Tracking end",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Fréquence de mesure",
+      "en": "Measurement frequency",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx"
+      ]
+    },
+    {
+      "fr": "Identification",
+      "en": "Identification",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"
+      ]
+    },
+    {
+      "fr": "Inférieur au seuil vert.",
+      "en": "Lower than the green threshold.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Lecture et périodicité",
+      "en": "Reading and frequency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Modification refusée",
+      "en": "Edit refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier le KPI {0}",
+      "en": "Edit the KPI {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Orange à partir de (%)",
+      "en": "Orange from (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Poids dans le score composite (0 à 1 000 ; 0 : suivi sans effet sur le score).",
+      "en": "Weight in the composite score (0 to 1,000; 0: tracking with no effect on the score).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Propriétaire actuel (hors de l'équipe)",
+      "en": "Current owner (outside the team)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Ramené au premier jour de sa période ; au plus 10 ans en arrière (pas avant le {0}).",
+      "en": "Moved back to the first day of its period; at most 10 years back (not before {0}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Rappels au propriétaire et aux contributeurs du client quand une mesure est en retard (si les rappels du cabinet sont actifs).",
+      "en": "Reminders to the owner and the client's contributors when a measurement is overdue (if the firm's reminders are active).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Rappels de saisie actifs pour ce KPI",
+      "en": "Data entry reminders active for this KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Regroupement du tableau de bord prospectif.",
+      "en": "Grouping of the balanced scorecard.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Reçoit les alertes et les rappels ; choisi parmi le directeur, le chef et l'équipe de la mission.",
+      "en": "Receives alerts and reminders; chosen among the engagement director, manager and team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Sans perspective",
+      "en": "No perspective",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx"
+      ]
+    },
+    {
+      "fr": "Seuils d'alerte (facultatifs)",
+      "en": "Alert thresholds (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Seuils de statut (facultatifs)",
+      "en": "Status thresholds (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Variation maximale d'une période à l'autre (%)",
+      "en": "Maximum change from one period to the next (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Vert à partir de (%)",
+      "en": "Green from (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireKpi.tsx"]
+    },
+    {
+      "fr": "Alerte de dégradation après (périodes)",
+      "en": "Deterioration alert after (periods)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Délai de grâce (jours)",
+      "en": "Grace period (days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Désactivés, aucun rappel ne part, quel que soit le réglage de chaque KPI ; les alertes restent enregistrées.",
+      "en": "When disabled, no reminder is sent, whatever the setting of each KPI; alerts are still recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Jours après la fin d'une période avant qu'une mesure manquante soit « en retard » (0 à 60).",
+      "en": "Days after the end of a period before a missing measurement is \"overdue\" (0 to 60).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Nombre de dégradations consécutives, dans le sens de lecture du KPI, qui déclenche l'alerte (1 à 24).",
+      "en": "Number of consecutive deteriorations, in the KPI's reading direction, that triggers the alert (1 to 24).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Rappels de saisie actifs pour le cabinet",
+      "en": "Data entry reminders active for the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Réglages enregistrés : ils s'appliquent à tous les KPI du cabinet.",
+      "en": "Settings saved: they apply to all the firm's KPIs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "Réglages refusés",
+      "en": "Settings refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "À cocher une fois ces réglages confirmés par le métier (valeurs de départ : rappels actifs, 5 jours, 3 périodes).",
+      "en": "Tick once these settings are confirmed by the business (starting values: reminders on, 5 days, 3 periods).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulaireParametresKpi.tsx"]
+    },
+    {
+      "fr": "1 000 caractères au plus.",
+      "en": "1,000 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/lib/appels-offres-evaluations.ts",
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/plan-portefeuille.ts"
+      ]
+    },
+    {
+      "fr": "Abandonnée",
+      "en": "Abandoned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Action démarrée.",
+      "en": "Action started.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Action enregistrée.",
+      "en": "Action saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Alerte à l'origine",
+      "en": "Originating alert",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Aucune alerte pour ce KPI",
+      "en": "No alert for this KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Aucune décision de revue tenue",
+      "en": "No decision from a held review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Changement impossible",
+      "en": "Could not change",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Choisir un KPI…",
+      "en": "Choose a KPI…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Choisissez d'abord un KPI",
+      "en": "Choose a KPI first",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Clôturer ou abandonner l'action",
+      "en": "Complete or abandon the action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Commentaire ajouté.",
+      "en": "Comment added.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Commentaire refusé",
+      "en": "Comment refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Conservée dans l'historique de l'action.",
+      "en": "Kept in the action's history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Décision de revue à l'origine",
+      "en": "Originating review decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Démarrer l'action",
+      "en": "Start the action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'action",
+      "en": "Save the action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Facultatif. L'action est reliée à l'alerte pour suivre ce qui a été fait.",
+      "en": "Optional. The action is linked to the alert to track what has been done.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Facultatif. Seule une décision d'une revue tenue et non clôturée accepte une action.",
+      "en": "Optional. Only a decision of a held, unclosed review accepts an action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Justification de la date d'effet",
+      "en": "Justification of the effective date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Nouvelle situation",
+      "en": "New status",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Premier jour où l'action produit son effet : le moteur compare le KPI avant et après cette date. Au-delà de {0} jours dans le passé, une justification est exigée.",
+      "en": "First day on which the action takes effect: the engine compares the KPI before and after this date. Beyond {0} days in the past, a justification is required.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Saisissez un commentaire.",
+      "en": "Enter a comment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Terminée",
+      "en": "Completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesActionKpi.tsx"]
+    },
+    {
+      "fr": "Titre de l'action",
+      "en": "Action title",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/qualite/FroidePlanFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "1 par défaut ; -1 pour un coût qui se retranche. Toujours 1 sous un produit.",
+      "en": "1 by default; -1 for a cost that is subtracted. Always 1 under a product.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Ajouter le levier",
+      "en": "Add the driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Appliquer",
+      "en": "Apply",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Arbre créé : ajoutez maintenant les leviers.",
+      "en": "Tree created: now add the drivers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Aucun (levier libre)",
+      "en": "None (free driver)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Changer la combinaison des leviers",
+      "en": "Change how the drivers combine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Coefficient dans la somme du parent",
+      "en": "Coefficient in the parent's sum",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Combinaison modifiée.",
+      "en": "Combination changed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Créer l'arbre",
+      "en": "Create the tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "KPI mesurant ce levier",
+      "en": "KPI measuring this driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "KPI à décomposer",
+      "en": "KPI to break down",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Levier ajouté.",
+      "en": "Driver added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Libellé de l'arbre",
+      "en": "Tree label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Libellé du levier",
+      "en": "Driver label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Nouveau levier",
+      "en": "New driver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Nouvel arbre d'indicateurs",
+      "en": "New KPI tree",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Ordre de la décomposition d'un produit : le premier rang passe en premier.",
+      "en": "Order of a product's breakdown: the first rank comes first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Rang parmi les frères",
+      "en": "Rank among siblings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Sans KPI lié, la décomposition ne peut pas se calculer : le levier est signalé comme manquant.",
+      "en": "Without a linked KPI, the breakdown cannot be computed: the driver is flagged as missing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Ses propres leviers se combinent en",
+      "en": "Its own drivers combine as",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Sous le nœud",
+      "en": "Under the node",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Unités différentes",
+      "en": "Different units",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesArbreKpi.tsx"]
+    },
+    {
+      "fr": "Abandon impossible",
+      "en": "Could not abandon",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Abandonner la décision",
+      "en": "Abandon the decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Ce qui a été fait",
+      "en": "What was done",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Compte rendu de la revue",
+      "en": "Review minutes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Date d'arrêté des KPI",
+      "en": "KPI cut-off date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Décision abandonnée.",
+      "en": "Decision abandoned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Décision en cours.",
+      "en": "Decision in progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Décision enregistrée.",
+      "en": "Decision recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Décision exécutée.",
+      "en": "Decision executed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Déclarer la décision exécutée",
+      "en": "Declare the decision executed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Enregistrer la décision",
+      "en": "Record the decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Enregistrer une décision",
+      "en": "Record a decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Exécution impossible",
+      "en": "Could not execute",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Facultatif. Figé avec le dossier dès que la revue est tenue : il ne se réécrit plus ensuite.",
+      "en": "Optional. Frozen with the file once the review is held: it can no longer be rewritten.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    }
+  ]
+}

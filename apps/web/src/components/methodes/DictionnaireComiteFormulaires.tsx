@@ -36,7 +36,7 @@ const TYPE_LIBELLES_EN: Record<TypeFacteurContexte, string> = {
   liste: "Several values from a list",
 };
 const libelleTypeFacteur = (t: TypeFacteurContexte, langue: Langue) =>
-  (langue === "en" ? TYPE_LIBELLES_EN : TYPE_LIBELLES)[t];
+  (langue !== "fr" ? TYPE_LIBELLES_EN : TYPE_LIBELLES)[t];
 
 /** Facteur de contexte propre au cabinet (STD-04), sans écraser un code du standard. */
 export function FormulaireFacteur() {

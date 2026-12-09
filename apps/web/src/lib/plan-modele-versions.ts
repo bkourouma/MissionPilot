@@ -9,7 +9,7 @@ export function libelleVersionModele(
   v: Pick<ResumeModele, "version" | "auteur_nom" | "calcule_le">,
   langue: Langue = "fr",
 ) {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `Version ${v.version} · computed on ${formaterDateHeure(v.calcule_le, undefined, langue)} by ${v.auteur_nom}`;
   }
   return `Version ${v.version} · calculée le ${formaterDateHeure(v.calcule_le)} par ${v.auteur_nom}`;
@@ -19,7 +19,7 @@ export function libelleValidationModele(
   v: Pick<ResumeModele, "validation">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (!v.validation) return "Not approved";
     const qui = v.validation.valideur_nom ?? "a manager";
     return `Approved by ${qui} on ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`;
@@ -40,7 +40,7 @@ export const TEXTE_REGLE_VALIDATION_MODELE_EN =
   "It must be approved by an engagement lead other than its author; however, the partner and the engagement director may approve their own version.";
 
 export const texteRegleValidationModele = (langue: Langue = "fr") =>
-  langue === "en" ? TEXTE_REGLE_VALIDATION_MODELE_EN : TEXTE_REGLE_VALIDATION_MODELE;
+  langue !== "fr" ? TEXTE_REGLE_VALIDATION_MODELE_EN : TEXTE_REGLE_VALIDATION_MODELE;
 
 /** Annonce affichée au retour d'un enregistrement (`?enregistree=1`). */
 export function messageVersionEnregistree(
@@ -48,7 +48,7 @@ export function messageVersionEnregistree(
   partageRetire: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const baseEn = `Version ${version} saved: result computed by the engine, frozen and timestamped. ${TEXTE_REGLE_VALIDATION_MODELE_EN}`;
     return partageRetire
       ? `${baseEn} Sharing with the client was withdrawn: have everything approved, then share again.`
@@ -67,6 +67,6 @@ export const plafondAtteint = (derniere: number | null | undefined) =>
 export const MESSAGE_PLAFOND_EN = `This plan has reached ${VERSIONS_MODELE_MAX} financial model versions: no new version can be saved. Simulation is still possible; to start over, create a new plan.`;
 
 export const messagePlafond = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_PLAFOND_EN : MESSAGE_PLAFOND;
+  langue !== "fr" ? MESSAGE_PLAFOND_EN : MESSAGE_PLAFOND;
 
 export const MESSAGE_PLAFOND = `Ce plan a atteint ${VERSIONS_MODELE_MAX} versions du modèle financier : aucune nouvelle version ne peut être enregistrée. La simulation reste possible ; pour repartir de zéro, créez un nouveau plan.`;

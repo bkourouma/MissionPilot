@@ -119,8 +119,8 @@ export function appliquerPropositions(
         cle,
         type: "tache",
         id: p.tache_id,
-        libelle: p.tache_libelle ?? (langue === "en" ? "Task" : "Tâche"),
-        groupe: p.mission_intitule ?? (langue === "en" ? "Engagement" : "Mission"),
+        libelle: p.tache_libelle ?? (langue !== "fr" ? "Task" : "Tâche"),
+        groupe: p.mission_intitule ?? (langue !== "fr" ? "Engagement" : "Mission"),
         mission_id: p.mission_id,
       });
     }

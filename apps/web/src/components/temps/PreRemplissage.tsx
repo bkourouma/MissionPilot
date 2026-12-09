@@ -46,7 +46,7 @@ export interface PreRemplissageProps {
 export function PreRemplissage({ semaine, unite, onAppliquer }: PreRemplissageProps) {
   const t = useT();
   const langue = useLangue();
-  const en = langue === "en";
+  const en = langue !== "fr";
   const [etat, setEtat] = useState<
     | { phase: "repos" }
     | { phase: "chargement" }

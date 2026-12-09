@@ -50,7 +50,7 @@ export default async function PageModelesSecteurDd({
 }) {
   const langue = await obtenirLangue();
   const t = await obtenirT();
-  const analyses = langue === "en" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
+  const analyses = langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
   const { utilisateur } = await exigerPermission("dd.lire");
   const droits = droitsDd(utilisateur.roles);
   const sp = await searchParams;

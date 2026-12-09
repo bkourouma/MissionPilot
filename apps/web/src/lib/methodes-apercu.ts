@@ -183,7 +183,7 @@ const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
 /** Libellé d'un type d'élément (« Livrable »), sinon le type tel que rendu. */
 export function libelleTypeElement(type: string, langue: Langue = "fr"): string {
   const table =
-    langue === "en" ? TYPE_ELEMENT_LIBELLES_EN : (TYPE_ELEMENT_LIBELLES as Record<string, string>);
+    langue !== "fr" ? TYPE_ELEMENT_LIBELLES_EN : (TYPE_ELEMENT_LIBELLES as Record<string, string>);
   return table[type] ?? type;
 }
 
@@ -238,7 +238,7 @@ const LIBELLES_FORMULATION_EN: Record<string, string> = {
 
 function formaterValeur(v: unknown, lisible = false, langue: Langue = "fr"): string {
   if (typeof v === "number") return formaterNombre(v, 4, langue);
-  const formulations = langue === "en" ? LIBELLES_FORMULATION_EN : LIBELLES_FORMULATION;
+  const formulations = langue !== "fr" ? LIBELLES_FORMULATION_EN : LIBELLES_FORMULATION;
   if (typeof v === "string" && formulations[v]) return formulations[v];
   return lisible && typeof v === "string" ? libelleLisible(v).toLowerCase() : String(v);
 }
@@ -333,8 +333,8 @@ export function creerLibelles(src: SourcesLibelles = {}, langue: Langue = "fr"):
       if (i < 0) return libelleLisible(cle);
       const type = cle.slice(0, i);
       const reste = cle.slice(i + 1);
-      const prefixe = (langue === "en" ? TYPES_CLE_EN : TYPES_CLE)[type] ?? libelleLisible(type);
-      return langue === "en" ? `${prefixe} "${cible(reste)}"` : `${prefixe} « ${cible(reste)} »`;
+      const prefixe = (langue !== "fr" ? TYPES_CLE_EN : TYPES_CLE)[type] ?? libelleLisible(type);
+      return langue !== "fr" ? `${prefixe} "${cible(reste)}"` : `${prefixe} « ${cible(reste)} »`;
     },
   };
 }

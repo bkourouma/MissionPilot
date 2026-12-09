@@ -10,7 +10,7 @@ import { Marque } from "./Marque";
 import { BarreNavigationBasse, NavigationLaterale } from "./Navigation";
 
 export function libellesRoles(roles: readonly Role[], langue: Langue = "fr"): string {
-  if (roles.length === 0) return langue === "en" ? "No role" : "Aucun rôle";
+  if (roles.length === 0) return langue !== "fr" ? "No role" : "Aucun rôle";
   return roles.map((r) => libelleRole(r, langue)).join(", ");
 }
 
@@ -24,7 +24,7 @@ export interface CadreApplicationProps {
 /** En-tête, navigation latérale (grand écran) ou barre basse (téléphone), contenu principal. */
 export async function CadreApplication({ nom, roles, entrees, children }: CadreApplicationProps) {
   const langue = await obtenirLangue();
-  const en = langue === "en";
+  const en = langue !== "fr";
   const libelles = libellesRoles(roles, langue);
   return (
     <div className="mp-cadre">

@@ -72,7 +72,7 @@ export default async function AvancementPortail({
         />
       ) : r.donnees.elements.length === 0 ? (
         <EtatVide
-          titre={langue === "en" ? "No progress report yet." : aucunRapportPortail.titre}
+          titre={langue !== "fr" ? "No progress report yet." : aucunRapportPortail.titre}
           icone="calendrier"
         >
           <p>

@@ -22,7 +22,7 @@ export async function EnteteDossier({
   actions?: ReactNode;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   return (
     <>
       <EnteteDePage

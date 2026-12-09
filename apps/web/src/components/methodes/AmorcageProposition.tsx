@@ -169,7 +169,7 @@ export function AmorcageProposition({
           titre={t("Proposition de l'IA à relire", "AI proposal to review")}
           annonce="aucune"
         >
-          <p>{langue === "en" ? BANDEAU_PROPOSITION_EN : BANDEAU_PROPOSITION}</p>
+          <p>{langue !== "fr" ? BANDEAU_PROPOSITION_EN : BANDEAU_PROPOSITION}</p>
         </Alerte>
       ) : x.statut === "rejete" ? (
         <Alerte

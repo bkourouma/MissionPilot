@@ -73,13 +73,13 @@ export const LIBELLES_STATUT_REVUE_EN: Record<StatutRevueKpi, string> = {
 export const libelleRelation = (
   c: keyof typeof RELATION_ARBRE_KPI_LIBELLES,
   langue: Langue = "fr",
-) => (langue === "en" ? LIBELLES_RELATION_EN : LIBELLES_RELATION)[c];
+) => (langue !== "fr" ? LIBELLES_RELATION_EN : LIBELLES_RELATION)[c];
 export const libelleStatutAction = (c: StatutActionKpi, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_STATUT_ACTION_EN : LIBELLES_STATUT_ACTION)[c];
+  (langue !== "fr" ? LIBELLES_STATUT_ACTION_EN : LIBELLES_STATUT_ACTION)[c];
 export const libelleStatutDecision = (c: StatutDecisionKpi, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_STATUT_DECISION_EN : LIBELLES_STATUT_DECISION)[c];
+  (langue !== "fr" ? LIBELLES_STATUT_DECISION_EN : LIBELLES_STATUT_DECISION)[c];
 export const libelleStatutRevue = (c: StatutRevueKpi, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_STATUT_REVUE_EN : LIBELLES_STATUT_REVUE)[c];
+  (langue !== "fr" ? LIBELLES_STATUT_REVUE_EN : LIBELLES_STATUT_REVUE)[c];
 
 export const LIBELLES_NIVEAU_QUALITE: Record<NiveauQualite, string> = {
   bon: "Bonne",
@@ -153,7 +153,7 @@ export const LIBELLES_POINT_REVUE_EN: Record<string, string> = {
 
 /** Libellé d'un point d'ordre du jour ; un code inconnu est rendu tel quel. */
 export const libellePointRevue = (code: string, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_POINT_REVUE_EN : LIBELLES_POINT_REVUE)[code] ?? code;
+  (langue !== "fr" ? LIBELLES_POINT_REVUE_EN : LIBELLES_POINT_REVUE)[code] ?? code;
 
 export const AVERTISSEMENT_EFFICACITE =
   "Variation avant/après : une corrélation dans le temps, pas une preuve que l'action en est la cause.";
@@ -164,8 +164,8 @@ export const AVERTISSEMENT_EFFICACITE_EN =
 // --- Mise en forme --------------------------------------------------------------------------
 
 export function libelleNiveauQualite(n: NiveauQualite | null, langue: Langue = "fr"): string {
-  if (!n) return langue === "en" ? "Not assessable" : "Non évaluable";
-  return (langue === "en" ? LIBELLES_NIVEAU_QUALITE_EN : LIBELLES_NIVEAU_QUALITE)[n];
+  if (!n) return langue !== "fr" ? "Not assessable" : "Non évaluable";
+  return (langue !== "fr" ? LIBELLES_NIVEAU_QUALITE_EN : LIBELLES_NIVEAU_QUALITE)[n];
 }
 
 /** « 79 / 100 », ou « — » sans score. */
@@ -177,7 +177,7 @@ export const texteComposante = (v: number | null, langue: Langue = "fr") =>
   formaterPourcentage(v, 1, langue);
 
 export function libelleMotifQualite(code: string, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_MOTIF_QUALITE_EN : LIBELLES_MOTIF_QUALITE)[code] ?? code;
+  return (langue !== "fr" ? LIBELLES_MOTIF_QUALITE_EN : LIBELLES_MOTIF_QUALITE)[code] ?? code;
 }
 
 /** Contribution signée : « +400 », « −200 » ; la couleur ne porte jamais seule le sens. */
@@ -205,7 +205,7 @@ export function texteVerdict(
   langue: Langue = "fr",
 ): string {
   return e
-    ? (langue === "en" ? LIBELLES_VERDICT_EN : LIBELLES_VERDICT)[e.verdict]
+    ? (langue !== "fr" ? LIBELLES_VERDICT_EN : LIBELLES_VERDICT)[e.verdict]
     : creerTraduire(langue)(
         "Pas encore mesurable (action non terminée)",
         "Not yet measurable (action not completed)",

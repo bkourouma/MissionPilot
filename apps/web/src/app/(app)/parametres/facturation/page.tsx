@@ -26,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const NBSP = " ";
 const pct = (n: number, langue: Langue) =>
-  langue === "en" ? formaterNombre(n, 4, langue) + "%" : formaterNombre(n, 4) + NBSP + "%";
+  langue !== "fr" ? formaterNombre(n, 4, langue) + "%" : formaterNombre(n, 4) + NBSP + "%";
 
 export default async function PageParametresFacturation() {
   const { utilisateur } = await obtenirSession();

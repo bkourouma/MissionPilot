@@ -73,7 +73,7 @@ export const TYPE_LIBELLES_EN: Record<TypeCollaborateur, string> = {
 };
 
 export const libelleTypeCollaborateur = (t: TypeCollaborateur, langue: Langue = "fr"): string =>
-  langue === "en" ? TYPE_LIBELLES_EN[t] : TYPE_LIBELLES[t];
+  langue !== "fr" ? TYPE_LIBELLES_EN[t] : TYPE_LIBELLES[t];
 
 export const OPTIONS_TYPES = TYPES_COLLABORATEUR.map((t) => ({
   valeur: t,
@@ -180,7 +180,7 @@ function verifierListe(
   maxLongueur: number,
   langue: Langue = "fr",
 ) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (liste.length > maxElements) {
     return en ? `${maxElements} items at most.` : `${maxElements} éléments au plus.`;
   }
@@ -196,7 +196,7 @@ export function validerCollaborateur(
   s: SaisieCollaborateur,
   langue: Langue = "fr",
 ): Resultat<ChargeCollaborateur, ChampCollaborateur> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const erreurs: Partial<Record<ChampCollaborateur, string>> = {};
   const nom = s.nom.trim();
   if (nom === "")
@@ -255,7 +255,7 @@ export function validerCouts(
   s: SaisieCouts,
   langue: Langue = "fr",
 ): Resultat<CollaborateurCouts, ChampCouts | "global"> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const erreurs: Partial<Record<ChampCouts | "global", string>> = {};
   if (!(DEVISES as readonly string[]).includes(s.devise)) {
     erreurs.devise = en ? "Choose a currency." : "Choisissez une devise.";
@@ -309,7 +309,7 @@ export function validerGrade(
   creation: boolean,
   langue: Langue = "fr",
 ): Resultat<{ code?: string; libelle: string; ordre: number }, ChampGrade> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const erreurs: Partial<Record<ChampGrade, string>> = {};
   const code = s.code.trim();
   if (creation && !/^[a-z0-9_]{1,40}$/.test(code))
@@ -348,7 +348,7 @@ export function validerTauxGrade(
   devise: string,
   langue: Langue = "fr",
 ): Resultat<{ taux_vente_standard: number | null; devise: Devise }, "taux" | "devise"> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!(DEVISES as readonly string[]).includes(devise))
     return { ok: false, erreurs: { devise: en ? "Choose a currency." : "Choisissez une devise." } };
   const d = devise as Devise;

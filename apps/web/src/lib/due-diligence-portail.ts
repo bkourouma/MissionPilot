@@ -145,7 +145,7 @@ export function libelleRapport(
   r: Pick<DdPortailRapportPubliable, "variante" | "format">,
   langue: Langue = "fr",
 ): string {
-  const variantes = langue === "en" ? VARIANTES_EN : VARIANTES;
+  const variantes = langue !== "fr" ? VARIANTES_EN : VARIANTES;
   return `${variantes[r.variante] ?? "Document"} (${FORMATS[r.format] ?? String(r.format).toUpperCase()})`;
 }
 
@@ -284,7 +284,7 @@ export const MESSAGES_PORTAIL_DD_EN: Record<string, string> = {
 /** Message pour un refus de l'API ; `null` pour une erreur sans lien avec le partage. */
 export function messagePortailDd(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const specifique = (langue === "en" ? MESSAGES_PORTAIL_DD_EN : MESSAGES_PORTAIL_DD)[e.code];
+    const specifique = (langue !== "fr" ? MESSAGES_PORTAIL_DD_EN : MESSAGES_PORTAIL_DD)[e.code];
     if (specifique) return specifique;
     if (e.statut === 404) {
       return creerTraduire(langue)(

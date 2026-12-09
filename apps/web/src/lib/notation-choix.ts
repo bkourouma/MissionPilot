@@ -33,7 +33,7 @@ export function optionsEnvois(
   envois: readonly EnvoiQuestionnaire[],
   langue: Langue = "fr",
 ): OptionNotation[] {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return envois.map((e) => {
     const reponses =
       e.reponses_soumises > 0
@@ -60,11 +60,11 @@ export const LIBELLE_GRILLE_GENERIQUE = `${NOM_GRILLE_GENERIQUE} (par défaut)`;
 
 /** Nom de la grille générique dans la langue demandée. */
 export const nomGrilleGenerique = (langue: Langue = "fr") =>
-  langue === "en" ? "CabinetPilot generic framework" : NOM_GRILLE_GENERIQUE;
+  langue !== "fr" ? "CabinetPilot generic framework" : NOM_GRILLE_GENERIQUE;
 
 /** Libellé de la grille générique proposée par défaut au calcul. */
 export const libelleGrilleGenerique = (langue: Langue = "fr") =>
-  langue === "en" ? `${nomGrilleGenerique(langue)} (default)` : LIBELLE_GRILLE_GENERIQUE;
+  langue !== "fr" ? `${nomGrilleGenerique(langue)} (default)` : LIBELLE_GRILLE_GENERIQUE;
 
 /** Grilles utilisables au calcul : la générique, puis celles du cabinet qui ont une version validée. */
 export function optionsGrillesCalcul(
@@ -87,7 +87,7 @@ export function optionsSecteurs(
     {
       valeur: "",
       libelle:
-        langue === "en"
+        langue !== "fr"
           ? "Default weightings of the framework"
           : "Pondérations par défaut de la grille",
     },

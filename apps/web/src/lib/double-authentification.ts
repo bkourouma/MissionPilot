@@ -68,7 +68,7 @@ const estObjet = (v: unknown): v is Record<string, unknown> => typeof v === "obj
  * par sa version anglaise ; en français, laisse le repli d'origine (`null`).
  */
 export function messageSpecifiqueLangue(langue: Langue): (e: unknown) => string | null {
-  return (e) => (langue === "en" ? messageErreurLangue(e, langue) : null);
+  return (e) => (langue !== "fr" ? messageErreurLangue(e, langue) : null);
 }
 
 /** Réponse de POST /api/auth/connexion, vérifiée avant usage. */

@@ -126,7 +126,7 @@ export const couleurBadge = (
   langue: Langue = "fr",
 ): { tonalite: TonaliteStatut; libelle: string } | undefined => {
   const b = COULEUR_BADGE[c];
-  return b && langue === "en" ? { ...b, libelle: COULEUR_LIBELLES_EN[c] } : b;
+  return b && langue !== "fr" ? { ...b, libelle: COULEUR_LIBELLES_EN[c] } : b;
 };
 
 // --- Parcours de l'arbre ------------------------------------------------------------------

@@ -16,7 +16,7 @@ import {
 /** Chiffre d'affaires prévu par mois (carnet signé, pipeline pondéré) et charge contre capacité. */
 export async function TableauxPrevisions({ donnees: r }: { donnees: ReponsePrevisions }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const m = (v: number) => formaterMontantMineur(v, r.devise, langue);
 
   const colonnesCa: ColonneTableau<MoisPrevision>[] = [

@@ -52,7 +52,7 @@ export async function ResultatReprevision({
   devise: Devise;
 }) {
   const langue = await obtenirLangue();
-  const t: Traduire = (fr, en) => (langue === "en" ? en : fr);
+  const t: Traduire = (fr, en) => (langue !== "fr" ? en : fr);
   const COLONNES = colonnes(t);
   const r = reprevision.resultat;
   const m = (v: number | null) => montantOuNonSaisi(v, devise, langue);
@@ -62,7 +62,7 @@ export async function ResultatReprevision({
   return (
     <div className="mp-pv">
       <p>
-        {langue === "en"
+        {langue !== "fr"
           ? `Re-forecast ${reprevision.version} for fiscal year ${reprevision.exercice}, computed on ${formaterDateHeure(reprevision.cree_le, undefined, langue)} by ${reprevision.auteur_nom} on version ${reprevision.modele_version} of the model (approved) and ${reprevision.dernier_trimestre} actual quarter(s). Method: ${libelleMethode(reprevision.methode, langue).toLowerCase()}; significant variance threshold: ${formaterSeuil(reprevision.seuil_pour_mille, langue)}.`
           : `Re-prévision ${reprevision.version} de l'exercice ${reprevision.exercice}, calculée le ${formaterDateHeure(reprevision.cree_le)} par ${reprevision.auteur_nom} sur la version ${reprevision.modele_version} du modèle (validée) et ${reprevision.dernier_trimestre} trimestre(s) réalisé(s). Méthode : ${libelleMethode(reprevision.methode).toLowerCase()} ; seuil d'un écart significatif : ${formaterSeuil(reprevision.seuil_pour_mille)}.`}
       </p>

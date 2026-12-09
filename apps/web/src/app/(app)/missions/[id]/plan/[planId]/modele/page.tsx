@@ -201,7 +201,7 @@ export default async function PageModelePlan({
             <p className="mp-texte-doux mp-texte-petit">
               {libelleVersionModele(version, langue)}
               {version.commentaire
-                ? langue === "en"
+                ? langue !== "fr"
                   ? ` — \u201c${version.commentaire}\u201d`
                   : ` — « ${version.commentaire} »`
                 : ""}

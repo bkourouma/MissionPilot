@@ -15,7 +15,7 @@ export async function EncartModeleSecteur({ modeles }: { modeles: readonly Model
   if (modeles.length === 0) return null;
   const langue = await obtenirLangue();
   const t = creerTraduire(langue);
-  const analyses = langue === "en" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
+  const analyses = langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
   return (
     <details className="mp-dd-details">
       <summary>

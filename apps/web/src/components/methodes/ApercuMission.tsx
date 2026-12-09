@@ -31,7 +31,7 @@ export function ApercuMission({
 }) {
   const t = useT();
   const langue = useLangue();
-  const mention = langue === "en" ? MENTION_APERCU_EN : MENTION_APERCU;
+  const mention = langue !== "fr" ? MENTION_APERCU_EN : MENTION_APERCU;
   const [contexte, setContexte] = useState<SaisieContexte>({});
   const [erreursChamps, setErreursChamps] = useState<Partial<Record<string, string>>>({});
   const [apercu, setApercu] = useState<Apercu | null>(null);

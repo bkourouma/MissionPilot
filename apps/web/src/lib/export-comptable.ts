@@ -52,7 +52,7 @@ export const JOURNAL_LIBELLES_EN: Record<CleJournal, string> = {
 
 /** Libellé d'un journal dans la langue de l'interface. */
 export const libelleJournal = (cle: CleJournal, langue: Langue = "fr"): string =>
-  langue === "en" ? JOURNAL_LIBELLES_EN[cle] : JOURNAL_LIBELLES[cle];
+  langue !== "fr" ? JOURNAL_LIBELLES_EN[cle] : JOURNAL_LIBELLES[cle];
 
 const COMPTE = /^[0-9A-Z]{2,12}$/;
 const JOURNAL = /^[0-9A-Z]{1,6}$/;
@@ -78,7 +78,7 @@ export function validerPlan(
   actuel: PlanComptable,
   langue: Langue = "fr",
 ): Resultat<ChargePlan, string> & { inchange?: boolean } {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const erreurs: Record<string, string> = {};
   const comptes: Partial<Record<CleCompte, string>> = {};
   const journaux: Partial<Record<CleJournal, string>> = {};
@@ -147,12 +147,12 @@ export const OPTIONS_FORMATS_DATE = FORMATS_DATE_EXPORT.map((f) => ({
 export const optionsSeparateurs = (langue: Langue = "fr") =>
   SEPARATEURS_CSV.map((s) => ({
     valeur: s,
-    libelle: (langue === "en" ? SEPARATEUR_LIBELLES_EN : SEPARATEUR_LIBELLES)[s],
+    libelle: (langue !== "fr" ? SEPARATEUR_LIBELLES_EN : SEPARATEUR_LIBELLES)[s],
   }));
 export const optionsFormatsDate = (langue: Langue = "fr") =>
   FORMATS_DATE_EXPORT.map((f) => ({
     valeur: f,
-    libelle: (langue === "en" ? FORMAT_DATE_LIBELLES_EN : FORMAT_DATE_LIBELLES)[f],
+    libelle: (langue !== "fr" ? FORMAT_DATE_LIBELLES_EN : FORMAT_DATE_LIBELLES)[f],
   }));
 
 export interface SaisieExport {
@@ -179,7 +179,7 @@ export function validerExport(
   if (periode) erreurs.periode = periode;
   if (s.separateur === "virgule" && s.decimale === "virgule")
     erreurs.decimale =
-      langue === "en"
+      langue !== "fr"
         ? "With the comma separator, the decimal mark must be a period."
         : "Avec le séparateur virgule, la décimale doit être le point.";
   if (Object.keys(erreurs).length > 0) return { ok: false, erreurs };
@@ -229,7 +229,7 @@ export async function telechargerExport(requete: string): Promise<Blob> {
 export function messageExport(e: unknown, langue: Langue = "fr"): string | null {
   if (!(e instanceof ErreurApi)) return null;
   if (e.code === "ECRITURES_DESEQUILIBREES")
-    return langue === "en"
+    return langue !== "fr"
       ? `${e.message} No entry was exported: report the document to the administrator.`
       : `${e.message} Aucune écriture n'a été exportée : signalez la pièce à l'administrateur.`;
   if (e.code === "REQUETE_INVALIDE") {

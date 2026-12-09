@@ -61,7 +61,7 @@ export function messageRefus(
   langue: Langue = "fr",
 ): string {
   const collectif = mode === "collectif";
-  if (langue === "en") return messageRefusEn(issue, collectif, moment, e);
+  if (langue !== "fr") return messageRefusEn(issue, collectif, moment, e);
   switch (issue) {
     case "reseau":
       return moment === "brouillon"
@@ -190,7 +190,7 @@ export function erreursQuestionsServeur(
     const premier = Array.isArray(messages) ? messages[0] : undefined;
     const code = typeof premier === "string" ? (premier.split(" : ", 1)[0] ?? "") : "";
     erreurs[id] =
-      langue === "en"
+      langue !== "fr"
         ? (MESSAGES_CODES_EN[code] ?? MESSAGE_REFUS_SERVEUR_EN)
         : (MESSAGES_CODES[code] ?? MESSAGE_REFUS_SERVEUR);
   }

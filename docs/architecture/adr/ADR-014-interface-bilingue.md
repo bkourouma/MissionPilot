@@ -1,6 +1,9 @@
 # ADR-014 — Interface bilingue français / anglais
 
-- **Statut** : accepté (2026-11-13)
+> Étendu par [ADR-015](ADR-015-interface-quatre-langues.md) (2026-12-09) : l'interface compte désormais
+> quatre langues (fr, en, es, ar). Les règles ci-dessous restent valables pour fr et en.
+
+- **Statut** : étendu par ADR-015 (accepté le 2026-11-13)
 - **Contexte** : le PRD (« Localisation ») prévoit le français en V1 et l'anglais ensuite.
   L'utilisateur a demandé le 2026-11-13 de rendre l'application bilingue. L'interface compte
   près de 1 000 composants et 180 000 lignes de code web, avec des composants serveur, des

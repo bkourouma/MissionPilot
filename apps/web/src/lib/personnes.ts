@@ -52,6 +52,6 @@ export function nomPersonne(
   if (!id) return "—";
   return (
     personnes.find((p) => p.utilisateur_id === id)?.nom ??
-    (langue === "en" ? "Firm user" : "Utilisateur du cabinet")
+    (langue !== "fr" ? "Firm user" : "Utilisateur du cabinet")
   );
 }

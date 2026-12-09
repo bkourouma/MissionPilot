@@ -21,7 +21,7 @@ import { NouvelleTache } from "./NouvelleTache";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "New task" : "Nouvelle tâche" };
+  return { title: langue !== "fr" ? "New task" : "Nouvelle tâche" };
 }
 
 /** Libellé et écran de retour de l'élément lié (lu seulement avec le droit de le voir). */
@@ -31,7 +31,7 @@ async function decrireEntite(
   roles: readonly Role[],
   langue: Langue,
 ): Promise<{ libelle: string; retour: string }> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const generique = { libelle: libelleEntite(type, langue), retour: "/mes-taches" };
   if (type === "mission" && aPermission(roles, "mission.lire")) {
     const r = await chargerServeur<Mission>(`/api/missions/${id}`);
@@ -73,7 +73,7 @@ async function missionsLiables(roles: readonly Role[], langue: Langue) {
     .filter((m) => m.statut !== "cloturee")
     .map((m) => ({
       valeur: valeurEntite("mission", m.id),
-      libelle: `${langue === "en" ? "Engagement" : "Mission"} : ${m.intitule}`,
+      libelle: `${langue !== "fr" ? "Engagement" : "Mission"} : ${m.intitule}`,
     }));
 }
 
@@ -84,7 +84,7 @@ export default async function PageNouvelleTache({
 }) {
   const { utilisateur } = await exigerPermission("tache.assigner");
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const roles = utilisateur.roles;
   const entite = lireEntiteLiee(await searchParams);
   const [personnes, missions, description] = await Promise.all([

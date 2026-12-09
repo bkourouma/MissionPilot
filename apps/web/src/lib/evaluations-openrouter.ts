@@ -146,10 +146,10 @@ export const LIBELLES_STATUT_EN: Record<StatutDemande, string> = {
 };
 
 export function libelleStatut(statut: string, langue: Langue = "fr"): string {
-  const table = langue === "en" ? LIBELLES_STATUT_EN : LIBELLES_STATUT;
+  const table = langue !== "fr" ? LIBELLES_STATUT_EN : LIBELLES_STATUT;
   return (
     (table as Record<string, string>)[statut] ??
-    (langue === "en" ? "Unknown status" : "Statut inconnu")
+    (langue !== "fr" ? "Unknown status" : "Statut inconnu")
   );
 }
 
@@ -265,7 +265,7 @@ export function libelleCause(
   langue: Langue = "fr",
 ): string | null {
   if (cause === null || cause === undefined || cause === "") return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return LIBELLES_CAUSE_EN[cause] ?? "The evaluation stopped for an unrecognized cause.";
   }
   return LIBELLES_CAUSE[cause] ?? "L'évaluation s'est arrêtée pour une cause non reconnue.";
@@ -276,7 +276,7 @@ export function libelleCause(
  * l'activation en production.
  */
 export function consequenceStatut(statut: string, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (statut) {
       case "reussie":
         return "This prompt version, with this model, can be activated in production.";
@@ -331,7 +331,7 @@ export function questionConfirmation(
   plafondMicroUsd: number | null | undefined,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const plafondEn =
       typeof plafondMicroUsd === "number" && Number.isFinite(plafondMicroUsd)
         ? `The cost of this evaluation is capped at ${formaterMicroUsd(plafondMicroUsd, langue)}`
@@ -366,7 +366,7 @@ export function possibiliteLancement(
   derniere: Pick<DemandeEvaluationOpenRouter, "statut"> | null,
   langue: Langue = "fr",
 ): PossibiliteLancement {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (!peutLancer) {
       return {
         possible: false,
@@ -417,7 +417,7 @@ export function lireModeleCandidat(
       ok: false,
       erreurs: {
         modele:
-          langue === "en"
+          langue !== "fr"
             ? 'Expected format: "provider/model".'
             : "Format attendu : « fournisseur/modèle ».",
       },
@@ -470,7 +470,7 @@ const MESSAGES_LANCEMENT_EN: Record<string, string> = {
 };
 
 export function messageLancementEvaluation(e: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const table = en ? MESSAGES_LANCEMENT_EN : MESSAGES_LANCEMENT;
   if (e instanceof ErreurApi && table[e.code]) return table[e.code] as string;
   if (e instanceof ErreurApi && e.statut === 400 && e.code === "REQUETE_INVALIDE") {
@@ -494,7 +494,7 @@ export function libelleProgression(
   langue: Langue = "fr",
 ) {
   const n = d.cas_traites;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${formaterNombre(n, 0, langue)} ${pluriel(n, "case evaluated", "cases evaluated")} of ${formaterNombre(d.cas_total, 0, langue)}`;
   }
   return `${formaterNombre(n, 0)} ${pluriel(n, "cas évalué", "cas évalués")} sur ${formaterNombre(d.cas_total, 0)}`;
@@ -507,7 +507,7 @@ export function libelleReussite(
 ): string | null {
   if (d.cas_reussis === null || d.cas_reussis === undefined) return null;
   const n = d.cas_reussis;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${formaterNombre(n, 0, langue)} ${pluriel(n, "case passed", "cases passed")} of ${formaterNombre(d.cas_total, 0, langue)}`;
   }
   return `${formaterNombre(n, 0)} ${pluriel(n, "cas réussi", "cas réussis")} sur ${formaterNombre(d.cas_total, 0)}`;
@@ -519,7 +519,7 @@ export function libelleRegressions(
   langue: Langue = "fr",
 ): string | null {
   if (typeof regressions !== "number" || regressions <= 0) return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, "regression", "regressions")}`;
   }
   return `${formaterNombre(regressions, 0)} ${pluriel(regressions, "régression", "régressions")}`;
@@ -564,7 +564,7 @@ export function noteReference(
   langue: Langue = "fr",
 ) {
   if (c.reussi || c.reference_reussi === null || c.reference_reussi === undefined) return null;
-  if (langue === "en") {
+  if (langue !== "fr") {
     return c.reference_reussi
       ? "The active version passed this case: regression."
       : "The active version also failed this case.";
@@ -593,7 +593,7 @@ export interface LigneCout {
 
 /** Lignes « coût, estimation, plafond, jetons » : seuls les champs présents, vide sans `finance.lire`. */
 export function lignesCout(d: DemandeEvaluationOpenRouter, langue: Langue = "fr"): LigneCout[] {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const lignes: LigneCout[] = [];
   const cout = formaterCoutDemande(d.cout_micro_usd, langue);
   if (cout !== null) lignes.push({ libelle: en ? "Actual cost" : "Coût réel", valeur: cout });
@@ -627,7 +627,7 @@ export function detailCoutCas(c: ResultatCasOpenRouter, langue: Langue = "fr"): 
   if (cout !== null) parts.push(cout);
   if (typeof c.tokens_entree === "number" && typeof c.tokens_sortie === "number") {
     parts.push(
-      langue === "en"
+      langue !== "fr"
         ? `${formaterNombre(c.tokens_entree, 0, langue)} input tokens, ${formaterNombre(c.tokens_sortie, 0, langue)} output`
         : `${formaterNombre(c.tokens_entree, 0)} jetons en entrée, ${formaterNombre(c.tokens_sortie, 0)} en sortie`,
     );

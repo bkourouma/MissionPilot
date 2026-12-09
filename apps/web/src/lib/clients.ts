@@ -58,7 +58,7 @@ export const TAILLE_LIBELLES_EN: Record<TailleClient, string> = {
 };
 
 export const libelleTaille = (t: TailleClient, langue: Langue = "fr") =>
-  (langue === "en" ? TAILLE_LIBELLES_EN : TAILLE_LIBELLES)[t];
+  (langue !== "fr" ? TAILLE_LIBELLES_EN : TAILLE_LIBELLES)[t];
 
 export const OPTIONS_TAILLES = TAILLES_CLIENT.map((t) => ({
   valeur: t,

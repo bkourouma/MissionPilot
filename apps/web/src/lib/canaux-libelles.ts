@@ -50,7 +50,7 @@ export function dateHeureCourte(valeur: string | null | undefined, langue: Langu
     minute: "2-digit",
     timeZone: "Africa/Abidjan",
   }).format(d);
-  return `${dateCourte(valeur, langue)} ${langue === "en" ? "at" : "à"} ${heure}`;
+  return `${dateCourte(valeur, langue)} ${langue !== "fr" ? "at" : "à"} ${heure}`;
 }
 
 /** Date de mesure « AAAA-MM-JJ » → « JJ/MM/AAAA » (jour calendaire, sans décalage de fuseau). */
@@ -74,7 +74,7 @@ export const RIEN_A_SIGNALER_EN = "Nothing to report: no message would be sent";
 
 /** Textes de `TEXTES_CANAUX` dans la langue demandée. */
 export function textesCanaux(langue: Langue = "fr") {
-  return langue === "en"
+  return langue !== "fr"
     ? {
         bandeauSimule: BANDEAU_SIMULE_EN,
         apercuAucunEnvoi: APERCU_AUCUN_ENVOI_EN,
@@ -183,7 +183,7 @@ const choisir = (
   langue: Langue,
   fr: Record<string, string>,
   en: Record<string, string>,
-): Record<string, string> => (langue === "en" ? en : fr);
+): Record<string, string> => (langue !== "fr" ? en : fr);
 
 export const libelleCanal = (c: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(choisir(langue, LIBELLES_CANAL, LIBELLES_CANAL_EN), c);
@@ -197,7 +197,7 @@ export const libelleCodeRefus = (c: string | null | undefined, langue: Langue = 
 const LIBELLES_GABARIT_SERVICE: Record<string, string> = { reponse_session: "Réponse de service" };
 export const libelleGabarit = (g: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(
-    langue === "en"
+    langue !== "fr"
       ? LIBELLES_CODE_GABARIT_EN
       : { ...LIBELLES_CODE_GABARIT_CANAL, ...LIBELLES_GABARIT_SERVICE },
     g,
@@ -248,8 +248,8 @@ export const libelleOrigineSaisie = (o: string | null | undefined, langue: Langu
 
 /** Rôle d'un destinataire en français ; un rôle inconnu de cette version reste lisible. */
 export function libelleRole(role: string, langue: Langue = "fr"): string {
-  const table = (langue === "en" ? ROLE_LIBELLES_EN : ROLE_LIBELLES) as Record<string, string>;
-  return table[role] ?? (langue === "en" ? "User" : "Utilisateur");
+  const table = (langue !== "fr" ? ROLE_LIBELLES_EN : ROLE_LIBELLES) as Record<string, string>;
+  return table[role] ?? (langue !== "fr" ? "User" : "Utilisateur");
 }
 
 export function tonaliteStatutEnvoi(s: StatutEnvoiCanal | string): TonaliteStatut {

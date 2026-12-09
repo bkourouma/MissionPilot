@@ -63,16 +63,16 @@ export function libelleStatut<S extends string>(
   langue: Langue = "fr",
 ): Libelle {
   if (!Object.prototype.hasOwnProperty.call(table, statut)) {
-    return langue === "en" ? { libelle: "Unknown status", tonalite: "neutre" } : inconnu;
+    return langue !== "fr" ? { libelle: "Unknown status", tonalite: "neutre" } : inconnu;
   }
   const l = table[statut as S];
-  return langue === "en" ? { libelle: l.en ?? l.libelle, tonalite: l.tonalite } : l;
+  return langue !== "fr" ? { libelle: l.en ?? l.libelle, tonalite: l.tonalite } : l;
 }
 
 export const origineModele = (o: string, langue: Langue = "fr") =>
   Object.prototype.hasOwnProperty.call(ORIGINE_MODELE, o)
-    ? (langue === "en" ? ORIGINE_MODELE_EN : ORIGINE_MODELE)[o as OrigineModele]
-    : langue === "en"
+    ? (langue !== "fr" ? ORIGINE_MODELE_EN : ORIGINE_MODELE)[o as OrigineModele]
+    : langue !== "fr"
       ? "Unknown origin"
       : "Origine inconnue";
 
@@ -84,7 +84,7 @@ export const MODE_QUESTIONNAIRE_LIBELLES_EN: Record<ModeEnvoiQuestionnaire, stri
 
 export const libelleMode = (m: string, langue: Langue = "fr") =>
   (MODES_QUESTIONNAIRE as readonly string[]).includes(m)
-    ? (langue === "en" ? MODE_QUESTIONNAIRE_LIBELLES_EN : MODE_QUESTIONNAIRE_LIBELLES)[
+    ? (langue !== "fr" ? MODE_QUESTIONNAIRE_LIBELLES_EN : MODE_QUESTIONNAIRE_LIBELLES)[
         m as ModeEnvoiQuestionnaire
       ]
     : m;
@@ -116,7 +116,7 @@ export const optionsModes = (langue: Langue = "fr") =>
 
 /** « 12 / 20 questions obligatoires renseignées ». */
 export function texteProgression(p: ProgressionReponse, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (p.obligatoires_visibles === 0) {
       return `${p.questions_repondues} answer${p.questions_repondues > 1 ? "s" : ""}, no required question shown`;
     }
@@ -130,7 +130,7 @@ export function texteProgression(p: ProgressionReponse, langue: Langue = "fr"): 
 
 /** « 1 relance » / « 3 relances » / « Aucune relance ». */
 export function texteRelances(n: number, langue: Langue = "fr"): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (n <= 0) return "No reminders";
     return n === 1 ? "1 reminder" : `${n} reminders`;
   }
@@ -145,7 +145,7 @@ export function resumeEnvoi(
   e: Pick<EnvoiResume, "statut" | "mode" | "repondants" | "reponses_soumises">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     const resp = pluriel(e.repondants, "respondent");
     if (e.statut === "brouillon") return `${resp} designated, not sent`;
     if (e.mode === "collectif") {
@@ -170,7 +170,7 @@ export function datesEnvoi(
   >,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     return [
       e.envoye_le
         ? `sent on ${formaterDateHeure(e.envoye_le, undefined, langue)}`

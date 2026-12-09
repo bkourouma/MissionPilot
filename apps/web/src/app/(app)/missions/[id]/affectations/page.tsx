@@ -25,7 +25,7 @@ import {
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Engagement assignments" : "Affectations de la mission" };
+  return { title: langue !== "fr" ? "Engagement assignments" : "Affectations de la mission" };
 }
 
 const CURSEUR = /^[A-Za-z0-9_=-]{1,500}$/;
@@ -38,7 +38,7 @@ export default async function PageAffectations({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const { id } = await params;
   const { utilisateur } = await exigerPermission("mission.lire");
   const roles = utilisateur.roles;

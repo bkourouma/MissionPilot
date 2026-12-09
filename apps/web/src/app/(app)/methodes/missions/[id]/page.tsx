@@ -241,7 +241,7 @@ export default async function PageMethodeMission({ params }: { params: Promise<{
               {(m.historique ?? []).map((h) => (
                 <li key={h.id}>
                   {formaterDate(h.cree_le, undefined, langue)} —{" "}
-                  {(langue === "en" ? EVENEMENTS_EN : EVENEMENTS)[
+                  {(langue !== "fr" ? EVENEMENTS_EN : EVENEMENTS)[
                     h.evenement as keyof typeof EVENEMENTS
                   ] ?? h.evenement}{" "}
                   ({t("version", "version")} {h.version})

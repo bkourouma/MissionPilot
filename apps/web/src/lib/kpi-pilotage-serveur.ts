@@ -98,7 +98,7 @@ export async function chargerDecisionsPourAction(
   return {
     decisions: optionsDecisions(lisibles, langue),
     erreur: incomplet
-      ? langue === "en"
+      ? langue !== "fr"
         ? "Some review decisions could not be loaded."
         : "Certaines décisions de revue n'ont pas pu être chargées."
       : null,

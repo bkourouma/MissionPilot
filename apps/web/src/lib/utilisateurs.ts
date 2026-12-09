@@ -154,9 +154,9 @@ export const ACTION_LIBELLES_EN: Record<string, string> = {
 
 /** Libellés des éléments et des actions du journal, dans la langue de l'interface. */
 export const entiteLibelles = (langue: Langue = "fr") =>
-  langue === "en" ? ENTITE_LIBELLES_EN : ENTITE_LIBELLES;
+  langue !== "fr" ? ENTITE_LIBELLES_EN : ENTITE_LIBELLES;
 export const actionLibelles = (langue: Langue = "fr") =>
-  langue === "en" ? ACTION_LIBELLES_EN : ACTION_LIBELLES;
+  langue !== "fr" ? ACTION_LIBELLES_EN : ACTION_LIBELLES;
 
 export const libelleEntite = (e: string, langue: Langue = "fr") => entiteLibelles(langue)[e] ?? e;
 export const libelleAction = (a: string, langue: Langue = "fr") => actionLibelles(langue)[a] ?? a;
@@ -285,9 +285,9 @@ const estObjet = (v: unknown): v is Record<string, unknown> =>
 export function lignesDetails(details: unknown, langue: Langue = "fr"): string[] {
   if (!estObjet(details)) return [];
   const libelle = (c: string) =>
-    (langue === "en" ? CHAMP_LIBELLES_EN[c] : undefined) ?? CHAMP_LIBELLES[c] ?? c;
+    (langue !== "fr" ? CHAMP_LIBELLES_EN[c] : undefined) ?? CHAMP_LIBELLES[c] ?? c;
   const valeur = (v: unknown) => valeurLisible(v, langue);
-  const sep = langue === "en" ? ": " : " : ";
+  const sep = langue !== "fr" ? ": " : " : ";
   const avant = estObjet(details.avant) ? details.avant : null;
   const apres = estObjet(details.apres) ? details.apres : null;
   const lignes: string[] = [];

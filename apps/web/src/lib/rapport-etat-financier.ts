@@ -32,7 +32,7 @@ export const FORMATS_ETAT_FINANCIER_LIBELLES_EN: Record<
 
 /** Libellé et aide d'un format dans la langue demandée. */
 export const formatEtatFinancier = (f: FormatEtatFinancier, langue: Langue = "fr") =>
-  (langue === "en" ? FORMATS_ETAT_FINANCIER_LIBELLES_EN : FORMATS_ETAT_FINANCIER_LIBELLES)[f];
+  (langue !== "fr" ? FORMATS_ETAT_FINANCIER_LIBELLES_EN : FORMATS_ETAT_FINANCIER_LIBELLES)[f];
 
 export const estFormatEtatFinancier = (v: unknown): v is FormatEtatFinancier =>
   typeof v === "string" && (FORMATS_ETAT_FINANCIER as readonly string[]).includes(v);
@@ -98,7 +98,7 @@ export function erreurCommentaire(texte: string, langue: Langue = "fr"): string 
 
 /** Compteur annoncé : « 12 / 4000 caractères ». */
 export const compteurCommentaire = (texte: string, langue: Langue = "fr") =>
-  `${longueurCommentaire(texte)} / ${COMMENTAIRE_MAX} ${langue === "en" ? "characters" : "caractères"}`;
+  `${longueurCommentaire(texte)} / ${COMMENTAIRE_MAX} ${langue !== "fr" ? "characters" : "caractères"}`;
 
 export interface DemandeEtatFinancier {
   missionId: string;

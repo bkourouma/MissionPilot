@@ -7,7 +7,7 @@ import { obtenirLangue } from "../lib/i18n/serveur";
  * « hors ligne » ; aucune page ni réponse d'API n'est mise en cache.
  */
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  const en = (await obtenirLangue()) === "en";
+  const en = (await obtenirLangue()) !== "fr";
   return {
     name: "CabinetPilot",
     short_name: "CabinetPilot",

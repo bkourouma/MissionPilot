@@ -264,7 +264,7 @@ function SectionOuverture({ s, maj, erreurs, devise }: SectionProps) {
       <div className="mp-grille-champs">
         {CLES_OUVERTURE.map((k) => {
           const c = CHAMPS_OUVERTURE[k];
-          const nom = langue === "en" ? c.libelleEn : c.libelle;
+          const nom = langue !== "fr" ? c.libelleEn : c.libelle;
           return (
             <Champ
               key={k}
@@ -320,7 +320,7 @@ function SectionScenarios({ s, maj, erreurs }: SectionProps) {
         {CHAMPS_ECARTS.map((c) => (
           <Champ
             key={c.cle}
-            libelle={langue === "en" ? c.libelleEn : c.libelle}
+            libelle={langue !== "fr" ? c.libelleEn : c.libelle}
             inputMode="decimal"
             value={s[nom][c.cle]}
             onChange={(e) => {

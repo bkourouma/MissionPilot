@@ -51,7 +51,7 @@ const LIBELLES_ELEMENT_LECTURE_EN: Record<string, string> = {
 };
 
 export function libelleTypeElementLecture(t: string, langue: Langue = "fr"): string {
-  const table = langue === "en" ? LIBELLES_ELEMENT_LECTURE_EN : LIBELLES_ELEMENT_LECTURE;
+  const table = langue !== "fr" ? LIBELLES_ELEMENT_LECTURE_EN : LIBELLES_ELEMENT_LECTURE;
   return (table as Record<string, string>)[t as TypeElementLecture] ?? t;
 }
 
@@ -123,7 +123,7 @@ export const LIBELLES_FAMILLE_PROPOSITION_EN: Record<FamilleProposition, string>
   rubriques: "Rating criteria",
 };
 export const libelleFamilleProposition = (f: FamilleProposition, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_FAMILLE_PROPOSITION_EN : LIBELLES_FAMILLE_PROPOSITION)[f];
+  (langue !== "fr" ? LIBELLES_FAMILLE_PROPOSITION_EN : LIBELLES_FAMILLE_PROPOSITION)[f];
 
 const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
   livrable: "Deliverable",
@@ -136,7 +136,7 @@ const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
 };
 
 export function libelleTypeElementMethode(t: string, langue: Langue = "fr"): string {
-  const table = langue === "en" ? TYPE_ELEMENT_LIBELLES_EN : TYPE_ELEMENT_LIBELLES;
+  const table = langue !== "fr" ? TYPE_ELEMENT_LIBELLES_EN : TYPE_ELEMENT_LIBELLES;
   return (table as Record<string, string>)[t as TypeElementMethode] ?? t;
 }
 
@@ -332,9 +332,9 @@ const LIBELLES_MOTIF_IGNORE_EN: Record<string, string> = {
 };
 
 export const libelleFamilleApplication = (f: string, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_FAMILLE_APPLICATION_EN : LIBELLES_FAMILLE_APPLICATION)[f] ?? f;
+  (langue !== "fr" ? LIBELLES_FAMILLE_APPLICATION_EN : LIBELLES_FAMILLE_APPLICATION)[f] ?? f;
 export const libelleMotifIgnore = (m: string, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_MOTIF_IGNORE_EN : LIBELLES_MOTIF_IGNORE)[m] ??
+  (langue !== "fr" ? LIBELLES_MOTIF_IGNORE_EN : LIBELLES_MOTIF_IGNORE)[m] ??
   creerTraduire(langue)("non appliqué", "not applied");
 
 /** Total d'éléments créés, pour l'annonce du résultat. */

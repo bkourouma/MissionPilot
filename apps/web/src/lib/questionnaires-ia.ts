@@ -73,10 +73,10 @@ const INCONNU: Libelle = { libelle: "Statut inconnu", tonalite: "neutre" };
 
 export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle {
   if (!Object.prototype.hasOwnProperty.call(STATUT_CONTENU_IA, statut)) {
-    return langue === "en" ? { libelle: "Unknown status", tonalite: "neutre" } : INCONNU;
+    return langue !== "fr" ? { libelle: "Unknown status", tonalite: "neutre" } : INCONNU;
   }
   const l = STATUT_CONTENU_IA[statut as StatutContenuIa];
-  return langue === "en"
+  return langue !== "fr"
     ? { libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa], tonalite: l.tonalite }
     : l;
 }
@@ -84,7 +84,7 @@ export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle
 /** Ligne d'historique : « Brouillon IA proposé par Awa Koné, le 8 oct. 2026 à 09:00 ». */
 export function ligneHistoriqueIa(r: RangHistoriqueIa, langue: Langue = "fr"): string {
   const quand = formaterDateHeure(r.cree_le, undefined, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (r.statut_contenu) {
       case "brouillon_ia":
         return `AI draft requested by ${r.auteur.nom}, on ${quand}`;
@@ -109,7 +109,7 @@ export function aideContenuIa(
   ia: Pick<OrigineIa, "statut_contenu" | "gabarit">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (ia.statut_contenu === "valide") {
       return "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.";
     }
@@ -156,7 +156,7 @@ export function validerGenerationIa(
   s: SaisieGenerationIa,
   langue: Langue = "fr",
 ): Resultat<QuestionnaireGenerationIa, ChampGenerationIa> {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const erreurs: Partial<Record<ChampGenerationIa, string>> = {};
   const code = s.code.trim();
   if (code === "") erreurs.code = en ? "The code is required." : "Le code est obligatoire.";

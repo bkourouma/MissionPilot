@@ -34,14 +34,14 @@ function texteUrgence(u: Instant<RedClotureContenu["urgence"]["fin"]>, langue: L
   if (!u) return VALEUR_ABSENTE;
   const n = u.domaines_rouges;
   const nb = formaterNombre(n, 0, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     return `${libelleVoyant(u.voyant, langue)}, ${nb} critical ${n > 1 ? "areas" : "area"}`;
   }
   return `${libelleVoyant(u.voyant, langue)}, ${nb} ${n > 1 ? "domaines" : "domaine"} critique${n > 1 ? "s" : ""}`;
 }
 
 function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const t = c.tresorerie;
   const devise = c.devise;
   const mt = (v: number | undefined) =>

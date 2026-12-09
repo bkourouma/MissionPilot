@@ -18,7 +18,7 @@ import { DecisionAbsence } from "../Conges";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Leave to approve" : "Congés à valider" };
+  return { title: langue !== "fr" ? "Leave to approve" : "Congés à valider" };
 }
 
 const CURSEUR = /^[A-Za-z0-9_=-]{1,500}$/;
@@ -29,9 +29,9 @@ export default async function PageCongesAValider({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const libType = (type: Absence["type"]) =>
-    (langue === "en" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[type];
+    (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[type];
   const { utilisateur } = await exigerPermission("conges.valider");
   const brut = (await searchParams).curseur;
   const curseur = typeof brut === "string" && CURSEUR.test(brut) ? brut : "";

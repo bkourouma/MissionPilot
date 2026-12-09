@@ -105,7 +105,7 @@ const FORMATS_EN: Record<FormatRapport, { libelle: string; court: string; aide: 
 
 /** Libellés d'un format dans la langue demandée. */
 export const formatRapport = (f: FormatRapport, langue: Langue = "fr") =>
-  langue === "en" ? FORMATS_EN[f] : FORMATS[f];
+  langue !== "fr" ? FORMATS_EN[f] : FORMATS[f];
 
 export const estFormatRapport = (v: unknown): v is FormatRapport =>
   typeof v === "string" && (FORMATS_RAPPORT as readonly string[]).includes(v);
@@ -115,7 +115,7 @@ export const libelleFormat = (f: string) => (estFormatRapport(f) ? FORMATS[f].co
 
 /** Idem, dans la langue demandée (fonction à part : `libelleFormat` sert de rappel à `map`). */
 export const libelleFormatRapport = (f: string, langue: Langue = "fr") =>
-  estFormatRapport(f) ? formatRapport(f, langue).court : langue === "en" ? "File" : "Fichier";
+  estFormatRapport(f) ? formatRapport(f, langue).court : langue !== "fr" ? "File" : "Fichier";
 
 // --- Niveaux -----------------------------------------------------------------------------
 
@@ -244,7 +244,7 @@ const NIVEAUX_EN: Record<NiveauAffichable, { libelle: string; explication: strin
 
 /** Niveau d'un rapport (libellé, icône, tonalité, explication) dans la langue demandée. */
 export const niveauRapport = (n: NiveauAffichable, langue: Langue = "fr") =>
-  langue === "en" ? { ...NIVEAUX[n], ...NIVEAUX_EN[n] } : NIVEAUX[n];
+  langue !== "fr" ? { ...NIVEAUX[n], ...NIVEAUX_EN[n] } : NIVEAUX[n];
 
 export const estNiveauRapport = (v: unknown): v is NiveauAffichable =>
   typeof v === "string" && (TOUS_NIVEAUX as readonly string[]).includes(v);
@@ -311,8 +311,8 @@ export function contenuRapport(
   langue: Langue = "fr",
 ): { inclus: string[]; exclus: string[] } {
   const rang = NIVEAUX_RAPPORT.indexOf(niveau);
-  const sections = langue === "en" ? SECTIONS_EN : SECTIONS;
-  const absents = langue === "en" ? ABSENTS_EN : ABSENTS;
+  const sections = langue !== "fr" ? SECTIONS_EN : SECTIONS;
+  const absents = langue !== "fr" ? ABSENTS_EN : ABSENTS;
   const inclus = NIVEAUX_RAPPORT.slice(0, rang + 1).flatMap((n) => sections[n]);
   const exclus = NIVEAUX_RAPPORT.slice(rang + 1).map(
     (n) => absents[n as Exclude<NiveauRapport, "base">],
@@ -341,7 +341,7 @@ const MODELES_EN: Record<string, string> = {
   etat_financier: "Financial statement report",
 };
 export const libelleModele = (m: string, langue: Langue = "fr") =>
-  (langue === "en" ? MODELES_EN : MODELES)[m] ?? (langue === "en" ? "Report" : "Rapport");
+  (langue !== "fr" ? MODELES_EN : MODELES)[m] ?? (langue !== "fr" ? "Report" : "Rapport");
 
 /** Libellé d'un rapport avec sa variante éventuelle : « Note au comité (synthèse exécutive) ». */
 export function libelleModeleVariante(
@@ -365,8 +365,8 @@ const STATUTS_EN: Record<string, string> = {
   valide: "Approved",
 };
 export const libelleStatutRapport = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? STATUTS_EN : STATUTS)[s] ??
-  (langue === "en" ? "Unrecognized status" : "Statut non reconnu");
+  (langue !== "fr" ? STATUTS_EN : STATUTS)[s] ??
+  (langue !== "fr" ? "Unrecognized status" : "Statut non reconnu");
 
 /** Personnes dont le nom est connu : référentiel du cabinet puis équipe de la mission. */
 export function personnesConnues(
@@ -511,7 +511,7 @@ export function etatMissionChange(e: unknown): boolean {
 export function messageRapport(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e, langue);
   if (e.code === CODE_TFA_A_CONFIGURER) {
-    return langue === "en" ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER;
+    return langue !== "fr" ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER;
   }
   const t = creerTraduire(langue);
   const limite = t(MESSAGE_LIMITE_RAPPORTS, MESSAGE_LIMITE_RAPPORTS_EN);

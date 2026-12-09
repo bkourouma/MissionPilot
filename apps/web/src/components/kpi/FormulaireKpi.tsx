@@ -189,7 +189,7 @@ export function FormulaireKpi({
             invite={t("Sans perspective", "No perspective")}
             options={options(
               PERSPECTIVES_KPI,
-              langue === "en" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES,
+              langue !== "fr" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES,
             )}
             aide={t(
               "Regroupement du tableau de bord prospectif.",
@@ -228,7 +228,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   SENS_LECTURE_KPI,
-                  langue === "en" ? SENS_LIBELLES_EN : SENS_LIBELLES,
+                  langue !== "fr" ? SENS_LIBELLES_EN : SENS_LIBELLES,
                 )}
                 {...texte("sens")}
               />
@@ -237,7 +237,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   NATURES_KPI,
-                  langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES,
+                  langue !== "fr" ? NATURE_LIBELLES_EN : NATURE_LIBELLES,
                 )}
                 {...texte("nature")}
               />
@@ -246,7 +246,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   FREQUENCES_KPI,
-                  langue === "en" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES,
+                  langue !== "fr" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES,
                 )}
                 {...texte("frequence")}
               />

@@ -35,7 +35,7 @@ export async function HistoriqueParticipations({
   participations: readonly ParticipationApi[];
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   return (
     <Carte titre={t("Historique des participations", "Holdings history")} niveauTitre={2}>
       <Tableau<ParticipationApi>

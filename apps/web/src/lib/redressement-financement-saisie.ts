@@ -72,10 +72,10 @@ export const facteurSeuilCovenant = (r: RedCovenantRatio) =>
 /** Écriture du seuil dans l'aide : « rapport (1,20) » ou « pourcentage (25) ». */
 export const uniteSeuilCovenant = (r: RedCovenantRatio, langue: Langue = "fr") =>
   formeCovenant(r) === "pourcentage"
-    ? langue === "en"
+    ? langue !== "fr"
       ? "percentage (for example 25 for 25%)"
       : "pourcentage (par exemple 25 pour 25 %)"
-    : langue === "en"
+    : langue !== "fr"
       ? "ratio (for example 1.2)"
       : "rapport (par exemple 1,2)";
 

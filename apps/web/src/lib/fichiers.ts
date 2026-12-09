@@ -94,7 +94,7 @@ const LIBELLES_TYPES_EN: Record<TypeFichier, string> = {
 
 /** Libellé d'un type MIME (français par défaut) ; repli sur l'extension du nom. */
 export function libelleType(typeMime: string, nom = "", langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const connu = (en ? LIBELLES_TYPES_EN : LIBELLES_TYPES)[typeMime as TypeFichier];
   if (connu) return connu;
   const ext = extensionDe(nom);
@@ -107,7 +107,7 @@ const nombreFr = (n: number, decimales: number, langue: Langue = "fr") =>
 
 /** Taille lisible : « 820 octets », « 12 Ko », « 1,4 Mo » (« 820 bytes », « 12 KB », « 1.4 MB »). */
 export function formaterTaille(octets: number, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!Number.isFinite(octets) || octets < 0) return "—";
   if (octets < 1024) {
     return en
@@ -131,7 +131,7 @@ export function extensionsLisibles(
     .flatMap((t) => EXTENSIONS_FICHIER[t])
     .map((e) => (e === "webp" ? "WebP" : e.toUpperCase()));
   if (ext.length <= 1) return ext.join("");
-  return `${ext.slice(0, -1).join(", ")} ${langue === "en" ? "or" : "ou"} ${ext[ext.length - 1]}`;
+  return `${ext.slice(0, -1).join(", ")} ${langue !== "fr" ? "or" : "ou"} ${ext[ext.length - 1]}`;
 }
 
 export type ControleFichier = { ok: true } | { ok: false; message: string };
@@ -146,7 +146,7 @@ export function controlerFichier(
   tailleMax: number = TAILLE_MAX_OCTETS,
   langue: Langue = "fr",
 ): ControleFichier {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (f.size <= 0) {
     return {
       ok: false,
@@ -197,7 +197,7 @@ export function erreurReprenable(e: unknown): boolean {
 /** Message français pour une erreur de téléversement, selon le code de l'API. */
 export function messageTeleversement(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e, langue);
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (e.code) {
       case "TYPE_FICHIER_REFUSE":
         return `The server refused this file: its content does not match an accepted type (${extensionsLisibles(TYPES_FICHIER, langue)}), or it contains active elements. ${e.message}`;

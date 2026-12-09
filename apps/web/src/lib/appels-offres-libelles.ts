@@ -74,7 +74,7 @@ export const CATEGORIE_EXIGENCE_AO_LIBELLES_EN: Record<CategorieExigenceAo, stri
 };
 
 export const libelleStatutAo = (s: StatutAppelOffres, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_APPEL_OFFRES_LIBELLES_EN : STATUT_APPEL_OFFRES_LIBELLES)[s] ?? s;
+  (langue !== "fr" ? STATUT_APPEL_OFFRES_LIBELLES_EN : STATUT_APPEL_OFFRES_LIBELLES)[s] ?? s;
 
 export function tonaliteStatutAo(s: StatutAppelOffres): TonaliteStatut {
   if (s === "gagne") return "succes";
@@ -84,14 +84,14 @@ export function tonaliteStatutAo(s: StatutAppelOffres): TonaliteStatut {
 }
 
 export const libelleRecommandation = (r: Recommandation, langue: Langue = "fr") =>
-  (langue === "en" ? RECOMMANDATION_GO_NO_GO_LIBELLES_EN : RECOMMANDATION_GO_NO_GO_LIBELLES)[r];
+  (langue !== "fr" ? RECOMMANDATION_GO_NO_GO_LIBELLES_EN : RECOMMANDATION_GO_NO_GO_LIBELLES)[r];
 
 export function tonaliteRecommandation(r: Recommandation): TonaliteStatut {
   return r === "go" ? "succes" : r === "no_go" ? "danger" : "attention";
 }
 
 export const libelleConformite = (s: StatutConformiteAo, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CONFORMITE_AO_LIBELLES_EN : STATUT_CONFORMITE_AO_LIBELLES)[s];
+  (langue !== "fr" ? STATUT_CONFORMITE_AO_LIBELLES_EN : STATUT_CONFORMITE_AO_LIBELLES)[s];
 
 export function tonaliteConformite(s: StatutConformiteAo): TonaliteStatut {
   if (s === "conforme") return "succes";
@@ -101,7 +101,7 @@ export function tonaliteConformite(s: StatutConformiteAo): TonaliteStatut {
 }
 
 export const libelleCategorie = (c: CategorieExigenceAo, langue: Langue = "fr") =>
-  (langue === "en" ? CATEGORIE_EXIGENCE_AO_LIBELLES_EN : CATEGORIE_EXIGENCE_AO_LIBELLES)[c];
+  (langue !== "fr" ? CATEGORIE_EXIGENCE_AO_LIBELLES_EN : CATEGORIE_EXIGENCE_AO_LIBELLES)[c];
 
 export const LIBELLES_CRITERES: Record<string, string> = {
   adequation: "Adéquation",
@@ -154,7 +154,7 @@ export const texteJoursRestants = (n: number): string => texteJoursRestantsLangu
 
 /** Même texte dans la langue demandée (fonction à part : `texteJoursRestants` est passée à `.map`). */
 export function texteJoursRestantsLangue(n: number, langue: Langue): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (n === 0) return "today";
     if (n === 1) return "tomorrow";
     if (n > 1) return `in ${n} days`;
@@ -177,7 +177,7 @@ export function texteAlerte(
   },
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const jours = texteJoursRestantsLangue(a.joursRestants, langue);
   if (a.type === "date_limite") return en ? `Deadline ${jours}` : `Date limite ${jours}`;
   const etape = a.etapeLibelle ?? (en ? "Step" : "Étape");

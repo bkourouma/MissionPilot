@@ -27,7 +27,7 @@ const participation = (
   },
   langue: Langue,
 ) =>
-  langue === "en"
+  langue !== "fr"
     ? `${p.participants} ${p.participants > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.tauxCentiemesPourcent, langue)})`
     : `${p.participants} participant${p.participants > 1 ? "s" : ""} sur ${p.invites} invité${p.invites > 1 ? "s" : ""} (${formaterTauxCentiemes(p.tauxCentiemesPourcent)})`;
 
@@ -54,7 +54,7 @@ function CarteMasquee({
 
 export async function ResultatsAtelier({ resultats, options }: ResultatsAtelierProps) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const nom = (id: string) => libelleOption(options, id, langue);
   const { vote, priorisation, matrice } = resultats;
   return (

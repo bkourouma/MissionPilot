@@ -23,7 +23,7 @@ export async function HistogrammeVan({
   idPrefixe: string;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const histo = resultat.van.histogramme;
   const g = geometrieHistogramme(histo);
   if (!g)

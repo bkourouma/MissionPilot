@@ -1,0 +1,2114 @@
+{
+  "morceau": 27,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "CabinetPilot — codes de secours de la double authentification",
+      "en": "CabinetPilot — two-factor authentication backup codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Chaque code ne sert qu'une fois. Conservez-les dans un endroit sûr, hors de votre téléphone.",
+      "en": "Each code can only be used once. Keep them in a safe place, away from your phone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Code de secours invalide : 10 lettres ou chiffres, par exemple abcde-12345.",
+      "en": "Invalid backup code: 10 letters or digits, for example abcde-12345.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Code invalide : saisissez les 6 chiffres affichés par votre application.",
+      "en": "Invalid code: enter the 6 digits shown by your app.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Compte : {0}",
+      "en": "Account: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Confirmez votre identité : mot de passe et code de vérification.",
+      "en": "Confirm your identity: password and verification code.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Générés le : {0}",
+      "en": "Generated on: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "La configuration a expiré. Recommencez l'activation depuis le début.",
+      "en": "The setup has expired. Start the activation again from the beginning.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "La double authentification est obligatoire pour votre rôle : elle ne peut pas être désactivée.",
+      "en": "Two-factor authentication is required for your role: it cannot be turned off.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "La double authentification n'est pas active sur votre compte.",
+      "en": "Two-factor authentication is not active on your account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Mot de passe incorrect.",
+      "en": "Incorrect password.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/double-authentification.ts"]
+    },
+    {
+      "fr": "Ajoutez au moins un point à examiner.",
+      "en": "Add at least one item to examine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Chaque point précise sa catégorie et son libellé.",
+      "en": "Each item specifies its category and its label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Choisissez l'analyse.",
+      "en": "Choose the analysis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Choisissez le secteur.",
+      "en": "Choose the sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Expliquez la correction.",
+      "en": "Explain the correction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Un libellé de point compte {0} caractères au plus.",
+      "en": "An item label has at most {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Une catégorie ne correspond pas à l'analyse choisie.",
+      "en": "A category does not match the chosen analysis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-modeles.ts"]
+    },
+    {
+      "fr": "Activez d'abord l'option dans les paramètres du cabinet.",
+      "en": "First enable the option in the firm settings.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Choisissez {0} rapports au plus.",
+      "en": "Choose at most {0} reports.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Invité",
+      "en": "Invited",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Invité, n'est plus admissible",
+      "en": "Invited, no longer eligible",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Non admissible",
+      "en": "Not eligible",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Non invité",
+      "en": "Not invited",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Périmée : une version plus récente existe",
+      "en": "Outdated: a more recent version exists",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Un rapport choisi n'est plus proposé : rechargez la page.",
+      "en": "A selected report is no longer offered: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "Une publication est active : retirez-la avant d'en publier une autre.",
+      "en": "A publication is active: withdraw it before publishing another.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": "À jour",
+      "en": "Up to date",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence-portail.ts"]
+    },
+    {
+      "fr": " Jour courant : {0}.",
+      "en": " Current day: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": " L'opération n'a pas commencé : début dans {0} jour{1}.",
+      "en": " The transaction has not started: starting in {0} day{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Analyses",
+      "en": "Analyses",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Aucune source",
+      "en": "No source",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Avis d'expert, sans source",
+      "en": "Expert opinion, no source",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Cadrage",
+      "en": "Scoping",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Les parts de coût sont",
+      "en": "Cost shares are",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Les parts de marge sont",
+      "en": "Margin shares are",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Lien non visible",
+      "en": "Link not visible",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Partage investisseur",
+      "en": "Investor sharing",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Point bloquant à corriger.",
+      "en": "Blocking issue to fix.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Point d'attention.",
+      "en": "Point of attention.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Source unique",
+      "en": "Single source",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": " ({0} d'honoraires)",
+      "en": " ({0} in fees)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Choisissez la périodicité.",
+      "en": "Choose the frequency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Date de facturation de la part variable.",
+      "en": "Invoicing date of the variable fee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Date de la première échéance.",
+      "en": "Date of the first due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Le total des échéances dépasserait le budget signé{0}. Réduisez le montant ou faites d'abord valider une révision du budget (onglet Budget).",
+      "en": "The total of the due dates would exceed the signed budget{0}. Reduce the amount or first get a budget revision approved (Budget tab).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Montant maximum de la part variable.",
+      "en": "Maximum amount of the variable fee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Montant positif facturé à chaque période.",
+      "en": "Positive amount invoiced each period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Montant positif, deux décimales au plus.",
+      "en": "Positive amount, two decimal places at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Montant positif, sans décimale (ex. 1 500 000).",
+      "en": "Positive amount, no decimals (e.g. 1,500,000).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Nombre entier de périodes, de 1 à 120.",
+      "en": "Whole number of periods, from 1 to 120.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Pourcentage du budget signé, supérieur à 0 et au plus 100 (ex. 30).",
+      "en": "Percentage of the signed budget, greater than 0 and at most 100 (e.g. 30).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Quatre décimales au plus.",
+      "en": "Four decimal places at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Saisissez la date prévue de facturation.",
+      "en": "Enter the planned invoicing date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé (ex. Acompte à la signature).",
+      "en": "Enter the label (e.g. Deposit at signing).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "Taux d'atteinte prévu, de 0 à 100 %.",
+      "en": "Expected achievement rate, from 0 to 100%.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/echeancier.ts"]
+    },
+    {
+      "fr": "50 factures au plus par encaissement.",
+      "en": "50 invoices at most per payment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "500 caractères au plus.",
+      "en": "500 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/encaissements.ts",
+        "apps/web/src/lib/factures.ts",
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/missions.ts",
+        "apps/web/src/lib/planification.ts"
+      ]
+    },
+    {
+      "fr": "Avec avance",
+      "en": "With advance",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Choisissez le client qui a payé.",
+      "en": "Choose the client who paid.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Choisissez le moyen de paiement.",
+      "en": "Choose the payment method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Contre-passé",
+      "en": "Reversed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Devise différente de celle de {0} : ne l'imputez pas ici.",
+      "en": "Currency differs from that of {0}: do not allocate it here.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Imputé",
+      "en": "Allocated",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Le montant imputé sur {0} dépasse son reste à payer : trop-perçu refusé. Imputez au plus le reste à payer et cochez « avance » pour le surplus.",
+      "en": "The amount allocated to {0} exceeds its balance due: overpayment refused. Allocate at most the balance due and tick \"advance\" for the surplus.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Le motif est obligatoire : il reste dans l'historique.",
+      "en": "The reason is required: it stays in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts", "apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Montant encaissé : nombre positif dans la devise choisie.",
+      "en": "Amount received: positive number in the chosen currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Montant imputé sur {0} : montant positif attendu.",
+      "en": "Amount allocated to {0}: a positive amount is expected.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Précisez l'opérateur Mobile Money.",
+      "en": "Specify the Mobile Money operator.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Saisissez la date de l'encaissement.",
+      "en": "Enter the payment date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Saisissez la référence de l'opération Mobile Money.",
+      "en": "Enter the Mobile Money transaction reference.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Saisissez le numéro du chèque.",
+      "en": "Enter the check number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Un encaissement ne se date pas dans le futur.",
+      "en": "A payment cannot be dated in the future.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "Une seule ligne de 120 caractères au plus.",
+      "en": "A single line of 120 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/encaissements.ts",
+        "apps/web/src/lib/parametres-facturation.ts"
+      ]
+    },
+    {
+      "fr": "une facture",
+      "en": "an invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/encaissements.ts"]
+    },
+    {
+      "fr": "50 échéances et 200 débours au plus par facture.",
+      "en": "50 due dates and 200 expenses at most per invoice.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Avoir (sans numéro)",
+      "en": "Credit note (no number)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Cette facture est approuvée par {0}.",
+      "en": "This invoice is approved by {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Choisissez un taux de TVA autorisé par le cabinet.",
+      "en": "Choose a VAT rate allowed by the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Cochez au moins une échéance à facturer ou un débours refacturable.",
+      "en": "Tick at least one due date to invoice or one re-billable expense.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Facture (sans numéro)",
+      "en": "Invoice (no number)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours, de 0 à 365.",
+      "en": "Whole number of days, from 0 to 365.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts", "apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé de la ligne.",
+      "en": "Enter the line label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Saisissez un motif.",
+      "en": "Enter a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas d'approuver une facture.",
+      "en": "Your role does not allow approving an invoice.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Vous avez préparé ou soumis cette facture : elle est approuvée par un associé.",
+      "en": "You prepared or submitted this invoice: it is approved by a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": " Les nombres signalés ont été attestés par le valideur.",
+      "en": " The flagged numbers were attested by the approver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Contenu d'essai : il n'est jamais transmis au client.",
+      "en": "Test content: it is never sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Contenu validé : il est définitif.",
+      "en": "Content approved: it is final.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "IA",
+      "en": "AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Il n'est pas marqué livrable au client.",
+      "en": "It is not marked as deliverable to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Il peut être transmis au client.",
+      "en": "It can be sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Validé par un humain : contenu définitif.",
+      "en": "Approved by a person: final content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "auteur inconnu",
+      "en": "unknown author",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "gabarit",
+      "en": "template",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-contenu.ts"]
+    },
+    {
+      "fr": "Plafond atteint",
+      "en": "Ceiling reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-couts.ts"]
+    },
+    {
+      "fr": "Plafond nul : aucun appel facturé",
+      "en": "Zero ceiling: no billed call",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-couts.ts"]
+    },
+    {
+      "fr": "Plus de {0} % consommés",
+      "en": "Over {0}% used",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-couts.ts"]
+    },
+    {
+      "fr": "Sous le plafond",
+      "en": "Below the ceiling",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-couts.ts"]
+    },
+    {
+      "fr": "(plus autorisé : à remplacer)",
+      "en": "(no longer allowed: replace it)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-modeles.ts"]
+    },
+    {
+      "fr": "(recommandé)",
+      "en": "(recommended)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-modeles.ts"]
+    },
+    {
+      "fr": "Aucune clé API n'est disponible.",
+      "en": "No API key is available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "IA active",
+      "en": "AI active",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "IA activée pour le cabinet.",
+      "en": "AI enabled for the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "IA activée, mais aucune clé API n'est disponible : les contenus restent produits par les gabarits jusqu'à l'enregistrement d'une clé.",
+      "en": "AI enabled, but no API key is available: content is still produced by templates until a key is saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "IA désactivée : les contenus seront produits par les gabarits.",
+      "en": "AI disabled: content will be produced by templates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "L'IA est désactivée tant que le cabinet ne l'a pas activée (bouton « Activer l'IA »).",
+      "en": "AI is disabled until the firm enables it (\"Enable AI\" button).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "Les contenus sont produits par des gabarits déterministes, sans appel à un modèle, et suivent la même validation humaine.",
+      "en": "Content is produced by deterministic templates, without calling a model, and goes through the same human approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "Les contenus sont rédigés par le modèle choisi pour chaque tâche, puis relus et validés par un consultant.",
+      "en": "Content is drafted by the model chosen for each task, then reviewed and approved by a consultant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "Mode gabarit",
+      "en": "Template mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ia-parametres.ts"]
+    },
+    {
+      "fr": "{0} ; le plafond du cabinet reste en deçà et s'applique.",
+      "en": "{0}; the firm's ceiling stays below it and applies.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-plafond.ts"]
+    },
+    {
+      "fr": "Classeur Excel refusé",
+      "en": "Excel workbook refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Classeur refusé par le serveur.",
+      "en": "Workbook refused by the server.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux",
+      "en": "File too large",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux : {0}.",
+      "en": "File too large: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Import non réalisé",
+      "en": "Import not performed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Import refusé : rien n'a été importé",
+      "en": "Import refused: nothing was imported",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Le serveur a refusé l'envoi : la page n'est pas ouverte à l'adresse habituelle de CabinetPilot. Rien n'a été importé : rouvrez CabinetPilot à son adresse habituelle puis relancez la simulation. Si le problème persiste, prévenez l'administrateur.",
+      "en": "The server refused the upload: the page is not open at CabinetPilot's usual address. Nothing was imported: reopen CabinetPilot at its usual address, then run the simulation again. If the problem persists, tell the administrator.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Le serveur a refusé le fichier : {0}. Découpez l'historique en plusieurs fichiers.",
+      "en": "The server refused the file: {0}. Split the history into several files.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Le serveur n'a pas reconnu l'envoi du fichier. Choisissez de nouveau le fichier (.xlsx ou .csv) puis relancez la simulation.",
+      "en": "The server did not recognize the uploaded file. Choose the file again (.xlsx or .csv), then run the simulation again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Le serveur traite déjà plusieurs classeurs Excel : réessayez dans un instant.",
+      "en": "The server is already processing several Excel workbooks: try again in a moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Le serveur traite déjà plusieurs classeurs Excel et n'a rien importé : réessayez dans un instant, en relançant la simulation.",
+      "en": "The server is already processing several Excel workbooks and imported nothing: try again in a moment, by running the simulation again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Résultat de l'import inconnu",
+      "en": "Import result unknown",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Une feuille de temps a été saisie pendant l'import pour l'une de ces semaines. Relancez la simulation pour voir les feuilles concernées.",
+      "en": "A timesheet was entered during the import for one of these weeks. Run the simulation again to see the timesheets concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas d'importer l'historique des temps.",
+      "en": "Your role does not allow you to import the time history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Votre session a expiré. Reconnectez-vous puis relancez la simulation.",
+      "en": "Your session has expired. Sign in again, then run the simulation again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "{0} Les données ont changé depuis la simulation (période clôturée, feuille déjà saisie…) : relancez la simulation pour voir le détail ligne par ligne.",
+      "en": "{0} The data has changed since the simulation (closed period, timesheet already entered…): run the simulation again to see the line-by-line detail.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Ce fichier est vide : choisissez-en un autre.",
+      "en": "This file is empty: choose another one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts", "apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux ({0}) : {1}. Découpez l'historique en plusieurs fichiers.",
+      "en": "File too large ({0}): {1}. Split the history into several files.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
+    },
+    {
+      "fr": " : les lignes concernées ",
+      "en": ": the rows concerned ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": " quand même.",
+      "en": " anyway.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Aucune ligne de temps à importer",
+      "en": "No time rows to import",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Import réalisé",
+      "en": "Import completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Importer {0} ({1}, {2}) ?",
+      "en": "Import {0} ({1}, {2})?",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Le fichier ne contient que l'en-tête : ajoutez une ligne par collaborateur, tâche et jour, puis relancez la simulation.",
+      "en": "The file only contains the header: add one row per employee, task and day, then run the simulation again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Simulation : {0}, rien ne sera importé",
+      "en": "Simulation: {0}, nothing will be imported",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Simulation en cours : vérification de chaque ligne…",
+      "en": "Simulation in progress: checking every row…",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Simulation réussie : rien n'est encore importé",
+      "en": "Simulation successful: nothing is imported yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "avertissement",
+      "en": "warning",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/import-temps-rapport.ts",
+        "apps/web/src/lib/methodes-coherence.ts"
+      ]
+    },
+    {
+      "fr": "avertissements",
+      "en": "warnings",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/import-temps-rapport.ts",
+        "apps/web/src/lib/methodes-coherence.ts"
+      ]
+    },
+    {
+      "fr": "feuille de temps",
+      "en": "timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "feuilles de temps",
+      "en": "timesheets",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "ligne",
+      "en": "row",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "lignes",
+      "en": "rows",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "ont été importées",
+      "en": "were imported",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "seront importées",
+      "en": "will be imported",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "{0}, dont {1}. L'import est tout ou rien : corrigez le fichier puis relancez la simulation.",
+      "en": "{0}, of which {1}. The import is all or nothing: fix the file, then run the simulation again.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "{0}, {1}, {2} au total. Vérifiez ce résumé puis lancez l'import.{3}",
+      "en": "{0}, {1}, {2} in total. Check this summary, then start the import.{3}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "{0}, {1}, {2} au total.{3}",
+      "en": "{0}, {1}, {2} in total.{3}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-rapport.ts"]
+    },
+    {
+      "fr": "Atterrissage {0} pour {1} budgétés",
+      "en": "Landing {0} for {1} budgeted",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "Aucune facture soldée sur la période",
+      "en": "No invoice settled in the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "Cumul jusqu'à la fin de la période",
+      "en": "Cumulative up to the end of the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "En coûts de production : {0}",
+      "en": "In production costs: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "Facturé d'avance : {0}",
+      "en": "Invoiced in advance: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "Marge {0} sur {1} d'honoraires",
+      "en": "Margin {0} on {1} of fees",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "{0} affectés sur {1} disponibles",
+      "en": "{0} assigned out of {1} available",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "{0} facturables sur {1} disponibles",
+      "en": "{0} billable out of {1} available",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "{0} réalisés sur {1} budgétés",
+      "en": "{0} worked out of {1} budgeted",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/indicateurs-affichage.ts"]
+    },
+    {
+      "fr": "Bon niveau",
+      "en": "Good level",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Bonne facturabilité",
+      "en": "Good billability",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Bonne réalisation",
+      "en": "Good realization",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Budget dépassé",
+      "en": "Over budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Charge normale",
+      "en": "Normal workload",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Coûts sans honoraires facturés",
+      "en": "Costs without invoiced fees",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Dans le budget",
+      "en": "Within budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Dépassement",
+      "en": "Overrun",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Dérive au-delà de 5 %",
+      "en": "Drift beyond 5%",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Encaissement lent",
+      "en": "Slow collection",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Encaissement rapide",
+      "en": "Fast collection",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Encaissement très lent",
+      "en": "Very slow collection",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Facturabilité faible",
+      "en": "Low billability",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Facturabilité moyenne",
+      "en": "Average billability",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Insuffisant",
+      "en": "Insufficient",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Léger dépassement",
+      "en": "Slight overrun",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Marge faible",
+      "en": "Low margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Marge négative",
+      "en": "Negative margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Marge satisfaisante",
+      "en": "Satisfactory margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Proche du budget",
+      "en": "Close to budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Réalisation faible",
+      "en": "Low realization",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Réalisation à surveiller",
+      "en": "Realization to watch",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Sous-occupation",
+      "en": "Underutilization",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Surcharge",
+      "en": "Overload",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "À surveiller",
+      "en": "To watch",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/indicateurs-statuts.ts"]
+    },
+    {
+      "fr": "Aucune page n'a pu être lue (document vide ou illisible).",
+      "en": "No page could be read (empty or unreadable document).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-detail.ts"]
+    },
+    {
+      "fr": "Ce document ne contient aucune page lue.",
+      "en": "This document has no pages read.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-detail.ts"]
+    },
+    {
+      "fr": "Lecture en cours : les pages apparaîtront ici une fois lues.",
+      "en": "Reading in progress: pages will appear here once read.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-detail.ts"]
+    },
+    {
+      "fr": "Cochez la case pour confirmer que vous avez relu les éléments non retrouvés dans la source.",
+      "en": "Tick the box to confirm that you have reviewed the elements not found in the source.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "L'énoncé est limité à {0} caractères.",
+      "en": "The statement is limited to {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "L'énoncé ne peut pas être vide.",
+      "en": "The statement cannot be empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "Le motif est limité à {0} caractères.",
+      "en": "The reason is limited to {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "NON retrouvé dans la page",
+      "en": "NOT found in the page",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "Précisez le motif du rejet.",
+      "en": "Specify the reason for rejection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "Vérifié dans la page",
+      "en": "Verified in the page",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion-extractions.ts"]
+    },
+    {
+      "fr": "Ce fichier est vide.",
+      "en": "This file is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion.ts"]
+    },
+    {
+      "fr": "Choisissez un fichier PDF ou Excel (.xlsx).",
+      "en": "Choose a PDF or Excel (.xlsx) file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion.ts"]
+    },
+    {
+      "fr": "Format accepté : PDF (.pdf) ou classeur Excel (.xlsx).",
+      "en": "Accepted format: PDF (.pdf) or Excel workbook (.xlsx).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/ingestion.ts"]
+    },
+    {
+      "fr": "Ce lien d'invitation a expiré ou a déjà été utilisé. Demandez à un associé de votre cabinet de vous renvoyer une invitation.",
+      "en": "This invitation link has expired or was already used. Ask a partner of your firm to send you a new invitation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Choisissez un mot de passe.",
+      "en": "Choose a password.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Le lien d'invitation est incomplet ou les informations saisies sont refusées. Vérifiez le lien reçu par e-mail.",
+      "en": "The invitation link is incomplete or the information entered was rejected. Check the link you received by email.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts", "apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Le mot de passe doit contenir au moins {0} caractères (actuellement {1}).",
+      "en": "The password must contain at least {0} characters (currently {1}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Le nom ne doit pas dépasser 120 caractères.",
+      "en": "The name must not exceed 120 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Les deux mots de passe ne sont pas identiques.",
+      "en": "The two passwords do not match.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Saisissez votre nom complet.",
+      "en": "Enter your full name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Un compte existe déjà avec cette adresse e-mail. Connectez-vous avec ce compte, ou utilisez la récupération de mot de passe auprès d'un associé.",
+      "en": "An account already exists with this email address. Sign in with that account, or ask a partner to help you recover your password.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/invitation.ts"]
+    },
+    {
+      "fr": "Date d'arrêté hors bornes (du {0} au {1}) : le tableau de bord est arrêté à aujourd'hui.",
+      "en": "Cut-off date out of range (from {0} to {1}): the dashboard is cut off at today.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-chemins.ts"]
+    },
+    {
+      "fr": "Date d'arrêté illisible : le tableau de bord est arrêté à aujourd'hui.",
+      "en": "Unreadable cut-off date: the dashboard is cut off at today.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-chemins.ts"]
+    },
+    {
+      "fr": "Aucun propriétaire désigné",
+      "en": "No owner assigned",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "Ce KPI est désactivé : réactivez-le pour saisir de nouvelles mesures.",
+      "en": "This KPI is disabled: reactivate it to enter new measurements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "Collaborateur hors de l'équipe actuelle",
+      "en": "Staff member outside the current team",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : les mesures sont figées.",
+      "en": "The engagement is closed: measurements are frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "La saisie est réservée au directeur, au chef de mission, aux membres de l'équipe et au propriétaire du KPI.",
+      "en": "Data entry is reserved for the engagement director, the engagement manager, team members and the KPI owner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "Votre rôle permet de consulter les KPI, pas d'en saisir les mesures.",
+      "en": "Your role lets you view KPIs, not enter their measurements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "chef de mission",
+      "en": "engagement manager",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "directeur de mission",
+      "en": "engagement director",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": "équipe",
+      "en": "team",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-droits.ts"]
+    },
+    {
+      "fr": " (plafonné)",
+      "en": " (capped)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": " (plancher atteint)",
+      "en": " (floor reached)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": " de la cible",
+      "en": " of target",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": " {0} périodes sont sans mesure, jusqu'à {1}.",
+      "en": " {0} periods have no measurement, up to {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Alerte",
+      "en": "Alert",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Alerte signalée par le moteur pour {0}.",
+      "en": "Alert raised by the engine for {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Aucune mesure pour {0}, attendue au plus tard le {1} ({2} jour{3} de retard).{4}",
+      "en": "No measurement for {0}, due by {1} ({2} day{3} overdue).{4}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Cible nulle non respectée (0 %)",
+      "en": "Zero target not met (0%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Cible nulle respectée (100 %)",
+      "en": "Zero target met (100%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Dégradation continue",
+      "en": "Continuous deterioration",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "En baisse",
+      "en": "Down",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "En hausse",
+      "en": "Up",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "La valeur se dégrade depuis {0} périodes consécutives, jusqu'à {1} (alerte à partir de {2}).",
+      "en": "The value has been deteriorating for {0} consecutive periods, up to {1} (alert from {2}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Mesure en retard",
+      "en": "Measurement overdue",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Projection indisponible : aucune mesure exploitable dans la période en cours.",
+      "en": "Projection unavailable: no usable measurement in the current period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts", "apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Seuil d'alerte bas franchi",
+      "en": "Lower alert threshold crossed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Seuil d'alerte haut dépassé",
+      "en": "Upper alert threshold exceeded",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Stable",
+      "en": "Stable",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Tendance indéterminée : moins de deux périodes closes mesurées",
+      "en": "Trend undetermined: fewer than two closed periods measured",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "Variation inhabituelle",
+      "en": "Unusual variation",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "amélioration",
+      "en": "improvement",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "depuis une valeur nulle",
+      "en": "from a zero value",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "défavorable",
+      "en": "unfavorable",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "dégradation",
+      "en": "deterioration",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "favorable",
+      "en": "favorable",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "{0} : {1} contre {2} la période précédente ({3}), au-delà de la variation admise de {4}.",
+      "en": "{0}: {1} versus {2} the previous period ({3}), beyond the allowed variation of {4}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "{0} : {1}, au-dessus du seuil de {2}.",
+      "en": "{0}: {1}, above the threshold of {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "{0} : {1}, en dessous du seuil de {2}.",
+      "en": "{0}: {1}, below the threshold of {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": ", revue {0}",
+      "en": ", review {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Décision enregistrée",
+      "en": "Decision recorded",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Décision modifiée",
+      "en": "Decision edited",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Défavorable",
+      "en": "Unfavorable",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Favorable",
+      "en": "Favorable",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Moyenne avant {0}{1}, après {2}{3} : variation {4}{5}.",
+      "en": "Average before {0}{1}, after {2}{3}: variation {4}{5}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Non expliqué : {0} avant, {1} après",
+      "en": "Unexplained: {0} before, {1} after",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Ordre du jour proposé par le moteur",
+      "en": "Agenda proposed by the engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Ordre du jour saisi à la main",
+      "en": "Agenda entered manually",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Passée à « {0} »",
+      "en": "Moved to \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Sans effet",
+      "en": "No effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "non mesuré",
+      "en": "not measured",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "{0} période(s) après",
+      "en": "{0} period(s) after",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "{0} période(s) avant",
+      "en": "{0} period(s) before",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-libelles.ts"]
+    },
+    {
+      "fr": "Choisissez le KPI concerné.",
+      "en": "Choose the KPI concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez le KPI à décomposer.",
+      "en": "Choose the KPI to break down.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez le nœud parent.",
+      "en": "Choose the parent node.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez le responsable.",
+      "en": "Choose the owner.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/redressement-saisie-plan.ts"
+      ]
+    },
+    {
+      "fr": "Dites ce qui a été fait pour exécuter la décision.",
+      "en": "Say what was done to execute the decision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Entier de 0 à 999.",
+      "en": "Integer from 0 to 999.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Entre -1000 et 1000, 4 décimales au plus.",
+      "en": "Between -1000 and 1000, 4 decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "L'échéance est obligatoire.",
+      "en": "The due date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts", "apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "La date d'effet ne peut pas être future.",
+      "en": "The effective date cannot be in the future.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "La date de la revue est obligatoire.",
+      "en": "The review date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Le libellé de l'arbre est obligatoire.",
+      "en": "The tree label is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Le libellé de la décision est obligatoire.",
+      "en": "The decision label is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Le libellé du levier est obligatoire.",
+      "en": "The driver label is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Le titre de l'action est obligatoire.",
+      "en": "The action title is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Le titre de la revue est obligatoire.",
+      "en": "The review title is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Ligne {0} : un libellé de 1 à 300 caractères est attendu.",
+      "en": "Line {0}: a label of 1 to 300 characters is expected.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Ligne {0} : une durée entière de 1 à 240 minutes est attendue.",
+      "en": "Line {0}: a whole duration of 1 to 240 minutes is expected.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Nombre attendu (ex. 1 ou -1).",
+      "en": "Number expected (e.g. 1 or -1).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Saisissez au moins un point, un par ligne.",
+      "en": "Enter at least one item, one per line.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Un motif est obligatoire pour abandonner une action.",
+      "en": "A reason is required to abandon an action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Un motif est obligatoire.",
+      "en": "A reason is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Une date d'effet antérieure de plus de {0} jours exige une justification.",
+      "en": "An effective date more than {0} days in the past requires a justification.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "{0} points au plus.",
+      "en": "{0} items at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-pilotage-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez la nature du KPI.",
+      "en": "Choose the nature of the KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Choisissez le propriétaire parmi les responsables et l'équipe.",
+      "en": "Choose the owner among the leads and the team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Choisissez le sens de lecture.",
+      "en": "Choose the reading direction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Choisissez une fréquence.",
+      "en": "Choose a frequency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Choisissez une perspective de la liste.",
+      "en": "Choose a perspective from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Date de début de suivi invalide.",
+      "en": "Invalid tracking start date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Date de fin de suivi invalide.",
+      "en": "Invalid tracking end date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "L'unité est obligatoire (ex. FCFA, %, jours, clients).",
+      "en": "The unit is required (e.g. FCFA, %, days, clients).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "La fin du suivi ne peut pas précéder son début.",
+      "en": "The tracking end cannot precede its start.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Le début du suivi est obligatoire.",
+      "en": "The tracking start is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Le libellé est obligatoire.",
+      "en": "The label is required.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/kpi-saisie-definition.ts",
+        "apps/web/src/lib/redressement-diagnostic-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Le seuil d'alerte bas doit être inférieur ou égal au seuil haut.",
+      "en": "The lower alert threshold must be lower than or equal to the upper threshold.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Le seuil orange doit être inférieur au seuil vert.",
+      "en": "The orange threshold must be lower than the green threshold.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Le suivi commence au plus 10 ans avant aujourd'hui (pas avant le {0}).",
+      "en": "Tracking starts at most 10 years before today (not before {0}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "Renseignez les deux seuils, ou aucun (seuils par défaut : 95 % et 80 %).",
+      "en": "Fill in both thresholds, or none (default thresholds: 95% and 80%).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-definition.ts"]
+    },
+    {
+      "fr": "1 000 au plus.",
+      "en": "1,000 at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "15 chiffres avant la virgule au plus.",
+      "en": "15 digits before the decimal point at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "2 décimales au plus.",
+      "en": "2 decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "4 décimales au plus.",
+      "en": "4 decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "6 décimales au plus.",
+      "en": "6 decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "La pondération est obligatoire (1 par défaut).",
+      "en": "The weighting is required (1 by default).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "Nombre attendu (ex. 1 250,5).",
+      "en": "Number expected (e.g. 1250.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "Nombre positif attendu (ex. 1 ou 2,5).",
+      "en": "Positive number expected (e.g. 1 or 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "Pourcentage positif attendu (ex. 95 ou 87,5).",
+      "en": "Positive percentage expected (e.g. 95 or 87.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "Valeur refusée : trop de chiffres pour être exacte.",
+      "en": "Value refused: too many digits to be exact.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "{0} % au plus.",
+      "en": "{0}% at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "{0} chiffres significatifs au plus : au-delà, la valeur ne serait pas enregistrée exactement.",
+      "en": "{0} significant digits at most: beyond that, the value would not be stored exactly.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie-nombres.ts"]
+    },
+    {
+      "fr": "Choisissez les contributeurs parmi les comptes du portail du client.",
+      "en": "Choose the contributors among the client portal accounts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Date comprise entre le {0} et le {1} attendue.",
+      "en": "A date between {0} and {1} is expected.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "La date d'application est obligatoire.",
+      "en": "The effective date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "La date de la mesure est obligatoire.",
+      "en": "The measurement date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "La valeur est obligatoire.",
+      "en": "The value is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Nombre de jours obligatoire (0 à 60).",
+      "en": "Number of days required (0 to 60).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Nombre de périodes obligatoire (1 à 24).",
+      "en": "Number of periods required (1 to 24).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Saisissez la cible, ou cochez « Sans cible ».",
+      "en": "Enter the target, or tick \"No target\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Une cible ne peut pas précéder le début du suivi ({0}).",
+      "en": "A target cannot precede the tracking start ({0}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "{0} contributeurs au plus par KPI.",
+      "en": "{0} contributors at most per KPI.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/kpi-saisie.ts"]
+    },
+    {
+      "fr": "Active (correction)",
+      "en": "Active (correction)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi.ts"]
+    },
+    {
+      "fr": "Annulation",
+      "en": "Cancellation",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi.ts", "apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Annulée",
+      "en": "Cancelled",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi.ts"]
+    },
+    {
+      "fr": "Corrigée",
+      "en": "Corrected",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi.ts"]
+    },
+    {
+      "fr": "Corrigée ou annulée",
+      "en": "Corrected or cancelled",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/kpi.ts"]
+    },
+    {
+      "fr": "Activée par une règle de contexte (elle est inactive par défaut).",
+      "en": "Activated by a context rule (it is inactive by default).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Classe de risque relevée",
+      "en": "Raised risk class",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Durée type totale : ",
+      "en": "Total standard duration: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Formulation",
+      "en": "Wording",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Inactive par défaut dans la méthode, aucune règle ne l'active.",
+      "en": "Inactive by default in the method, and no rule activates it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Modifiée par une dérogation.",
+      "en": "Changed by a waiver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Prévue par la méthode, sans règle de contexte.",
+      "en": "Provided by the method, with no context rule.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Retirée par une règle de contexte (elle est active par défaut).",
+      "en": "Removed by a context rule (it is active by default).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "non renseigné",
+      "en": "not provided",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "quatre yeux",
+      "en": "four-eyes",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "signature",
+      "en": "signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "{0} brique(s) active(s) sans temps estimé ne sont pas comptées.",
+      "en": "{0} active building block(s) with no estimated time are not counted.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes-apercu.ts"]
+    },
+    {
+      "fr": "Cas type refusé : vérifier les champs.",
+      "en": "Test case rejected: check the fields.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-cas-types.ts"]
+    },
+    {
+      "fr": "Cocher au moins une règle attendue, ou indiquer le nombre de conflits.",
+      "en": "Select at least one expected rule, or give the number of conflicts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-cas-types.ts"]
+    },
+    {
+      "fr": "Libellé obligatoire.",
+      "en": "Label required.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/methodes-cas-types.ts",
+        "apps/web/src/lib/methodes-editeur.ts",
+        "apps/web/src/lib/methodes-facteurs.ts",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "Nombre entier, 0 ou plus.",
+      "en": "Whole number, 0 or more.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-cas-types.ts"]
+    },
+    {
+      "fr": "Publication impossible : une erreur de cohérence reste à corriger.",
+      "en": "Publication not possible: one consistency error remains to be fixed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-coherence.ts"]
+    },
+    {
+      "fr": "Publication impossible : {0} erreurs de cohérence restent à corriger.",
+      "en": "Publication not possible: {0} consistency errors remain to be fixed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes-coherence.ts"]
+    },
+    {
+      "fr": "conforme",
+      "en": "compliant",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-coherence.ts"]
+    },
+    {
+      "fr": "erreur",
+      "en": "error",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-coherence.ts"]
+    },
+    {
+      "fr": "erreurs",
+      "en": "errors",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-coherence.ts"]
+    },
+    {
+      "fr": "Élément refusé : vérifier les champs.",
+      "en": "Element rejected: check the fields.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-editeur.ts"]
+    },
+    {
+      "fr": "Étape refusée : vérifier les champs.",
+      "en": "Step rejected: check the fields.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-editeur.ts"]
+    },
+    {
+      "fr": "La valeur « {0} » existe déjà.",
+      "en": "The value \"{0}\" already exists.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes-facteurs.ts"]
+    },
+    {
+      "fr": "Modification refusée : vérifier les champs.",
+      "en": "Change rejected: check the fields.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-facteurs.ts"]
+    }
+  ]
+}

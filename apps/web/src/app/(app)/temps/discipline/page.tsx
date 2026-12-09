@@ -151,7 +151,7 @@ export default async function PageDiscipline({
                         : connu
                           ? {
                               libelle:
-                                langue === "en"
+                                langue !== "fr"
                                   ? (ETAT_SEMAINE_EN[s.statut] ?? s.statut)
                                   : connu.libelle,
                               tonalite: connu.tonalite,

@@ -233,7 +233,7 @@ export function motifDepuisErreur(e: unknown, langue?: Langue): { code: string; 
   const code = e.statut === 404 ? "INTROUVABLE" : e.statut === 403 ? "INTERDIT" : e.code;
   return {
     code,
-    message: (l === "en" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[code] ?? messageErreur(e, l),
+    message: (l !== "fr" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[code] ?? messageErreur(e, l),
   };
 }
 
@@ -242,7 +242,7 @@ export function libelleMotif(
   langue: Langue = "fr",
 ): string {
   if (!motif) return "";
-  return (langue === "en" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[motif.code] ?? motif.message;
+  return (langue !== "fr" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[motif.code] ?? motif.message;
 }
 
 /** Demande de correction utile : temps validés ou période clôturée. */

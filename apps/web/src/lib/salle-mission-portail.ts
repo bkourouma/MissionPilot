@@ -107,7 +107,7 @@ export function statutPiece(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return langue === "en"
+  return langue !== "fr"
     ? { ...base, libelle: STATUT_PIECE_PORTAIL_EN[statut as StatutPieceSalle] ?? base.libelle }
     : base;
 }

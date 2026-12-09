@@ -44,7 +44,7 @@ export function rolePrincipal(compte: Pick<DemoCompte, "roles">): string {
 export function libelleRole(cle: string, langue: Langue = "fr"): string {
   return estRoleConnu(cle)
     ? libelleRoleLangue(cle as keyof typeof ROLE_LIBELLES, langue)
-    : langue === "en"
+    : langue !== "fr"
       ? LIBELLE_ROLE_AUTRE_EN
       : LIBELLE_ROLE_AUTRE;
 }

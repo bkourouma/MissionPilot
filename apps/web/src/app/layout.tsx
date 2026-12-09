@@ -19,7 +19,13 @@ import "../styles/socle-donnees.css";
 import { HorsLigne } from "../components/hors-ligne/HorsLigne";
 import { DebloqueurRendu } from "../components/shell/DebloqueurRendu";
 import { FournisseurLangue } from "../components/i18n/FournisseurLangue";
-import { obtenirLangue, obtenirT } from "../lib/i18n/serveur";
+import { directionDe, estLangueACatalogue } from "@missionpilot/shared";
+import {
+  obtenirLangue,
+  obtenirT,
+  publierCatalogueServeur,
+  versionCatalogue,
+} from "../lib/i18n/serveur";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -47,8 +53,18 @@ export const viewport: Viewport = {
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const langue = await obtenirLangue();
+  // Rendu serveur de FournisseurLangue : même catalogue que celui du script ci-dessous.
+  publierCatalogueServeur(langue);
+  const version = versionCatalogue(langue);
   return (
-    <html lang={langue}>
+    <html lang={langue} dir={directionDe(langue)}>
+      <head>
+        {/* es / ar : script SYNCHRONE (ni async ni defer) dans le head, donc exécuté avant les
+            scripts d'hydratation de Next ; `?v=` casse le cache à chaque nouveau catalogue. */}
+        {estLangueACatalogue(langue) ? (
+          <script src={`/i18n/${langue}.js${version ? `?v=${version}` : ""}`} />
+        ) : null}
+      </head>
       <body>
         <FournisseurLangue langue={langue}>
           <HorsLigne />

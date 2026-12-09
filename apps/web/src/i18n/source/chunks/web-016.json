@@ -1,0 +1,2269 @@
+{
+  "morceau": 16,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Ne plus recevoir de messages",
+      "en": "Stop receiving messages",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Ne plus recevoir de messages {0}",
+      "en": "Stop receiving {0} messages",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Numéro enregistré",
+      "en": "Saved number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Numéro enregistré : un code de vérification vous est envoyé (simulé).",
+      "en": "Number saved: a verification code is being sent to you (simulated).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Oui, ne plus recevoir",
+      "en": "Yes, stop receiving",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Valable 10 minutes. Le message est simulé : aucun SMS ni WhatsApp réel n'est envoyé.",
+      "en": "Valid for 10 minutes. The message is simulated: no real SMS or WhatsApp is sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Votre accord",
+      "en": "Your consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Votre cabinet n'a pas activé ce canal pour le moment : aucun message ne sera envoyé, même si vous donnez votre accord.",
+      "en": "Your firm has not enabled this channel for now: no message will be sent, even if you give your consent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Votre numéro",
+      "en": "Your number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Vous recevez des messages de votre cabinet sur ce numéro : rappels et synthèse, sans donnée confidentielle. Répondre STOP à un message met fin aux envois.",
+      "en": "You receive messages from your firm on this number: reminders and summary, with no confidential data. Replying STOP to a message ends the sends.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Vérifier mon numéro",
+      "en": "Verify my number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Vérifié",
+      "en": "Verified",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "À vérifier",
+      "en": "To verify",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx"
+      ]
+    },
+    {
+      "fr": "Résumé de la semaine",
+      "en": "Summary of the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/VueSynthese.tsx"]
+    },
+    {
+      "fr": "décision attendue",
+      "en": "decision needed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/VueSynthese.tsx"]
+    },
+    {
+      "fr": "décisions attendues",
+      "en": "decisions needed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/VueSynthese.tsx"]
+    },
+    {
+      "fr": "point d'attention",
+      "en": "point of attention",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/VueSynthese.tsx"]
+    },
+    {
+      "fr": "points d'attention",
+      "en": "points of attention",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/VueSynthese.tsx"]
+    },
+    {
+      "fr": " liée à {0}",
+      "en": " linked to {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/collaboration/CarteCommentaires.tsx"]
+    },
+    {
+      "fr": "Commentaires",
+      "en": "Comments",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/collaboration/CarteCommentaires.tsx",
+        "apps/web/src/components/collaboration/Commentaires.tsx"
+      ]
+    },
+    {
+      "fr": " sur {0}",
+      "en": " on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "Afficher les commentaires suivants",
+      "en": "Show more comments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "Aucun commentaire pour l'instant.",
+      "en": "No comments yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "Chargement des commentaires…",
+      "en": "Loading comments…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "Les commentaires n'ont pas pu être chargés.",
+      "en": "The comments could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "Posez une question ou laissez une précision à l'équipe ; mentionnez un collègue avec « @ ».",
+      "en": "Ask a question or leave a note for the team; mention a colleague with \"@\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/Commentaires.tsx"]
+    },
+    {
+      "fr": "(vous)",
+      "en": "(you)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Commentaire supprimé.",
+      "en": "Comment deleted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Historique des modifications",
+      "en": "Edit history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Modification {0}, ",
+      "en": "Edit {0}, ",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Supprimer ce commentaire ? Le fil gardera la trace de sa suppression.",
+      "en": "Delete this comment? The thread will keep a trace of its deletion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Texte initial, ",
+      "en": "Original text, ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "modifié",
+      "en": "edited",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesElement.tsx"]
+    },
+    {
+      "fr": "Commentaire non publié",
+      "en": "Comment not published",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Commentaire publié.",
+      "en": "Comment published.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Commenter {0}",
+      "en": "Comment on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Modification impossible",
+      "en": "Could not edit",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Modifier le commentaire",
+      "en": "Edit the comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Nouveau commentaire",
+      "en": "New comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Publication…",
+      "en": "Publishing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/collaboration/CommentairesSaisie.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx"
+      ]
+    },
+    {
+      "fr": "Texte du commentaire",
+      "en": "Comment text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Texte simple. « @ » suivi d'un nom pour mentionner un collègue (il sera notifié). Ctrl+Entrée pour publier.",
+      "en": "Plain text. \"@\" followed by a name to mention a colleague (they will be notified). Ctrl+Enter to publish.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Votre commentaire",
+      "en": "Your comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Votre texte est conservé.",
+      "en": "Your text is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/CommentairesSaisie.tsx"]
+    },
+    {
+      "fr": "Personnes à mentionner",
+      "en": "People to mention",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/collaboration/SaisieMentions.tsx"]
+    },
+    {
+      "fr": "{0} mentionné.",
+      "en": "{0} mentioned.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/collaboration/SaisieMentions.tsx"]
+    },
+    {
+      "fr": " : déjà recommandé",
+      "en": ": already recommended",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Abandonner",
+      "en": "Abandon",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Choisir un KPI",
+      "en": "Choose a KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Date de mise en oeuvre",
+      "en": "Implementation date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Effet attendu : valeur cible du KPI",
+      "en": "Expected effect: KPI target value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Effet mesuré.",
+      "en": "Effect measured.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Enregistrer la recommandation",
+      "en": "Save the recommendation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Initiative du plan (facultatif)",
+      "en": "Plan initiative (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Initiative sans titre",
+      "en": "Untitled initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "KPI observé",
+      "en": "Observed KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Mesurer l'effet",
+      "en": "Measure the effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Mettre en oeuvre",
+      "en": "Implement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Mise en oeuvre enregistrée.",
+      "en": "Implementation saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Motif d'abandon",
+      "en": "Reason for abandoning",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Recommandation abandonnée.",
+      "en": "Recommendation abandoned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Recommandation enregistrée.",
+      "en": "Recommendation saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Sert à comparer des initiatives de même nature entre missions (80 caractères au plus).",
+      "en": "Used to compare initiatives of the same kind across engagements (80 characters maximum).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "Type d'initiative",
+      "en": "Initiative type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
+    },
+    {
+      "fr": "1er quartile",
+      "en": "1st quartile",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "3e quartile",
+      "en": "3rd quartile",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Ajouter la compétence",
+      "en": "Add the skill",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Aucune brique",
+      "en": "No building block",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx"
+      ]
+    },
+    {
+      "fr": "Base",
+      "en": "Basis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Brique",
+      "en": "Building block",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/methodes/ResultatModulation.tsx"
+      ]
+    },
+    {
+      "fr": "Briques (codes séparés par des virgules)",
+      "en": "Building blocks (comma-separated codes)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Briques qui en apportent la preuve (codes)",
+      "en": "Building blocks that provide the evidence (codes)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Brouillon proposé : relisez-le avant de valider.",
+      "en": "Draft proposed: review it before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Compétence ajoutée au référentiel.",
+      "en": "Skill added to the framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "De 3 à 20 missions ; 3 par défaut.",
+      "en": "From 3 to 20 engagements; 3 by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Déclaration refusée.",
+      "en": "Declaration refused.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Déclarer",
+      "en": "Declare",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Effectif minimum",
+      "en": "Minimum sample size",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Enregistrer une nouvelle version",
+      "en": "Save a new version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx"
+      ]
+    },
+    {
+      "fr": "Estimer",
+      "en": "Estimate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "J'ai vérifié les nombres signalés : ils sont exacts.",
+      "en": "I have checked the flagged numbers: they are accurate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Le temps validé sur une tâche rattachée à ces briques devient une preuve d'usage.",
+      "en": "Approved time on a task linked to these building blocks becomes evidence of use.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Les codes figurent dans la liste « Briques observées » ci-dessous.",
+      "en": "The codes are listed under \"Observed building blocks\" below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Livrables rédigés ou relus qui en apportent la preuve",
+      "en": "Deliverables written or reviewed that provide the evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Niveau déclaré : il attend une validation.",
+      "en": "Level declared: it awaits approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Niveau validé.",
+      "en": "Level approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour refuser.",
+      "en": "Required to refuse.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Ouverture…",
+      "en": "Opening…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/plan-ateliers/ActionsAtelier.tsx",
+        "apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx",
+        "apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Ouvrir le retour d'expérience",
+      "en": "Open the lessons-learned review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Proposer au comité méthode",
+      "en": "Propose to the method committee",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Proposer une rédaction par l'IA",
+      "en": "Suggest an AI draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Proposition soumise au comité méthode.",
+      "en": "Proposal submitted to the method committee.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Rattachement enregistré.",
+      "en": "Link saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Refuser",
+      "en": "Refuse",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Refus…",
+      "en": "Refusing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Retour d'expérience validé et versé à la base de connaissances.",
+      "en": "Lessons-learned review approved and added to the knowledge base.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Rédaction en cours…",
+      "en": "Drafting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Temps réels observés par brique",
+      "en": "Actual time observed per building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Un refus est motivé.",
+      "en": "A refusal must be justified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/FormulairesConnaissances.tsx"]
+    },
+    {
+      "fr": "Choisissez le KPI observé.",
+      "en": "Choose the observed KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Effet non mesuré",
+      "en": "Effect not measured",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Non évaluable",
+      "en": "Cannot be assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Type de 1 à 80 caractères.",
+      "en": "Type of 1 to 80 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Un nombre (6 décimales au plus), par exemple 120 ou 4,5.",
+      "en": "A number (6 decimals maximum), for example 120 or 4.5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Action proposée : {0}",
+      "en": "Proposed action: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/copilote/CarteAction.tsx"]
+    },
+    {
+      "fr": "Confirmation…",
+      "en": "Confirming…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/copilote/CarteAction.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx"
+      ]
+    },
+    {
+      "fr": "L'action n'a pas été effectuée",
+      "en": "The action was not carried out",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/CarteAction.tsx"]
+    },
+    {
+      "fr": "Reformuler",
+      "en": "Rephrase",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/CarteAction.tsx"]
+    },
+    {
+      "fr": " (reste {0})",
+      "en": " ({0} left)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Conversation avec le copilote",
+      "en": "Conversation with the copilot",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Effacer la conversation",
+      "en": "Clear the conversation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Entrée pour envoyer, Maj+Entrée pour passer à la ligne.",
+      "en": "Enter to send, Shift+Enter for a new line.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Envoyer",
+      "en": "Send",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Le copilote n'a pas pu répondre",
+      "en": "The copilot could not answer",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Le copilote prépare sa réponse…",
+      "en": "The copilot is preparing its answer…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Oui, effacer",
+      "en": "Yes, clear",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Posez une question sur votre activité : tâches, feuilles de temps, missions, KPI, factures échues, recherche. Le copilote répond dans vos droits et ne modifie rien sans votre confirmation.",
+      "en": "Ask a question about your activity: tasks, timesheets, engagements, KPIs, overdue invoices, search. The copilot answers within your permissions and changes nothing without your confirmation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Réponse illisible.",
+      "en": "Unreadable response.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Suggestions de questions",
+      "en": "Suggested questions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Une action proposée attend encore votre décision et disparaîtra avec la conversation. Effacer quand même ?",
+      "en": "A proposed action is still awaiting your decision and will disappear with the conversation. Clear anyway?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Votre question",
+      "en": "Your question",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/copilote/Copilote.tsx"]
+    },
+    {
+      "fr": "Vous",
+      "en": "You",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/copilote/Copilote.tsx",
+        "apps/web/src/components/notation-augmentee/CotationCas.tsx"
+      ]
+    },
+    {
+      "fr": "Fait confirmé.",
+      "en": "Fact confirmed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ActionsFait.tsx"]
+    },
+    {
+      "fr": "Fait rejeté.",
+      "en": "Fact rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ActionsFait.tsx"]
+    },
+    {
+      "fr": "Rejeter le fait",
+      "en": "Reject the fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ActionsFait.tsx"]
+    },
+    {
+      "fr": "Remplacer",
+      "en": "Replace",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ActionsFait.tsx"]
+    },
+    {
+      "fr": "Remplacer le fait « {0} »",
+      "en": "Replace the fact \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/ActionsFait.tsx"]
+    },
+    {
+      "fr": "Ce dossier",
+      "en": "This file",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/ArbreGroupe.tsx",
+        "apps/web/src/lib/dossier-groupes.ts"
+      ]
+    },
+    {
+      "fr": "Ce dossier n'a ni détenteur ni filiale à cette date.",
+      "en": "This file has no holder or subsidiary at this date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ArbreGroupe.tsx"]
+    },
+    {
+      "fr": "Part cumulée",
+      "en": "Cumulative share",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ArbreGroupe.tsx"]
+    },
+    {
+      "fr": "Part directe",
+      "en": "Direct share",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ArbreGroupe.tsx"]
+    },
+    {
+      "fr": "Saisissez une participation ci-dessous pour constituer le groupe.",
+      "en": "Enter a holding below to build the group.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ArbreGroupe.tsx"]
+    },
+    {
+      "fr": "Fiabilité des données",
+      "en": "Data reliability",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/CarteFiabilite.tsx"]
+    },
+    {
+      "fr": "Les analyses peuvent s'appuyer sur ces données sans réserve particulière.",
+      "en": "Analyses can rely on this data without particular reservation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/CarteFiabilite.tsx"]
+    },
+    {
+      "fr": "Recommandations de prudence",
+      "en": "Cautionary recommendations",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/CarteFiabilite.tsx"]
+    },
+    {
+      "fr": "Toute analyse financière de ce client est à présenter comme indicative.",
+      "en": "Any financial analysis of this client must be presented as indicative.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/CarteFiabilite.tsx"]
+    },
+    {
+      "fr": "points sur 100.",
+      "en": "points out of 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/CarteFiabilite.tsx"]
+    },
+    {
+      "fr": "Au moins une entité du groupe est exclue du calcul : les totaux ci-dessous sous-estiment le groupe. Le détail figure dans le périmètre.",
+      "en": "At least one group entity is excluded from the calculation: the totals below understate the group. Details are in the scope.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Aucune entité exclue.",
+      "en": "No entities excluded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Aucune entité incluse.",
+      "en": "No entities included.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation intégrale",
+      "en": "Full consolidation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation intégrale (entités contrôlées à 100 %)",
+      "en": "Full consolidation (entities controlled at 100%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation partielle",
+      "en": "Partial consolidation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation proportionnelle",
+      "en": "Proportional consolidation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation proportionnelle (pondérée par la part détenue)",
+      "en": "Proportional consolidation (weighted by the share held)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Consolidation simple",
+      "en": "Simple consolidation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Entités converties",
+      "en": "Converted entities",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Entités exclues",
+      "en": "Excluded entities",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Entités incluses",
+      "en": "Included entities",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Fiabilité moyenne pondérée par la part cumulée :",
+      "en": "Average reliability weighted by cumulative share:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "convertie de {0} en {1} (parité fixe)",
+      "en": "converted from {0} to {1} (fixed parity)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "part cumulée",
+      "en": "cumulative share",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ConsolidationGroupe.tsx"]
+    },
+    {
+      "fr": "Accepter",
+      "en": "Accept",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/DecisionEtat.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Accepter malgré les écarts",
+      "en": "Accept despite the gaps",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "Décision sur l'état financier",
+      "en": "Decision on the financial statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "Obligatoire : expliquez pourquoi les écarts sont admis, ou pourquoi l'état est rejeté.",
+      "en": "Required: explain why the gaps are accepted, or why the statement is rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour un rejet.",
+      "en": "Required for a rejection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "État accepté.",
+      "en": "Statement accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "État rejeté.",
+      "en": "Statement rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/DecisionEtat.tsx"]
+    },
+    {
+      "fr": "Analyses indicatives",
+      "en": "Indicative analyses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/EnteteDossier.tsx",
+        "apps/web/src/components/redressement/EtatsContexte.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Sections du dossier",
+      "en": "File sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/EnteteDossier.tsx"]
+    },
+    {
+      "fr": "Autre facteur…",
+      "en": "Other factor…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Code (choix dans une liste)",
+      "en": "Code (choice from a list)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Code du facteur",
+      "en": "Factor code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Code du référentiel de méthodes, ex. secteur_filiere, effectif.",
+      "en": "Code from the method framework, e.g. secteur_filiere, effectif.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Codes séparés par des virgules, ex. cacao, anacarde.",
+      "en": "Codes separated by commas, e.g. cocoa, cashew.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Enregistrer la valeur",
+      "en": "Save the value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Ex. « Rapport du commissaire aux comptes 2025 ».",
+      "en": "E.g. \"2025 statutory auditor's report\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Fiabilité de la source",
+      "en": "Source reliability",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx"
+      ]
+    },
+    {
+      "fr": "Liste de codes",
+      "en": "List of codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Nombre",
+      "en": "Number",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Non",
+      "en": "No",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/methodes/ChampsContexte.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx",
+        "apps/web/src/components/portail/questionnaires/ChampQuestion.tsx",
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/lib/methodes-apercu.ts",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
+    },
+    {
+      "fr": "Oui / non",
+      "en": "Yes / no",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Renseigner un facteur de contexte",
+      "en": "Set a context factor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Source",
+      "en": "Source",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"
+      ]
+    },
+    {
+      "fr": "Valeur du facteur enregistrée.",
+      "en": "Factor value saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFacteur.tsx"]
+    },
+    {
+      "fr": "Ce que décrit le fait, ex. effectif_total, actionnaire_principal.",
+      "en": "What the fact describes, e.g. effectif_total, actionnaire_principal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Clé",
+      "en": "Key",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Date à laquelle la valeur est vraie (ex. date de clôture, date de l'entretien).",
+      "en": "Date on which the value holds (e.g. closing date, interview date).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Ex. « Statuts mis à jour en 2024 », « Entretien avec le DAF du 12/09/2026 ».",
+      "en": "E.g. \"Articles of association updated in 2024\", \"Interview with the CFO on 12/09/2026\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "J'atteste ce fait",
+      "en": "I attest this fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Le fait est enregistré.",
+      "en": "The fact has been saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Le fait est remplacé.",
+      "en": "The fact has been replaced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Page du document",
+      "en": "Document page",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Proposer",
+      "en": "Propose",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Remplacer le fait",
+      "en": "Replace the fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Sinon, il est proposé et un autre membre de l'équipe le confirmera.",
+      "en": "Otherwise, it is proposed and another team member will confirm it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Type de valeur",
+      "en": "Value type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireFait.tsx"]
+    },
+    {
+      "fr": "Autre dossier",
+      "en": "Other file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "De 0 à 100, deux décimales au plus (ex. 33,33). 0 met fin à la détention.",
+      "en": "From 0 to 100, at most two decimals (e.g. 33.33). 0 ends the holding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Détient",
+      "en": "Holds",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Enregistrer la fin de détention",
+      "en": "Save the end of the holding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Enregistrer la participation",
+      "en": "Save the holding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Est détenu par",
+      "en": "Is held by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "La fin de détention est enregistrée.",
+      "en": "The end of the holding has been recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "La participation est enregistrée.",
+      "en": "The holding has been recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Mettre fin à la détention",
+      "en": "End the holding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Motif de la fin de détention (obligatoire)",
+      "en": "Reason for ending the holding (required)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Parmi les dossiers visibles avec vos droits.",
+      "en": "Among the files visible with your permissions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Participations en vigueur",
+      "en": "Current holdings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Pourcentage détenu",
+      "en": "Percentage held",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Rechercher l'autre dossier",
+      "en": "Search for the other file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "Sens de la détention",
+      "en": "Direction of the holding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "avec",
+      "en": "with",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": "à",
+      "en": "at",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/FormulaireParticipation.tsx"]
+    },
+    {
+      "fr": ", le ",
+      "en": ", on ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/HistoriqueParticipations.tsx",
+        "apps/web/src/components/portail/salle/DemandePortailVue.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune participation enregistrée pour ce dossier.",
+      "en": "No holdings recorded for this file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Détenteur",
+      "en": "Holder",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Filiale",
+      "en": "Subsidiary",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Historique des participations",
+      "en": "Holdings history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Historique des participations (ajout seul, du plus récent au plus ancien)",
+      "en": "Holdings history (append-only, most recent first)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Participation",
+      "en": "Holding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Saisi par",
+      "en": "Entered by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/HistoriqueParticipations.tsx"]
+    },
+    {
+      "fr": "Date de clôture",
+      "en": "Closing date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/ImportEtat.tsx",
+        "apps/web/src/components/dossier/ImportEtatDocument.tsx"
+      ]
+    },
+    {
+      "fr": "En unités mineures (FCFA, centimes) ; 0 par défaut. Utile pour des comptes arrondis.",
+      "en": "In minor units (FCFA, cents); 0 by default. Useful for rounded accounts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "Import en cours…",
+      "en": "Importing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "Import refusé",
+      "en": "Import rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "Importer et contrôler",
+      "en": "Import and check",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "Tolérance des contrôles",
+      "en": "Check tolerance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/ImportEtat.tsx",
+        "apps/web/src/components/dossier/ImportEtatDocument.tsx"
+      ]
+    },
+    {
+      "fr": "Tous les contrôles passent : l'état est accepté automatiquement.",
+      "en": "All checks pass: the statement is accepted automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "{0} écart(s), {1} contrôle(s) non vérifiable(s) : l'état attend une revue.",
+      "en": "{0} gap(s), {1} check(s) that cannot be verified: the statement is awaiting review.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "État",
+      "en": "Statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtat.tsx"]
+    },
+    {
+      "fr": "Importer et lire le document",
+      "en": "Import and read the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtatDocument.tsx"]
+    },
+    {
+      "fr": "L'IA propose, les contrôles décident",
+      "en": "AI proposes, the checks decide",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtatDocument.tsx"]
+    },
+    {
+      "fr": "Aucun document importé pour ce client.",
+      "en": "No documents imported for this client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtatDocumentListe.tsx"]
+    },
+    {
+      "fr": "Documents d'états financiers importés",
+      "en": "Imported financial statement documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtatDocumentListe.tsx"]
+    },
+    {
+      "fr": "Voir l'état",
+      "en": "View the statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/ImportEtatDocumentListe.tsx"]
+    },
+    {
+      "fr": "(rapport qui vient d'être généré)",
+      "en": "(report just generated)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx",
+        "apps/web/src/components/redressement/ClotureRapportGeneration.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun rapport d'état financier pour le moment.",
+      "en": "No financial statement report yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Aucune mission ouverte",
+      "en": "No open engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Brouillon à relire avant diffusion. Rapport confidentiel : téléchargez-le ci-dessous.",
+      "en": "Draft to review before distribution. Confidential report: download it below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Ce client n'a aucune mission non clôturée : un rapport est toujours rattaché à une mission en cours. Créez ou rouvrez une mission pour générer le rapport.",
+      "en": "This client has no engagement that is not closed: a report is always attached to an ongoing engagement. Create or reopen an engagement to generate the report.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Chargement des missions du client…",
+      "en": "Loading the client's engagements…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Chargement des rapports…",
+      "en": "Loading reports…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx"
+      ]
+    },
+    {
+      "fr": "Commentaire du consultant (facultatif, 4000 caractères)",
+      "en": "Consultant comment (optional, 4000 characters)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Format du document",
+      "en": "Document format",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Génération en cours…",
+      "en": "Generating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx",
+        "apps/web/src/components/redressement/ClotureRapportGeneration.tsx"
+      ]
+    },
+    {
+      "fr": "Le commentaire est limité à {0} caractères.",
+      "en": "The comment is limited to {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Le rapport est rangé dans les rapports de cette mission.",
+      "en": "The report is filed with this engagement's reports.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Le rapport reprend les états financiers acceptés du dossier. Les chiffres du rapport viennent du moteur de calcul ; votre commentaire est ajouté tel quel. Le rapport est confidentiel et reste un brouillon à relire avant diffusion.",
+      "en": "The report uses the accepted financial statements of the file. The report figures come from the calculation engine; your comment is added as is. The report is confidential and remains a draft to be reviewed before distribution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Les chiffres du rapport viennent du moteur de calcul ; votre commentaire est ajouté tel quel.",
+      "en": "The report figures come from the calculation engine; your comment is added as is.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Les exercices acceptés les plus récents, de {0} à {1}.",
+      "en": "The most recent accepted fiscal years, from {0} to {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Liste indisponible",
+      "en": "List unavailable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/qualite/FroideAffectation.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx"
+      ]
+    },
+    {
+      "fr": "Mission de rattachement",
+      "en": "Linked engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Missions indisponibles",
+      "en": "Engagements unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Nombre d'exercices",
+      "en": "Number of fiscal years",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Rapport d'état financier du {0}",
+      "en": "Financial statement report of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Rapport généré",
+      "en": "Report generated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx",
+        "apps/web/src/components/redressement/ClotureRapportGeneration.tsx"
+      ]
+    },
+    {
+      "fr": "Rapports d'état financier générés",
+      "en": "Generated financial statement reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Rapports déjà générés pour cette mission",
+      "en": "Reports already generated for this engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Temps écoulé",
+      "en": "Elapsed time",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "1 assertion liée",
+      "en": "1 linked statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ArbreHypotheses.tsx"]
+    },
+    {
+      "fr": "Ajoutez une première hypothèse pour bâtir l'arbre.",
+      "en": "Add a first hypothesis to build the tree.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ArbreHypotheses.tsx"]
+    },
+    {
+      "fr": "Aucune assertion liée",
+      "en": "No linked statement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ArbreHypotheses.tsx",
+        "apps/web/src/components/due-diligence/LiensHypothese.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune hypothèse",
+      "en": "No hypothesis",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ArbreHypotheses.tsx"]
+    },
+    {
+      "fr": "Sous-hypothèses de {0}",
+      "en": "Sub-hypotheses of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ArbreHypotheses.tsx"]
+    },
+    {
+      "fr": "{0} assertions liées",
+      "en": "{0} linked statements",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ArbreHypotheses.tsx"]
+    },
+    {
+      "fr": "Non évaluée",
+      "en": "Not rated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/BadgesDd.tsx",
+        "apps/web/src/components/preuves/BadgeSolidite.tsx"
+      ]
+    },
+    {
+      "fr": "1 risque",
+      "en": "1 risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Acteurs",
+      "en": "Actors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/CarteChaine.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun risque",
+      "en": "No risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Aucun risque n'est rattaché à cette étape. Rattachez-en depuis l'onglet « Risques ».",
+      "en": "No risk is attached to this step. Attach some from the “Risks” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Aucune étape",
+      "en": "No step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Choisissez une étape pour afficher ses risques (niveau, famille, solidité).",
+      "en": "Choose a step to show its risks (level, family, strength).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Coût",
+      "en": "Cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Décrivez les étapes de la chaîne de valeur pour voir où se concentrent coûts, marges et risques.",
+      "en": "Describe the value chain steps to see where costs, margins and risks concentrate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Parts de coût et de marge issues du moteur. Activez une étape pour voir ses risques.",
+      "en": "Cost and margin shares come from the engine. Select a step to see its risks.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Plus forte marge",
+      "en": "Highest margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Risques de l'étape choisie",
+      "en": "Risks of the selected step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "{0} risques",
+      "en": "{0} risks",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Étape {0}",
+      "en": "Step {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Étapes de la chaîne de valeur, dans l'ordre",
+      "en": "Value chain steps, in order",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/CarteChaine.tsx"]
+    },
+    {
+      "fr": "Affirmation",
+      "en": "Statement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx"
+      ]
+    },
+    {
+      "fr": "Avis d'expert",
+      "en": "Expert opinion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Cette affirmation est un avis d'expert, sans preuve",
+      "en": "This statement is an expert opinion, without evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ChampsAffirmation.tsx"]
+    },
+    {
+      "fr": "Fondement de l'avis",
+      "en": "Basis of the opinion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Je signe cet avis en mon nom",
+      "en": "I sign this opinion in my name",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "La signature d'un avis d'expert revient à un expert métier ou à un associé.",
+      "en": "Signing an expert opinion is reserved for a subject-matter expert or a partner.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "R2 ou R3 : l'affirmation doit reposer sur une preuve ou sur un avis d'expert signé.",
+      "en": "R2 or R3: the statement must rest on evidence or on a signed expert opinion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ChampsAffirmation.tsx"]
+    },
+    {
+      "fr": "Une affirmation vérifiable. Elle devient une assertion du registre des preuves : reliez-lui ensuite des sources, sinon elle sera signalée fragile.",
+      "en": "A verifiable statement. It becomes a statement in the evidence register: then link sources to it, otherwise it will be flagged weak.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ChampsAffirmation.tsx"]
+    },
+    {
+      "fr": "Aucun élément retenu.",
+      "en": "No item selected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ChoixMultiple.tsx"]
+    },
+    {
+      "fr": "Libellé indisponible",
+      "en": "Label unavailable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/ChoixMultiple.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer {0}",
+      "en": "Remove {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ChoixMultiple.tsx"]
+    },
+    {
+      "fr": "éléments retenus",
+      "en": "selected items",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ChoixMultiple.tsx"]
+    },
+    {
+      "fr": "Aucun point bloquant ni avertissement : la note peut être soumise.",
+      "en": "No blocking issue or warning: the memo can be submitted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "Avant de soumettre la note",
+      "en": "Before submitting the memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "Corriger",
+      "en": "Fix",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "Corriger : {0}",
+      "en": "Fix: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "La note ne peut pas être soumise tant que les points bloquants ne sont pas corrigés.",
+      "en": "The memo cannot be submitted until the blocking issues are fixed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "La note peut être soumise ; ces avertissements méritent un regard.",
+      "en": "The memo can be submitted; these warnings deserve a look.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "Le contrôle de la note n'est pas disponible pour le moment.",
+      "en": "The memo check is not available at the moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/ControleNote.tsx"]
+    },
+    {
+      "fr": "Décision enregistrée : {0}.",
+      "en": "Decision saved: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/DecisionExclusion.tsx"]
+    },
+    {
+      "fr": "Décision refusée",
+      "en": "Decision refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DecisionExclusion.tsx",
+        "apps/web/src/components/due-diligence/ValidationDecision.tsx"
+      ]
+    },
+    {
+      "fr": "Faux positif écarté",
+      "en": "False positive dismissed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DecisionExclusion.tsx"]
+    },
+    {
+      "fr": "Motif de la décision sur « {0} »",
+      "en": "Reason for the decision on “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/DecisionExclusion.tsx"]
+    },
+    {
+      "fr": "{0} caractères au moins ; conservé avec la décision.",
+      "en": "At least {0} characters; kept with the decision.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/DecisionExclusion.tsx"]
+    },
+    {
+      "fr": "Aucun résumé produit.",
+      "en": "No summary produced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Aucun élément.",
+      "en": "No items.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Brouillon IA à relire",
+      "en": "AI draft to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Cette lecture est validée et reste consultable ici. Valider ne reprend rien automatiquement dans les analyses, les verdicts ou les preuves.",
+      "en": "This reading is approved and remains available here. Approving does not automatically carry anything into the analyses, verdicts or evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Confirmer le retrait",
+      "en": "Confirm removal",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Correction refusée",
+      "en": "Correction refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Corrigé par",
+      "en": "Edited by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Document lu en partie",
+      "en": "Document partly read",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer l'énoncé",
+      "en": "Save statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Extrait recopié de la page :",
+      "en": "Excerpt copied from the page:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Garder",
+      "en": "Keep",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Le dernier à avoir corrigé le brouillon ne le valide pas lui-même (sauf un associé) : demandez à un autre membre habilité.",
+      "en": "The last person to edit the draft does not approve it themselves (except a partner): ask another authorized member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Le texte transmis à l'IA a été limité : la fin du document n'a pas été lue.",
+      "en": "The text sent to the AI was limited: the end of the document was not read.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Lecture rejetée",
+      "en": "Reading rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Lecture validée",
+      "en": "Reading approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Modifier l'énoncé",
+      "en": "Edit statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Relisez-les dans la page avant de valider.",
+      "en": "Review them in the page before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Retirer cet élément",
+      "en": "Remove this item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Résumé par page",
+      "en": "Summary by page",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Seul un détenteur du droit de validation de la due diligence peut valider ou rejeter ce brouillon.",
+      "en": "Only someone with the due diligence approval right can approve or reject this draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Valider la lecture",
+      "en": "Approve the reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "{0} élément(s) NON retrouvé(s) dans la page citée.",
+      "en": "{0} item(s) NOT found in the cited page.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Élément retiré.",
+      "en": "Item removed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Éléments relevés ({0})",
+      "en": "Items identified ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Éléments relevés par l'IA",
+      "en": "Items identified by the AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Énoncé",
+      "en": "Statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Énoncé enregistré ; les vérifications ont été recalculées.",
+      "en": "Statement saved; the checks have been recomputed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsLecture.tsx"]
+    },
+    {
+      "fr": "Aucun document importé pour ce dossier.",
+      "en": "No document imported for this file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsListe.tsx"]
+    },
+    {
+      "fr": "Documents du dossier de due diligence",
+      "en": "Due diligence file documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsListe.tsx"]
+    },
+    {
+      "fr": "Document de la salle de données",
+      "en": "Data room document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsTeleversement.tsx"]
+    },
+    {
+      "fr": "Importer et faire lire le document",
+      "en": "Import and have the document read",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/DocumentsTeleversement.tsx",
+        "apps/web/src/components/methodes/AmorcageDocuments.tsx"
+      ]
+    },
+    {
+      "fr": "Le document est lu en arrière-plan : l'IA en propose un résumé et des éléments sourcés (page et extrait recopié) en brouillon. Rien n'est repris dans les analyses, verdicts ou preuves tant qu'un valideur ne l'a pas validé.",
+      "en": "The document is read in the background: the AI proposes a summary and sourced items (page and copied excerpt) as a draft. Nothing is carried into the analyses, verdicts or evidence until an approver has approved it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsTeleversement.tsx"]
+    },
+    {
+      "fr": "Rapport (audit, étude, rapport d'expert)",
+      "en": "Report (audit, study, expert report)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsTeleversement.tsx"]
+    },
+    {
+      "fr": "Type de document",
+      "en": "Document type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/DocumentsTeleversement.tsx"]
+    },
+    {
+      "fr": "Confirmer la soumission",
+      "en": "Confirm submission",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique des versions.",
+      "en": "Kept in the version history.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Corrigez les points bloquants listés dans le contrôle, puis soumettez la note.",
+      "en": "Fix the blocking issues listed in the check, then submit the memo.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Créer la note",
+      "en": "Create the memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Enregistrer un nouveau brouillon",
+      "en": "Save a new draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "La base des chiffres est figée à cet instant. Une modification ultérieure du dossier ne change plus cette version : il faudra une nouvelle version et une nouvelle validation.",
+      "en": "The figures base is frozen at this moment. A later change to the file no longer affects this version: a new version and a new approval will be needed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Le raisonnement de l'expert, en toutes lettres. Ne recopiez pas les chiffres : le rapport les reprend des moteurs.",
+      "en": "The expert's reasoning, written out in full. Do not copy the figures: the report takes them from the engines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Note créée en brouillon.",
+      "en": "Memo created as a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Note refusée",
+      "en": "Memo refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Note soumise : elle attend la validation d'une autre personne.",
+      "en": "Memo submitted: it is awaiting approval by another person.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Nouveau brouillon enregistré.",
+      "en": "New draft saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Nouvelle note au comité",
+      "en": "New committee memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de la note",
+      "en": "New version of the memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Soumettre cette version ?",
+      "en": "Submit this version?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Soumission impossible pour le moment",
+      "en": "Submission not possible for now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Soumission refusée",
+      "en": "Submission refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    },
+    {
+      "fr": "Titre de la note",
+      "en": "Memo title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/due-diligence/EditeurNote.tsx"]
+    }
+  ]
+}

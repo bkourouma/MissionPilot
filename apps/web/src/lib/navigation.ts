@@ -578,7 +578,7 @@ export function ongletsMissionCanaux(
       ? [
           {
             id: "transcriptions" as const,
-            libelle: langue === "en" ? "Transcripts" : "Transcriptions",
+            libelle: langue !== "fr" ? "Transcripts" : "Transcriptions",
             href: `${base}/transcriptions`,
           },
         ]
@@ -724,7 +724,7 @@ export function grouperEntrees(
   const connus = new Set(GROUPES.flatMap((g) => g.ids));
   const groupes = GROUPES.map((g) => ({
     id: g.id,
-    libelle: langue === "en" ? (GROUPES_EN[g.id] ?? g.libelle) : g.libelle,
+    libelle: langue !== "fr" ? (GROUPES_EN[g.id] ?? g.libelle) : g.libelle,
     entrees: g.ids.flatMap((id) => parId.get(id) ?? []),
   }));
   const orphelines = entrees.filter((e) => !connus.has(e.id));
@@ -936,7 +936,7 @@ export function libelleEntree(
   court = false,
 ): string {
   const fr = court ? (entree.libelleCourt ?? entree.libelle) : entree.libelle;
-  if (langue !== "en") return fr;
+  if (langue === "fr") return fr;
   const en = ENTREES_EN[entree.id];
   if (!en) return fr;
   return court ? (en.court ?? en.libelle) : en.libelle;
@@ -947,7 +947,7 @@ export function descriptionEntree(
   entree: Pick<EntreeNavigation, "id" | "description">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "en") return entree.description;
+  if (langue === "fr") return entree.description;
   return ENTREES_EN[entree.id]?.description ?? entree.description;
 }
 
@@ -956,7 +956,7 @@ export function libelleSousPage(
   page: Pick<SousPage, "href" | "libelle">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "en") return page.libelle;
+  if (langue === "fr") return page.libelle;
   const direct = SOUS_PAGES_EN[page.href];
   if (direct) return direct;
   if (page.href.endsWith("/signatures")) return "Signatures";

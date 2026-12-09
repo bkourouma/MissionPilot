@@ -11,7 +11,7 @@ export function compte(
   pluriel: string,
   langue: Langue = "fr",
 ): string {
-  const un = langue === "en" ? n === 1 : n < 2;
+  const un = langue !== "fr" ? n === 1 : n < 2;
   return `${formaterNombre(n, 0, langue)} ${un ? singulier : pluriel}`;
 }
 
@@ -135,7 +135,7 @@ export const CONSEQUENCES_IMPORT_EN =
   "The imported timesheets are approved automatically, in your name: they can no longer be edited, only corrected through a tracked correction request. They do not count toward entry discipline.";
 
 export const consequencesImport = (langue: Langue = "fr") =>
-  langue === "en" ? CONSEQUENCES_IMPORT_EN : CONSEQUENCES_IMPORT;
+  langue !== "fr" ? CONSEQUENCES_IMPORT_EN : CONSEQUENCES_IMPORT;
 
 /** Au-delà, la liste des erreurs se déplie à la demande (téléphones modestes). */
 export const ERREURS_AFFICHEES_MAX = 100;

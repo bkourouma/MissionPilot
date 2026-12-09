@@ -91,7 +91,7 @@ export default async function PageEtat({
           titre={t("Lu par reconnaissance de caractères", "Read by character recognition")}
           annonce="aucune"
         >
-          <p>{langue === "en" ? AVERTISSEMENT_OCR_EN : AVERTISSEMENT_OCR}</p>
+          <p>{langue !== "fr" ? AVERTISSEMENT_OCR_EN : AVERTISSEMENT_OCR}</p>
         </Alerte>
       ) : null}
 

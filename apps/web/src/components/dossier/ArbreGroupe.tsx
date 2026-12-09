@@ -14,7 +14,7 @@ import "./groupe.css";
  */
 export async function ArbreGroupe({ groupe }: { groupe: GroupeApi }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const blocs = aplatirStructure(groupe, langue);
   const seul =
     groupe.structure.detenteurs.length === 0 &&

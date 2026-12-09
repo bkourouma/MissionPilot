@@ -52,7 +52,7 @@ export const LIBELLES_SENS_EN: Record<SensEcart, string> = {
 };
 
 export const libelleSens = (s: SensEcart, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_SENS_EN : LIBELLES_SENS)[s];
+  (langue !== "fr" ? LIBELLES_SENS_EN : LIBELLES_SENS)[s];
 
 function signe(ecart: number, texte: string): string {
   if (ecart > 0) return `+${texte}`;
@@ -93,7 +93,7 @@ export function formaterEcart(
     case "taux": {
       // Fraction → points de pourcentage (0,015 → 1,5 pt), écriture décimale exacte du moteur.
       const points = formaterNombre(absolu * 100, 2, langue);
-      return signe(ecart, `${points}${NBSP}${langue === "en" ? "pt" : "pt"}`);
+      return signe(ecart, `${points}${NBSP}${langue !== "fr" ? "pt" : "pt"}`);
     }
     case "nombre":
       return signe(ecart, formaterNombre(absolu, 0, langue));
@@ -155,7 +155,7 @@ export function tableauxSynthese(
   return (c.synthese ?? []).map((s) => ({
     scenario: s.scenario,
     titre:
-      langue === "en"
+      langue !== "fr"
         ? `${libelleScenario(s.scenario, langue)} scenario`
         : `Scénario ${libelleScenario(s.scenario).toLowerCase()}`,
     lignes: s.indicateurs.map((i) => ligne(i.cle, i.libelle, i, i.nature, devise, langue)),
@@ -164,7 +164,7 @@ export function tableauxSynthese(
 
 /** Valeur brute d'une hypothèse, lisible (nombre, liste par année, objet modifié). */
 export function formaterHypothese(v: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (v === null || v === undefined) return en ? "not provided" : "non renseignée";
   if (typeof v === "number") return formaterNombre(v, 4, langue);
   if (typeof v === "string") return v;

@@ -78,7 +78,7 @@ export function detailMissionPartagee(m: ResumeMissionPartagee, langue: Langue =
   if (m.factures) elements.push(t("factures émises", "issued invoices"));
   if (m.documents > 0)
     elements.push(
-      langue === "en"
+      langue !== "fr"
         ? `${m.documents} document${m.documents > 1 ? "s" : ""}`
         : pluriel(m.documents, "document", "documents"),
     );

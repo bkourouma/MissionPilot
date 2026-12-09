@@ -28,7 +28,7 @@ export async function ListeSimulations({
   curseurSuivant,
 }: ListeSimulationsProps) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   return (
     <>
       <Tableau

@@ -1,0 +1,2576 @@
+{
+  "morceau": 3,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Collaborateur",
+      "en": "Staff member",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/lib/kpi-droits.ts"
+      ]
+    },
+    {
+      "fr": "Compétence",
+      "en": "Skill",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx"
+      ]
+    },
+    {
+      "fr": "Dernier usage",
+      "en": "Last use",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "En attente",
+      "en": "Pending",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le référentiel des compétences est vide.",
+      "en": "The skills framework is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Le référentiel est vide.",
+      "en": "The framework is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Le référentiel n'a pas pu être chargé.",
+      "en": "The framework could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Matrice de l'équipe",
+      "en": "Team matrix",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Mes compétences",
+      "en": "My skills",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Mes niveaux et preuves d'usage",
+      "en": "My levels and evidence of use",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Niveau validé",
+      "en": "Approved level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Niveaux déclarés puis validés par un responsable, et preuves d'usage relevées sur les missions et les revues.",
+      "en": "Levels declared then approved by a manager, and evidence of use gathered from engagements and reviews.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Niveaux validés par collaborateur et compétence",
+      "en": "Approved levels per staff member and skill",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Niveaux à valider",
+      "en": "Levels to approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Preuves d'usage",
+      "en": "Evidence of use",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Référentiel des compétences",
+      "en": "Skills framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Vos compétences n'ont pas pu être chargées.",
+      "en": "Your skills could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Votre compte n'est rattaché à aucune fiche collaborateur.",
+      "en": "Your account is not linked to any staff record.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": " · méthode {0}",
+      "en": " · method {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "({0} motifs proches)",
+      "en": "({0} similar reasons)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Analyser",
+      "en": "Analyze",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Aucune dérogation enregistrée.",
+      "en": "No waiver recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Fréquente",
+      "en": "Frequent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "L'analyse n'a pas pu être chargée.",
+      "en": "The analysis could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Les dérogations qui se répètent signalent une méthode à faire évoluer : proposez-les au comité méthode.",
+      "en": "Waivers that keep recurring signal a method that needs to evolve: propose them to the method committee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Motifs non visibles dans vos droits.",
+      "en": "Reasons not visible within your permissions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Mots-clés :",
+      "en": "Keywords:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Proposition soumise :",
+      "en": "Proposal submitted:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Seuil (nombre de missions)",
+      "en": "Threshold (number of engagements)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Seuil d'analyse",
+      "en": "Analysis threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Seuil par défaut",
+      "en": "Default threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Sous le seuil",
+      "en": "Below threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "{0} missions · {1} dérogations ({2} approuvées, {3} refusées, {4} en attente)",
+      "en": "{0} engagements · {1} waivers ({2} approved, {3} refused, {4} pending)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Évolutions du standard",
+      "en": "Standard changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/derogations/page.tsx"]
+    },
+    {
+      "fr": "Aucune recommandation enregistrée.",
+      "en": "No recommendation recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Aucune recommandation suivie pour l'instant.",
+      "en": "No recommendation tracked yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Ce qui a réellement amélioré les KPI : recommandation, mise en oeuvre, effet mesuré, score par contexte.",
+      "en": "What actually improved the KPIs: recommendation, implementation, measured effect, score per context.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Cette mission n'a aucun KPI actif à observer.",
+      "en": "This engagement has no active KPI to observe.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Charger les KPI et le plan",
+      "en": "Load the KPIs and the plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Choisir une mission",
+      "en": "Choose an engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Choix de la mission",
+      "en": "Engagement choice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Contexte",
+      "en": "Context",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Effectif",
+      "en": "Sample size",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Efficacité des recommandations",
+      "en": "Recommendation effectiveness",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Les KPI de la mission n'ont pas pu être chargés.",
+      "en": "The engagement's KPIs could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Les recommandations n'ont pas pu être chargées.",
+      "en": "The recommendations could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Les scores apparaissent quand des initiatives recommandées sont mises en oeuvre puis mesurées sur un KPI.",
+      "en": "Scores appear once recommended initiatives are implemented and then measured on a KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Les scores n'ont pas pu être chargés.",
+      "en": "The scores could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Médiane",
+      "en": "Median",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/efficacite/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx",
+        "apps/web/src/components/observatoire/VuesObservatoire.tsx",
+        "apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx",
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"
+      ]
+    },
+    {
+      "fr": "Recommandation d'une mission hors de votre périmètre",
+      "en": "Recommendation from an engagement outside your scope",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Recommandations",
+      "en": "Recommendations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Recommander une initiative",
+      "en": "Recommend an initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Score d'efficacité :",
+      "en": "Effectiveness score:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Score moyen",
+      "en": "Average score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Scores d'efficacité par contexte",
+      "en": "Effectiveness scores per context",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Scores par contexte",
+      "en": "Scores per context",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Un score n'est affiché qu'à partir de {0} recommandations évaluées dans le contexte. {1} évaluée(s) sur {2} suivie(s).",
+      "en": "A score is only shown from {0} recommendations assessed in the context. {1} assessed out of {2} tracked.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/efficacite/page.tsx"]
+    },
+    {
+      "fr": "Aucune observation pour l'instant.",
+      "en": "No observation yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Base d'estimation",
+      "en": "Estimation base",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Briques observées",
+      "en": "Observed building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Estimer des briques",
+      "en": "Estimate building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Rattachez les tâches des missions aux briques de leur méthode : leurs temps entrent dans la base à la validation du retour d'expérience.",
+      "en": "Link the engagements' tasks to the building blocks of their method: their times enter the base when the lessons-learned review is approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Temps réellement passés par brique de méthode sur les missions terminées, pour estimer une proposition.",
+      "en": "Time actually spent per method building block on completed engagements, to estimate a proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "historique insuffisant",
+      "en": "insufficient history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "{0} missions",
+      "en": "{0} engagements",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/estimation/page.tsx"]
+    },
+    {
+      "fr": "Sections des connaissances",
+      "en": "Knowledge sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des connaissances…",
+      "en": "Loading the knowledge base…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/loading.tsx"]
+    },
+    {
+      "fr": "Aucune méthode du référentiel n'est liée à cette mission.",
+      "en": "No method from the framework is linked to this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx"]
+    },
+    {
+      "fr": "Briques des tâches",
+      "en": "Task building blocks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx",
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chaque tâche rattachée à une brique de la méthode nourrit la base d'estimation.",
+      "en": "Each task linked to a building block of the method feeds the estimation base.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx"]
+    },
+    {
+      "fr": "La mission n'a pas encore de tâches.",
+      "en": "The engagement has no tasks yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx"]
+    },
+    {
+      "fr": "Les tâches n'ont pas pu être chargées.",
+      "en": "The tasks could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx",
+        "apps/web/src/app/(app)/mes-taches/page.tsx"
+      ]
+    },
+    {
+      "fr": "aucune brique",
+      "en": "no building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx"]
+    },
+    {
+      "fr": "Au moins deux caractères ; les accents sont ignorés.",
+      "en": "At least two characters; accents are ignored.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Aucun résultat dans vos droits.",
+      "en": "No result within your permissions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "D'autres résultats existent : précisez la recherche ou limitez-la à un type.",
+      "en": "More results exist: refine the search or limit it to one type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Essayez un mot plus court ou retirez la limite par type.",
+      "en": "Try a shorter word or remove the type limit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Ex. atelier unique, relances clients…",
+      "en": "E.g. single workshop, client reminders…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "La recherche n'a pas abouti.",
+      "en": "The search did not succeed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Limiter à",
+      "en": "Limit to",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Mission :",
+      "en": "Engagement:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Recherche",
+      "en": "Search",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Recherche dans les connaissances",
+      "en": "Knowledge search",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Saisissez au moins deux caractères.",
+      "en": "Enter at least two characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Une seule recherche dans les missions, livrables, rapports, preuves et retours d'expérience que vous avez le droit de consulter.",
+      "en": "One search across the engagements, deliverables, reports, evidence and lessons-learned reviews you are allowed to view.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "{0} résultat(s) pour « {1} »",
+      "en": "{0} result(s) for \"{1}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
+    },
+    {
+      "fr": "Brouillon",
+      "en": "Draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+        "apps/web/src/app/(app)/connaissances/retours/page.tsx",
+        "apps/web/src/app/(app)/methodes/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/lib/avancement.ts"
+      ]
+    },
+    {
+      "fr": "Ce retour d'expérience n'a pas pu être chargé.",
+      "en": "This lessons-learned review could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Des nombres de cette rédaction ne viennent pas des moteurs de calcul : relisez-les avant de valider.",
+      "en": "Some numbers in this draft do not come from the calculation engines: review them before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Nombres à vérifier",
+      "en": "Numbers to check",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Retour d'expérience",
+      "en": "Lessons learned",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"
+      ]
+    },
+    {
+      "fr": "Retour d'expérience : {0}",
+      "en": "Lessons learned: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Retours d'expérience",
+      "en": "Lessons learned",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+        "apps/web/src/app/(app)/connaissances/retours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rédiger une nouvelle version",
+      "en": "Write a new version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Valider ou améliorer",
+      "en": "Approve or improve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Validé (version {0})",
+      "en": "Approved (version {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version",
+      "en": "Version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/kpi/HistoriqueCibles.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx",
+        "apps/web/src/components/notation/VersionsNotation.tsx",
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan/VersionsModele.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/ClotureVersions.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun autre retour.",
+      "en": "No other review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Aucun retour d'expérience.",
+      "en": "No lessons-learned review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Ces missions ont été clôturées avant l'ouverture automatique du retour d'expérience. Ouvrez-le pour en rédiger puis valider le contenu.",
+      "en": "These engagements were closed before lessons-learned reviews opened automatically. Open it to write and then approve its content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Contexte, méthode, écarts et leçons de chaque mission terminée. Seuls les retours validés par le chef de mission entrent dans la base de connaissances.",
+      "en": "Context, method, variances and lessons of each completed engagement. Only reviews approved by the engagement manager enter the knowledge base.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Les missions clôturées sans retour n'ont pas pu être chargées.",
+      "en": "Closed engagements without a review could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Les retours d'expérience n'ont pas pu être chargés.",
+      "en": "The lessons-learned reviews could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Missions clôturées sans retour d'expérience",
+      "en": "Closed engagements without a lessons-learned review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Réservé au chef, au directeur de la mission ou à un associé.",
+      "en": "Reserved for the engagement manager, the engagement director or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Un retour d'expérience s'ouvre automatiquement à la clôture d'une mission : clôturez une mission pour en voir apparaître un ici.",
+      "en": "A lessons-learned review opens automatically when an engagement is closed: close an engagement to see one appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Un retour d'expérience s'ouvre automatiquement à la clôture d'une mission ; pour une mission clôturée avant cette fonction, ouvrez-le depuis la liste ci-dessous.",
+      "en": "A lessons-learned review opens automatically when an engagement is closed; for an engagement closed before this feature, open it from the list below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/retours/page.tsx"]
+    },
+    {
+      "fr": "Validé",
+      "en": "Approved",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/retours/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/lib/avancement.ts",
+        "apps/web/src/lib/portail-jalons.ts"
+      ]
+    },
+    {
+      "fr": "Chargement du copilote…",
+      "en": "Loading the copilot…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/copilote/loading.tsx"]
+    },
+    {
+      "fr": "Copilote",
+      "en": "Copilot",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/copilote/page.tsx",
+        "apps/web/src/components/copilote/Copilote.tsx"
+      ]
+    },
+    {
+      "fr": "Posez vos questions en français : le copilote répond dans vos droits et propose, sans jamais les effectuer seul, les actions que vous confirmez.",
+      "en": "Ask your questions in plain language: the copilot answers within your permissions and proposes, without ever carrying them out alone, the actions you confirm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/copilote/page.tsx"]
+    },
+    {
+      "fr": "; motif :",
+      "en": "; reason:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Ajouter un fait",
+      "en": "Add a fact",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx"
+      ]
+    },
+    {
+      "fr": "Ajoutez les faits datés et sourcés connus du client : effectif, actionnariat, marchés…",
+      "en": "Add the dated, sourced facts known about the client: headcount, shareholding, markets…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Aucun fait dans ce dossier.",
+      "en": "No facts in this file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Dossier",
+      "en": "File",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/components/redressement/TableauPortefeuille.tsx"
+      ]
+    },
+    {
+      "fr": "Fait",
+      "en": "Fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Faits",
+      "en": "Facts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Faits du dossier",
+      "en": "File facts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Historique d'un fait",
+      "en": "History of a fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Les faits du dossier n'ont pas pu être chargés.",
+      "en": "The file facts could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "Valeur",
+      "en": "Value",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
+        "apps/web/src/app/(app)/temps/corrections/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/components/redressement/CovenantsTableau.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx",
+        "apps/web/src/components/redressement/TableauIndicateurs.tsx"
+      ]
+    },
+    {
+      "fr": "au",
+      "en": "on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "enregistré le",
+      "en": "recorded on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx"]
+    },
+    {
+      "fr": "par",
+      "en": "by",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": " automatiquement (contrôles passés)",
+      "en": " automatically (checks passed)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Accepté",
+      "en": "Accepted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Clôture au",
+      "en": "Closing on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Contrôles du moteur",
+      "en": "Engine checks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Décision",
+      "en": "Decision",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx",
+        "apps/web/src/components/qualite/FormulaireAcceptation.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Finances du client",
+      "en": "Client finances",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"
+      ]
+    },
+    {
+      "fr": "Importé par",
+      "en": "Imported by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "L'état financier n'a pas pu être chargé.",
+      "en": "The financial statement could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Lignes de l'état {0}",
+      "en": "Lines of the {0} statement",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Lignes et références",
+      "en": "Lines and references",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Lu par reconnaissance de caractères",
+      "en": "Read by character recognition",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Motif",
+      "en": "Reason",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/ActionsEncaissement.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/app/(app)/temps/corrections/page.tsx",
+        "apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx",
+        "apps/web/src/components/agents/FormulairesAgents.tsx",
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/dossier/FormulaireParticipation.tsx",
+        "apps/web/src/components/dossier/HistoriqueParticipations.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireVerdict.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueModele.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/kpi/FormulaireCible.tsx",
+        "apps/web/src/components/kpi/HistoriqueCibles.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/notation/FormulaireAjustement.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/qualite/FormulaireAcceptation.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Poste",
+      "en": "Line item",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/components/ingestion/CorrectionsOcr.tsx",
+        "apps/web/src/components/plan/TableauEtat.tsx"
+      ]
+    },
+    {
+      "fr": "Rejeté",
+      "en": "Rejected",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx"
+      ]
+    },
+    {
+      "fr": "Revue de l'état",
+      "en": "Statement review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Revue nécessaire",
+      "en": "Review required",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Tous les contrôles passent",
+      "en": "All checks pass",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Un état plus récent du même exercice l'a remplacé ; il reste consultable pour l'historique.",
+      "en": "A more recent statement for the same fiscal year has replaced it; it remains available for the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Voir le document importé",
+      "en": "View the imported document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "dans",
+      "en": "in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "empreinte",
+      "en": "fingerprint",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/qualite/FroideVerification.tsx"
+      ]
+    },
+    {
+      "fr": "fichier",
+      "en": "file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "le",
+      "en": "on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/notation-augmentee/CotationCas.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/components/redressement/FilNegociation.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "sans nom",
+      "en": "unnamed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Équilibre du bilan et cohérence du résultat vérifiés : état accepté automatiquement.",
+      "en": "Balance sheet balance and result consistency verified: statement accepted automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "État financier",
+      "en": "Financial statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "État remplacé",
+      "en": "Statement replaced",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "États financiers {0}",
+      "en": "Financial statements {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement du document…",
+      "en": "Loading the document…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/loading.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/loading.tsx"
+      ]
+    },
+    {
+      "fr": "Document importé",
+      "en": "Imported document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Erreur inconnue.",
+      "en": "Unknown error.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La lecture a échoué",
+      "en": "Reading failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le document est lu en arrière-plan. Actualisez la page pour suivre l'avancement.",
+      "en": "The document is being read in the background. Refresh the page to follow progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Le document n'a pas pu être chargé.",
+      "en": "The document could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Lecture en cours",
+      "en": "Reading in progress",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Méthode de lecture",
+      "en": "Reading method",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ouvrir l'état financier créé",
+      "en": "Open the financial statement created",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Pages lues",
+      "en": "Pages read",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Résultat",
+      "en": "Result",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx",
+        "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Terminé le",
+      "en": "Completed on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "importé par",
+      "en": "imported by",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/documents/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun état financier ingéré.",
+      "en": "No financial statement ingested.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Classeur ou CSV au gabarit à colonnes fixes. Un nouvel état du même exercice remplace l'état courant (l'historique reste consultable).",
+      "en": "Workbook or CSV using the fixed-column template. A new statement for the same fiscal year replaces the current one (the history remains available).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Clôture",
+      "en": "Closing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Contrôles",
+      "en": "Checks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Documents importés",
+      "en": "Imported documents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx"
+      ]
+    },
+    {
+      "fr": "Exercice",
+      "en": "Fiscal year",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx",
+        "apps/web/src/components/dossier/ImportEtatDocument.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
+        "apps/web/src/components/redressement/TableauRatios.tsx"
+      ]
+    },
+    {
+      "fr": "Importer un état financier",
+      "en": "Import a financial statement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx"
+      ]
+    },
+    {
+      "fr": "Importer un état financier depuis un PDF ou un classeur",
+      "en": "Import a financial statement from a PDF or workbook",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Les documents importés n'ont pas pu être chargés.",
+      "en": "The imported documents could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Les états financiers n'ont pas pu être chargés.",
+      "en": "The financial statements could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Origine",
+      "en": "Origin",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
+        "apps/web/src/app/(app)/parametres/notation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rapport d'état financier",
+      "en": "Financial statement report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Total actif",
+      "en": "Total assets",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Tous passés",
+      "en": "All passed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Un état dont des contrôles échouent, ou qui ne peut pas être contrôlé entièrement, n'est jamais accepté automatiquement : ouvrez-le pour l'accepter (avec un motif) ou le rejeter.",
+      "en": "A statement with failed checks, or one that cannot be fully checked, is never accepted automatically: open it to accept it (with a reason) or reject it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "{0} écart(s), {1} non vérifiable(s)",
+      "en": "{0} gap(s), {1} not verifiable",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "{0} état(s) en revue",
+      "en": "{0} statement(s) under review",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "États financiers",
+      "en": "Financial statements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "États financiers du client",
+      "en": "Client financial statements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx"]
+    },
+    {
+      "fr": "Aucun événement à afficher.",
+      "en": "No events to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx"]
+    },
+    {
+      "fr": "Frise du client",
+      "en": "Client timeline",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx"]
+    },
+    {
+      "fr": "La frise n'a pas pu être chargée.",
+      "en": "The timeline could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx"]
+    },
+    {
+      "fr": "Missions, notations publiées, décisions et alertes du client apparaîtront ici.",
+      "en": "The client's engagements, published ratings, decisions and alerts will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx"]
+    },
+    {
+      "fr": "Seuls les 200 événements les plus récents sont affichés ; l'export du dossier les reprend.",
+      "en": "Only the 200 most recent events are shown; the file export includes them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/frise/page.tsx"]
+    },
+    {
+      "fr": "Chargement du groupe…",
+      "en": "Loading the group…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/loading.tsx"]
+    },
+    {
+      "fr": " (affichée)",
+      "en": " (shown)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Afficher",
+      "en": "Show",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx",
+        "apps/web/src/app/(app)/facturation/creances/page.tsx",
+        "apps/web/src/app/(app)/finance/rentabilite/page.tsx",
+        "apps/web/src/app/(app)/indicateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx",
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
+        "apps/web/src/components/temps/NavigationSemaine.tsx"
+      ]
+    },
+    {
+      "fr": "Choisir la date et l'exercice",
+      "en": "Choose the date and fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Groupe du dossier",
+      "en": "File group",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Le groupe du dossier n'a pas pu être chargé.",
+      "en": "The file group could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Par défaut : le plus récent exercice accepté.",
+      "en": "Default: the most recent accepted fiscal year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Point de départ de la lecture",
+      "en": "Starting point of the reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Saisir une participation",
+      "en": "Enter a holding",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx",
+        "apps/web/src/components/dossier/FormulaireParticipation.tsx"
+      ]
+    },
+    {
+      "fr": "Situation affichée",
+      "en": "Situation shown",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "Situation au",
+      "en": "Situation as of",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "aucun exercice de référence",
+      "en": "no reference fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx"]
+    },
+    {
+      "fr": "exercice",
+      "en": "fiscal year",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/groupe/page.tsx",
+        "apps/web/src/components/dossier/ConsolidationGroupe.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement du dossier…",
+      "en": "Loading the file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Analyses indicatives : la fiabilité des données du client appelle la prudence.",
+      "en": "Indicative analyses: the reliability of the client's data calls for caution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun facteur renseigné : la fiabilité des comptes et la part de l'informel modulent les analyses.",
+      "en": "No factor entered: the reliability of the accounts and the share of informal activity adjust the analyses.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun fait confirmé pour l'instant.",
+      "en": "No confirmed fact yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chaque fait est daté, sourcé et confirmé par un membre de l'équipe.",
+      "en": "Each fact is dated, sourced and confirmed by a team member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Dossier client",
+      "en": "Client file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Dossiers clients",
+      "en": "Client files",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/components/dossier/EnteteDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Détail",
+      "en": "Details",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Exporter (JSON)",
+      "en": "Export (JSON)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Exporter (ZIP)",
+      "en": "Export (ZIP)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Extrait par l'IA",
+      "en": "Extracted by AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Facteur",
+      "en": "Factor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx"
+      ]
+    },
+    {
+      "fr": "Facteurs de contexte",
+      "en": "Context factors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"
+      ]
+    },
+    {
+      "fr": "Facteurs de contexte en vigueur",
+      "en": "Context factors in force",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Faits à confirmer ({0})",
+      "en": "Facts to confirm ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Finances multi-exercices",
+      "en": "Multi-year finances",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Importer et revoir",
+      "en": "Import and review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le dossier n'a pas pu être chargé.",
+      "en": "The file could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Profil de l'entreprise",
+      "en": "Company profile",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Renseigner un facteur",
+      "en": "Set a factor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Tous les faits",
+      "en": "All facts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "fiabilité",
+      "en": "reliability",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/components/preuves/CitationsLivrable.tsx",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "proposé par",
+      "en": "proposed by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "États financiers courants",
+      "en": "Current financial statements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "écart(s)",
+      "en": "gap(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des dossiers clients…",
+      "en": "Loading client files…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/loading.tsx"]
+    },
+    {
+      "fr": "Aucun dossier ne correspond à votre recherche.",
+      "en": "No file matches your search.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Aucun dossier visible.",
+      "en": "No visible file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Ce que le cabinet sait de chaque client : faits datés et sourcés, finances contrôlées, fiabilité, frise.",
+      "en": "What the firm knows about each client: dated, sourced facts, checked finances, reliability, timeline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Dernier fait",
+      "en": "Latest fact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Faits à confirmer",
+      "en": "Facts to confirm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "La liste des dossiers n'a pas pu être chargée.",
+      "en": "The list of files could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pagination des dossiers",
+      "en": "Files pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Raison sociale ou secteur.",
+      "en": "Company name or sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Rechercher un dossier",
+      "en": "Search for a file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Un dossier s'ouvre pour chaque client dont vous voyez au moins une mission.",
+      "en": "A file is opened for each client for which you see at least one engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "États en revue",
+      "en": "Statements under review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/dossiers/page.tsx"]
+    },
+    {
+      "fr": "Actions",
+      "en": "Actions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/ActionsEncaissement.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/components/appels-offres/VeilleResultats.tsx"
+      ]
+    },
+    {
+      "fr": "Actions sensibles",
+      "en": "Sensitive actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Annuler par un avoir",
+      "en": "Cancel by credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Annuler par un avoir total",
+      "en": "Cancel by full credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Appliquer la retenue ({0})",
+      "en": "Apply the withholding ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Approbation…",
+      "en": "Approving…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Approuver",
+      "en": "Approve",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Confirmer que la facture a été envoyée au client ? Cette mention ne s'annule pas.",
+      "en": "Confirm that the invoice was sent to the client? This mark cannot be undone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Créer l'avoir (brouillon)",
+      "en": "Create the credit note (draft)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Délai de paiement (jours)",
+      "en": "Payment term (days)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer et recalculer",
+      "en": "Save and recalculate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"
+      ]
+    },
+    {
+      "fr": "Facture approuvée.",
+      "en": "Invoice approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Facture marquée comme envoyée.",
+      "en": "Invoice marked as sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Facture soumise à approbation.",
+      "en": "Invoice submitted for approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Facture émise : numéro définitif attribué.",
+      "en": "Invoice issued: final number assigned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "La facture revient en brouillon ; le motif est affiché à son auteur.",
+      "en": "The invoice goes back to draft; the reason is shown to its author.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Le rejet renvoie la facture en brouillon avec votre motif.",
+      "en": "Rejecting sends the invoice back to draft with your reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Marquer comme envoyée",
+      "en": "Mark as sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Objet",
+      "en": "Subject",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx"
+      ]
+    },
+    {
+      "fr": "Objet, remise, retenue et délai",
+      "en": "Subject, discount, withholding and payment terms",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Oui, marquer envoyée",
+      "en": "Yes, mark as sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Oui, émettre",
+      "en": "Yes, issue",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Recalcul…",
+      "en": "Recalculating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"
+      ]
+    },
+    {
+      "fr": "Rejeter",
+      "en": "Reject",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
+        "apps/web/src/components/canaux/ActionsSaisieKpi.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx",
+        "apps/web/src/components/dossier/DecisionEtat.tsx",
+        "apps/web/src/components/due-diligence/ValidationDecision.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/transcriptions/ActionsTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Rejeter la facture",
+      "en": "Reject the invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Remise globale",
+      "en": "Overall discount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Soumettre à approbation",
+      "en": "Submit for approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Soumission…",
+      "en": "Submitting…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx"
+      ]
+    },
+    {
+      "fr": "Supprimer ce brouillon ? Ses échéances et débours redeviennent facturables.",
+      "en": "Delete this draft? Its due dates and expenses become invoiceable again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Supprimer le brouillon",
+      "en": "Delete the draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Un avoir annule la facture émise : il se crée d'abord en brouillon.",
+      "en": "A credit note cancels the issued invoice: it is first created as a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Un avoir en brouillon reprend toute la facture. À son émission, la facture est annulée et ses échéances et débours redeviennent facturables.",
+      "en": "A draft credit note covers the whole invoice. When it is issued, the invoice is cancelled and its due dates and expenses become invoiceable again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Émettre cette facture ? Elle reçoit son numéro définitif et ne pourra plus être modifiée : seule une annulation par avoir sera possible.",
+      "en": "Issue this invoice? It receives its final number and can no longer be edited: only a cancellation by credit note will be possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Émettre la facture",
+      "en": "Issue the invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": "Émission…",
+      "en": "Issuing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx"]
+    },
+    {
+      "fr": " (dont globale : {0})",
+      "en": " (including overall: {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Aucune",
+      "en": "None",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/connaissances/EfficaciteFormulaires.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/plan/VersionsModele.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx",
+        "apps/web/src/components/services-candidats/CarteService.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/lib/plan-modele-scenarios.ts"
+      ]
+    },
+    {
+      "fr": "Aucune ligne.",
+      "en": "No lines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Désignation",
+      "en": "Description",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "En montant ({0})",
+      "en": "As an amount ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "En pourcentage",
+      "en": "As a percentage",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Lignes de l'avoir",
+      "en": "Credit note lines",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Lignes de la facture",
+      "en": "Invoice lines",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Modifier la ligne {0}",
+      "en": "Edit line {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Modifier la ligne « {0} »",
+      "en": "Edit line \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Montant HT",
+      "en": "Amount excl. VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Net à payer",
+      "en": "Net payable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/page.tsx"
+      ]
+    },
+    {
+      "fr": "Prix unitaire HT",
+      "en": "Unit price excl. VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Quantité",
+      "en": "Quantity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx"
+      ]
+    },
+    {
+      "fr": "Remise",
+      "en": "Discount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Remises",
+      "en": "Discounts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "TVA",
+      "en": "VAT",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "TVA {0} sur {1}",
+      "en": "VAT {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Taux de TVA",
+      "en": "VAT rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Total HT",
+      "en": "Total excl. VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Total TTC",
+      "en": "Total incl. VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Total TVA",
+      "en": "Total VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Total brut HT",
+      "en": "Gross total excl. VAT",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx"]
+    },
+    {
+      "fr": "Aucun",
+      "en": "None",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/mes-taches/FormulaireTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Aucun encaissement imputé pour l'instant.",
+      "en": "No payment allocated yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Aucune relance pour cette facture.",
+      "en": "No reminders for this invoice.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Automatique",
+      "en": "Automatic",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Date",
+      "en": "Date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Déclenchement",
+      "en": "Triggered",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "E-mail au client",
+      "en": "Email to client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Encaissements imputés sur la facture",
+      "en": "Payments received allocated to the invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Encaissé",
+      "en": "Received",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Enregistrée le",
+      "en": "Recorded on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Envoyé",
+      "en": "Sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Historique des relances",
+      "en": "Reminder history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "La situation de paiement est suivie dès l'émission.",
+      "en": "The payment status is tracked from issuance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Manuelle",
+      "en": "Manual",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Moyen",
+      "en": "Method",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Niveau",
+      "en": "Level",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/dossier/ArbreGroupe.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/rapports/ListeRapports.tsx"
+      ]
+    },
+    {
+      "fr": "Paiement et relances",
+      "en": "Payment and reminders",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Préparé, non envoyé",
+      "en": "Prepared, not sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Reste à payer",
+      "en": "Balance due",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/creances/page.tsx"
+      ]
+    },
+    {
+      "fr": "Retard",
+      "en": "Delay",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "Situation de paiement",
+      "en": "Payment status",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx"]
+    },
+    {
+      "fr": "j",
+      "en": "d",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/temps/ActionsFeuille.tsx",
+        "apps/web/src/components/finance/BadgePaiement.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer une relance et envoyer l'e-mail de relance au contact principal du client ?",
+      "en": "Record a reminder and send the reminder email to the client's main contact?",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Enregistrer une relance sans e-mail au client (à transmettre par vos soins) ?",
+      "en": "Record a reminder without emailing the client (you will forward it yourself)?",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Envoyer l'e-mail de relance au contact du client",
+      "en": "Send the reminder email to the client's contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Message ajouté à la relance (facultatif)",
+      "en": "Message added to the reminder (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Mise à jour…",
+      "en": "Updating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx",
+        "apps/web/src/app/(app)/facturation/creances/ParametresRelances.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, relancer",
+      "en": "Yes, send reminder",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relance enregistrée ; l'e-mail part au contact du client.",
+      "en": "Reminder recorded; the email is going to the client's contact.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relance enregistrée dans l'historique.",
+      "en": "Reminder recorded in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relance impossible",
+      "en": "Reminder not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relancer",
+      "en": "Send reminder",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relancer le client",
+      "en": "Send the client a reminder",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Relance…",
+      "en": "Sending reminder…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": "Sinon, la relance est seulement enregistrée dans l'historique.",
+      "en": "Otherwise, the reminder is only recorded in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/RelanceManuelle.tsx"]
+    },
+    {
+      "fr": " (nouvel onglet)",
+      "en": " (new tab)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aperçu imprimable produit par le serveur (mentions légales, lignes et totaux). Il s'ouvre dans un nouvel onglet ; utilisez l'impression du navigateur pour l'enregistrer en PDF.",
+      "en": "Printable preview produced by the server (legal mentions, lines and totals). It opens in a new tab; use your browser's print function to save it as a PDF.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Approbation par {0} (seuil calculé sur le montant).",
+      "en": "Approval by {0} (threshold computed on the amount).",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Attribué à l'émission",
+      "en": "Assigned at issuance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Document",
+      "en": "Document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx",
+        "apps/web/src/components/portail-gestion/Partages.tsx"
+      ]
+    },
+    {
+      "fr": "En attente d'approbation",
+      "en": "Pending approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Envoyée",
+      "en": "Sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Facturation",
+      "en": "Billing",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Facture",
+      "en": "Invoice",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/creances/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/ImputationsFactures.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/page.tsx",
+        "apps/web/src/lib/portail.ts"
+      ]
+    },
+    {
+      "fr": "Facture annulée par un avoir",
+      "en": "Invoice cancelled by a credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Facture d'origine",
+      "en": "Original invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Facture rejetée lors de l'approbation",
+      "en": "Invoice rejected during approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Fixée à l'émission ({0} jours après)",
+      "en": "Set at issuance ({0} days after)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Informations",
+      "en": "Information",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La facture n'a pas pu être chargée.",
+      "en": "The invoice could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/facturation/[id]/page.tsx"]
+    }
+  ]
+}

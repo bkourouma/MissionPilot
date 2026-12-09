@@ -1,4 +1,5 @@
 import { z } from "zod";
+import type { Langue } from "./langue";
 
 /*
  * Modèle des rôles (SOC-02, SOC-09).
@@ -91,8 +92,8 @@ export const ROLE_LIBELLES_EN: Record<Role, string> = {
 };
 
 /** Libellé d'un rôle dans la langue de l'interface. */
-export function libelleRole(role: Role, langue: "fr" | "en" = "fr"): string {
-  return (langue === "en" ? ROLE_LIBELLES_EN : ROLE_LIBELLES)[role];
+export function libelleRole(role: Role, langue: Langue = "fr"): string {
+  return (langue !== "fr" ? ROLE_LIBELLES_EN : ROLE_LIBELLES)[role];
 }
 
 /** Droits fins, nommés par capacité plutôt que par écran. */

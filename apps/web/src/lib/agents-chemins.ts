@@ -28,7 +28,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageAgents(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue === "en" ? MESSAGES_EN : MESSAGES;
+  const messages = langue !== "fr" ? MESSAGES_EN : MESSAGES;
   if (e instanceof ErreurApi && messages[e.code]) return messages[e.code] as string;
   // Action réservée (associé, décideur d'une exécution) : le message de l'API dit à qui.
   if (e instanceof ErreurApi && e.code === "ACTION_RESERVEE") return e.message;

@@ -28,7 +28,7 @@ import { exigerPermission } from "../../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Team members" : "Collaborateurs" };
+  return { title: langue !== "fr" ? "Team members" : "Collaborateurs" };
 }
 
 export default async function PageCollaborateurs({
@@ -38,7 +38,7 @@ export default async function PageCollaborateurs({
 }) {
   const { utilisateur } = await exigerPermission("collaborateurs.lire");
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const droits = droitsReferentiel(utilisateur.roles);
   const brut = await searchParams;
   const params = lireParametresListe(brut);

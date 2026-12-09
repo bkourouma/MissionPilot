@@ -59,7 +59,7 @@ const STATUT_TACHE_EN: Record<StatutTacheCollaboration, string> = {
 
 /** Libellé d'un statut de tâche dans la langue de l'interface. */
 export const libelleStatutTache = (s: StatutTacheCollaboration, langue: Langue = "fr"): string =>
-  langue === "en" ? STATUT_TACHE_EN[s] : STATUT_TACHE[s].libelle;
+  langue !== "fr" ? STATUT_TACHE_EN[s] : STATUT_TACHE[s].libelle;
 
 export const optionsStatutsTache = (langue: Langue = "fr") =>
   STATUTS_TACHE_COLLABORATION.map((s) => ({ valeur: s, libelle: libelleStatutTache(s, langue) }));
@@ -89,7 +89,7 @@ export const ENTITE_LIBELLES_EN: Record<TypeEntiteCollaboration, string> = {
 
 /** Libellé d'un type d'élément lié dans la langue de l'interface. */
 export const libelleEntite = (type: TypeEntiteCollaboration, langue: Langue = "fr"): string =>
-  langue === "en" ? ENTITE_LIBELLES_EN[type] : ENTITE_LIBELLES[type];
+  langue !== "fr" ? ENTITE_LIBELLES_EN[type] : ENTITE_LIBELLES[type];
 
 export const ENTITE_ICONES: Record<TypeEntiteCollaboration, NomIcone> = {
   mission: "dossier",
@@ -168,7 +168,7 @@ export function transitionsStatut(
   s: StatutTacheCollaboration,
   langue: Langue = "fr",
 ): { cible: StatutTacheCollaboration; libelle: string }[] {
-  if (langue === "en") {
+  if (langue !== "fr") {
     switch (s) {
       case "a_faire":
         return [
@@ -298,7 +298,7 @@ export function validerTache(
   s: SaisieTache,
   langue: Langue = "fr",
 ): Resultat<ChargeTache, ChampTache> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const erreurs: Partial<Record<ChampTache, string>> = {};
   const titre = s.titre.trim();
   if (titre === "") erreurs.titre = t("Donnez un titre à la tâche.", "Give the task a title.");
@@ -367,7 +367,7 @@ export function pastilleTaches(ouvertes: number | null): string | null {
 
 export function libellePastilleTaches(ouvertes: number | null, langue: Langue = "fr"): string {
   if (ouvertes === null || ouvertes <= 0) return "";
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (ouvertes > 9) return "more than 9 open tasks";
     return ouvertes === 1 ? "1 open task" : `${ouvertes} open tasks`;
   }

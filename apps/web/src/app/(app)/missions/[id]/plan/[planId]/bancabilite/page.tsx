@@ -107,7 +107,7 @@ export default async function PageBancabilitePlan({
     ),
   }));
   const lignesFinancement: LigneFinancement[] = LIGNES_PLAN_FINANCEMENT.map((l) => ({
-    libelle: langue === "en" ? l.libelleEn : l.libelle,
+    libelle: langue !== "fr" ? l.libelleEn : l.libelle,
     ...Object.fromEntries(
       d.plan_financement.map((p) => [
         String(p.exercice),

@@ -28,7 +28,7 @@ export interface GraphiqueSerieKpiProps {
 function Repere({ p, langue }: { p: PointSerie; langue: Langue }) {
   const forme = formeRepere(p.statut);
   const classe = `mp-kpi-serie__repere mp-kpi-serie__repere--${p.statut}${p.close ? "" : " mp-kpi-serie__repere--en-cours"}`;
-  const titre = `${libellePeriode(p.periode, langue)}${p.close ? "" : langue === "en" ? " (current)" : " (en cours)"} : ${p.valeur.toLocaleString(LOCALES_INTL[langue], { maximumFractionDigits: 6 })}, ${libelleStatutKpi(p.statut, langue).libelle}`;
+  const titre = `${libellePeriode(p.periode, langue)}${p.close ? "" : langue !== "fr" ? " (current)" : " (en cours)"} : ${p.valeur.toLocaleString(LOCALES_INTL[langue], { maximumFractionDigits: 6 })}, ${libelleStatutKpi(p.statut, langue).libelle}`;
   const contenu = <title>{titre}</title>;
   if (forme === "rond") {
     return (

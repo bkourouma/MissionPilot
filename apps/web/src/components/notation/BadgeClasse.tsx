@@ -13,7 +13,7 @@ export interface BadgeClasseProps {
  */
 export async function BadgeClasse({ classe, grand = false }: BadgeClasseProps) {
   const langue = await obtenirLangue();
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!estClasse(classe)) {
     return <span className="mp-badge mp-badge--neutre">{en ? "Not rated" : "Non notable"}</span>;
   }

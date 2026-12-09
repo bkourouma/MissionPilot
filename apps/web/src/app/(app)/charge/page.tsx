@@ -32,11 +32,11 @@ import { exigerPermission } from "../../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Workload" : "Plan de charge" };
+  return { title: langue !== "fr" ? "Workload" : "Plan de charge" };
 }
 
 function Cellule({ c, nom, langue }: { c: CelluleCharge; nom: string; langue: Langue }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const etat = presentationEtatCharge(c.etat, langue);
   const description = en
     ? `${nom}, week of ${libelleDateCourte(c.semaine, langue)}: ${formaterJours(c.jours_affectes, langue)} assigned for ${formaterJours(c.capacite, langue)} of capacity, ${c.taux_occupation === null ? "rate cannot be calculated" : `utilization rate ${formaterPourcentage(c.taux_occupation, 0, langue)}`}, ${etat.libelle.toLowerCase()}.`
@@ -65,7 +65,7 @@ export default async function PagePlanDeCharge({
 }) {
   const { utilisateur } = await exigerPermission("charge.lire");
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
   const f = lireFiltresPlan(await searchParams);
   const lundi = lundiDe(aujourdhuiIso());
   const requete = requetePlan(f, lundi);
@@ -278,7 +278,7 @@ export default async function PagePlanDeCharge({
 
 /** Légende : chaque état avec son icône, son texte et, quand on les connaît, son seuil de taux. */
 function Legende({ langue, seuils }: { langue: Langue; seuils: PlanDeCharge["seuils"] | null }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const regle = (e: keyof typeof ETAT_CHARGE): string | null => {
     if (!seuils) return null;
     if (e === "surcharge") {
@@ -326,7 +326,7 @@ function Legende({ langue, seuils }: { langue: Langue; seuils: PlanDeCharge["seu
 
 /** Grand écran : tableau collaborateurs × semaines, première colonne figée, défilement maîtrisé. */
 function GrillePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return (
     <div
       className="mp-charge mp-charge--grille"
@@ -383,7 +383,7 @@ function GrillePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
 
 /** Téléphone : une fiche par collaborateur, une ligne par semaine (aucun défilement horizontal). */
 function ListePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   return (
     <ul
       className="mp-charge mp-charge--liste mp-liste-cartes"

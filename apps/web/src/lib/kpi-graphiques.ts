@@ -85,9 +85,16 @@ export function echelle(valeurs: readonly number[], intervalles = 4): number[] {
   return Array.from({ length: n + 1 }, (_, i) => net(debut + i * pas));
 }
 
+const compactEn = new Intl.NumberFormat(LOCALES_INTL.en, {
+  notation: "compact",
+  maximumFractionDigits: 1,
+});
+// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
 const compactParLangue: Record<Langue, Intl.NumberFormat> = {
   fr: new Intl.NumberFormat(LOCALES_INTL.fr, { notation: "compact", maximumFractionDigits: 1 }),
-  en: new Intl.NumberFormat(LOCALES_INTL.en, { notation: "compact", maximumFractionDigits: 1 }),
+  en: compactEn,
+  es: compactEn,
+  ar: compactEn,
 };
 
 function trait(points: readonly { x: number; y: number }[]): string {

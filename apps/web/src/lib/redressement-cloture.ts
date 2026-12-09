@@ -165,17 +165,17 @@ const RATIO_EN: Record<string, string> = {
 };
 
 export const libelleStatutCloture = (s: RedStatutCloture, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_CLOTURE_EN[s] ?? s) : (RED_STATUT_CLOTURE_LIBELLES[s] ?? s);
+  langue !== "fr" ? (STATUT_CLOTURE_EN[s] ?? s) : (RED_STATUT_CLOTURE_LIBELLES[s] ?? s);
 export const libelleEvolution = (e: RedEvolutionCloture, langue: Langue = "fr") =>
-  langue === "en" ? (EVOLUTION_EN[e] ?? e) : (RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e);
+  langue !== "fr" ? (EVOLUTION_EN[e] ?? e) : (RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e);
 export const libelleChangementClasse = (c: RedChangementClasse, langue: Langue = "fr") =>
-  langue === "en" ? (CHANGEMENT_CLASSE_EN[c] ?? c) : (RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c);
+  langue !== "fr" ? (CHANGEMENT_CLASSE_EN[c] ?? c) : (RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c);
 export const libelleStatutReNotation = (s: RedStatutReNotation, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_RENOTATION_EN[s] ?? s) : (RED_STATUT_RENOTATION_LIBELLES[s] ?? s);
+  langue !== "fr" ? (STATUT_RENOTATION_EN[s] ?? s) : (RED_STATUT_RENOTATION_LIBELLES[s] ?? s);
 
 /** Libellé d'un code de contrôle (repli : le code lui-même). */
 export function libelleControle(code: string, langue: Langue = "fr"): string {
-  if (langue === "en") return CONTROLES_EN[code] ?? code;
+  if (langue !== "fr") return CONTROLES_EN[code] ?? code;
   return RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code;
 }
 
@@ -209,7 +209,7 @@ export function formaterVariationPoints(
   langue: Langue = "fr",
 ): string {
   if (typeof n !== "number" || !Number.isFinite(n)) return VALEUR_ABSENTE;
-  const unite = langue === "en" || Math.abs(n) > 1 ? "points" : "point";
+  const unite = langue !== "fr" || Math.abs(n) > 1 ? "points" : "point";
   return `${formaterVariationEntier(n, langue)} ${unite}`;
 }
 
@@ -227,7 +227,7 @@ export function formaterVariationRatio(
   const forme = FORME_RATIO[cle];
   if (forme === "jours") {
     const plusieurs = Math.abs(variation) > 1;
-    const unite = langue === "en" ? (plusieurs ? "days" : "day") : plusieurs ? "jours" : "jour";
+    const unite = langue !== "fr" ? (plusieurs ? "days" : "day") : plusieurs ? "jours" : "jour";
     return `${avecSigne(formaterNombre(variation, 0, langue), variation)} ${unite}`;
   }
   if (forme === "pourcentage") {
@@ -237,7 +237,7 @@ export function formaterVariationRatio(
 }
 
 export const libelleRatioCloture = (cle: RedCleRatio, langue: Langue = "fr") =>
-  langue === "en" ? (RATIO_EN[cle] ?? cle) : (RED_RATIO_LIBELLES[cle] ?? cle);
+  langue !== "fr" ? (RATIO_EN[cle] ?? cle) : (RED_RATIO_LIBELLES[cle] ?? cle);
 
 /** Montant signé en unités mineures : « +1 500 000 FCFA ». */
 export function formaterVariationMontant(
@@ -262,13 +262,13 @@ export function formaterEcartDixiemes(d: number | null | undefined, langue: Lang
 
 /** « Semaine 4 » ou « Aucune » pour la première semaine de tension. */
 export function libelleSemaineTension(s: number | null | undefined, langue: Langue = "fr"): string {
-  if (langue === "en") return typeof s === "number" ? `week ${s}` : "none";
+  if (langue !== "fr") return typeof s === "number" ? `week ${s}` : "none";
   return typeof s === "number" ? `semaine ${s}` : "aucune";
 }
 
 /** « 3 sur 8 » : décompte déjà calculé par le serveur. */
 export const libelleSurTotal = (n: number, total: number, langue: Langue = "fr") =>
-  `${formaterNombre(n, 0, langue)} ${langue === "en" ? "of" : "sur"} ${formaterNombre(total, 0, langue)}`;
+  `${formaterNombre(n, 0, langue)} ${langue !== "fr" ? "of" : "sur"} ${formaterNombre(total, 0, langue)}`;
 
 // --- Messages d'erreur ------------------------------------------------------------------------------
 
@@ -283,7 +283,7 @@ export function messageClotureIncomplete(
   manquants: readonly string[],
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
+  if (langue !== "fr") {
     if (manquants.length === 0)
       return "The review is incomplete: blocking checks remain to be satisfied.";
     return `The review is incomplete. Blocking checks to satisfy: ${manquants.map((m) => libelleControle(m, "en")).join("; ")}.`;

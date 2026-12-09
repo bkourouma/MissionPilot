@@ -69,7 +69,7 @@ export const MESSAGES_PILOTAGE_EN: Record<string, string> = {
 /** Message affiché pour une erreur du pilotage augmenté (message propre, sinon celui des KPI). */
 export function messagePilotage(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const propre = (langue === "en" ? MESSAGES_PILOTAGE_EN : MESSAGES_PILOTAGE)[e.code];
+    const propre = (langue !== "fr" ? MESSAGES_PILOTAGE_EN : MESSAGES_PILOTAGE)[e.code];
     if (propre) return propre;
   }
   return messageKpi(e, langue);

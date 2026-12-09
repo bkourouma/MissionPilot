@@ -109,7 +109,7 @@ export const NIVEAUX_CONFIANCE_EN: Record<
 };
 
 export const detailNiveauConfiance = (n: NiveauConfiance, langue: Langue = "fr") =>
-  (langue === "en" ? NIVEAUX_CONFIANCE_EN : NIVEAUX_CONFIANCE)[n];
+  (langue !== "fr" ? NIVEAUX_CONFIANCE_EN : NIVEAUX_CONFIANCE)[n];
 
 export const GRAVITES_CONSTAT: Record<
   ConstatPerception["gravite"],
@@ -128,7 +128,7 @@ export const GRAVITES_CONSTAT_EN: Record<
 };
 
 export const detailGraviteConstat = (g: ConstatPerception["gravite"], langue: Langue = "fr") =>
-  (langue === "en" ? GRAVITES_CONSTAT_EN : GRAVITES_CONSTAT)[g];
+  (langue !== "fr" ? GRAVITES_CONSTAT_EN : GRAVITES_CONSTAT)[g];
 
 export const SOURCES_IMPACT: Record<SourceImpact, string> = {
   contexte_semblable: "Contextes semblables (secteur et taille)",
@@ -147,7 +147,7 @@ export const SOURCES_IMPACT_EN: Record<SourceImpact, string> = {
 };
 
 export const libelleSourceImpact = (s: SourceImpact, langue: Langue = "fr") =>
-  (langue === "en" ? SOURCES_IMPACT_EN : SOURCES_IMPACT)[s];
+  (langue !== "fr" ? SOURCES_IMPACT_EN : SOURCES_IMPACT)[s];
 
 /** Ratio 0-1 affiché en pour-cent entier (« 81 % »). */
 export function formaterRatio(v: number | null | undefined): string {

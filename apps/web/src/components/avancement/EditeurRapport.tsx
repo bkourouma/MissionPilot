@@ -198,7 +198,7 @@ export function EditeurRapport({ rapport }: { rapport: RapportAvancement }) {
       setSucces(null);
       setErreur(
         r.suggestion.raison
-          ? (langue === "en" ? LIBELLES_RAISON_SUGGESTION_EN : LIBELLES_RAISON_SUGGESTION)[
+          ? (langue !== "fr" ? LIBELLES_RAISON_SUGGESTION_EN : LIBELLES_RAISON_SUGGESTION)[
               r.suggestion.raison
             ]
           : t("Aucune suggestion n'a été proposée.", "No suggestion was proposed."),

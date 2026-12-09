@@ -90,7 +90,7 @@ export function messageAo(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en"
+      return langue !== "fr"
         ? "This tender does not exist or no longer exists."
         : "Cet appel d'offres n'existe pas ou plus.";
     }

@@ -148,10 +148,10 @@ export const ROLE_APPROBATEUR_LIBELLES_EN: Record<RoleApprobateur, string> = {
 };
 
 export const libelleStatutFacture = (s: StatutFacture, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_FACTURE_LIBELLES_EN[s] : STATUT_FACTURE[s].libelle;
+  langue !== "fr" ? STATUT_FACTURE_LIBELLES_EN[s] : STATUT_FACTURE[s].libelle;
 
 export const libelleNature = (n: NatureFacture, langue: Langue = "fr") =>
-  (langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
+  (langue !== "fr" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
 
 export const optionsStatutsFacture = (langue: Langue = "fr") =>
   STATUTS_FACTURE.map((s) => ({ valeur: s, libelle: libelleStatutFacture(s, langue) }));
@@ -293,7 +293,7 @@ function refusApprobation(f: Facture, c: ContexteFacture, langue: Langue): strin
   const t = creerTraduire(langue);
   const associe = c.roles.includes("associe");
   const requis = f.role_approbateur ?? "associe";
-  const approbateur = (langue === "en" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES)[
+  const approbateur = (langue !== "fr" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES)[
     requis
   ];
   const refusRole = t(
@@ -433,7 +433,7 @@ export const MESSAGE_REMISE =
 export const MESSAGE_REMISE_EN =
   "Invalid discount: a percentage from 0 to 100, or a positive amount in the invoice currency.";
 export const messageRemise = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_REMISE_EN : MESSAGE_REMISE;
+  langue !== "fr" ? MESSAGE_REMISE_EN : MESSAGE_REMISE;
 
 export interface SaisieEnTete {
   objet: string;

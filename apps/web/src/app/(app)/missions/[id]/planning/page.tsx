@@ -21,12 +21,12 @@ import { Dependances } from "./Dependances";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Engagement schedule" : "Planning de la mission" };
+  return { title: langue !== "fr" ? "Engagement schedule" : "Planning de la mission" };
 }
 
 export default async function PagePlanning({ params }: { params: Promise<{ id: string }> }) {
   const langue = await obtenirLangue();
-  const en = langue === "en";
+  const en = langue !== "fr";
   const tr = (fr: string, e: string) => (en ? e : fr);
   const { id } = await params;
   const { utilisateur } = await exigerPermission("mission.lire");

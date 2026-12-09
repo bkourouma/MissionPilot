@@ -84,7 +84,7 @@ export interface MethodeMasquee {
 
 /** Message affiché pour une méthode (ou l’atelier) dont les agrégats sont masqués. */
 export const phraseMasque = (seuil: number | undefined, langue: Langue = "fr"): string =>
-  langue === "en"
+  langue !== "fr"
     ? `Aggregates hidden: at least ${seuil ?? 3} participants required.`
     : `Agrégats masqués : au moins ${seuil ?? 3} participants requis.`;
 

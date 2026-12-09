@@ -52,7 +52,7 @@ function refusSchema<K extends string>(
       .map(String)
       .find((p): p is K => (champs as readonly string[]).includes(p));
     erreurs[champ ?? defaut] ??=
-      langue === "en" ? MESSAGE_SAISIE_REFUSEE_EN : MESSAGE_SAISIE_REFUSEE;
+      langue !== "fr" ? MESSAGE_SAISIE_REFUSEE_EN : MESSAGE_SAISIE_REFUSEE;
   }
   return erreurs;
 }
@@ -294,7 +294,7 @@ export function validerTerminaison(
     ? { ok: true, charge: r.data }
     : {
         ok: false,
-        erreurs: { synthese: langue === "en" ? MESSAGE_SAISIE_REFUSEE_EN : MESSAGE_SAISIE_REFUSEE },
+        erreurs: { synthese: langue !== "fr" ? MESSAGE_SAISIE_REFUSEE_EN : MESSAGE_SAISIE_REFUSEE },
       };
 }
 

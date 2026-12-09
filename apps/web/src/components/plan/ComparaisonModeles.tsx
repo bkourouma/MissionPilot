@@ -176,7 +176,7 @@ export async function ResultatComparaison({
               {hypotheses.map((h) => (
                 <li key={h.chemin}>
                   {h.de !== null && h.a !== null
-                    ? `${h.libelle}${langue === "en" ? ":" : " :"} ${h.de} → ${h.a}`
+                    ? `${h.libelle}${langue !== "fr" ? ":" : " :"} ${h.de} → ${h.a}`
                     : h.libelle}
                 </li>
               ))}
@@ -211,7 +211,7 @@ export async function ResultatComparaison({
             <TableauEcarts
               key={tab.scenario}
               id={`comparaison-synthese-${tab.scenario}`}
-              titre={`${tab.titre}${langue === "en" ? ": summary" : " : synthèse"}`}
+              titre={`${tab.titre}${langue !== "fr" ? ": summary" : " : synthèse"}`}
               premiereColonne={t("Indicateur", "Indicator")}
               v1={v1}
               v2={v2}

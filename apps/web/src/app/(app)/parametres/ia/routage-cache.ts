@@ -78,7 +78,7 @@ const CRITERE_ROUTAGE_LIBELLES_EN: Record<CritereRoutageIa, string> = {
 };
 
 export const libelleCritere = (c: CritereRoutageIa, langue: Langue = "fr") =>
-  (langue === "en" ? CRITERE_ROUTAGE_LIBELLES_EN : CRITERE_ROUTAGE_LIBELLES)[c] ?? c;
+  (langue !== "fr" ? CRITERE_ROUTAGE_LIBELLES_EN : CRITERE_ROUTAGE_LIBELLES)[c] ?? c;
 
 /** Plafond de jetons de sortie lisible (« 4 000 jetons »), « — » sans sortie de texte. */
 export function libellePlafondJetons(n: number | null, langue: Langue = "fr"): string {

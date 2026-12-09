@@ -437,7 +437,7 @@ function CombinaisonsMinimales({ c, langue }: { c: CombinaisonsNotation; langue:
           annonce="aucune"
         >
           <p>
-            {langue === "en"
+            {langue !== "fr"
               ? AVERTISSEMENT_RECHERCHE_TRONQUEE_EN
               : AVERTISSEMENT_RECHERCHE_TRONQUEE}
           </p>

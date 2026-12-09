@@ -75,19 +75,19 @@ const CLASSE_RISQUE_LIBELLES_EN: Record<ClasseRisque, string> = {
 };
 
 export const libelleClasse = (c: ClasseRisque, langue: Langue = "fr") =>
-  `${c} · ${langue === "en" ? CLASSE_RISQUE_LIBELLES_EN[c] : CLASSE_RISQUE_LIBELLES[c]}`;
+  `${c} · ${langue !== "fr" ? CLASSE_RISQUE_LIBELLES_EN[c] : CLASSE_RISQUE_LIBELLES[c]}`;
 export const libelleStatutSuivi = (s: StatutSuivi, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_SUIVI_LIBELLES_EN[s] : STATUT_SUIVI_LIBELLES[s];
+  langue !== "fr" ? STATUT_SUIVI_LIBELLES_EN[s] : STATUT_SUIVI_LIBELLES[s];
 export const libelleType = (t: TypeLivrable, langue: Langue = "fr") =>
-  langue === "en" ? TYPE_LIVRABLE_LIBELLES_EN[t] : TYPE_LIVRABLE_LIBELLES[t];
+  langue !== "fr" ? TYPE_LIVRABLE_LIBELLES_EN[t] : TYPE_LIVRABLE_LIBELLES[t];
 export const libelleEtape = (e: EtapeGardeQualite, langue: Langue = "fr") =>
-  langue === "en" ? ETAPE_GARDE_LIBELLES_EN[e] : ETAPE_GARDE_LIBELLES[e];
+  langue !== "fr" ? ETAPE_GARDE_LIBELLES_EN[e] : ETAPE_GARDE_LIBELLES[e];
 export const libelleKind = (k: KindElementRevue, langue: Langue = "fr") =>
-  langue === "en" ? KIND_ELEMENT_LIBELLES_EN[k] : KIND_ELEMENT_LIBELLES[k];
+  langue !== "fr" ? KIND_ELEMENT_LIBELLES_EN[k] : KIND_ELEMENT_LIBELLES[k];
 export const libelleDecision = (d: DecisionAcceptation, langue: Langue = "fr") =>
-  langue === "en" ? DECISION_ACCEPTATION_LIBELLES_EN[d] : DECISION_ACCEPTATION_LIBELLES[d];
+  langue !== "fr" ? DECISION_ACCEPTATION_LIBELLES_EN[d] : DECISION_ACCEPTATION_LIBELLES[d];
 export const libelleNiveauRisque = (n: NiveauRisqueClient, langue: Langue = "fr") =>
-  langue === "en" ? NIVEAU_RISQUE_LIBELLES_EN[n] : NIVEAU_RISQUE_LIBELLES[n];
+  langue !== "fr" ? NIVEAU_RISQUE_LIBELLES_EN[n] : NIVEAU_RISQUE_LIBELLES[n];
 
 const FACTEURS_RISQUE_EN: Record<string, string> = {
   pays_a_risque: "Country or area at high risk",
@@ -102,7 +102,7 @@ const FACTEURS_RISQUE_EN: Record<string, string> = {
 
 /** Libellé d'un facteur de risque du client (repli : le code lui-même). */
 export function libelleFacteurRisque(code: string, langue: Langue = "fr"): string {
-  if (langue === "en") return FACTEURS_RISQUE_EN[code] ?? code;
+  if (langue !== "fr") return FACTEURS_RISQUE_EN[code] ?? code;
   return FACTEURS_RISQUE_CLIENT.find((x) => x.code === code)?.libelle ?? code;
 }
 
@@ -111,7 +111,7 @@ export function libelleVerification(
   langue: Langue = "fr",
 ): string {
   if (s === "en_attente") return creerTraduire(langue)("À vérifier", "To verify");
-  return langue === "en" ? STATUT_VERIFICATION_LIBELLES_EN[s] : STATUT_VERIFICATION_LIBELLES[s];
+  return langue !== "fr" ? STATUT_VERIFICATION_LIBELLES_EN[s] : STATUT_VERIFICATION_LIBELLES[s];
 }
 
 export function tonaliteStatutSuivi(s: StatutSuivi): TonaliteStatut {
@@ -149,7 +149,7 @@ const LIBELLES_VIOLATION: Record<CodeViolation, string> = {
 };
 
 export const libelleViolation = (v: Violation, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_VIOLATION_EN[v.code] : LIBELLES_VIOLATION[v.code]) ??
+  (langue !== "fr" ? LIBELLES_VIOLATION_EN[v.code] : LIBELLES_VIOLATION[v.code]) ??
   creerTraduire(langue)("Garde non respectée.", "Safeguard not met.");
 
 export const NATURES_CONFLIT: Record<string, string> = {
@@ -163,7 +163,7 @@ const NATURES_CONFLIT_EN: Record<string, string> = {
   concurrent: "Declared competitor",
 };
 export const libelleNatureConflit = (n: string, langue: Langue = "fr") =>
-  (langue === "en" ? NATURES_CONFLIT_EN[n] : NATURES_CONFLIT[n]) ?? n;
+  (langue !== "fr" ? NATURES_CONFLIT_EN[n] : NATURES_CONFLIT[n]) ?? n;
 
 /** « 3 sur 5 » : progression du parcours de revue (les nombres viennent de l'API). */
 export function texteParcours(p: Parcours, langue: Langue = "fr"): string {
@@ -194,7 +194,7 @@ export function empreinteCourte(e: string): string {
 export function formaterNps(nps: string | null, langue: Langue = "fr"): string {
   if (nps === null) return "—";
   const signe = nps.replace("-", "−");
-  return langue === "en" ? signe : signe.replace(".", ",");
+  return langue !== "fr" ? signe : signe.replace(".", ",");
 }
 
 // --- Erreurs ---------------------------------------------------------------------------------
@@ -225,7 +225,7 @@ export function messageQualite(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en" ? MESSAGE_INTROUVABLE_QUALITE_EN : MESSAGE_INTROUVABLE_QUALITE;
+      return langue !== "fr" ? MESSAGE_INTROUVABLE_QUALITE_EN : MESSAGE_INTROUVABLE_QUALITE;
     }
     if (e.statut === 409) return e.message;
   }

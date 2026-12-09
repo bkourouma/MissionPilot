@@ -66,7 +66,7 @@ export function lirePeriode(
 
 /** Contrôle d'une période saisie dans un formulaire : message français, ou `null` si correcte. */
 export function erreurPeriode(du: string, au: string, langue: Langue = "fr"): string | null {
-  const en = langue === "en";
+  const en = langue !== "fr";
   if (!dateValide(du) || !dateValide(au)) {
     return en
       ? "Enter two valid dates (dd/mm/yyyy)."

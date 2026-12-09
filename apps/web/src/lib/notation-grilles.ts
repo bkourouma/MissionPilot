@@ -93,8 +93,8 @@ export const ORIGINES_EN: Record<OrigineGrille, string> = {
 };
 
 export const libelleOrigine = (o: string, langue: Langue = "fr") =>
-  ((langue === "en" ? ORIGINES_EN : ORIGINES) as Record<string, string>)[o] ??
-  (langue === "en" ? "Unknown origin" : "Origine inconnue");
+  ((langue !== "fr" ? ORIGINES_EN : ORIGINES) as Record<string, string>)[o] ??
+  (langue !== "fr" ? "Unknown origin" : "Origine inconnue");
 
 export const STATUTS_GRILLE: Record<
   StatutVersionGrille,
@@ -113,8 +113,8 @@ export const STATUTS_GRILLE_EN: Record<
 };
 
 export const libelleStatutGrille = (s: string, langue: Langue = "fr") =>
-  ((langue === "en" ? STATUTS_GRILLE_EN : STATUTS_GRILLE) as Record<string, { libelle: string }>)[s]
-    ?.libelle ?? (langue === "en" ? "Unknown status" : "Statut inconnu");
+  ((langue !== "fr" ? STATUTS_GRILLE_EN : STATUTS_GRILLE) as Record<string, { libelle: string }>)[s]
+    ?.libelle ?? (langue !== "fr" ? "Unknown status" : "Statut inconnu");
 
 /** Auteur d'une version : « vous », le nom connu, sinon un libellé neutre. */
 export function nomAuteurGrille(
@@ -249,7 +249,7 @@ export function validerCreationGrille(
   if (code === "") {
     erreurs.code = t("Le code de la grille est obligatoire.", "The framework code is required.");
   } else if (!identifiantGrilleSchema.safeParse(code).success) {
-    erreurs.code = langue === "en" ? MESSAGE_CODE_GRILLE_EN : MESSAGE_CODE_GRILLE;
+    erreurs.code = langue !== "fr" ? MESSAGE_CODE_GRILLE_EN : MESSAGE_CODE_GRILLE;
   }
   const titre = s.titre.trim();
   if (titre.length > 200) {
@@ -455,7 +455,7 @@ export function contenuDepuisEdition(
   langue: Langue = "fr",
 ): Resultat<GrilleNotationDonnees, CleErreurGrille> {
   const t = creerTraduire(langue);
-  const messagePoids = langue === "en" ? MESSAGE_POIDS_EN : MESSAGE_POIDS;
+  const messagePoids = langue !== "fr" ? MESSAGE_POIDS_EN : MESSAGE_POIDS;
   const erreurs: Record<string, string> = {};
   const titre = e.titre.trim();
   const titreTrop = t(
@@ -489,7 +489,7 @@ export function contenuDepuisEdition(
     const code = s.secteur.trim();
     if (!identifiantGrilleSchema.safeParse(code).success) {
       erreurs[`secteur.${i}.code`] =
-        langue === "en" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR;
+        langue !== "fr" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR;
     } else if (codes.has(code)) {
       erreurs[`secteur.${i}.code`] = t(
         "Ce code de secteur est déjà utilisé.",
@@ -562,7 +562,7 @@ export function ajouterSecteur(
   if (!identifiantGrilleSchema.safeParse(c).success) {
     return {
       ok: false,
-      erreurs: { code: langue === "en" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR },
+      erreurs: { code: langue !== "fr" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR },
     };
   }
   if (e.secteurs.some((s) => s.secteur === c)) {

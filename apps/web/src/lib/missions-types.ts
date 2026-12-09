@@ -73,7 +73,7 @@ export const STATUT_MISSION_EN: Record<StatutMission, string> = {
 
 /** Libellé d'un statut de mission dans la langue demandée. */
 export const libelleStatutMission = (statut: StatutMission, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_MISSION_EN[statut] : STATUT_MISSION[statut].libelle;
+  langue !== "fr" ? STATUT_MISSION_EN[statut] : STATUT_MISSION[statut].libelle;
 
 export const OPTIONS_STATUTS_MISSION = STATUTS_MISSION.map((s) => ({
   valeur: s,
@@ -99,7 +99,7 @@ export const TYPE_DOCUMENT_LIBELLES_EN: Record<TypeDocument, string> = {
 
 /** Libellé d'un type de document dans la langue demandée. */
 export const libelleTypeDocument = (type: TypeDocument, langue: Langue = "fr") =>
-  langue === "en" ? TYPE_DOCUMENT_LIBELLES_EN[type] : TYPE_DOCUMENT_LIBELLES[type];
+  langue !== "fr" ? TYPE_DOCUMENT_LIBELLES_EN[type] : TYPE_DOCUMENT_LIBELLES[type];
 
 export const OPTIONS_TYPES_DOCUMENT = TYPES_DOCUMENT.map((t) => ({
   valeur: t,
