@@ -244,8 +244,10 @@ const NIVEAUX_EN: Record<NiveauAffichable, { libelle: string; explication: strin
 };
 
 /** Niveau d'un rapport (libellé, icône, tonalité, explication) dans la langue demandée. */
-export const niveauRapport = (n: NiveauAffichable, langue: Langue = "fr") =>
-  traduireValeurs(langue, NIVEAUX[n], { ...NIVEAUX[n], ...NIVEAUX_EN[n] });
+export const niveauRapport = (n: NiveauAffichable, langue: Langue = "fr") => ({
+  ...NIVEAUX[n],
+  ...traduireValeurs(langue, NIVEAUX, NIVEAUX_EN)[n],
+});
 
 export const estNiveauRapport = (v: unknown): v is NiveauAffichable =>
   typeof v === "string" && (TOUS_NIVEAUX as readonly string[]).includes(v);

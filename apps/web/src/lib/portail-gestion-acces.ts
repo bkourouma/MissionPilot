@@ -143,9 +143,9 @@ export const STATUT_UTILISATEUR_PORTAIL: Record<
   desactive: { libelle: "Accès désactivé", tonalite: "neutre" },
 };
 
-const STATUT_UTILISATEUR_PORTAIL_EN: Record<StatutUtilisateurPortail, string> = {
-  actif: "Access active",
-  desactive: "Access deactivated",
+const STATUT_UTILISATEUR_PORTAIL_EN: Record<StatutUtilisateurPortail, { libelle: string }> = {
+  actif: { libelle: "Access active" },
+  desactive: { libelle: "Access deactivated" },
 };
 
 export function statutUtilisateurPortail(
@@ -161,10 +161,12 @@ export function statutUtilisateurPortail(
       libelle: creerTraduire(langue)("Statut inconnu", "Unknown status"),
       tonalite: "neutre",
     };
-  return traduireValeurs(langue, base, {
+  return {
     ...base,
-    libelle: STATUT_UTILISATEUR_PORTAIL_EN[statut as StatutUtilisateurPortail],
-  });
+    ...traduireValeurs(langue, STATUT_UTILISATEUR_PORTAIL, STATUT_UTILISATEUR_PORTAIL_EN)[
+      statut as StatutUtilisateurPortail
+    ],
+  };
 }
 
 // --- Invitation ------------------------------------------------------------------------------

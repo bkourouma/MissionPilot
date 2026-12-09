@@ -73,13 +73,12 @@ const formateurs = (langue: Langue) => ({
     timeZone: "UTC",
   }),
 });
-const FORMATEURS_EN = formateurs("en");
-// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
+// Chaque langue a ses noms de jours et de mois (ar : chiffres latins, `LOCALES_INTL`), ADR-015.
 const FORMATEURS: Record<Langue, ReturnType<typeof formateurs>> = {
   fr: formateurs("fr"),
-  en: FORMATEURS_EN,
-  es: FORMATEURS_EN,
-  ar: FORMATEURS_EN,
+  en: formateurs("en"),
+  es: formateurs("es"),
+  ar: formateurs("ar"),
 };
 
 function versDate(date: string): Date | null {

@@ -140,8 +140,10 @@ export function presentationStatutPlan(
   statut: StatutContenuPlan,
   langue: Langue = "fr",
 ): PresentationStatutPlan {
-  const base = STATUT_CONTENU_PLAN[statut];
-  return traduireValeurs(langue, base, { ...base, ...STATUT_CONTENU_PLAN_EN[statut] });
+  return {
+    ...STATUT_CONTENU_PLAN[statut],
+    ...traduireValeurs(langue, STATUT_CONTENU_PLAN, STATUT_CONTENU_PLAN_EN)[statut],
+  };
 }
 
 export function libelleStatutContenu(statut: string, langue: Langue = "fr"): string {

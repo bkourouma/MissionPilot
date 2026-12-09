@@ -62,8 +62,7 @@ export function detailClasse(
   classe: Classe,
   langue: Langue = "fr",
 ): { libelle: string; plage: string; tonalite: TonaliteNotation } {
-  const base = CLASSES[classe];
-  return traduireValeurs(langue, base, { ...base, ...CLASSES_EN[classe] });
+  return { ...CLASSES[classe], ...traduireValeurs(langue, CLASSES, CLASSES_EN)[classe] };
 }
 
 export const LISTE_CLASSES: readonly Classe[] = ["A", "B", "C", "D", "E"];

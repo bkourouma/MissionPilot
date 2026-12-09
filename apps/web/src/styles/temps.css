@@ -474,6 +474,41 @@ ul.mp-badges {
   outline-offset: 2px;
 }
 
+/*
+ * Indice de défilement de la grille (recette R3) : les cellules sont opaques, une ombre de fond
+ * (comme `.mp-onglets`) resterait cachée. Le bord de fin s'estompe tant qu'il reste des semaines
+ * hors de vue, piloté par la position de défilement (`animation-timeline`) ; sans cette
+ * fonctionnalité, ou sans débordement (chronologie inactive), aucun masque n'est posé. Le début
+ * n'est pas estompé : la colonne des noms y reste collée.
+ */
+@property --mp-fondu-fin {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes mp-fondu-defilement {
+  from {
+    --mp-fondu-fin: 2.5rem;
+  }
+  to {
+    --mp-fondu-fin: 0px;
+  }
+}
+@supports (animation-timeline: scroll()) {
+  .mp-charge--grille {
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--mp-fondu-fin)), transparent);
+    animation: mp-fondu-defilement linear both;
+    animation-timeline: scroll(self inline);
+  }
+  [dir="rtl"] .mp-charge--grille {
+    mask-image: linear-gradient(to left, #000 calc(100% - var(--mp-fondu-fin)), transparent);
+  }
+  /* Le masque rogne ce qui dépasse de la boîte : contour de focus à l'intérieur. */
+  .mp-charge--grille:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
 .mp-charge__table {
   border-collapse: separate;
   border-spacing: 0;

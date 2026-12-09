@@ -65,10 +65,10 @@ export const STATUT_CONTENU_IA: Record<StatutContenuIa, Libelle> = {
   },
 };
 
-const STATUT_CONTENU_IA_EN: Record<StatutContenuIa, string> = {
-  brouillon_ia: "AI draft, to be reviewed",
-  modifie: "Edited, pending approval",
-  valide: "Approved by a consultant",
+const STATUT_CONTENU_IA_EN: Record<StatutContenuIa, { libelle: string }> = {
+  brouillon_ia: { libelle: "AI draft, to be reviewed" },
+  modifie: { libelle: "Edited, pending approval" },
+  valide: { libelle: "Approved by a consultant" },
 };
 
 const INCONNU: Libelle = { libelle: "Statut inconnu", tonalite: "neutre" };
@@ -78,10 +78,10 @@ export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle
     return traduireValeurs(langue, INCONNU, { libelle: "Unknown status", tonalite: "neutre" });
   }
   const l = STATUT_CONTENU_IA[statut as StatutContenuIa];
-  return traduireValeurs(langue, l, {
-    libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa],
-    tonalite: l.tonalite,
-  });
+  return {
+    ...l,
+    ...traduireValeurs(langue, STATUT_CONTENU_IA, STATUT_CONTENU_IA_EN)[statut as StatutContenuIa],
+  };
 }
 
 /** Ligne d'historique : « Brouillon IA proposé par Awa Koné, le 8 oct. 2026 à 09:00 ». */

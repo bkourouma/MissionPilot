@@ -3,6 +3,7 @@ import {
   type Langue,
   type Permission,
   type Role,
+  type Traduire,
   creerTraduire,
 } from "@missionpilot/shared";
 import type { NomIcone } from "../components/ui/Icone";
@@ -740,15 +741,22 @@ export function ongletsMissionCanaux(
   base: string,
   langue: Langue = "fr",
 ): OngletMissionCanaux[] {
+  const t = creerTraduire(langue);
   return [
     ...(aPermission(roles, "signature.lire")
-      ? [{ id: "signatures" as const, libelle: "Signatures", href: `${base}/signatures` }]
+      ? [
+          {
+            id: "signatures" as const,
+            libelle: t("Signatures", "Signatures"),
+            href: `${base}/signatures`,
+          },
+        ]
       : []),
     ...(aPermission(roles, "transcription.lire")
       ? [
           {
             id: "transcriptions" as const,
-            libelle: creerTraduire(langue)("Transcriptions", "Transcripts"),
+            libelle: t("Transcriptions", "Transcripts"),
             href: `${base}/transcriptions`,
           },
         ]
@@ -928,6 +936,31 @@ export function grouperEntrees(
  * construit ailleurs), le français sert aussi de repli anglais.
  */
 
+/**
+ * Libellés identiques en français et en anglais (« Finance », « Corrections », « KPI »…) :
+ * l'extracteur du catalogue es / ar écarte une paire identique d'une table ou d'un objet
+ * `libelle` / `libelleEn` (il la prend pour un code), et es / ar restaient en anglais. Ces appels
+ * directs les y font entrer ; `traduireLibelle` les emploie quand les deux versions coïncident.
+ */
+const libellesIdentiques = (t: Traduire): Readonly<Record<string, string>> => ({
+  Brief: t("Brief", "Brief"),
+  Pipeline: t("Pipeline", "Pipeline"),
+  Clients: t("Clients", "Clients"),
+  Grades: t("Grades", "Grades"),
+  Services: t("Services", "Services"),
+  Questionnaires: t("Questionnaires", "Questionnaires"),
+  Agents: t("Agents", "Agents"),
+  "Observ.": t("Observ.", "Observ."),
+  Finance: t("Finance", "Finance"),
+  Corrections: t("Corrections", "Corrections"),
+  "Due diligence": t("Due diligence", "Due diligence"),
+});
+
+/** `t(fr, en)`, en passant par `libellesIdentiques` quand le français et l'anglais coïncident. */
+function traduireLibelle(t: Traduire, fr: string, en: string): string {
+  return fr === en ? (libellesIdentiques(t)[fr] ?? t(fr, en)) : t(fr, en);
+}
+
 /** Libellé d'une entrée du menu (`court` : version de la barre basse du téléphone). */
 export function libelleEntree(
   entree: Pick<EntreeNavigation, "libelle" | "libelleEn" | "libelleCourt" | "libelleCourtEn">,
@@ -936,8 +969,12 @@ export function libelleEntree(
 ): string {
   const t = creerTraduire(langue);
   if (court && entree.libelleCourt)
-    return t(entree.libelleCourt, entree.libelleCourtEn ?? entree.libelleEn ?? entree.libelleCourt);
-  return t(entree.libelle, entree.libelleEn ?? entree.libelle);
+    return traduireLibelle(
+      t,
+      entree.libelleCourt,
+      entree.libelleCourtEn ?? entree.libelleEn ?? entree.libelleCourt,
+    );
+  return traduireLibelle(t, entree.libelle, entree.libelleEn ?? entree.libelle);
 }
 
 /** Description d'une entrée (tableau de bord). */
@@ -948,14 +985,28 @@ export function descriptionEntree(
   return creerTraduire(langue)(entree.description, entree.descriptionEn ?? entree.description);
 }
 
-/** Libellé d'une sous-page (onglet de rubrique). */
+/**
+ * Libellé d'une sous-page de la table de navigation (français et `libelleEn`). À appeler UNE fois,
+ * sur la sous-page d'origine : appliqué à un libellé déjà traduit, la recherche du catalogue
+ * échoue et l'anglais s'affiche en es et en ar (recette R3, onglets « Transcripts », « My
+ * timesheet »). `Onglets` affiche les libellés tels qu'il les reçoit.
+ */
 export function libelleSousPage(
-  page: Pick<SousPage, "href" | "libelle" | "libelleEn">,
+  page: Pick<SousPage, "libelle" | "libelleEn">,
   langue: Langue = "fr",
 ): string {
-  const t = creerTraduire(langue);
-  if (page.libelleEn) return t(page.libelle, page.libelleEn);
-  if (page.href.endsWith("/signatures")) return t(page.libelle, "Signatures");
-  if (page.href.endsWith("/transcriptions")) return t(page.libelle, "Transcripts");
-  return t(page.libelle, page.libelle);
+  return traduireLibelle(creerTraduire(langue), page.libelle, page.libelleEn ?? page.libelle);
+}
+
+/** Sous-pages autorisées d'une rubrique, libellés traduits (prêtes pour `Onglets`). */
+export function sousPagesTraduites(
+  id: string,
+  roles: readonly Role[],
+  langue: Langue = "fr",
+): { id: string; libelle: string; href: string }[] {
+  return sousPagesAutorisees(id, roles).map((p) => ({
+    id: p.id,
+    libelle: libelleSousPage(p, langue),
+    href: p.href,
+  }));
 }

@@ -107,17 +107,18 @@ export function libelleTaille(code: ObservatoireTailleCode, langue: Langue = "fr
   );
 }
 
-const MOIS_EN = new Intl.DateTimeFormat(LOCALES_INTL.en, {
-  month: "long",
-  year: "numeric",
-  timeZone: "UTC",
-});
-// es et ar n'ont pas leur texte dans le code : ils retombent sur l'anglais (ADR-015).
+const moisDe = (langue: Langue) =>
+  new Intl.DateTimeFormat(LOCALES_INTL[langue], {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+// Chaque langue a ses noms de mois (ar : chiffres latins, `LOCALES_INTL`), ADR-015.
 const MOIS: Record<Langue, Intl.DateTimeFormat> = {
-  fr: new Intl.DateTimeFormat(LOCALES_INTL.fr, { month: "long", year: "numeric", timeZone: "UTC" }),
-  en: MOIS_EN,
-  es: MOIS_EN,
-  ar: MOIS_EN,
+  fr: moisDe("fr"),
+  en: moisDe("en"),
+  es: moisDe("es"),
+  ar: moisDe("ar"),
 };
 
 /** « 2026-10-01 » → « octobre 2026 » ; chaîne illisible rendue telle quelle. */

@@ -30,11 +30,6 @@
     "source": "t(un, unEn)"
   },
   {
-    "fichier": "apps/web/src/app/(app)/charge/page.tsx",
-    "ligne": 41,
-    "source": "creerTraduire(langue)( `${nom}, semaine du ${libelleDateCourte(c.semaine, langue)} : ${formaterJours(c.jours_affectes, langue)} affectés pour ${formaterJours(c."
-  },
-  {
     "fichier": "apps/web/src/app/(app)/connaissances/derogations/page.tsx",
     "ligne": 67,
     "source": "t( `Un groupe devient « fréquent » à partir de ce nombre de missions concernées, de ${SEUIL_DEROGATIONS_MIN} à ${SEUIL_DEROGATIONS_MAX}. Laissez vide pour le se"
@@ -195,21 +190,6 @@
     "source": "t( `Retenues : ${a.retenues.map((x) => titres.get(x) ?? \"initiative retirée\").join(\", \") || \"aucune\"}`, `Selected: ${a.retenues.map((x) => titres.get(x) ?? \"rem"
   },
   {
-    "fichier": "apps/web/src/app/(app)/missions/[id]/planning/page.tsx",
-    "ligne": 82,
-    "source": "creerTraduire(langue)( `Dates au plus tôt en jours ouvrés du cabinet, calculées depuis le ${formaterDate(m.date_debut, \"UTC\", langue) === \"—\" ? \"jour même (miss"
-  },
-  {
-    "fichier": "apps/web/src/app/(app)/missions/[id]/planning/page.tsx",
-    "ligne": 90,
-    "source": "tr( `Diagramme de Gantt du ${formaterDate(gantt.debut, undefined, langue)} au ${formaterDate(gantt.fin, undefined, langue)} — le détail figure dans le tableau c"
-  },
-  {
-    "fichier": "apps/web/src/app/(app)/missions/[id]/planning/page.tsx",
-    "ligne": 200,
-    "source": "tr( `Prévu le ${formaterDate(j.date_prevue, undefined, langue)}`, `Planned for ${formaterDate(j.date_prevue, \"UTC\", langue)}`, )"
-  },
-  {
     "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
     "ligne": 341,
     "source": "t( `Répondants de ${clientNom} (${choisis} choisi${choisis > 1 ? \"s\" : \"\"})`, `Respondents of ${clientNom} (${choisis} selected)`, )"
@@ -238,6 +218,16 @@
     "fichier": "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
     "ligne": 108,
     "source": "t( `${soumises} sur ${attendues} attendue${attendues > 1 ? \"s\" : \"\"}`, `${soumises} of ${attendues} expected`, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/transcriptions/[transcriptionId]/page.tsx",
+    "ligne": 95,
+    "source": "t( `Transcription du ${dateHeureCourte(transcription.cree_le, \"fr\")} `, `Transcription of ${dateHeureCourte(transcription.cree_le, \"en\")} `, )"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/transcriptions/[transcriptionId]/page.tsx",
+    "ligne": 199,
+    "source": "t( `Texte (version ${courante.numero}, ${libelleOrigineVersion(courante.origine).toLowerCase()})`, `Text (version ${courante.numero}, ${libelleOrigineVersion(co"
   },
   {
     "fichier": "apps/web/src/app/(app)/missions/page.tsx",
@@ -412,7 +402,7 @@
   {
     "fichier": "apps/web/src/components/finance/BadgePaiement.tsx",
     "ligne": 15,
-    "source": "<T fr={s.libelle} en={STATUT_PAIEMENT_LIBELLES_EN[statut]} />"
+    "source": "<T fr={s.libelle} en={STATUT_PAIEMENT_LIBELLES_EN[statut].libelle} />"
   },
   {
     "fichier": "apps/web/src/components/ia/ContreAnalyse.tsx",
@@ -725,26 +715,6 @@
     "source": "<T fr={libellePlage(plage, \"fr\")} en={libellePlage(plage, \"en\")} />"
   },
   {
-    "fichier": "apps/web/src/lib/agents-droits.ts",
-    "ligne": 48,
-    "source": "traduireValeurs(langue, p, { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle })"
-  },
-  {
-    "fichier": "apps/web/src/lib/avancement.ts",
-    "ligne": 303,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: LIBELLES_KPI_EN[statut] })"
-  },
-  {
-    "fichier": "apps/web/src/lib/avancement.ts",
-    "ligne": 347,
-    "source": "t( `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué${k.non_evalue > 1 ? \"s\" : \"\"}`, `${k.vert} on target, $"
-  },
-  {
-    "fichier": "apps/web/src/lib/avancement.ts",
-    "ligne": 356,
-    "source": "t( `${l.partages} partagé${l.partages > 1 ? \"s\" : \"\"} avec le client sur ${l.total}`, `${l.partages} of ${l.total} shared with the client`, )"
-  },
-  {
     "fichier": "apps/web/src/lib/banque-ao-libelles.ts",
     "ligne": 69,
     "source": "creerTraduire(langue)(p.libelle, p.libelleEn)"
@@ -760,21 +730,6 @@
     "source": "t( `Ligne ${i + 1} : ${type === \"honoraires\" ? \"jours\" : \"quantité\"} invalide.`, `Line ${i + 1}: invalid ${type === \"honoraires\" ? \"days\" : \"quantity\"}.`, )"
   },
   {
-    "fichier": "apps/web/src/lib/brief.ts",
-    "ligne": 245,
-    "source": "t( `${famille.elements.length} affiché${famille.elements.length > 1 ? \"s\" : \"\"} sur ${famille.total} : les plus urgents et les plus anciens d'abord.`, `${famill"
-  },
-  {
-    "fichier": "apps/web/src/lib/brief.ts",
-    "ligne": 295,
-    "source": "t( `${nombreOuMinimum(f.deriver, langue)} ${derive}`, `${nombreOuMinimum(f.deriver, langue)} drifting`, )"
-  },
-  {
-    "fichier": "apps/web/src/lib/brief.ts",
-    "ligne": 299,
-    "source": "t( `${nombreOuMinimum(f.envoyer, langue)} prêt${f.envoyer.total > 1 ? \"s\" : \"\"} à envoyer`, `${nombreOuMinimum(f.envoyer, langue)} ready to send`, )"
-  },
-  {
     "fichier": "apps/web/src/lib/cabinet.ts",
     "ligne": 148,
     "source": "creerTraduire(langue)(j.nom, JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom)"
@@ -786,18 +741,8 @@
   },
   {
     "fichier": "apps/web/src/lib/canaux-simulateur.ts",
-    "ligne": 43,
-    "source": "creerTraduire(langue)(x?.libelle ?? valeur, en[valeur] ?? valeur)"
-  },
-  {
-    "fichier": "apps/web/src/lib/capitalisation-droits.ts",
-    "ligne": 92,
-    "source": "traduireValeurs(langue, p, { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle })"
-  },
-  {
-    "fichier": "apps/web/src/lib/cloture.ts",
-    "ligne": 92,
-    "source": "creerTraduire(langue)(ETAT_ITEM_CLOTURE[etat].libelle, LIBELLES_ETAT_ITEM_EN[etat])"
+    "ligne": 38,
+    "source": "creerTraduire(langue)(x.libelle, x.libelleEn)"
   },
   {
     "fichier": "apps/web/src/lib/commentaires.ts",
@@ -811,8 +756,8 @@
   },
   {
     "fichier": "apps/web/src/lib/creances.ts",
-    "ligne": 32,
-    "source": "creerTraduire(langue)( TRANCHES.find((t) => t.cle === cle)?.libelle ?? cle, TRANCHES_EN[cle], )"
+    "ligne": 25,
+    "source": "creerTraduire(langue)(tranche.libelle, tranche.libelleEn)"
   },
   {
     "fichier": "apps/web/src/lib/dossier-groupes.ts",
@@ -823,21 +768,6 @@
     "fichier": "apps/web/src/lib/due-diligence.ts",
     "ligne": 1479,
     "source": "creerTraduire(langue)( `${formaterNombre(bp / 100, 2, langue)}${NBSP}%`, `${formaterNombre(bp / 100, 2, langue)}%`, )"
-  },
-  {
-    "fichier": "apps/web/src/lib/echeancier.ts",
-    "ligne": 98,
-    "source": "creerTraduire(langue)(STATUT_ECHEANCE[s].libelle, STATUT_ECHEANCE_LIBELLES_EN[s])"
-  },
-  {
-    "fichier": "apps/web/src/lib/encaissements.ts",
-    "ligne": 222,
-    "source": "creerTraduire(langue)(STATUT_PAIEMENT[s].libelle, STATUT_PAIEMENT_LIBELLES_EN[s])"
-  },
-  {
-    "fichier": "apps/web/src/lib/encaissements.ts",
-    "ligne": 240,
-    "source": "creerTraduire(langue)(STATUT_CONTRE_PASSATION[s].libelle, STATUT_CONTRE_PASSATION_LIBELLES_EN[s])"
   },
   {
     "fichier": "apps/web/src/lib/evaluations-openrouter.ts",
@@ -853,11 +783,6 @@
     "fichier": "apps/web/src/lib/evaluations-openrouter.ts",
     "ligne": 524,
     "source": "creerTraduire(langue)( `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, \"régression\", \"régressions\")}`, `${formaterNombre(regressions, 0, langu"
-  },
-  {
-    "fichier": "apps/web/src/lib/factures.ts",
-    "ligne": 151,
-    "source": "creerTraduire(langue)(STATUT_FACTURE[s].libelle, STATUT_FACTURE_LIBELLES_EN[s])"
   },
   {
     "fichier": "apps/web/src/lib/ia-contenu.ts",
@@ -891,11 +816,6 @@
   },
   {
     "fichier": "apps/web/src/lib/import-temps-fichier.ts",
-    "ligne": 52,
-    "source": "creerTraduire(langue)(LIMITES[format].libelle, LIMITES_EN[format])"
-  },
-  {
-    "fichier": "apps/web/src/lib/import-temps-fichier.ts",
     "ligne": 118,
     "source": "traduireValeurs(langue, AUTRES_FORMATS, AUTRES_FORMATS_EN)"
   },
@@ -913,11 +833,6 @@
     "fichier": "apps/web/src/lib/indicateurs-affichage.ts",
     "ligne": 174,
     "source": "t( `${c.factures_soldees} facture${c.factures_soldees > 1 ? \"s\" : \"\"} soldée${c.factures_soldees > 1 ? \"s\" : \"\"} sur la période`, `${c.factures_soldees} invoice"
-  },
-  {
-    "fichier": "apps/web/src/lib/indicateurs-definitions.ts",
-    "ligne": 208,
-    "source": "traduireValeurs(langue, d, { ...d, ...DEFINITIONS_EN[d.id] })"
   },
   {
     "fichier": "apps/web/src/lib/ingestion.ts",
@@ -980,11 +895,6 @@
     "source": "t( `${quoi}${e.auteur_nom ? ` par ${e.auteur_nom}` : \"\"}, le ${date}`, `${quoi}${e.auteur_nom ? ` by ${e.auteur_nom}` : \"\"}, on ${date}`, )"
   },
   {
-    "fichier": "apps/web/src/lib/methodes-coherence.ts",
-    "ligne": 226,
-    "source": "traduireValeurs(langue, base, { ...base, ...CATEGORIES_COHERENCE_EN[base.categorie], })"
-  },
-  {
     "fichier": "apps/web/src/lib/methodes-facteurs.ts",
     "ligne": 96,
     "source": "t( `Pas de borne ${nom} aujourd'hui : en poser une resserrerait le facteur.`, `There is no ${nom === \"minimale\" ? \"minimum\" : \"maximum\"} bound today: adding one"
@@ -996,58 +906,28 @@
   },
   {
     "fichier": "apps/web/src/lib/methodes.ts",
-    "ligne": 408,
-    "source": "creerTraduire(langue)(STATUT_DEROGATION[s].libelle, STATUT_DEROGATION_EN[s])"
-  },
-  {
-    "fichier": "apps/web/src/lib/methodes.ts",
     "ligne": 631,
     "source": "creerTraduire(langue)(String(e.valeur).replace(\".\", \",\"), String(e.valeur))"
   },
   {
-    "fichier": "apps/web/src/lib/missions-types.ts",
-    "ligne": 77,
-    "source": "creerTraduire(langue)(STATUT_MISSION[statut].libelle, STATUT_MISSION_EN[statut])"
-  },
-  {
     "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 917,
+    "ligne": 925,
     "source": "t(g.libelle, g.libelleEn)"
   },
   {
     "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 939,
-    "source": "t(entree.libelleCourt, entree.libelleCourtEn ?? entree.libelleEn ?? entree.libelleCourt)"
+    "ligne": 961,
+    "source": "t(fr, en)"
   },
   {
     "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 940,
-    "source": "t(entree.libelle, entree.libelleEn ?? entree.libelle)"
+    "ligne": 961,
+    "source": "t(fr, en)"
   },
   {
     "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 948,
+    "ligne": 985,
     "source": "creerTraduire(langue)(entree.description, entree.descriptionEn ?? entree.description)"
-  },
-  {
-    "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 957,
-    "source": "t(page.libelle, page.libelleEn)"
-  },
-  {
-    "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 958,
-    "source": "t(page.libelle, \"Signatures\")"
-  },
-  {
-    "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 959,
-    "source": "t(page.libelle, \"Transcripts\")"
-  },
-  {
-    "fichier": "apps/web/src/lib/navigation.ts",
-    "ligne": 960,
-    "source": "t(page.libelle, page.libelle)"
   },
   {
     "fichier": "apps/web/src/lib/notation-choix.ts",
@@ -1061,22 +941,17 @@
   },
   {
     "fichier": "apps/web/src/lib/notation-libelles.ts",
-    "ligne": 66,
-    "source": "traduireValeurs(langue, base, { ...base, ...CLASSES_EN[classe] })"
-  },
-  {
-    "fichier": "apps/web/src/lib/notation-libelles.ts",
-    "ligne": 77,
+    "ligne": 76,
     "source": "creerTraduire(langue)( `Classe ${classe} — ${CLASSES[classe].libelle}`, `Class ${classe} — ${CLASSES_EN[classe].libelle}`, )"
   },
   {
     "fichier": "apps/web/src/lib/notation-libelles.ts",
-    "ligne": 200,
+    "ligne": 199,
     "source": "creerTraduire(langue)(libelle, SECTEURS_EN[code] ?? libelle)"
   },
   {
     "fichier": "apps/web/src/lib/notation-libelles.ts",
-    "ligne": 253,
+    "ligne": 252,
     "source": "creerTraduire(langue)( `${signe}${n} classe${n > 1 ? \"s\" : \"\"}`, `${signe}${n} ${n > 1 ? \"classes\" : \"class\"}`, )"
   },
   {
@@ -1086,7 +961,7 @@
   },
   {
     "fichier": "apps/web/src/lib/observatoire.ts",
-    "ligne": 132,
+    "ligne": 133,
     "source": "creerTraduire(langue)( `au moins ${n} ${n > 1 ? \"entreprises\" : \"entreprise\"}`, `at least ${n} ${n > 1 ? \"companies\" : \"company\"}`, )"
   },
   {
@@ -1121,12 +996,12 @@
   },
   {
     "fichier": "apps/web/src/lib/plan-hypotheses-lecture.ts",
-    "ligne": 65,
+    "ligne": 67,
     "source": "t(`Nombre attendu ${parties.join(\" et \")}.`, `Number expected ${parties.join(\" and \")}.`)"
   },
   {
     "fichier": "apps/web/src/lib/plan-hypotheses-lecture.ts",
-    "ligne": 142,
+    "ligne": 144,
     "source": "t( `Montant invalide${o.signe ? \"\" : \" ou négatif\"}.`, `Invalid amount${o.signe ? \"\" : \" or negative\"}.`, )"
   },
   {
@@ -1176,23 +1051,8 @@
   },
   {
     "fichier": "apps/web/src/lib/plan-strategique.ts",
-    "ligne": 144,
-    "source": "traduireValeurs(langue, base, { ...base, ...STATUT_CONTENU_PLAN_EN[statut] })"
-  },
-  {
-    "fichier": "apps/web/src/lib/plan-strategique.ts",
-    "ligne": 241,
+    "ligne": 243,
     "source": "creerTraduire(langue)( `${h} ans${h === HORIZON_PLAN.defaut ? \" (par défaut)\" : \"\"}`, `${h} years${h === HORIZON_PLAN.defaut ? \" (default)\" : \"\"}`, )"
-  },
-  {
-    "fichier": "apps/web/src/lib/planification.ts",
-    "ligne": 119,
-    "source": "traduireValeurs(langue, STATUT_ABSENCE[s], { ...STATUT_ABSENCE[s], libelle: STATUT_ABSENCE_EN[s], })"
-  },
-  {
-    "fichier": "apps/web/src/lib/planification.ts",
-    "ligne": 493,
-    "source": "traduireValeurs(langue, ETAT_CHARGE[e], { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] })"
   },
   {
     "fichier": "apps/web/src/lib/plateforme.ts",
@@ -1206,23 +1066,13 @@
   },
   {
     "fichier": "apps/web/src/lib/portail-canaux.ts",
-    "ligne": 95,
+    "ligne": 96,
     "source": "creerTraduire(langue)( moi.mention?.texte ?? MENTIONS_CONSENTEMENT[moi.canal === \"sms\" ? \"sms-v1\" : \"whatsapp-v1\"].texte, mentionPourCanal(moi.canal, \"en\").text"
-  },
-  {
-    "fichier": "apps/web/src/lib/portail-dd.ts",
-    "ligne": 87,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: RECOMMANDATIONS_EN[recommandation as RecommandationPubliee], })"
   },
   {
     "fichier": "apps/web/src/lib/portail-erreurs.ts",
     "ligne": 97,
     "source": "t( `Au moins ${MOT_DE_PASSE_MIN} caractères (${n} saisi${n > 1 ? \"s\" : \"\"})`, `At least ${MOT_DE_PASSE_MIN} characters (${n} entered)`, )"
-  },
-  {
-    "fichier": "apps/web/src/lib/portail-gestion-acces.ts",
-    "ligne": 164,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_UTILISATEUR_PORTAIL_EN[statut as StatutUtilisateurPortail], })"
   },
   {
     "fichier": "apps/web/src/lib/portail-gestion-resume.ts",
@@ -1233,31 +1083,6 @@
     "fichier": "apps/web/src/lib/portail-gestion-resume.ts",
     "ligne": 98,
     "source": "t( `Votre client voit ${pluriel(nm, \"mission\", \"missions\")} et ${pluriel(r.documents, \"document\", \"documents\")}.`, `Your client sees ${nm} engagement${nm > 1 ? "
-  },
-  {
-    "fichier": "apps/web/src/lib/portail-liens.ts",
-    "ligne": 70,
-    "source": "creerTraduire(langue)( pluriel(nbMissions, \"mission partagée\", \"missions partagées\"), `${nbMissions} shared engagement${nbMissions > 1 ? \"s\" : \"\"}`, )"
-  },
-  {
-    "fichier": "apps/web/src/lib/portail-liens.ts",
-    "ligne": 80,
-    "source": "creerTraduire(langue)( pluriel(nbDocuments, \"document mis à disposition\", \"documents mis à disposition\"), `${nbDocuments} document${nbDocuments > 1 ? \"s\" : \"\"} "
-  },
-  {
-    "fichier": "apps/web/src/lib/portail-menus.ts",
-    "ligne": 161,
-    "source": "creerTraduire(langue)(entree.libelle, LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle)"
-  },
-  {
-    "fichier": "apps/web/src/lib/portail.ts",
-    "ligne": 67,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_MISSION_PORTAIL_EN[statut as StatutMission] ?? base.libelle, })"
-  },
-  {
-    "fichier": "apps/web/src/lib/portail.ts",
-    "ligne": 137,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_PAIEMENT_PORTAIL_EN[f.paiement.statut_paiement] ?? base.libelle, })"
   },
   {
     "fichier": "apps/web/src/lib/preuves-libelles.ts",
@@ -1295,24 +1120,14 @@
     "source": "creerTraduire(langue)(signe.replace(\".\", \",\"), signe)"
   },
   {
-    "fichier": "apps/web/src/lib/questionnaires-ia.ts",
-    "ligne": 81,
-    "source": "traduireValeurs(langue, l, { libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa], tonalite: l.tonalite, })"
+    "fichier": "apps/web/src/lib/questionnaires-libelles.ts",
+    "ligne": 75,
+    "source": "creerTraduire(langue)(l.libelle, l.libelleEn ?? l.libelle)"
   },
   {
     "fichier": "apps/web/src/lib/questionnaires-libelles.ts",
-    "ligne": 71,
-    "source": "traduireValeurs(langue, l, { libelle: l.en ?? l.libelle, tonalite: l.tonalite })"
-  },
-  {
-    "fichier": "apps/web/src/lib/questionnaires-libelles.ts",
-    "ligne": 177,
+    "ligne": 181,
     "source": "creerTraduire(langue)( [ e.envoye_le ? `envoyé le ${formaterDateHeure(e.envoye_le, undefined, langue)}` : `créé le ${formaterDateHeure(e.cree_le, undefined, lan"
-  },
-  {
-    "fichier": "apps/web/src/lib/rapports.ts",
-    "ligne": 248,
-    "source": "traduireValeurs(langue, NIVEAUX[n], { ...NIVEAUX[n], ...NIVEAUX_EN[n] })"
   },
   {
     "fichier": "apps/web/src/lib/redressement-cloture.ts",
@@ -1355,39 +1170,19 @@
     "source": "traduireValeurs(langue, fr, { ...fr, ...BLOCS_VIDES_EN[bloc] })"
   },
   {
-    "fichier": "apps/web/src/lib/salle-mission-portail.ts",
-    "ligne": 111,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_PIECE_PORTAIL_EN[statut as StatutPieceSalle] ?? base.libelle, })"
-  },
-  {
     "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 161,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_DEMANDE_EN[s] })"
-  },
-  {
-    "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 166,
-    "source": "traduireValeurs(langue, base, { ...base, libelle: STATUT_PIECE_EN[s] })"
-  },
-  {
-    "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 365,
+    "ligne": 363,
     "source": "creerTraduire(langue)( `${s.rejetee} rejetée${s.rejetee > 1 ? \"s\" : \"\"}`, `${s.rejetee} rejected`, )"
   },
   {
     "fichier": "apps/web/src/lib/salle-mission.ts",
-    "ligne": 371,
+    "ligne": 369,
     "source": "creerTraduire(langue)( `${s.demandee} attendue${s.demandee > 1 ? \"s\" : \"\"}`, `${s.demandee} awaited`, )"
   },
   {
     "fichier": "apps/web/src/lib/signatures.ts",
     "ligne": 147,
     "source": "traduireValeurs(langue, table, tableEn)"
-  },
-  {
-    "fichier": "apps/web/src/lib/taches-collaboration.ts",
-    "ligne": 63,
-    "source": "creerTraduire(langue)(STATUT_TACHE[s].libelle, STATUT_TACHE_EN[s])"
   },
   {
     "fichier": "apps/web/src/lib/temps.ts",

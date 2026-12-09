@@ -22,8 +22,8 @@ import {
 
 interface Libelle {
   libelle: string;
-  /** Libellé anglais (le français reste `libelle`). */
-  en?: string;
+  /** Libellé anglais (le français reste `libelle`) ; `libelleEn` : paire relevée par l'extracteur. */
+  libelleEn?: string;
   tonalite: TonaliteStatut;
 }
 
@@ -40,20 +40,24 @@ export const ORIGINE_MODELE_EN: Record<OrigineModele, string> = {
 };
 
 export const STATUT_VERSION: Record<StatutVersion, Libelle> = {
-  brouillon: { libelle: "Brouillon", en: "Draft", tonalite: "attention" },
-  valide: { libelle: "Validée", en: "Approved", tonalite: "succes" },
+  brouillon: { libelle: "Brouillon", libelleEn: "Draft", tonalite: "attention" },
+  valide: { libelle: "Validée", libelleEn: "Approved", tonalite: "succes" },
 };
 
 export const STATUT_ENVOI: Record<StatutEnvoi, Libelle> = {
-  brouillon: { libelle: "Brouillon, non envoyé", en: "Draft, not sent", tonalite: "attention" },
-  envoye: { libelle: "Envoyé", en: "Sent", tonalite: "succes" },
-  clos: { libelle: "Clos", en: "Closed", tonalite: "neutre" },
+  brouillon: {
+    libelle: "Brouillon, non envoyé",
+    libelleEn: "Draft, not sent",
+    tonalite: "attention",
+  },
+  envoye: { libelle: "Envoyé", libelleEn: "Sent", tonalite: "succes" },
+  clos: { libelle: "Clos", libelleEn: "Closed", tonalite: "neutre" },
 };
 
 export const STATUT_REPONSE: Record<StatutReponse, Libelle> = {
-  non_commence: { libelle: "Non commencé", en: "Not started", tonalite: "neutre" },
-  brouillon: { libelle: "En cours de saisie", en: "In progress", tonalite: "attention" },
-  soumise: { libelle: "Soumis", en: "Submitted", tonalite: "succes" },
+  non_commence: { libelle: "Non commencé", libelleEn: "Not started", tonalite: "neutre" },
+  brouillon: { libelle: "En cours de saisie", libelleEn: "In progress", tonalite: "attention" },
+  soumise: { libelle: "Soumis", libelleEn: "Submitted", tonalite: "succes" },
 };
 
 const inconnu: Libelle = { libelle: "Statut inconnu", tonalite: "neutre" };
@@ -68,7 +72,7 @@ export function libelleStatut<S extends string>(
     return traduireValeurs(langue, inconnu, { libelle: "Unknown status", tonalite: "neutre" });
   }
   const l = table[statut as S];
-  return traduireValeurs(langue, l, { libelle: l.en ?? l.libelle, tonalite: l.tonalite });
+  return { ...l, libelle: creerTraduire(langue)(l.libelle, l.libelleEn ?? l.libelle) };
 }
 
 export const origineModele = (o: string, langue: Langue = "fr") =>

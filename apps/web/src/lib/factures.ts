@@ -8,6 +8,7 @@
 import {
   aPermission,
   creerTraduire,
+  traduireValeurs,
   NATURES_FACTURE,
   STATUTS_FACTURE,
   type Langue,
@@ -128,12 +129,12 @@ export const ROLE_APPROBATEUR_LIBELLES: Record<RoleApprobateur, string> = {
   associe: "un associé",
 };
 
-export const STATUT_FACTURE_LIBELLES_EN: Record<StatutFacture, string> = {
-  brouillon: "Draft",
-  a_approuver: "Pending approval",
-  approuvee: "Approved",
-  emise: "Issued",
-  annulee: "Cancelled by credit note",
+export const STATUT_FACTURE_LIBELLES_EN: Record<StatutFacture, { libelle: string }> = {
+  brouillon: { libelle: "Draft" },
+  a_approuver: { libelle: "Pending approval" },
+  approuvee: { libelle: "Approved" },
+  emise: { libelle: "Issued" },
+  annulee: { libelle: "Cancelled by credit note" },
 };
 
 export const NATURE_LIBELLES_EN: Record<NatureFacture, string> = {
@@ -148,7 +149,7 @@ export const ROLE_APPROBATEUR_LIBELLES_EN: Record<RoleApprobateur, string> = {
 };
 
 export const libelleStatutFacture = (s: StatutFacture, langue: Langue = "fr") =>
-  creerTraduire(langue)(STATUT_FACTURE[s].libelle, STATUT_FACTURE_LIBELLES_EN[s]);
+  traduireValeurs(langue, STATUT_FACTURE, STATUT_FACTURE_LIBELLES_EN)[s].libelle;
 
 export const libelleNature = (n: NatureFacture, langue: Langue = "fr") =>
   creerTraduire(langue)(NATURE_LIBELLES[n], NATURE_LIBELLES_EN[n]);

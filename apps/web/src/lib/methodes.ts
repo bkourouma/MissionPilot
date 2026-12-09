@@ -399,13 +399,13 @@ export const STATUT_DEROGATION: Record<
   approuvee: { libelle: "Approuvée", tonalite: "succes" },
   refusee: { libelle: "Refusée", tonalite: "danger" },
 };
-export const STATUT_DEROGATION_EN: Record<StatutDerogation, string> = {
-  demandee: "Pending",
-  approuvee: "Approved",
-  refusee: "Refused",
+export const STATUT_DEROGATION_EN: Record<StatutDerogation, { libelle: string }> = {
+  demandee: { libelle: "Pending" },
+  approuvee: { libelle: "Approved" },
+  refusee: { libelle: "Refused" },
 };
 export const libelleStatutDerogation = (s: StatutDerogation, langue: Langue = "fr") =>
-  creerTraduire(langue)(STATUT_DEROGATION[s].libelle, STATUT_DEROGATION_EN[s]);
+  traduireValeurs(langue, STATUT_DEROGATION, STATUT_DEROGATION_EN)[s].libelle;
 
 export const ORIGINE_ETAT_LIBELLES = {
   methode: "Méthode",

@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { libelleSousPage, sousPageActive, type SousPage } from "../../lib/navigation";
-import { useLangue } from "../i18n/FournisseurLangue";
+import { sousPageActive, type SousPage } from "../../lib/navigation";
 
 export interface OngletsProps {
-  /** Sous-pages déjà filtrées par les permissions (côté serveur). */
+  /**
+   * Sous-pages déjà filtrées par les permissions (côté serveur), libellés DÉJÀ traduits
+   * (`sousPagesTraduites`, `t(…)`) : le composant les affiche tels quels. Les traduire ici une
+   * seconde fois faisait échouer la recherche du catalogue (anglais affiché en es et en ar).
+   */
   pages: readonly Pick<SousPage, "id" | "libelle" | "href">[];
   libelle: string;
 }
@@ -15,7 +18,6 @@ export interface OngletsProps {
 /** Navigation entre les sous-pages d'une rubrique (liens, pas un widget d'onglets ARIA). */
 export function Onglets({ pages, libelle }: OngletsProps) {
   const chemin = usePathname();
-  const langue = useLangue();
   const nav = useRef<HTMLElement>(null);
   // Téléphone : la barre d'onglets défile ; l'onglet actif est ramené dans la zone visible.
   useEffect(() => {
@@ -41,7 +43,7 @@ export function Onglets({ pages, libelle }: OngletsProps) {
               className="mp-onglets__lien"
               aria-current={p.id === active ? "page" : undefined}
             >
-              {libelleSousPage(p, langue)}
+              {p.libelle}
             </Link>
           </li>
         ))}

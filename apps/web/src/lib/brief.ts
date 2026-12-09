@@ -14,6 +14,7 @@ import {
   type FamilleComposeeBriefApi,
   type GraviteBriefApi,
   type Langue,
+  type Traduire,
   traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
@@ -63,32 +64,45 @@ export const PRESENTATION_FAMILLE: Record<FamilleBriefApi, PresentationFamille> 
   },
 };
 
+/** Titres anglais des cartes (le français est `LIBELLES_FAMILLE_BRIEF`, partagé avec l'API). */
+const LIBELLES_FAMILLE_BRIEF_EN: Record<FamilleBriefApi, string> = {
+  decider: "To decide",
+  deriver: "Drifting",
+  envoyer: "Ready to send",
+};
+
 const PRESENTATION_FAMILLE_EN: Record<FamilleBriefApi, PresentationFamille> = {
   decider: {
-    titre: "To decide",
+    titre: LIBELLES_FAMILLE_BRIEF_EN.decider,
     icone: "taches",
     description: "What awaits your decision: approvals you are authorized to give.",
     vide: "No decision is awaiting your answer.",
   },
   deriver: {
-    titre: "Drifting",
+    titre: LIBELLES_FAMILLE_BRIEF_EN.deriver,
     icone: "attention",
     description: "What departs from the plan: indicators, budgets, delays.",
     vide: "Nothing is drifting in your scope.",
   },
   envoyer: {
-    titre: "Ready to send",
+    titre: LIBELLES_FAMILLE_BRIEF_EN.envoyer,
     icone: "envoyer",
     description: "What is already approved and waiting to be sent or passed on.",
     vide: "Nothing is waiting to be sent.",
   },
 };
 
-/** Présentation d'une carte du brief, dans la langue demandée. */
+/**
+ * Présentation d'une carte du brief, dans la langue demandée. Le titre est traduit à part : il vient
+ * de `@missionpilot/shared`, trop loin dans la table pour que l'extracteur du catalogue le suive.
+ */
 export const presentationFamille = (
   f: FamilleBriefApi,
   langue: Langue = "fr",
-): PresentationFamille => traduireValeurs(langue, PRESENTATION_FAMILLE, PRESENTATION_FAMILLE_EN)[f];
+): PresentationFamille => ({
+  ...traduireValeurs(langue, PRESENTATION_FAMILLE, PRESENTATION_FAMILLE_EN)[f],
+  titre: creerTraduire(langue)(LIBELLES_FAMILLE_BRIEF[f], LIBELLES_FAMILLE_BRIEF_EN[f]),
+});
 
 /** Texte de l'état vide du brief entier. */
 export const MESSAGE_BRIEF_VIDE = "Rien à signaler";
@@ -111,8 +125,12 @@ const LIBELLES_GRAVITE_BRIEF_EN: Record<GraviteBriefApi, string> = {
   basse: "Recent",
 };
 
-export const libelleGravite = (g: GraviteBriefApi, langue: Langue = "fr"): string =>
-  creerTraduire(langue)(LIBELLES_GRAVITE_BRIEF[g], LIBELLES_GRAVITE_BRIEF_EN[g]);
+export const libelleGravite = (g: GraviteBriefApi, langue: Langue = "fr"): string => {
+  const t = creerTraduire(langue);
+  // Appel direct : la paire « Urgent » / « Urgent » est identique, une table l'écarterait du catalogue.
+  if (g === "haute" && LIBELLES_GRAVITE_BRIEF.haute === "Urgent") return t("Urgent", "Urgent");
+  return t(LIBELLES_GRAVITE_BRIEF[g], LIBELLES_GRAVITE_BRIEF_EN[g]);
+};
 
 /**
  * « Aujourd'hui », « Depuis 1 jour », « Depuis 12 jours ». Pour un brief rejoué à une date passée
@@ -142,50 +160,92 @@ export function libelleMontant(element: ElementBriefApi, langue: Langue = "fr"):
   return devise ? formaterMontantMineur(element.montant, devise, langue) : null;
 }
 
-/** Motifs d'un voyant de redressement au rouge (texte, sans montant) ; null s'il n'y en a pas. */
-/** Libellés anglais des types d'élément (le moteur compose le libellé en français). */
-const LIBELLES_TYPE_BRIEF_EN: Readonly<Record<ElementBriefApi["type"], string>> = {
-  facture_a_approuver: "Invoice to approve",
-  debours_a_valider: "Expenses to approve",
-  feuille_a_valider: "Timesheet to approve",
-  conge_a_valider: "Leave request to approve",
-  proposition_a_valider: "Proposal to approve",
-  notation_a_publier: "Rating to publish",
-  livrable_a_relire: "Deliverable to review",
-  livrable_a_signer: "Deliverable to sign",
-  derogation_a_accorder: "Waiver to grant",
-  piece_a_examiner: "Client document to examine",
-  brouillon_automatisation: "Automation draft to decide",
-  retour_a_valider: "Lessons learned to approve",
-  cloture_en_attente: "Engagement closure pending",
-  offre_technique_a_valider: "Technical proposal to approve",
-  plan_a_valider: "Strategic plan to approve",
-  revision_budget_a_valider: "Budget revision to approve",
-  kpi_rouge: "KPI in the red",
-  kpi_orange_consecutif: "KPI amber two periods in a row",
-  atterrissage_depasse: "Landing above budget",
-  facture_echue: "Overdue invoice",
-  jalon_en_retard: "Late milestone",
-  tache_en_retard: "Late task",
-  feuille_non_soumise: "Timesheet not submitted",
-  questionnaire_sans_reponse: "Unanswered questionnaire",
-  voyant_rouge: "Turnaround indicator in the red",
-  proposition_a_envoyer: "Approved proposal to send",
-  facture_a_emettre: "Approved invoice to issue",
-  facture_a_envoyer: "Issued invoice to send",
-  relance_prete: "Invoice reminder ready",
-  demande_salle_a_envoyer: "Document request ready to send",
-  livrable_signe: "Signed deliverable to send",
-};
+/**
+ * Libellés des types d'élément, une paire `t(fr, en)` chacun. Le moteur compose le libellé en
+ * français (`LIBELLES_TYPE_BRIEF` de `packages/engines`, repris ici mot pour mot) : en, es et ar
+ * remplacent ce type par sa traduction.
+ */
+export const libellesTypeBrief = (
+  t: Traduire,
+): Readonly<Record<ElementBriefApi["type"], string>> => ({
+  facture_a_approuver: t("Facture à approuver", "Invoice to approve"),
+  debours_a_valider: t("Débours à valider", "Expenses to approve"),
+  feuille_a_valider: t("Feuille de temps à valider", "Timesheet to approve"),
+  conge_a_valider: t("Demande de congé à valider", "Leave request to approve"),
+  proposition_a_valider: t("Proposition à valider", "Proposal to approve"),
+  notation_a_publier: t("Notation à publier", "Rating to publish"),
+  livrable_a_relire: t("Livrable à relire", "Deliverable to review"),
+  livrable_a_signer: t("Livrable à signer", "Deliverable to sign"),
+  derogation_a_accorder: t("Dérogation à accorder", "Waiver to grant"),
+  piece_a_examiner: t("Pièce du client à examiner", "Client document to examine"),
+  brouillon_automatisation: t("Brouillon d'automatisation à décider", "Automation draft to decide"),
+  retour_a_valider: t("Retour d'expérience à valider", "Lessons learned to approve"),
+  cloture_en_attente: t("Clôture de mission en attente", "Engagement closure pending"),
+  offre_technique_a_valider: t("Offre technique à valider", "Technical proposal to approve"),
+  plan_a_valider: t("Plan stratégique à valider", "Strategic plan to approve"),
+  revision_budget_a_valider: t("Révision de budget à valider", "Budget revision to approve"),
+  kpi_rouge: t("KPI au rouge", "KPI in the red"),
+  kpi_orange_consecutif: t(
+    "KPI à l'orange deux périodes de suite",
+    "KPI amber two periods in a row",
+  ),
+  atterrissage_depasse: t("Atterrissage au-delà du budget", "Landing above budget"),
+  facture_echue: t("Facture échue", "Overdue invoice"),
+  jalon_en_retard: t("Jalon en retard", "Late milestone"),
+  tache_en_retard: t("Tâche en retard", "Late task"),
+  feuille_non_soumise: t("Feuille de temps non soumise", "Timesheet not submitted"),
+  questionnaire_sans_reponse: t("Questionnaire sans réponse", "Unanswered questionnaire"),
+  voyant_rouge: t("Voyant de redressement au rouge", "Turnaround indicator in the red"),
+  proposition_a_envoyer: t("Proposition validée à envoyer", "Approved proposal to send"),
+  facture_a_emettre: t("Facture approuvée à émettre", "Approved invoice to issue"),
+  facture_a_envoyer: t("Facture émise à envoyer", "Issued invoice to send"),
+  relance_prete: t("Relance de facture prête", "Invoice reminder ready"),
+  demande_salle_a_envoyer: t("Demande de pièces prête à envoyer", "Document request ready to send"),
+  livrable_signe: t("Livrable signé à transmettre", "Signed deliverable to send"),
+});
+
+/** Entité composée par l'API en français (« Awa, semaine du 05/10/2026 ») : seuls les mots changent. */
+function traduireEntiteBrief(entite: string, t: Traduire): string {
+  // Date ou numéro : jusqu'à la première espace ou virgule (« n° F-2026-001, Titre »).
+  return entite
+    .replace(/^semaine du ([^\s,]+)/, (_, date: string) =>
+      t(`semaine du ${date}`, `week of ${date}`),
+    )
+    .replace(/, semaine du ([^\s,]+)/, (_, date: string) =>
+      t(`, semaine du ${date}`, `, week of ${date}`),
+    )
+    .replace(/, à partir du ([^\s,]+)/, (_, date: string) =>
+      t(`, à partir du ${date}`, `, from ${date}`),
+    )
+    .replace(/^révision n° (\d+)/, (_, numero: string) =>
+      t(`révision n° ${numero}`, `revision no. ${numero}`),
+    )
+    .replace(/^n° ([^\s,]+)/, (_, numero: string) => t(`n° ${numero}`, `no. ${numero}`));
+}
+
+/** Suite composée par le moteur : « (3 jours de retard) », « (+12,5 %) ». */
+function traduireSuiteBrief(suite: string, langue: Langue): string {
+  const t = creerTraduire(langue);
+  const retard = /^ \((\d+) jours? de retard\)$/.exec(suite);
+  if (retard) {
+    const n = retard[1] ?? "";
+    return Number(n) > 1
+      ? t(` (${n} jours de retard)`, ` (${n} days overdue)`)
+      : t(` (${n} jour de retard)`, ` (${n} day overdue)`);
+  }
+  // Pourcentage : virgule décimale en français et en espagnol, point ailleurs.
+  return langue === "es" ? suite : suite.replace(/(\d),(\d)/g, "$1.$2");
+}
 
 /**
  * Libellé d'un élément dans la langue de l'interface. Le moteur le compose en français :
- * « <type>[ : <élément>][ (<suite>)] » ; en anglais, le type est remplacé par son libellé anglais
- * et les gabarits connus de l'élément et de la suite sont traduits (les noms restent tels quels).
+ * « <type>[ : <élément>][ (<suite>)] » ; ailleurs, le type est remplacé par sa traduction et les
+ * gabarits connus de l'élément et de la suite sont traduits (les noms restent tels quels).
  */
 export function libelleElementBrief(element: ElementBriefApi, langue: Langue = "fr"): string {
   if (langue === "fr") return element.libelle;
-  const base = LIBELLES_TYPE_BRIEF_EN[element.type] ?? element.libelle;
+  const t = creerTraduire(langue);
+  const base = libellesTypeBrief(t)[element.type] ?? element.libelle;
   const i = element.libelle.indexOf(" : ");
   let reste = i >= 0 ? element.libelle.slice(i + 3) : "";
   let suite = "";
@@ -194,20 +254,11 @@ export function libelleElementBrief(element: ElementBriefApi, langue: Langue = "
     suite = m[1] ?? "";
     if (i >= 0) reste = reste.slice(0, reste.length - suite.length);
   }
-  const entite = reste
-    .replace(/^semaine du /, "week of ")
-    .replace(/, semaine du /, ", week of ")
-    .replace(/, à partir du /, ", from ")
-    .replace(/^révision n° /, "revision no. ")
-    .replace(/^n° /, "no. ");
-  const suiteEn = suite
-    .replace(/\((\d+) jours? de retard\)/, (_, n: string) =>
-      Number(n) > 1 ? `(${n} days overdue)` : `(${n} day overdue)`,
-    )
-    .replace(/(\d),(\d)/g, "$1.$2");
-  return `${entite ? `${base}: ${entite}` : base}${suiteEn}`;
+  const entite = traduireEntiteBrief(reste, t);
+  return `${entite ? `${base}: ${entite}` : base}${suite ? traduireSuiteBrief(suite, langue) : ""}`;
 }
 
+/** Motifs d'un voyant de redressement au rouge (texte, sans montant) ; null s'il n'y en a pas. */
 export function libelleMotifs(element: ElementBriefApi): string | null {
   return element.motifs && element.motifs.length > 0 ? element.motifs.join(" ") : null;
 }
@@ -242,10 +293,16 @@ export function noteTroncature(
       `At least ${famille.total} item${famille.total > 1 ? "s" : ""}: others may exist beyond those that could be examined.`,
     );
   }
-  return t(
-    `${famille.elements.length} affiché${famille.elements.length > 1 ? "s" : ""} sur ${famille.total} : les plus urgents et les plus anciens d'abord.`,
-    `${famille.elements.length} shown of ${famille.total}: the most urgent and the oldest first.`,
-  );
+  const affiches = famille.elements.length;
+  return affiches > 1
+    ? t(
+        `${affiches} affichés sur ${famille.total} : les plus urgents et les plus anciens d'abord.`,
+        `${affiches} shown of ${famille.total}: the most urgent and the oldest first.`,
+      )
+    : t(
+        `${affiches} affiché sur ${famille.total} : les plus urgents et les plus anciens d'abord.`,
+        `${affiches} shown of ${famille.total}: the most urgent and the oldest first.`,
+      );
 }
 
 /** Statut HTTP du plafond de débit du brief (`TROP_DE_REQUETES_BRIEF`). */
@@ -286,20 +343,19 @@ export function resumeBrief(brief: BriefApi, langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (brief.vide) return t(MESSAGE_BRIEF_VIDE, MESSAGE_BRIEF_VIDE_EN);
   const f = brief.familles;
-  const derive = f.deriver.total > 1 ? "qui dérivent" : "qui dérive";
+  const deriver = nombreOuMinimum(f.deriver, langue);
+  const envoyer = nombreOuMinimum(f.envoyer, langue);
   return [
     t(
       `${nombreOuMinimum(f.decider, langue)} à décider`,
       `${nombreOuMinimum(f.decider, langue)} to decide`,
     ),
-    t(
-      `${nombreOuMinimum(f.deriver, langue)} ${derive}`,
-      `${nombreOuMinimum(f.deriver, langue)} drifting`,
-    ),
-    t(
-      `${nombreOuMinimum(f.envoyer, langue)} prêt${f.envoyer.total > 1 ? "s" : ""} à envoyer`,
-      `${nombreOuMinimum(f.envoyer, langue)} ready to send`,
-    ),
+    f.deriver.total > 1
+      ? t(`${deriver} qui dérivent`, `${deriver} drifting`)
+      : t(`${deriver} qui dérive`, `${deriver} drifting`),
+    f.envoyer.total > 1
+      ? t(`${envoyer} prêts à envoyer`, `${envoyer} ready to send`)
+      : t(`${envoyer} prêt à envoyer`, `${envoyer} ready to send`),
   ].join(" · ");
 }
 

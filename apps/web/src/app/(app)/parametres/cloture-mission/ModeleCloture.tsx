@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { useT } from "../../../../components/i18n/FournisseurLangue";
+import { useLangue, useT } from "../../../../components/i18n/FournisseurLangue";
 import { RetourFormulaire } from "../../../../components/formulaires/RetourFormulaire";
 import { useFormulaire } from "../../../../components/formulaires/useFormulaire";
 import { Bouton } from "../../../../components/ui/Bouton";
@@ -9,6 +9,8 @@ import { CaseACocher } from "../../../../components/ui/CaseACocher";
 import { api } from "../../../../lib/api";
 import {
   chargeModele,
+  descriptionControle,
+  libelleControle,
   modeleModifie,
   type ItemModeleCloture,
   type ReglageItem,
@@ -17,6 +19,7 @@ import {
 /** Paramétrage du modèle de check-list de clôture du cabinet (activer, rendre bloquant). */
 export function ModeleCloture({ items }: { items: ItemModeleCloture[] }) {
   const t = useT();
+  const langue = useLangue();
   const f = useFormulaire<never>();
   const [reglages, setReglages] = useState<ReglageItem[]>(
     items.map((i) => ({ controle: i.controle, actif: i.actif, bloquant: i.bloquant })),
@@ -60,15 +63,18 @@ export function ModeleCloture({ items }: { items: ItemModeleCloture[] }) {
           return (
             <li key={item.controle} className="mp-liste-lignes__ligne">
               <span className="mp-liste-lignes__texte">
-                <strong>{item.libelle}</strong>
-                <span className="mp-texte-doux">{item.description}</span>
+                <strong>{libelleControle(item.controle, langue)}</strong>
+                <span className="mp-texte-doux">{descriptionControle(item.controle, langue)}</span>
               </span>
               <div className="mp-pile">
                 <CaseACocher
                   libelle={
                     <>
                       {t("Actif", "Active")}
-                      <span className="mp-visuellement-cache"> ({item.libelle})</span>
+                      <span className="mp-visuellement-cache">
+                        {" "}
+                        ({libelleControle(item.controle, langue)})
+                      </span>
                     </>
                   }
                   checked={r.actif}
@@ -78,7 +84,10 @@ export function ModeleCloture({ items }: { items: ItemModeleCloture[] }) {
                   libelle={
                     <>
                       {t("Bloquant", "Blocking")}
-                      <span className="mp-visuellement-cache"> ({item.libelle})</span>
+                      <span className="mp-visuellement-cache">
+                        {" "}
+                        ({libelleControle(item.controle, langue)})
+                      </span>
                     </>
                   }
                   checked={r.bloquant}

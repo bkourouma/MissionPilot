@@ -42,14 +42,14 @@ export const LIMITES: Record<FormatImport, { octets: number; libelle: string }> 
   csv: { octets: IMPORT_CSV_MAX_OCTETS, libelle: "1 Mo au plus pour un fichier CSV" },
 };
 
-const LIMITES_EN: Record<FormatImport, string> = {
-  xlsx: "2 MB maximum for an Excel workbook",
-  csv: "1 MB maximum for a CSV file",
+const LIMITES_EN: Record<FormatImport, { libelle: string }> = {
+  xlsx: { libelle: "2 MB maximum for an Excel workbook" },
+  csv: { libelle: "1 MB maximum for a CSV file" },
 };
 
 /** Libellé de la limite d'un format, dans la langue demandée. */
 export const libelleLimite = (format: FormatImport, langue: Langue = "fr") =>
-  creerTraduire(langue)(LIMITES[format].libelle, LIMITES_EN[format]);
+  traduireValeurs(langue, LIMITES, LIMITES_EN)[format].libelle;
 
 /** Taille lisible (ko / Mo en français, KB / MB en anglais). */
 function tailleLisible(octets: number, langue: Langue): string {

@@ -269,3 +269,19 @@
     scrollbar-width: thin;
   }
 }
+
+/*
+ * Indice de défilement de la barre (recette R3) : bords estompés tant qu'il reste des entrées hors
+ * de vue, comme `.mp-onglets` (fond de la barre : `--mp-surface`). Les liens sont transparents,
+ * sauf l'entrée courante, qui masque l'ombre quand elle touche le bord.
+ */
+.mp-portail__nav-liste {
+  background:
+    linear-gradient(to right, var(--mp-surface) 30%, transparent) 0 0 / 1.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--mp-surface) 30%, transparent) 100% 0 / 1.5rem 100% no-repeat
+      local,
+    radial-gradient(farthest-side at 0 50%, var(--mp-bordure-controle), transparent) 0 0 / 0.5rem
+      100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, var(--mp-bordure-controle), transparent) 100% 0 /
+      0.5rem 100% no-repeat scroll;
+}
