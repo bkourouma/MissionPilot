@@ -272,9 +272,15 @@ const GRAVITE_MOTIF_EN: Record<string, string> = {
 };
 
 export const libelleVoyantPilotage = (v: RedVoyantPilotage, langue: Langue = "fr") =>
-  creerTraduire(langue)(RED_VOYANT_PILOTAGE_LIBELLES[v] ?? v, VOYANT_PILOTAGE_EN[v] ?? v);
+  traduireValeurs(
+    langue,
+    RED_VOYANT_PILOTAGE_LIBELLES as Record<string, string>,
+    VOYANT_PILOTAGE_EN,
+  )[v] ?? v;
 export const libelleGravite = (g: RedGraviteMotif, langue: Langue = "fr") =>
-  creerTraduire(langue)(RED_GRAVITE_MOTIF_LIBELLES[g] ?? g, GRAVITE_MOTIF_EN[g] ?? g);
+  traduireValeurs(langue, RED_GRAVITE_MOTIF_LIBELLES as Record<string, string>, GRAVITE_MOTIF_EN)[
+    g
+  ] ?? g;
 
 export function tonaliteVoyantPilotage(v: RedVoyantPilotage): TonaliteStatut {
   if (v === "rouge") return "danger";
@@ -297,10 +303,11 @@ const STATUT_CLOTURE_DOSSIER_EN: Record<string, string> = {
 
 /** Statut du bilan de clôture résumé dans le tableau de bord. */
 export const libelleStatutClotureDossier = (s: string, langue: Langue = "fr") =>
-  creerTraduire(langue)(
-    (RED_STATUT_CLOTURE_DOSSIER_LIBELLES as Record<string, string>)[s] ?? s,
-    STATUT_CLOTURE_DOSSIER_EN[s] ?? s,
-  );
+  traduireValeurs(
+    langue,
+    RED_STATUT_CLOTURE_DOSSIER_LIBELLES as Record<string, string>,
+    STATUT_CLOTURE_DOSSIER_EN,
+  )[s] ?? s;
 
 /** Texte alternatif du voyant : état en toutes lettres, jamais la couleur seule. */
 export const texteAlternatifVoyant = (v: RedVoyantPilotage, langue: Langue = "fr") =>
