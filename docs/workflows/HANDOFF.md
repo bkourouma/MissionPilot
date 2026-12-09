@@ -616,3 +616,9 @@ rapports 3 ans (**avis du conseil juridique requis**), mention de la contributio
 Seuils de la vague 1 à calibrer au pilote : poids de fiabilité A–D, plafond 2 et seuils 0,75 / 0,5 de
 solidité ; promotion d'autonomie 50 exécutions / 95 % / 90 jours ; modification majeure au-delà de 25 % ;
 incident majeur → N2.
+
+## Multilangue fr/en/es/ar (PR 29, branche orch/2026-12-09-multilangue)
+
+- Fait : socle, lots R1 à R5, traductions es/ar, 3 recettes visuelles (ar RTL, es). Dernier commit : de7666f. Tests web 2925, shared 573 verts ; API non rejouée (pas de Docker).
+- Reste : relecture native es/ar (hypothèse H1) ; libellés français du moteur/API (clôture, tableau de bord du redressement) ; pluriels arabes ; branches `langue !== "fr"` restantes (canaux-numeros, fichiers, plan-vivant-ecarts, noms de mois de previsions, banque-ao-libelles, etc.) ; libellé « Normale » (charge) à valider ; recette visuelle de R5 (nav portail, barre basse 375 px) non faite.
+- Chaîne de travail : `pnpm i18n:extraire`, assembleurs es/ar, `pnpm i18n:catalogues` (voir ADR-015).
