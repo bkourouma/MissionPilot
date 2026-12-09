@@ -1145,11 +1145,6 @@
     "source": "t( `Covenant ${numero} : saisissez un seuil lisible (${uniteSeuilCovenant(c.ratio, langue)}, au plus ${pourcent ? \"deux\" : \"quatre\"} décimales).`, `Covenant ${n"
   },
   {
-    "fichier": "apps/web/src/lib/redressement-libelles.ts",
-    "ligne": 263,
-    "source": "creerTraduire(langue)(fr[v], en[v])"
-  },
-  {
     "fichier": "apps/web/src/lib/redressement-saisie-base.ts",
     "ligne": 21,
     "source": "creerTraduire(langue)( MSG_MONTANT(devise), devise === \"XOF\" || devise === \"XAF\" ? \"Unreadable amount: enter a whole number, without decimals (e.g. 1,200,000).\""

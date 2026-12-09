@@ -2023,6 +2023,12 @@
       ]
     },
     {
+      "fr": "Abandonnée",
+      "en": "Dropped",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Abandonnées",
       "en": "Dropped",
       "motif": false,
@@ -2151,7 +2157,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx",
-        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+        "apps/web/src/components/redressement/ListeCreanciers.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -2900,6 +2907,12 @@
       ]
     },
     {
+      "fr": "Activité commerciale",
+      "en": "Commercial activity",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Activité interne",
       "en": "Internal activity",
       "motif": false,
@@ -3118,6 +3131,12 @@
       "en": "Could not join",
       "motif": false,
       "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Administration fiscale",
+      "en": "Tax authority",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Adresse",
@@ -3546,7 +3565,7 @@
       "fr": "Agriculture et agro-industrie",
       "en": "Agriculture and agribusiness",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/observatoire.ts"]
+      "fichiers": ["apps/web/src/lib/observatoire.ts", "apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Agrégats masqués",
@@ -4726,6 +4745,12 @@
       "fichiers": ["apps/web/src/lib/portail-questionnaires-fins.ts"]
     },
     {
+      "fr": "Allonger le délai de paiement des fournisseurs",
+      "en": "Extend supplier payment terms",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Alors : ",
       "en": "Then: ",
       "motif": false,
@@ -4973,6 +4998,12 @@
       "en": "Cancellation",
       "motif": false,
       "fichiers": ["apps/web/src/lib/kpi.ts", "apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Annulation d'un paiement",
+      "en": "Payment cancelled",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Annulation de la mesure",
@@ -5805,7 +5836,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/components/redressement/FormulaireIncidents.tsx",
-        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -10236,6 +10268,12 @@
       ]
     },
     {
+      "fr": "Augmenter les prix",
+      "en": "Raise prices",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Aujourd'hui",
       "en": "Today",
       "motif": false,
@@ -10344,6 +10382,7 @@
       "fichiers": [
         "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-financement.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
     },
@@ -10367,6 +10406,7 @@
         "apps/web/src/lib/appels-offres-libelles.ts",
         "apps/web/src/lib/debours.ts",
         "apps/web/src/lib/ingestion-extractions.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/services-candidats-libelles.ts"
       ]
     },
@@ -10832,16 +10872,31 @@
       "fichiers": ["apps/web/src/lib/dossier.ts"]
     },
     {
+      "fr": "BFR",
+      "en": "Working capital",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "BFR en jours de chiffre d'affaires",
       "en": "Working capital in days of revenue",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/plan-bancabilite.ts"]
+      "fichiers": [
+        "apps/web/src/lib/plan-bancabilite.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
+      ]
     },
     {
       "fr": "BFR en jours de chiffre d'affaires",
       "en": "Working capital need in days of revenue",
       "motif": false,
       "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
+      "fr": "BTP",
+      "en": "Construction",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "BTP et immobilier",
@@ -10882,6 +10937,12 @@
       ]
     },
     {
+      "fr": "Bailleur",
+      "en": "Landlord",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Bailleur de fonds",
       "en": "Donor",
       "motif": false,
@@ -10912,6 +10973,7 @@
       "fichiers": [
         "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
         "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/services-candidats-libelles.ts"
       ]
     },
@@ -11233,7 +11295,7 @@
       "fr": "Bloquée",
       "en": "Blocked",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+      "fichiers": ["apps/web/src/lib/due-diligence.ts", "apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Bon niveau",
@@ -11472,6 +11534,7 @@
         "apps/web/src/lib/rapports.ts",
         "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-diagnostic.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/salle-mission.ts",
         "apps/web/src/lib/temps.ts"
       ]
@@ -14253,6 +14316,12 @@
       "en": "Stage change failed",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Changement de statut",
+      "en": "Status change",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Changement impossible",
@@ -17480,7 +17549,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/lib/plan-ateliers-presentation.ts",
-        "apps/web/src/lib/questionnaires-libelles.ts"
+        "apps/web/src/lib/questionnaires-libelles.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -18644,7 +18714,8 @@
         "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
         "apps/web/src/components/qualite/FroideSuiviAction.tsx",
         "apps/web/src/components/redressement/ChecklistSaisie.tsx",
-        "apps/web/src/components/redressement/KanbanActions.tsx"
+        "apps/web/src/components/redressement/KanbanActions.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -18825,6 +18896,12 @@
       "en": "Comment on the close-out: result achieved.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Commerce",
+      "en": "Trade",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Commerce et distribution",
@@ -20638,6 +20715,12 @@
       "fichiers": ["apps/web/src/lib/encaissements.ts"]
     },
     {
+      "fr": "Contre-proposition du créancier",
+      "en": "Creditor counter-proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Contredit l'assertion (contre)",
       "en": "Contradicts the assertion (against)",
       "motif": false,
@@ -21376,6 +21459,12 @@
       ]
     },
     {
+      "fr": "Couverture des charges financières",
+      "en": "Interest coverage",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Couverture des emplois",
       "en": "Coverage of uses",
       "motif": false,
@@ -21609,6 +21698,12 @@
       "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
     },
     {
+      "fr": "Coûts fixes",
+      "en": "Fixed costs",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Coûts internes",
       "en": "Internal costs",
       "motif": false,
@@ -21645,7 +21740,8 @@
         "apps/web/src/lib/due-diligence.ts",
         "apps/web/src/lib/notation-libelles.ts",
         "apps/web/src/lib/plan-modele-scenarios.ts",
-        "apps/web/src/lib/qualite-froide.ts"
+        "apps/web/src/lib/qualite-froide.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -21748,7 +21844,8 @@
       "fichiers": [
         "apps/web/src/components/redressement/TableauRatios.tsx",
         "apps/web/src/lib/plan-modele-comparaison.ts",
-        "apps/web/src/lib/plan-montecarlo.ts"
+        "apps/web/src/lib/plan-montecarlo.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -21861,7 +21958,7 @@
       "fr": "Création",
       "en": "Creation",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts", "apps/web/src/lib/utilisateurs.ts"]
     },
     {
       "fr": "Création",
@@ -22567,6 +22664,12 @@
       "en": "Lifecycle",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Céder un actif",
+      "en": "Sell an asset",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "D — Données insuffisantes",
@@ -24922,7 +25025,10 @@
       "fr": "Données insuffisantes",
       "en": "Insufficient data",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-formes.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
+      ]
     },
     {
       "fr": "Données sensibles",
@@ -25628,6 +25734,12 @@
       "en": "Preferred start",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Décaissement",
+      "en": "Disbursement",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Décaissements",
@@ -27663,6 +27775,7 @@
         "apps/web/src/lib/plan-strategique.ts",
         "apps/web/src/lib/portail.ts",
         "apps/web/src/lib/qualite-froide.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/taches-collaboration.ts",
         "apps/web/src/lib/transcriptions.ts"
       ]
@@ -27790,7 +27903,8 @@
         "apps/web/src/components/due-diligence/FrisePlan100j.tsx",
         "apps/web/src/components/qualite/FroideListeActions.tsx",
         "apps/web/src/components/redressement/KanbanActions.tsx",
-        "apps/web/src/lib/encaissements.ts"
+        "apps/web/src/lib/encaissements.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -27885,6 +27999,12 @@
       "en": "Payment received",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx"]
+    },
+    {
+      "fr": "Encaissement",
+      "en": "Receipt",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Encaissement contre-passé",
@@ -28069,6 +28189,12 @@
       "en": "Work in progress at close-out: {0}; billed in advance: {1}.",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Endettement",
+      "en": "Debt level",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Endettement",
@@ -30218,6 +30344,12 @@
       "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
     },
     {
+      "fr": "Exploitation",
+      "en": "Operations",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Export comptable",
       "en": "Accounting export",
       "motif": false,
@@ -30947,7 +31079,8 @@
         "apps/web/src/lib/due-diligence.ts",
         "apps/web/src/lib/kpi-pilotage-libelles.ts",
         "apps/web/src/lib/plan-bibliotheque.ts",
-        "apps/web/src/lib/qualite-libelles.ts"
+        "apps/web/src/lib/qualite-libelles.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -31826,6 +31959,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
     },
     {
+      "fr": "Financement et gouvernance",
+      "en": "Financing and governance",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Finances",
       "en": "Finance",
       "motif": false,
@@ -32227,6 +32366,12 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
     },
     {
+      "fr": "Fournisseur",
+      "en": "Supplier",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Fournisseur OpenRouter, modèle par tâche, plafond de coût et prompts versionnés. L'IA propose, l'expert dispose : tout contenu généré reste un brouillon jusqu'à sa validation par un consultant, et aucun chiffre ne vient du modèle.",
       "en": "OpenRouter provider, model per task, cost ceiling and versioned prompts. AI proposes, the expert decides: any generated content remains a draft until a consultant approves it, and no figure comes from the model.",
       "motif": false,
@@ -32250,7 +32395,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/components/redressement/FormulaireIncidents.tsx",
-        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -32850,6 +32996,12 @@
       "en": "Funding windows",
       "motif": false,
       "fichiers": ["apps/web/src/lib/navigation.ts"]
+    },
+    {
+      "fr": "Général",
+      "en": "General",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Générale",
@@ -34915,6 +35067,12 @@
       "fichiers": ["apps/web/src/lib/questionnaires-libelles.ts"]
     },
     {
+      "fr": "Industrie",
+      "en": "Industry",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Industrie, mines et énergie",
       "en": "Industry, mining and energy",
       "motif": false,
@@ -35802,6 +35960,12 @@
       "en": "I confirm, on behalf of the firm, that it joins the observatory voluntarily.",
       "motif": false,
       "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Je ne sais pas",
+      "en": "I don't know",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Je signe cet avis en mon nom",
@@ -44012,6 +44176,7 @@
       "fichiers": [
         "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-financement.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
     },
@@ -44022,6 +44187,7 @@
       "fichiers": [
         "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-financement.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
     },
@@ -44756,6 +44922,7 @@
       "fichiers": [
         "apps/web/src/lib/dossier-groupes.ts",
         "apps/web/src/lib/redressement-cloture.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
     },
@@ -45053,6 +45220,12 @@
       "en": "Management control",
       "motif": false,
       "fichiers": ["apps/web/src/lib/services-candidats-libelles.ts"]
+    },
+    {
+      "fr": "Maîtrisé",
+      "en": "Under control",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Membre ajouté.",
@@ -45586,6 +45759,12 @@
       "fichiers": ["apps/web/src/components/connaissances/EfficaciteFormulaires.tsx"]
     },
     {
+      "fr": "Mise en œuvre",
+      "en": "Implementation",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Mise à jour de la liste…",
       "en": "Updating the list…",
       "motif": false,
@@ -46029,6 +46208,12 @@
       "en": "Editable by a partner (firm management).",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Modification",
+      "en": "Edit",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Modification",
@@ -46779,7 +46964,7 @@
       "fr": "Modéré",
       "en": "Moderate",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+      "fichiers": ["apps/web/src/lib/due-diligence.ts", "apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Mois",
@@ -49104,7 +49289,8 @@
         "apps/web/src/lib/portail-questionnaires.ts",
         "apps/web/src/lib/questionnaires-definition-reponses.ts",
         "apps/web/src/lib/redressement-diagnostic.ts",
-        "apps/web/src/lib/redressement-formes.ts"
+        "apps/web/src/lib/redressement-formes.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -49557,7 +49743,10 @@
       "fr": "Non évalué",
       "en": "Not assessed",
       "motif": false,
-      "fichiers": ["apps/web/src/components/due-diligence/FormulaireFiltrage.tsx"]
+      "fichiers": [
+        "apps/web/src/components/due-diligence/FormulaireFiltrage.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
+      ]
     },
     {
       "fr": "Non évalué",
@@ -51418,6 +51607,12 @@
       "fichiers": ["apps/web/src/lib/banque-ao-libelles.ts"]
     },
     {
+      "fr": "Organisme social",
+      "en": "Social security body",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Origine",
       "en": "Origin",
       "motif": false,
@@ -51463,7 +51658,8 @@
         "apps/web/src/lib/portail-questionnaires.ts",
         "apps/web/src/lib/questionnaires-definition-reponses.ts",
         "apps/web/src/lib/redressement-diagnostic.ts",
-        "apps/web/src/lib/redressement-formes.ts"
+        "apps/web/src/lib/redressement-formes.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -51886,7 +52082,10 @@
       "fr": "Ouvert",
       "en": "Open",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+      "fichiers": [
+        "apps/web/src/lib/plan-ateliers-presentation.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
+      ]
     },
     {
       "fr": "Ouvert le",
@@ -51927,7 +52126,8 @@
       "fichiers": [
         "apps/web/src/components/redressement/ClotureEvolutions.tsx",
         "apps/web/src/components/redressement/ClotureRatios.tsx",
-        "apps/web/src/lib/kpi-pilotage-libelles.ts"
+        "apps/web/src/lib/kpi-pilotage-libelles.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -52600,7 +52800,8 @@
         "apps/web/src/app/(app)/facturation/creances/page.tsx",
         "apps/web/src/app/(app)/facturation/page.tsx",
         "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
-        "apps/web/src/app/portail/(espace)/factures/page.tsx"
+        "apps/web/src/app/portail/(espace)/factures/page.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -53222,7 +53423,10 @@
       "fr": "Partiellement",
       "en": "Partially",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/redressement-diagnostic.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-diagnostic.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
+      ]
     },
     {
       "fr": "Partiellement payée",
@@ -54136,6 +54340,12 @@
       "en": "Strategic plan to approve",
       "motif": false,
       "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Plan validé",
+      "en": "Plan approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Plan validé par l'expert-comptable du cabinet",
@@ -55418,6 +55628,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/page.tsx"]
     },
     {
+      "fr": "Prix",
+      "en": "Pricing",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Prix de la mission",
       "en": "Engagement price",
       "motif": false,
@@ -55908,6 +56124,12 @@
       "en": "AI proposal, to be approved by a consultant: no figure comes from the model.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Proposition de l'entreprise",
+      "en": "Company proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Proposition de saisie",
@@ -56557,7 +56779,8 @@
         "apps/web/src/components/kpi/HistoriqueCibles.tsx",
         "apps/web/src/components/notation/ParcoursRevue.tsx",
         "apps/web/src/lib/notation-libelles.ts",
-        "apps/web/src/lib/redressement-diagnostic.ts"
+        "apps/web/src/lib/redressement-diagnostic.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -57064,6 +57287,12 @@
       "en": "Who, what, where: \"Interview with the finance department\", \"2025 annual report, p. 14\".",
       "motif": false,
       "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Quick wins (3 à 6 mois)",
+      "en": "Quick wins (3 to 6 months)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "R2 et R3 : chaque assertion doit reposer sur une preuve ou sur un avis d'expert signé.",
@@ -58281,7 +58510,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/components/redressement/FormulaireIncidents.tsx",
-        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -59158,6 +59388,12 @@
       ]
     },
     {
+      "fr": "Respecté",
+      "en": "On track",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Respectés",
       "en": "Met",
       "motif": false,
@@ -59316,6 +59552,12 @@
       "en": "Restructuring",
       "motif": false,
       "fichiers": ["apps/web/src/lib/services-candidats-libelles.ts"]
+    },
+    {
+      "fr": "Restructuration et mise à niveau (6 à 24 mois)",
+      "en": "Restructuring and upgrade (6 to 24 months)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Retard",
@@ -60623,6 +60865,12 @@
       "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
     },
     {
+      "fr": "Rompu",
+      "en": "Broken",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Rotation des stocks",
       "en": "Inventory turnover",
       "motif": false,
@@ -60756,6 +61004,12 @@
       "en": "Anchored rubrics ({0})",
       "motif": true,
       "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Rupture de l'accord",
+      "en": "Agreement broken",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Rupture de l'accord enregistrée.",
@@ -61311,6 +61565,24 @@
       "en": "Collapse the list",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Réduire le délai de paiement des clients",
+      "en": "Shorten client payment terms",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
+      "fr": "Réduire les charges fixes",
+      "en": "Reduce fixed costs",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
+      "fr": "Réduire les stocks",
+      "en": "Reduce inventory",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Réduisez les jours alloués ou demandez une révision du budget.",
@@ -65713,6 +65985,12 @@
       "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
     },
     {
+      "fr": "Social et ressources humaines",
+      "en": "Social and human resources",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
+    },
+    {
       "fr": "Solde",
       "en": "Balance",
       "motif": false,
@@ -65841,6 +66119,12 @@
       "en": "Cash balances over 13 weeks",
       "motif": false,
       "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Soldé",
+      "en": "Settled",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Soldée",
@@ -68215,7 +68499,7 @@
       "fr": "Terminée",
       "en": "Done",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+      "fichiers": ["apps/web/src/lib/due-diligence.ts", "apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Terminée le",
@@ -69581,6 +69865,12 @@
         "apps/web/src/components/redressement/ImpactLevier.tsx",
         "apps/web/src/components/redressement/ResumePlan.tsx"
       ]
+    },
+    {
+      "fr": "Trésorerie et paiements",
+      "en": "Cash and payments",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Trésorerie minimale",
@@ -72711,6 +73001,7 @@
         "apps/web/src/lib/planification.ts",
         "apps/web/src/lib/propositions.ts",
         "apps/web/src/lib/questionnaires-libelles.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/temps-admin.ts",
         "apps/web/src/lib/temps.ts",
         "apps/web/src/lib/transcriptions.ts"
@@ -72833,6 +73124,12 @@
       "en": "Before/after variation: a correlation over time, not proof that the action is the cause.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx"]
+    },
+    {
+      "fr": "Variation de la marge brute",
+      "en": "Change in gross margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-libelles.ts"]
     },
     {
       "fr": "Variation de la trésorerie",
@@ -73770,7 +74067,10 @@
       "fr": "Vigilance",
       "en": "Watch",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-libelles.ts",
+        "apps/web/src/lib/redressement-tableau.ts"
+      ]
     },
     {
       "fr": "Virement",
@@ -80822,6 +81122,7 @@
         "apps/web/src/lib/due-diligence.ts",
         "apps/web/src/lib/kpi-pilotage-libelles.ts",
         "apps/web/src/lib/qualite-froide.ts",
+        "apps/web/src/lib/redressement-libelles.ts",
         "apps/web/src/lib/taches-collaboration.ts"
       ]
     },
@@ -81906,7 +82207,8 @@
       "fichiers": [
         "apps/web/src/lib/due-diligence.ts",
         "apps/web/src/lib/plan-bibliotheque.ts",
-        "apps/web/src/lib/qualite-libelles.ts"
+        "apps/web/src/lib/qualite-libelles.ts",
+        "apps/web/src/lib/redressement-libelles.ts"
       ]
     },
     {
@@ -82965,5 +83267,5 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
     }
   ],
-  "total": 12530
+  "total": 12573
 }

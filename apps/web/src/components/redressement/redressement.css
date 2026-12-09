@@ -57,6 +57,27 @@
   align-items: start;
 }
 
+/* Un item de grille a min-width:auto : sans ceci une carte ne rétrécit jamais sous son contenu. */
+.mp-red-cartes > * {
+  min-width: 0;
+}
+
+/*
+ * Cause de la troncature des montants (ar, es : libellés plus longs) : `.mp-liste-def > div` (cadre.css)
+ * est une grille `12rem 1fr` dès 640 px ; la piste `1fr` vaut minmax(auto, 1fr), donc ne descend pas sous
+ * la largeur minimale du montant (espaces insécables : aucune coupe possible, `break-word` ne réduit pas
+ * cette largeur). La piste débordait de la carte, d’où un montant rogné. Dans une carte de synthèse,
+ * libellé au-dessus de la valeur, piste minmax(0, 1fr) : le montant garde sa largeur entière.
+ */
+.mp-red-carte-corps .mp-liste-def > div,
+.mp-liste-def > div:has(> dd.mp-red-valeur) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+}
+.mp-red-carte-corps .mp-liste-def dd {
+  min-width: 0;
+  text-align: start;
+}
 .mp-red-carte-corps {
   display: flex;
   flex-direction: column;
@@ -117,6 +138,7 @@
 
 /* ---------- Tableaux et définitions ---------- */
 .mp-red-valeur {
+  min-width: 0;
   font-variant-numeric: tabular-nums;
   /* break-word (et non anywhere) : la largeur minimale n'est pas réduite, un montant n'est donc
      coupé au milieu des chiffres que s'il déborde vraiment ; isolate garde l'ordre en RTL. */
