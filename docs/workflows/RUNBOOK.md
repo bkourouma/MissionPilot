@@ -759,6 +759,65 @@ pnpm --filter @missionpilot/web build          # build de production du web
   `cd apps/api && npx vitest run --shard=1/4` (remplacer `1` par la partition
   voulue). `CI=true` reproduit le rejeu du runner (voir « Intégration continue »).
 
+### Modifier ou ajouter un texte (traductions)
+
+Interface en quatre langues (ADR-015). Le français est la clé du catalogue es / ar ; modifier un
+français ou en ajouter un exige de refaire traduire. Glossaires à suivre : `docs/i18n/glossaire-es.md`,
+`docs/i18n/glossaire-ar.md`. Ne jamais éditer à la main `catalogues/{es,ar}.json`, `versions.json` ni
+`apps/web/public/i18n/*.js` (générés, commités).
+
+1. **Écrire** le texte avec `t(fr, en)` ou `<T fr="…" en="…" />` (ADR-014).
+2. **Extraire** : `pnpm i18n:extraire` met à jour `apps/web/src/i18n/source/web.json` ; pour un message
+   d'erreur de l'API (table anglaise `messages-en*.ts`), `pnpm i18n:extraire-api`. N'ajoutez pas
+   `--decouper` : il régénère les morceaux `chunks/` (groupés par fichier d'apparition), qui risquent de ne plus
+   correspondre aux fichiers de traduction déjà livrés.
+3. **Repérer les manquants** :
+   `pnpm --filter @missionpilot/web exec vitest run src/i18n/catalogues/fraicheur.test.ts`
+   (liste les textes sans traduction en es et en ar).
+4. **Faire traduire** les manquants en es et en ar (agents), dans des fichiers de complément. Ce que lit chaque
+   assembleur (vérifié dans les scripts) :
+
+   | Langue | Script                      | Lit                                                                                                                                                                                              |
+   | ------ | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+   | es     | `scripts/i18n-assembler.cjs` | `traductions/es/web-NNN.json` et `api-NNN.json` (objet `{ "<français>": "<es>" }`, un par morceau de `source/chunks/`), `traductions/es/complements.json` (web seulement : `{ "exact": {…}, "motifs": {…} }`), `traductions/es/exceptions-identiques.json` (tableau de textes laissés identiques) |
+   | ar     | `scripts/i18n-assembler-ar.cjs` | `traductions/ar/web-NNN.json` et `api-NNN.json` (même forme), et tout fichier `extra*.json` du dossier `traductions/ar/` (web : `apps/web/src/i18n/traductions/ar/`, API : `apps/api/src/i18n/traductions/ar/`), forme `{ "exact": {…}, "motifs": {…} }` |
+
+   Un texte nouveau n'appartient à aucun morceau : en es, il va dans `apps/web/src/i18n/traductions/es/complements.json`
+   (clé = français exact, motifs avec `{0}`, `{1}`…) ; en ar, dans un nouveau `extra-<nom>.json`
+   (`extra-ar-a/b/c.json` existent). Un message d'API ajouté après l'extraction initiale n'a, en es, aucun
+   fichier d'accueil prévu par `i18n-assembler.cjs` (il ne lit que les morceaux `api-NNN.json` pour l'API) : à
+   vérifier avant de promettre une traduction. Garder les mêmes placeholders et les mêmes espaces de bord
+   que le français.
+5. **Assembler** (les deux assembleurs ne sont PAS unifiés : formats de fichiers et validations
+   diffèrent, et `i18n-assembler.cjs ar` échoue sur les fichiers arabes, constaté par le chef de lot) :
+   - es : `node scripts/i18n-assembler.cjs es` ; écrit `es.json` web et API si aucune erreur de format
+     bloque. Options utiles : `--sans-ecriture` (rapport seul), `--seuil-exact <pct>` (défaut 98),
+     `--seuil-motifs <pct>` (défaut 100), `--json`. Code de sortie 1 en cas d'erreur de validation ou de seuil
+     non atteint, même si l'écriture a eu lieu.
+   - ar : `node scripts/i18n-assembler-ar.cjs` (rapport seul), puis
+     `node scripts/i18n-assembler-ar.cjs --ecrire` (refuse d'écrire avec une erreur, ou avec des entrées
+     manquantes sauf `--partiel`). Options : `--seuils` (échoue sous 98 % d'exact ou 100 % de motifs),
+     `--morceau web-001`, `--details`, `--json`.
+   Les deux scripts reconstruisent le catalogue entier à partir des morceaux et compléments : une entrée
+   présente seulement dans le JSON du catalogue disparaît.
+6. **Reconstruire** les scripts navigateur et les empreintes : `pnpm i18n:catalogues` (produit
+   `apps/web/public/i18n/{es,ar}.js` et `apps/web/src/i18n/catalogues/versions.json` ; aussi lancé par
+   `predev` et `prebuild` du web).
+7. **Relancer** : `pnpm --filter @missionpilot/web exec vitest run src/i18n`.
+8. **Commiter ensemble** : `source/web.json` (et `apps/api/src/i18n/source/` si l'API a changé), les
+   catalogues JSON web et API, `apps/web/public/i18n/*.js`, `versions.json` et les fichiers de traduction.
+
+Dépannage :
+
+- **Script de catalogue en 404, ou redirigé vers `/connexion`** : le matcher de
+  `apps/web/src/middleware.ts` doit exclure `i18n/` (asset public, ADR-015) ; sans cela le navigateur ne
+  charge pas `/i18n/<langue>.js` et affiche l'anglais.
+- **Un texte reste en anglais en es ou en ar** : la traduction manque, ou le français a été modifié et la clé
+  exacte ne correspond plus (espace, ponctuation, apostrophe). Lancer le test de fraîcheur, puis reprendre
+  les étapes 2 à 6. Pour un gabarit, vérifier aussi que les placeholders se suivent comme dans le français.
+- **Catalogue périmé côté navigateur** : la balise script porte `?v=<empreinte>` (`versions.json`) ; si
+  l'empreinte n'a pas changé, `pnpm i18n:catalogues` n'a pas été relancé. Sinon, rechargement forcé du navigateur.
+
 ## Intégration continue
 
 Workflow `.github/workflows/ci.yml`, nommé « CI ».

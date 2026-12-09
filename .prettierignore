@@ -12,3 +12,4 @@ scripts
 acc.config.json
 .lefthook.yml
 .impeccable
+apps/web/public/i18n
