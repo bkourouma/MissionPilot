@@ -50,13 +50,13 @@ describe("chargeur de catalogues de l'API", () => {
     expect(c.recherche("es")?.("Oui")).toBe("Sí");
   });
 
-  it("les catalogues de démonstration fournis sont valides", () => {
+  it("les catalogues fournis (es complet, ar démonstration) sont valides", () => {
     const c = creerChargeurCatalogue(dossierCataloguesApi());
     for (const langue of ["es", "ar"] as const) {
       const cat = c.catalogue(langue);
       expect(cat).not.toBeNull();
       expect(Object.keys(cat?.exact ?? {}).length).toBeGreaterThanOrEqual(10);
-      expect(Object.keys(cat?.motifs ?? {}).length).toBe(2);
+      expect(Object.keys(cat?.motifs ?? {}).length).toBeGreaterThanOrEqual(2);
     }
   });
 });
