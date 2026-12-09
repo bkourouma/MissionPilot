@@ -4,6 +4,7 @@ import {
   RED_STATUTS_ACTION,
   type Langue,
   type RedStatutAction,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { formaterPointsDeBase } from "./redressement-formes";
 import { libelleStatutAction } from "./redressement-libelles";
@@ -99,7 +100,8 @@ export function formaterPart(pb: number | null | undefined, langue: Langue = "fr
 /** Avertissement quand une liste chargée page par page a été coupée par le garde-fou. */
 export function avertissementTronque(tronquee: boolean, langue: Langue = "fr"): string | null {
   if (!tronquee) return null;
-  return langue !== "fr"
-    ? "The list is too long to be displayed in full: refine the filters or open a specific item."
-    : "La liste est trop longue pour être affichée en entier : affinez les filtres ou ouvrez un élément précis.";
+  return creerTraduire(langue)(
+    "La liste est trop longue pour être affichée en entier : affinez les filtres ou ouvrez un élément précis.",
+    "The list is too long to be displayed in full: refine the filters or open a specific item.",
+  );
 }

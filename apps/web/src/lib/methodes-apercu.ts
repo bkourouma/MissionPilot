@@ -10,6 +10,8 @@ import {
   TYPE_ELEMENT_LIBELLES,
   type ClasseRisque,
   type Langue,
+  traduireValeurs,
+  flecheFin,
 } from "@missionpilot/shared";
 import { libelleLisible } from "./codes-lisibles";
 import { formaterJours, formaterNombre } from "./format";
@@ -156,7 +158,7 @@ export const briqueRelevee = (b: Pick<BriqueApercu, "classe_risque" | "classe_ri
 export function texteGardeApercu(g: BriqueApercu["garde_requise"], langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (g.etapes.length === 0) return t("Automatique, journalisée", "Automatic, logged");
-  const etapes = g.etapes.map((e) => libelleEtapeGarde(e, langue)).join(" → ");
+  const etapes = g.etapes.map((e) => libelleEtapeGarde(e, langue)).join(` ${flecheFin(langue)} `);
   const marques = [
     g.quatre_yeux ? t("quatre yeux", "four-eyes") : null,
     g.signature ? t("signature", "signature") : null,
@@ -182,8 +184,11 @@ const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
 
 /** Libellé d'un type d'élément (« Livrable »), sinon le type tel que rendu. */
 export function libelleTypeElement(type: string, langue: Langue = "fr"): string {
-  const table =
-    langue !== "fr" ? TYPE_ELEMENT_LIBELLES_EN : (TYPE_ELEMENT_LIBELLES as Record<string, string>);
+  const table = traduireValeurs(
+    langue,
+    TYPE_ELEMENT_LIBELLES as Record<string, string>,
+    TYPE_ELEMENT_LIBELLES_EN,
+  );
   return table[type] ?? type;
 }
 
@@ -238,7 +243,7 @@ const LIBELLES_FORMULATION_EN: Record<string, string> = {
 
 function formaterValeur(v: unknown, lisible = false, langue: Langue = "fr"): string {
   if (typeof v === "number") return formaterNombre(v, 4, langue);
-  const formulations = langue !== "fr" ? LIBELLES_FORMULATION_EN : LIBELLES_FORMULATION;
+  const formulations = traduireValeurs(langue, LIBELLES_FORMULATION, LIBELLES_FORMULATION_EN);
   if (typeof v === "string" && formulations[v]) return formulations[v];
   return lisible && typeof v === "string" ? libelleLisible(v).toLowerCase() : String(v);
 }
@@ -333,8 +338,12 @@ export function creerLibelles(src: SourcesLibelles = {}, langue: Langue = "fr"):
       if (i < 0) return libelleLisible(cle);
       const type = cle.slice(0, i);
       const reste = cle.slice(i + 1);
-      const prefixe = (langue !== "fr" ? TYPES_CLE_EN : TYPES_CLE)[type] ?? libelleLisible(type);
-      return langue !== "fr" ? `${prefixe} "${cible(reste)}"` : `${prefixe} « ${cible(reste)} »`;
+      const prefixe =
+        traduireValeurs(langue, TYPES_CLE, TYPES_CLE_EN)[type] ?? libelleLisible(type);
+      return creerTraduire(langue)(
+        `${prefixe} « ${cible(reste)} »`,
+        `${prefixe} "${cible(reste)}"`,
+      );
     },
   };
 }

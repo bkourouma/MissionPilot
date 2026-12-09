@@ -62,7 +62,7 @@ export function ChampsParametresLevier({
           aide={
             p.unite === "montant"
               ? t(
-                  `${aideMontant(devise)} Borne indicative du moteur : de ${formaterMontantMineur(p.min, devise)} à ${formaterMontantMineur(p.max, devise)}.`,
+                  `${aideMontant(devise, langue)} Borne indicative du moteur : de ${formaterMontantMineur(p.min, devise, langue)} à ${formaterMontantMineur(p.max, devise, langue)}.`,
                   `${aideMontant(devise, langue)} Indicative engine range: from ${formaterMontantMineur(p.min, devise, langue)} to ${formaterMontantMineur(p.max, devise, langue)}.`,
                 )
               : t(

@@ -1,5 +1,6 @@
 import type { Devise, Langue } from "@missionpilot/shared";
 import { presentationEtatCharge, type EtatCharge } from "./planification";
+import { creerTraduire, estLangueACatalogue, LOCALES_INTL } from "@missionpilot/shared";
 
 /*
  * Prévisions du cabinet (AUT-12) : types de la réponse de `GET /api/previsions` et libellés.
@@ -79,7 +80,7 @@ export const LIBELLE_ETAPE_EN: Record<EtapePipeline, string> = {
 
 /** Libellé d'une étape du pipeline dans la langue de l'interface. */
 export const libelleEtape = (e: EtapePipeline, langue: Langue = "fr"): string =>
-  langue !== "fr" ? LIBELLE_ETAPE_EN[e] : LIBELLE_ETAPE[e];
+  creerTraduire(langue)(LIBELLE_ETAPE[e], LIBELLE_ETAPE_EN[e]);
 
 const MOIS_EN = [
   "January",
@@ -111,17 +112,32 @@ const MOIS_FR = [
   "décembre",
 ];
 
+/**
+ * Mois et année selon `Intl` (es, ar : « octubre de 2026 », « أكتوبر 2026 », chiffres latins). Le
+ * français et l'anglais gardent leurs tables (formes historiques des écrans et des tests).
+ */
+function moisIntl(annee: string, mois: string, langue: Langue, forme: "long" | "short"): string {
+  return new Intl.DateTimeFormat(LOCALES_INTL[langue], {
+    month: forme,
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(Date.UTC(Number(annee), Number(mois) - 1, 1)));
+}
+
 /** « 2026-10 » → « octobre 2026 » ; une valeur inattendue est rendue telle quelle. */
 export function libelleMois(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
-  return `${(langue !== "fr" ? MOIS_EN : MOIS_FR)[Number(m[2]) - 1]} ${m[1]}`;
+  if (estLangueACatalogue(langue)) return moisIntl(m[1] as string, m[2] as string, langue, "long");
+  const noms = langue === "en" ? MOIS_EN : MOIS_FR;
+  return `${noms[Number(m[2]) - 1]} ${m[1]}`;
 }
 
 /** « 2026-10 » → « oct. 2026 » (colonnes étroites). */
 export function libelleMoisCourt(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
+  if (estLangueACatalogue(langue)) return moisIntl(m[1] as string, m[2] as string, langue, "short");
   if (langue !== "fr") return `${(MOIS_EN[Number(m[2]) - 1] as string).slice(0, 3)} ${m[1]}`;
   const nom = MOIS_FR[Number(m[2]) - 1] as string;
   return `${nom.length > 4 ? `${nom.slice(0, 3)}.` : nom} ${m[1]}`;

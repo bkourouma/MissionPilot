@@ -1,4 +1,4 @@
-import { creerTraduire } from "@missionpilot/shared";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 import {
   ANALYSES_MODELE_LIBELLES,
   ANALYSES_MODELE_LIBELLES_EN,
@@ -15,7 +15,7 @@ export async function EncartModeleSecteur({ modeles }: { modeles: readonly Model
   if (modeles.length === 0) return null;
   const langue = await obtenirLangue();
   const t = creerTraduire(langue);
-  const analyses = langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
+  const analyses = traduireValeurs(langue, ANALYSES_MODELE_LIBELLES, ANALYSES_MODELE_LIBELLES_EN);
   return (
     <details className="mp-dd-details">
       <summary>

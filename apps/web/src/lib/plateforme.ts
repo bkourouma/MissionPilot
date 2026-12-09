@@ -378,7 +378,7 @@ const MESSAGE_IDENTIFIANTS_INVALIDES_EN = "Incorrect email or password.";
 
 /** Message de réponse inattendue de la console, dans la langue de l'interface. */
 export function messageReponseInattendue(langue: Langue = "fr"): string {
-  return langue !== "fr" ? MESSAGE_REPONSE_INATTENDUE_EN : MESSAGE_REPONSE_INATTENDUE;
+  return creerTraduire(langue)(MESSAGE_REPONSE_INATTENDUE, MESSAGE_REPONSE_INATTENDUE_EN);
 }
 
 /** Message affichable pour une erreur de l'API plateforme (l'API traduit ses propres messages). */
@@ -391,7 +391,7 @@ export function messageErreurPlateforme(e: unknown, langue: Langue = "fr"): stri
       [MESSAGE_UTILISATEUR_PEUT_ETRE_CREE]: MESSAGE_UTILISATEUR_PEUT_ETRE_CREE_EN,
     };
     if (!e.message) return messageReponseInattendue(langue);
-    return langue !== "fr" ? (traduits[e.message] ?? e.message) : e.message;
+    return creerTraduire(langue)(e.message, traduits[e.message] ?? e.message);
   }
   if (!(e instanceof ErreurApi)) return messageErreurLangue(e, langue);
   // Garde d'origine (403) : avant le refus générique, sinon l'utilisateur ne saurait pas quoi faire.

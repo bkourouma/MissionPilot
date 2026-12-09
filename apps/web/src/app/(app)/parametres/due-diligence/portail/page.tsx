@@ -78,7 +78,7 @@ export default async function PageOptionPortailDd() {
           {r.donnees.modifie_le ? (
             <p className="mp-texte-doux">
               {t(
-                `Dernière modification : ${formaterDateHeure(r.donnees.modifie_le)}.`,
+                `Dernière modification : ${formaterDateHeure(r.donnees.modifie_le, undefined, langue)}.`,
                 `Last modified: ${formaterDateHeure(r.donnees.modifie_le, undefined, langue)}.`,
               )}
             </p>

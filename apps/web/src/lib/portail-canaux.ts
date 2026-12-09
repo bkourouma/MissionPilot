@@ -92,10 +92,10 @@ export function texteMention(
   langue: Langue = "fr",
 ): string {
   // Anglais : traduction d'affichage de la mention du lot (la version envoyée reste celle du français).
-  if (langue !== "fr") return mentionPourCanal(moi.canal, "en").texte;
-  return (
+  return creerTraduire(langue)(
     moi.mention?.texte ??
-    MENTIONS_CONSENTEMENT[moi.canal === "sms" ? "sms-v1" : "whatsapp-v1"].texte
+      MENTIONS_CONSENTEMENT[moi.canal === "sms" ? "sms-v1" : "whatsapp-v1"].texte,
+    mentionPourCanal(moi.canal, "en").texte,
   );
 }
 
@@ -255,7 +255,10 @@ export function grouperSynthese(
       const sections = s.sections.filter((x) => x.groupe === groupe && x.nombre > 0);
       return {
         groupe,
-        titre: (langue !== "fr" ? LIBELLES_GROUPE_SYNTHESE_EN : LIBELLES_GROUPE_SYNTHESE)[groupe],
+        titre: creerTraduire(langue)(
+          LIBELLES_GROUPE_SYNTHESE[groupe],
+          LIBELLES_GROUPE_SYNTHESE_EN[groupe],
+        ),
         total: groupe === "point_attention" ? s.points_attention : s.decisions_attendues,
         sections,
       };

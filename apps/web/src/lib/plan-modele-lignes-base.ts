@@ -2,6 +2,7 @@
 import type { Langue } from "@missionpilot/shared";
 import type { FormatValeur } from "./plan-modele-format";
 import type { ExercicePlan } from "./plan-modele-types";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 export interface LigneEtat {
   cle: string;
@@ -27,11 +28,11 @@ export interface EtatFinancier {
 }
 
 export const libelleLigne = (l: LigneEtat, langue: Langue = "fr") =>
-  langue !== "fr" ? (l.libelleEn ?? l.libelle) : l.libelle;
+  creerTraduire(langue)(l.libelle, l.libelleEn ?? l.libelle);
 export const groupeLigne = (l: LigneEtat, langue: Langue = "fr") =>
-  langue !== "fr" ? (l.groupeEn ?? l.groupe) : l.groupe;
+  traduireValeurs(langue, l.groupe, l.groupeEn ?? l.groupe);
 export const titreEtat = (e: EtatFinancier, langue: Langue = "fr") =>
-  langue !== "fr" ? (e.titreEn ?? e.titre) : e.titre;
+  creerTraduire(langue)(e.titre, e.titreEn ?? e.titre);
 
 export const cr = (a: ExercicePlan) => a.compteResultat;
 export const bi = (a: ExercicePlan) => a.bilan;

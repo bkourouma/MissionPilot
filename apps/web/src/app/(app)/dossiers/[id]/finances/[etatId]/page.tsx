@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import Link from "next/link";
 import { CorrectionsOcr } from "../../../../../../components/ingestion/CorrectionsOcr";
 import { DecisionEtat } from "../../../../../../components/dossier/DecisionEtat";
@@ -91,7 +91,7 @@ export default async function PageEtat({
           titre={t("Lu par reconnaissance de caractères", "Read by character recognition")}
           annonce="aucune"
         >
-          <p>{langue !== "fr" ? AVERTISSEMENT_OCR_EN : AVERTISSEMENT_OCR}</p>
+          <p>{creerTraduire(langue)(AVERTISSEMENT_OCR, AVERTISSEMENT_OCR_EN)}</p>
         </Alerte>
       ) : null}
 
@@ -117,8 +117,8 @@ export default async function PageEtat({
           >
             <p>
               {t(
-                `${e.ecarts} écart(s) au-delà de la tolérance (${formaterMontantMineur(e.tolerance, e.devise)}), ${e.non_verifiables} contrôle(s) non vérifiable(s). Cet état ne sert aux analyses qu'après une décision humaine motivée.`,
-                `${e.ecarts} gap(s) beyond the tolerance (${formaterMontantMineur(e.tolerance, e.devise, "en")}), ${e.non_verifiables} check(s) that cannot be verified. This statement is only used in analyses after a reasoned human decision.`,
+                `${e.ecarts} écart(s) au-delà de la tolérance (${formaterMontantMineur(e.tolerance, e.devise, langue)}), ${e.non_verifiables} contrôle(s) non vérifiable(s). Cet état ne sert aux analyses qu'après une décision humaine motivée.`,
+                `${e.ecarts} gap(s) beyond the tolerance (${formaterMontantMineur(e.tolerance, e.devise, langue)}), ${e.non_verifiables} check(s) that cannot be verified. This statement is only used in analyses after a reasoned human decision.`,
               )}
             </p>
           </Alerte>

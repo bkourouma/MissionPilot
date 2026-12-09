@@ -124,7 +124,7 @@ export function phraseEcartEbe(
   if (!e) {
     return "La décomposition de l'écart d'EBE n'est pas disponible : le chiffre d'affaires prévu est nul.";
   }
-  const m = (v: number) => formaterMontantMineur(Math.abs(v), devise);
+  const m = (v: number) => formaterMontantMineur(Math.abs(v), devise, langue);
   const sens = (v: number, plus: string, moins: string) => (v > 0 ? plus : v < 0 ? moins : "égal");
   const periode =
     trimestres <= 1 ? "le premier trimestre" : `les ${trimestres} premiers trimestres`;
@@ -140,7 +140,7 @@ export function phraseEcartEbe(
       : `L'effet de marge est ${sens(e.effetMarge, "favorable", "défavorable")} de ${m(e.effetMarge)} : le taux de marge d'EBE est de ${formaterPourcentage(
           (e.tauxMargeReelPointsDeBase ?? 0) / 10_000,
           2,
-        )} contre ${formaterPourcentage(e.tauxMargePrevuPointsDeBase / 10_000, 2)} prévu.`,
+        )} contre ${formaterPourcentage(e.tauxMargePrevuPointsDeBase / 10_000, 2, langue)} prévu.`,
   ];
   return phrases.join(" ");
 }

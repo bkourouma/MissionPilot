@@ -8,6 +8,7 @@ import type {
   StatutDecisionKpi,
   StatutRevueKpi,
 } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 // --- Réponses de l'API ----------------------------------------------------------------------
 
@@ -254,9 +255,10 @@ export function avertissementTronque(
   langue: Langue = "fr",
 ): string | null {
   if (!tronque) return null;
-  return langue !== "fr"
-    ? `The list of ${quoi} is limited to the first 500: the following ones are not shown.`
-    : `La liste des ${quoi} est limitée aux 500 premières : les suivantes ne sont pas affichées.`;
+  return creerTraduire(langue)(
+    `La liste des ${quoi} est limitée aux 500 premières : les suivantes ne sont pas affichées.`,
+    `The list of ${quoi} is limited to the first 500: the following ones are not shown.`,
+  );
 }
 
 export interface PageRevues {

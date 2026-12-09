@@ -6,6 +6,7 @@ import {
   NATURES_KPI,
   PERSPECTIVES_KPI,
   SENS_LECTURE_KPI,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { api } from "../../lib/api";
 import {
@@ -58,7 +59,6 @@ export function FormulaireKpiObjectif({
 }: FormulaireKpiObjectifProps) {
   const t = useT();
   const langue = useLangue();
-  const en = langue !== "fr";
   const f = useFormulaire<ChampKpiObjectif>();
   const [ouvert, setOuvert] = useState(false);
   const [s, setS] = useState<SaisieKpiObjectif>(() =>
@@ -135,25 +135,37 @@ export function FormulaireKpiObjectif({
         <Select
           libelle={t("Perspective", "Perspective")}
           invite={t("Sans perspective", "No perspective")}
-          options={options(PERSPECTIVES_KPI, en ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES)}
+          options={options(
+            PERSPECTIVES_KPI,
+            traduireValeurs(langue, PERSPECTIVE_LIBELLES, PERSPECTIVE_LIBELLES_EN),
+          )}
           {...texte("perspective")}
         />
         <Select
           libelle={t("Sens de lecture", "Reading direction")}
           required
-          options={options(SENS_LECTURE_KPI, en ? SENS_LIBELLES_EN : SENS_LIBELLES)}
+          options={options(
+            SENS_LECTURE_KPI,
+            traduireValeurs(langue, SENS_LIBELLES, SENS_LIBELLES_EN),
+          )}
           {...texte("sens")}
         />
         <Select
           libelle={t("Nature", "Type")}
           required
-          options={options(NATURES_KPI, en ? NATURE_LIBELLES_EN : NATURE_LIBELLES)}
+          options={options(
+            NATURES_KPI,
+            traduireValeurs(langue, NATURE_LIBELLES, NATURE_LIBELLES_EN),
+          )}
           {...texte("nature")}
         />
         <Select
           libelle={t("Fréquence de mesure", "Measurement frequency")}
           required
-          options={options(FREQUENCES_KPI, en ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES)}
+          options={options(
+            FREQUENCES_KPI,
+            traduireValeurs(langue, FREQUENCE_LIBELLES, FREQUENCE_LIBELLES_EN),
+          )}
           {...texte("frequence")}
         />
         <Champ

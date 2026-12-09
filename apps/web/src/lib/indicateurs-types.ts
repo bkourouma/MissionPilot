@@ -1,6 +1,7 @@
 /** Indicateurs : contrat de l'API (réponses, vues, éléments) et lecture du carnet de commandes. */
 import type { Langue, NiveauIndicateurs } from "@missionpilot/shared";
 import type { Devise } from "./format";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Ratio « réussis / attendus » des moteurs (taux `null` si rien d'attendu). */
 export interface Ratio {
@@ -67,13 +68,13 @@ export function lireCarnet(
   if (typeof v.carnet_commandes === "number")
     return {
       valeur: v.carnet_commandes,
-      libelle: langue !== "fr" ? LIBELLE_CARNET_PRODUIT_EN : LIBELLE_CARNET_PRODUIT,
+      libelle: creerTraduire(langue)(LIBELLE_CARNET_PRODUIT, LIBELLE_CARNET_PRODUIT_EN),
       base: "produit",
     };
   if (typeof v.carnet_commandes_facture === "number")
     return {
       valeur: v.carnet_commandes_facture,
-      libelle: langue !== "fr" ? LIBELLE_CARNET_FACTURE_EN : LIBELLE_CARNET_FACTURE,
+      libelle: creerTraduire(langue)(LIBELLE_CARNET_FACTURE, LIBELLE_CARNET_FACTURE_EN),
       base: "facture",
     };
   return null;

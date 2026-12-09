@@ -34,6 +34,8 @@ import {
   type RedStatutDossier,
   type RedVoyant,
   type Langue,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 
@@ -258,7 +260,7 @@ const choix = <T extends string>(
   en: Record<T, string>,
   v: T,
   langue: Langue,
-): string => (langue !== "fr" ? en[v] : fr[v]) ?? v;
+): string => creerTraduire(langue)(fr[v], en[v]) ?? v;
 
 export const libelleSecteur = (s: RedSecteur, langue: Langue = "fr") =>
   choix(RED_SECTEUR_LIBELLES, SECTEUR_EN, s, langue);
@@ -311,8 +313,10 @@ export function libelleEtatVersionSeuils(
   langue: Langue = "fr",
 ): string {
   if (v.statut === "brouillon") return libelleStatutSeuils("brouillon", langue);
-  if (langue !== "fr") return v.remplacee === true ? "Superseded" : "In force";
-  return v.remplacee === true ? "Remplacée" : "En vigueur";
+  return creerTraduire(langue)(
+    v.remplacee === true ? "Remplacée" : "En vigueur",
+    v.remplacee === true ? "Superseded" : "In force",
+  );
 }
 
 export function tonaliteEtatVersionSeuils(v: {
@@ -325,7 +329,7 @@ export function tonaliteEtatVersionSeuils(v: {
 export const libelleSensFlux = (s: RedSensFlux, langue: Langue = "fr") =>
   choix(RED_SENS_FLUX_LIBELLES, SENS_FLUX_EN, s, langue);
 export const libellePoste = (p: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? POSTE_EN : (RED_POSTE_LIBELLES as Record<string, string>))[p] ?? p;
+  traduireValeurs(langue, RED_POSTE_LIBELLES as Record<string, string>, POSTE_EN)[p] ?? p;
 export const libelleLevier = (c: keyof typeof RED_LEVIER_LIBELLES, langue: Langue = "fr") =>
   choix(RED_LEVIER_LIBELLES, LEVIER_EN, c, langue);
 export const libelleFamilleLevier = (
@@ -337,7 +341,7 @@ export const libelleCritere = (c: RedCritereAlerte, langue: Langue = "fr") =>
 
 /** Libellé d'une catégorie de flux (le sens est porté par la ligne). */
 export const libelleCategorieFlux = (categorie: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? CATEGORIE_FLUX_EN : (RED_CATEGORIE_FLUX_LIBELLES as Record<string, string>))[
+  traduireValeurs(langue, RED_CATEGORIE_FLUX_LIBELLES as Record<string, string>, CATEGORIE_FLUX_EN)[
     categorie
   ] ?? categorie;
 

@@ -13,6 +13,7 @@ import {
   type FiltreComptesDemo,
 } from "../../lib/demo-connexion-comptes";
 import type { OuvertureDemo } from "./EtapesDemo";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Étape « utilisateurs » de la connexion de démonstration (aucun état, aucun appel) : l'espace
@@ -29,8 +30,10 @@ function nombreAffiches(groupes: { comptes: DemoCompte[] }[]): number {
 
 /** « 1 compte affiché », « 12 comptes affichés ». */
 function libelleAffiches(n: number, langue: Langue): string {
-  if (langue !== "fr") return n === 1 ? `${n} account shown` : `${n} accounts shown`;
-  return n <= 1 ? `${n} compte affiché` : `${n} comptes affichés`;
+  return creerTraduire(langue)(
+    n <= 1 ? `${n} compte affiché` : `${n} comptes affichés`,
+    n === 1 ? `${n} account shown` : `${n} accounts shown`,
+  );
 }
 
 export function EtapeComptes({

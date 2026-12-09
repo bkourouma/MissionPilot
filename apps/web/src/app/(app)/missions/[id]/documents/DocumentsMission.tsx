@@ -26,6 +26,7 @@ import {
 import { formaterDateHeure } from "../../../../../lib/format";
 import { libelleTypeDocument } from "../../../../../lib/missions";
 import { DepotDocument } from "./DepotDocument";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export interface DocumentsMissionProps {
   missionId: string;
@@ -206,13 +207,13 @@ function LigneDocument({
         </span>
         <span className="mp-texte-doux mp-texte-petit">
           {t(
-            `Déposé par ${d.auteur_nom ?? "—"} le ${formaterDateHeure(d.cree_le)}`,
-            `Uploaded by ${d.auteur_nom ?? "—"} on ${formaterDateHeure(d.cree_le, undefined, "en")}`,
+            `Déposé par ${d.auteur_nom ?? "—"} le ${formaterDateHeure(d.cree_le, undefined, langue)}`,
+            `Uploaded by ${d.auteur_nom ?? "—"} on ${formaterDateHeure(d.cree_le, undefined, langue)}`,
           )}
           {d.statut_contenu === "valide" && d.valide_le
             ? t(
-                ` · validé le ${formaterDateHeure(d.valide_le)}`,
-                ` · approved on ${formaterDateHeure(d.valide_le, undefined, "en")}`,
+                ` · validé le ${formaterDateHeure(d.valide_le, undefined, langue)}`,
+                ` · approved on ${formaterDateHeure(d.valide_le, undefined, langue)}`,
               )
             : ""}
         </span>
@@ -396,7 +397,8 @@ function HistoriqueDocument({ id, nom }: { id: string; nom: string }) {
                 {etat.detail.historique_statut.map((s, i) => (
                   <li key={`${s.cree_le}-${i}`}>
                     <span>
-                      {(langue !== "fr" ? LIBELLE_ETAPE_EN : LIBELLE_ETAPE)[s.statut] ?? s.statut}
+                      {traduireValeurs(langue, LIBELLE_ETAPE, LIBELLE_ETAPE_EN)[s.statut] ??
+                        s.statut}
                     </span>
                     <span className="mp-texte-doux mp-texte-petit">
                       {`${s.par_nom ?? "—"}, ${t("le", "on")} ${formaterDateHeure(s.cree_le, undefined, langue)}`}

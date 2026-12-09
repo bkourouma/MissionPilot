@@ -88,7 +88,7 @@ export default async function PageRetroplanning({ params }: { params: Promise<{ 
         soustitre={
           f.date_limite
             ? t(
-                `Date limite : ${formaterDate(f.date_limite)}`,
+                `Date limite : ${formaterDate(f.date_limite, "UTC", langue)}`,
                 `Deadline: ${formaterDate(f.date_limite, "UTC", langue)}`,
               )
             : t("Date limite non renseignée", "Deadline not set")
@@ -142,7 +142,7 @@ export default async function PageRetroplanning({ params }: { params: Promise<{ 
                 </span>
                 <span className="mp-texte-doux mp-texte-petit">
                   {t(
-                    `Prévue le ${formaterDate(e.date_prevue)}`,
+                    `Prévue le ${formaterDate(e.date_prevue, "UTC", langue)}`,
                     `Due ${formaterDate(e.date_prevue, "UTC", langue)}`,
                   )}
                   {e.responsable_nom ? ` · ${e.responsable_nom}` : ""}

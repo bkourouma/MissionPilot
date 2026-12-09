@@ -123,10 +123,10 @@ export function compterReponses(reponses: Readonly<Record<string, string | undef
 /** « 12 questions sur 15 renseignées » (annoncé poliment). */
 export function libelleCompteur(repondues: number, total: number, langue: Langue = "fr"): string {
   const s = repondues > 1 ? "s" : "";
-  if (langue !== "fr") {
-    return `${repondues} question${s} out of ${total} answered`;
-  }
-  return `${repondues} question${s} sur ${total} renseignée${s}`;
+  return creerTraduire(langue)(
+    `${repondues} question${s} sur ${total} renseignée${s}`,
+    `${repondues} question${s} out of ${total} answered`,
+  );
 }
 
 export type ChampUrgence = "reponses" | "commentaire";

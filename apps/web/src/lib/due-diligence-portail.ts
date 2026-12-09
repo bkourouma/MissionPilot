@@ -20,6 +20,7 @@ import {
   type Langue,
   type Role,
   type VarianteRapportDd,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import { hrefDossier } from "./due-diligence";
@@ -145,7 +146,7 @@ export function libelleRapport(
   r: Pick<DdPortailRapportPubliable, "variante" | "format">,
   langue: Langue = "fr",
 ): string {
-  const variantes = langue !== "fr" ? VARIANTES_EN : VARIANTES;
+  const variantes = traduireValeurs(langue, VARIANTES, VARIANTES_EN);
   return `${variantes[r.variante] ?? "Document"} (${FORMATS[r.format] ?? String(r.format).toUpperCase()})`;
 }
 
@@ -284,7 +285,7 @@ export const MESSAGES_PORTAIL_DD_EN: Record<string, string> = {
 /** Message pour un refus de l'API ; `null` pour une erreur sans lien avec le partage. */
 export function messagePortailDd(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const specifique = (langue !== "fr" ? MESSAGES_PORTAIL_DD_EN : MESSAGES_PORTAIL_DD)[e.code];
+    const specifique = traduireValeurs(langue, MESSAGES_PORTAIL_DD, MESSAGES_PORTAIL_DD_EN)[e.code];
     if (specifique) return specifique;
     if (e.statut === 404) {
       return creerTraduire(langue)(

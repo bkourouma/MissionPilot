@@ -13,6 +13,7 @@ import {
   LOCALES_INTL,
   type Langue,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { type Classe, type TonaliteNotation } from "./notation";
 import { type Resultat } from "./saisie";
@@ -109,7 +110,7 @@ export const NIVEAUX_CONFIANCE_EN: Record<
 };
 
 export const detailNiveauConfiance = (n: NiveauConfiance, langue: Langue = "fr") =>
-  (langue !== "fr" ? NIVEAUX_CONFIANCE_EN : NIVEAUX_CONFIANCE)[n];
+  traduireValeurs(langue, NIVEAUX_CONFIANCE, NIVEAUX_CONFIANCE_EN)[n];
 
 export const GRAVITES_CONSTAT: Record<
   ConstatPerception["gravite"],
@@ -128,7 +129,7 @@ export const GRAVITES_CONSTAT_EN: Record<
 };
 
 export const detailGraviteConstat = (g: ConstatPerception["gravite"], langue: Langue = "fr") =>
-  (langue !== "fr" ? GRAVITES_CONSTAT_EN : GRAVITES_CONSTAT)[g];
+  traduireValeurs(langue, GRAVITES_CONSTAT, GRAVITES_CONSTAT_EN)[g];
 
 export const SOURCES_IMPACT: Record<SourceImpact, string> = {
   contexte_semblable: "Contextes semblables (secteur et taille)",
@@ -147,7 +148,7 @@ export const SOURCES_IMPACT_EN: Record<SourceImpact, string> = {
 };
 
 export const libelleSourceImpact = (s: SourceImpact, langue: Langue = "fr") =>
-  (langue !== "fr" ? SOURCES_IMPACT_EN : SOURCES_IMPACT)[s];
+  creerTraduire(langue)(SOURCES_IMPACT[s], SOURCES_IMPACT_EN[s]);
 
 /** Ratio 0-1 affiché en pour-cent entier (« 81 % »). */
 export function formaterRatio(v: number | null | undefined): string {

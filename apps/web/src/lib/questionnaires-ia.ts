@@ -14,6 +14,8 @@ import {
   NOMBRE_QUESTIONS_IA_MIN,
   type Langue,
   type QuestionnaireGenerationIa,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterDateHeure } from "./format";
@@ -73,12 +75,13 @@ const INCONNU: Libelle = { libelle: "Statut inconnu", tonalite: "neutre" };
 
 export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle {
   if (!Object.prototype.hasOwnProperty.call(STATUT_CONTENU_IA, statut)) {
-    return langue !== "fr" ? { libelle: "Unknown status", tonalite: "neutre" } : INCONNU;
+    return traduireValeurs(langue, INCONNU, { libelle: "Unknown status", tonalite: "neutre" });
   }
   const l = STATUT_CONTENU_IA[statut as StatutContenuIa];
-  return langue !== "fr"
-    ? { libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa], tonalite: l.tonalite }
-    : l;
+  return traduireValeurs(langue, l, {
+    libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa],
+    tonalite: l.tonalite,
+  });
 }
 
 /** Ligne d'historique : « Brouillon IA proposé par Awa Koné, le 8 oct. 2026 à 09:00 ». */
@@ -156,26 +159,29 @@ export function validerGenerationIa(
   s: SaisieGenerationIa,
   langue: Langue = "fr",
 ): Resultat<QuestionnaireGenerationIa, ChampGenerationIa> {
-  const en = langue !== "fr";
   const erreurs: Partial<Record<ChampGenerationIa, string>> = {};
   const code = s.code.trim();
-  if (code === "") erreurs.code = en ? "The code is required." : "Le code est obligatoire.";
+  if (code === "")
+    erreurs.code = creerTraduire(langue)("Le code est obligatoire.", "The code is required.");
   else if (!identifiantGrilleSchema.safeParse(code).success) {
-    erreurs.code = en
-      ? 'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).'
-      : "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).";
+    erreurs.code = creerTraduire(langue)(
+      "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).",
+      'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).',
+    );
   }
-  const obligatoires = en
-    ? ({
-        service: "The service is required.",
-        population: "The surveyed population is required.",
-        theme: "The topic is required.",
-      } as const)
-    : ({
-        service: "Le service est obligatoire.",
-        population: "La population interrogée est obligatoire.",
-        theme: "Le thème est obligatoire.",
-      } as const);
+  const obligatoires = traduireValeurs(
+    langue,
+    {
+      service: "Le service est obligatoire.",
+      population: "La population interrogée est obligatoire.",
+      theme: "Le thème est obligatoire.",
+    } as const,
+    {
+      service: "The service is required.",
+      population: "The surveyed population is required.",
+      theme: "The topic is required.",
+    } as const,
+  );
   const valeurs = {
     service: s.service.trim(),
     population: s.population.trim(),
@@ -185,7 +191,10 @@ export function validerGenerationIa(
     const max = LONGUEURS_GENERATION_IA[champ];
     if (valeurs[champ] === "") erreurs[champ] = obligatoires[champ];
     else if (valeurs[champ].length > max) {
-      erreurs[champ] = en ? `${max} characters at most.` : `${max} caractères au plus.`;
+      erreurs[champ] = creerTraduire(langue)(
+        `${max} caractères au plus.`,
+        `${max} characters at most.`,
+      );
     }
   }
   const brut = s.nombre_questions.trim();
@@ -196,17 +205,19 @@ export function validerGenerationIa(
     n < NOMBRE_QUESTIONS_IA_MIN ||
     n > NOMBRE_QUESTIONS_IA_MAX
   ) {
-    erreurs.nombre_questions = en
-      ? `Choose a whole number between ${NOMBRE_QUESTIONS_IA_MIN} and ${NOMBRE_QUESTIONS_IA_MAX}.`
-      : `Choisissez un nombre entier entre ${NOMBRE_QUESTIONS_IA_MIN} et ${NOMBRE_QUESTIONS_IA_MAX}.`;
+    erreurs.nombre_questions = creerTraduire(langue)(
+      `Choisissez un nombre entier entre ${NOMBRE_QUESTIONS_IA_MIN} et ${NOMBRE_QUESTIONS_IA_MAX}.`,
+      `Choose a whole number between ${NOMBRE_QUESTIONS_IA_MIN} and ${NOMBRE_QUESTIONS_IA_MAX}.`,
+    );
   }
   const termes = decouperListe(s.termes_sensibles.replace(/\r/g, ""));
   if (termes.length > 200)
-    erreurs.termes_sensibles = en ? "200 terms at most." : "200 termes au plus.";
+    erreurs.termes_sensibles = creerTraduire(langue)("200 termes au plus.", "200 terms at most.");
   else if (termes.some((t) => t.length > 200)) {
-    erreurs.termes_sensibles = en
-      ? "Each term has 200 characters at most."
-      : "Chaque terme comporte 200 caractères au plus.";
+    erreurs.termes_sensibles = creerTraduire(langue)(
+      "Chaque terme comporte 200 caractères au plus.",
+      "Each term has 200 characters at most.",
+    );
   }
   if (Object.keys(erreurs).length > 0) return { ok: false, erreurs };
   return {

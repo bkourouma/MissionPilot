@@ -110,7 +110,7 @@ function LigneAssertion({
       <p className="mp-citation-assertion__enonce">{assertion.enonce}</p>
       <span className="mp-preuve-ligne__meta">
         <BadgeStatut tonalite={lecture ? TONALITE_LECTURE[lecture] : "neutre"}>
-          {`${t("Solidité", "Solidity")} : ${libelleSoliditeCitee(assertion.solidite, langue)}`}
+          {`${t("Solidité", "Solidity")}${t(" :", ":")} ${libelleSoliditeCitee(assertion.solidite, langue)}`}
         </BadgeStatut>
         {assertion.avis_expert_signe ? (
           <BadgeStatut tonalite="neutre" sansIcone>

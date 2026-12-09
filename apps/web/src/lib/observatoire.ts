@@ -11,6 +11,7 @@ import {
   type Langue,
   type ObservatoireTailleCode,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { Resultat } from "./saisie";
@@ -51,7 +52,7 @@ export const PRINCIPES_OBSERVATOIRE_EN: readonly string[] = [
 
 /** Principes de l'observatoire dans la langue demandée. */
 export const principesObservatoire = (langue: Langue = "fr"): readonly string[] =>
-  langue !== "fr" ? PRINCIPES_OBSERVATOIRE_EN : PRINCIPES_OBSERVATOIRE;
+  traduireValeurs(langue, PRINCIPES_OBSERVATOIRE, PRINCIPES_OBSERVATOIRE_EN);
 
 /* ----- Droits et états ----- */
 
@@ -95,11 +96,15 @@ const TAILLE_LIBELLES_EN: Record<ObservatoireTailleCode, string> = {
 };
 
 export function libelleSecteur(code: ObservatoireSecteurCode, langue: Langue = "fr"): string {
-  return (langue !== "fr" ? SECTEUR_LIBELLES_EN : OBSERVATOIRE_SECTEUR_LIBELLES)[code] ?? code;
+  return (
+    creerTraduire(langue)(OBSERVATOIRE_SECTEUR_LIBELLES[code], SECTEUR_LIBELLES_EN[code]) ?? code
+  );
 }
 
 export function libelleTaille(code: ObservatoireTailleCode, langue: Langue = "fr"): string {
-  return (langue !== "fr" ? TAILLE_LIBELLES_EN : OBSERVATOIRE_TAILLE_LIBELLES)[code] ?? code;
+  return (
+    creerTraduire(langue)(OBSERVATOIRE_TAILLE_LIBELLES[code], TAILLE_LIBELLES_EN[code]) ?? code
+  );
 }
 
 const MOIS_EN = new Intl.DateTimeFormat(LOCALES_INTL.en, {
@@ -258,7 +263,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageObservatoire(e: unknown, langue: Langue = "fr"): string {
-  const table = langue !== "fr" ? MESSAGES_EN : MESSAGES;
+  const table = traduireValeurs(langue, MESSAGES, MESSAGES_EN);
   if (e instanceof ErreurApi && table[e.code]) return table[e.code] as string;
   return messageErreur(e, langue);
 }

@@ -7,6 +7,7 @@ import {
   creerTraduire,
   type AnalyseDd,
   type Langue,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { CATEGORIE_ANALYSE_DD_LIBELLES_EN } from "./due-diligence";
 import type { Resultat } from "./saisie";
@@ -84,14 +85,15 @@ export const OPTIONS_ANALYSE_MODELE = ANALYSES_DD.map((a) => ({
 export const optionsAnalyseModele = (langue: Langue = "fr") =>
   ANALYSES_DD.map((a) => ({
     valeur: a,
-    libelle: (langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES)[a],
+    libelle: creerTraduire(langue)(ANALYSES_MODELE_LIBELLES[a], ANALYSES_MODELE_LIBELLES_EN[a]),
   }));
 
 const categoriesLibelles = (langue: Langue): Record<string, string> =>
-  (langue !== "fr" ? CATEGORIE_ANALYSE_DD_LIBELLES_EN : CATEGORIE_ANALYSE_DD_LIBELLES) as Record<
-    string,
-    string
-  >;
+  traduireValeurs(
+    langue,
+    CATEGORIE_ANALYSE_DD_LIBELLES,
+    CATEGORIE_ANALYSE_DD_LIBELLES_EN,
+  ) as Record<string, string>;
 
 /** Catégories proposées pour une analyse (liste vide si l'analyse n'est pas encore choisie). */
 export function optionsCategories(

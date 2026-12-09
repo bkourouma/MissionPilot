@@ -1,5 +1,10 @@
 /** Sous-module de `questionnaires-definition.ts` : contrôle de forme local et localisation des anomalies. */
-import { definitionQuestionnaireSchema, type Langue } from "@missionpilot/shared";
+import {
+  definitionQuestionnaireSchema,
+  type Langue,
+  creerTraduire,
+  traduireValeurs,
+} from "@missionpilot/shared";
 import { tronquer } from "./questionnaires-definition-utilitaires";
 import {
   type Definition,
@@ -182,7 +187,6 @@ export function localiserChemin(
   def: Definition | null,
   langue: Langue = "fr",
 ): string {
-  const en = langue !== "fr";
   if (chemin === "") return "Questionnaire";
   const parties: string[] = [];
   let section: Section | undefined;
@@ -199,23 +203,23 @@ export function localiserChemin(
     if (nom === "sections" && i !== undefined) {
       section = def?.sections[i];
       parties.push(
-        `${en ? "Section" : "Section"} ${i + 1}${section?.titre.trim() ? ` « ${tronquer(section.titre.trim(), 40)} »` : ""}`,
+        `${creerTraduire(langue)("Section", "Section")} ${i + 1}${section?.titre.trim() ? ` « ${tronquer(section.titre.trim(), 40)} »` : ""}`,
       );
     } else if (nom === "questions" && i !== undefined) {
       question = section?.questions[i];
       parties.push(
-        `${en ? "Question" : "Question"} ${i + 1}${question?.libelle.trim() ? ` « ${tronquer(question.libelle.trim(), 50)} »` : ""}`,
+        `${creerTraduire(langue)("Question", "Question")} ${i + 1}${question?.libelle.trim() ? ` « ${tronquer(question.libelle.trim(), 50)} »` : ""}`,
       );
     } else if (nom === "options" && i !== undefined) {
-      parties.push(`${en ? "option" : "option"} ${i + 1}`);
+      parties.push(`${creerTraduire(langue)("option", "option")} ${i + 1}`);
     } else if (nom === "libelles" && i !== undefined) {
-      parties.push(en ? `label of level ${i + 1}` : `libellé du niveau ${i + 1}`);
+      parties.push(creerTraduire(langue)(`libellé du niveau ${i + 1}`, `label of level ${i + 1}`));
     } else if ((nom === "conditions" || nom === "valeurs") && i !== undefined) {
       parties.push(
-        `${nom === "conditions" ? (en ? "item" : "élément") : en ? "value" : "valeur"} ${i + 1}`,
+        `${nom === "conditions" ? creerTraduire(langue)("élément", "item") : creerTraduire(langue)("valeur", "value")} ${i + 1}`,
       );
     } else {
-      parties.push((en ? CHAMPS_EN : CHAMPS)[nom] ?? nom);
+      parties.push(traduireValeurs(langue, CHAMPS, CHAMPS_EN)[nom] ?? nom);
     }
   }
   return parties.join(" › ");

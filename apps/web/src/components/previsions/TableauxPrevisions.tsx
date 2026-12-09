@@ -12,11 +12,12 @@ import {
   type MoisPrevision,
   type ReponsePrevisions,
 } from "../../lib/previsions";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Chiffre d'affaires prévu par mois (carnet signé, pipeline pondéré) et charge contre capacité. */
 export async function TableauxPrevisions({ donnees: r }: { donnees: ReponsePrevisions }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const m = (v: number) => formaterMontantMineur(v, r.devise, langue);
 
   const colonnesCa: ColonneTableau<MoisPrevision>[] = [

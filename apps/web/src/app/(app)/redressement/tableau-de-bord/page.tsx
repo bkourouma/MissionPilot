@@ -132,7 +132,7 @@ export default async function PagePortefeuilleTableau({
               <p className="mp-texte-doux">
                 {tx.portefeuillePage}{" "}
                 {t(
-                  `Situation au ${formaterDate(r.donnees.date_calcul)}.`,
+                  `Situation au ${formaterDate(r.donnees.date_calcul, "UTC", langue)}.`,
                   `Position as of ${formaterDate(r.donnees.date_calcul, "UTC", langue)}.`,
                 )}
               </p>

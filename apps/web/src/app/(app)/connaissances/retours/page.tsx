@@ -99,12 +99,12 @@ export default async function PageRetours({
                 </Link>
                 <span className="mp-texte-doux mp-texte-petit">
                   {t(
-                    `${x.client} · ouvert le ${formaterDate(x.ouvert_le)}`,
+                    `${x.client} · ouvert le ${formaterDate(x.ouvert_le, "UTC", langue)}`,
                     `${x.client} · opened on ${formaterDate(x.ouvert_le, "UTC", langue)}`,
                   )}
                   {x.valide_le
                     ? t(
-                        ` · validé le ${formaterDate(x.valide_le)}`,
+                        ` · validé le ${formaterDate(x.valide_le, "UTC", langue)}`,
                         ` · approved on ${formaterDate(x.valide_le, "UTC", langue)}`,
                       )
                     : ""}
@@ -156,7 +156,7 @@ export default async function PageRetours({
                   </Link>
                   <span className="mp-texte-doux mp-texte-petit">
                     {t(
-                      `${x.client} · clôturée le ${formaterDate(x.cloturee_le)}`,
+                      `${x.client} · clôturée le ${formaterDate(x.cloturee_le, "UTC", langue)}`,
                       `${x.client} · closed on ${formaterDate(x.cloturee_le, "UTC", langue)}`,
                     )}
                   </span>

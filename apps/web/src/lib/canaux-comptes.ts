@@ -6,6 +6,7 @@ import {
   type CompteCanalApi,
   type Langue,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { avecReconfirmation, type SaisieConfirmation } from "./double-authentification";
 import type { Resultat } from "./saisie";
@@ -98,7 +99,7 @@ export function libelleOptionCompte(
   champ: ChampOptionCompte,
   langue: Langue = "fr",
 ): { libelle: string; aide: string } {
-  return (langue !== "fr" ? LIBELLES_OPTIONS_COMPTE_EN : LIBELLES_OPTIONS_COMPTE)[champ];
+  return traduireValeurs(langue, LIBELLES_OPTIONS_COMPTE, LIBELLES_OPTIONS_COMPTE_EN)[champ];
 }
 
 /** Valeurs modifiables d'un compte (état du formulaire d'une carte). */
@@ -126,8 +127,7 @@ export function etatEditableDepuisCompte(c: CompteCanalApi): EtatCompteEditable 
 export const canalAvecOptions = (canal: CanalMessagerie) => canal === "whatsapp";
 
 export function libelleEtatCompte(c: Pick<CompteCanalApi, "actif">, langue: Langue = "fr"): string {
-  if (langue !== "fr") return c.actif ? "Enabled" : "Disabled";
-  return c.actif ? "Activé" : "Désactivé";
+  return creerTraduire(langue)(c.actif ? "Activé" : "Désactivé", c.actif ? "Enabled" : "Disabled");
 }
 
 /** Corps de `PUT /api/canaux/comptes/:canal` (champs modifiés seulement, reconfirmation éventuelle). */

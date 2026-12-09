@@ -3,7 +3,13 @@
  * formulaires et règles d'affichage des actions. Logique pure, testée dans
  * `planification.test.ts`. Aucun coût ni taux : l'API n'en renvoie aucun dans ce module.
  */
-import { aPermission, creerTraduire, type Langue, type Role } from "@missionpilot/shared";
+import {
+  aPermission,
+  creerTraduire,
+  type Langue,
+  type Role,
+  traduireValeurs,
+} from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
 import { lireNombre, texteOuNull, type Resultat } from "./saisie";
@@ -53,7 +59,7 @@ export function groupesParMission(
       cle: l.mission.id,
       intitule:
         l.mission.intitule ??
-        (langue !== "fr" ? "Engagement not accessible" : "Mission non accessible"),
+        creerTraduire(langue)("Mission non accessible", "Engagement not accessible"),
       accessible: l.mission.accessible,
       lignes: [],
     };
@@ -86,7 +92,7 @@ export const TYPE_ABSENCE_LIBELLES_EN: Record<TypeAbsence, string> = {
 export const optionsTypesAbsence = (langue: Langue = "fr") =>
   TYPES_ABSENCE.map((t) => ({
     valeur: t,
-    libelle: (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[t],
+    libelle: creerTraduire(langue)(TYPE_ABSENCE_LIBELLES[t], TYPE_ABSENCE_LIBELLES_EN[t]),
   }));
 
 export const OPTIONS_TYPES_ABSENCE = TYPES_ABSENCE.map((t) => ({
@@ -110,7 +116,10 @@ const STATUT_ABSENCE_EN: Record<StatutAbsence, string> = {
 };
 
 export const presentationStatutAbsence = (s: StatutAbsence, langue: Langue = "fr") =>
-  langue !== "fr" ? { ...STATUT_ABSENCE[s], libelle: STATUT_ABSENCE_EN[s] } : STATUT_ABSENCE[s];
+  traduireValeurs(langue, STATUT_ABSENCE[s], {
+    ...STATUT_ABSENCE[s],
+    libelle: STATUT_ABSENCE_EN[s],
+  });
 
 export interface Absence {
   id: string;
@@ -481,7 +490,7 @@ const ETAT_CHARGE_EN: Record<EtatCharge, { libelle: string; court: string }> = {
 };
 
 export const presentationEtatCharge = (e: EtatCharge, langue: Langue = "fr") =>
-  langue !== "fr" ? { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] } : ETAT_CHARGE[e];
+  traduireValeurs(langue, ETAT_CHARGE[e], { ...ETAT_CHARGE[e], ...ETAT_CHARGE_EN[e] });
 
 export interface CelluleCharge {
   semaine: string;

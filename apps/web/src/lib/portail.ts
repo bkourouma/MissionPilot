@@ -20,6 +20,7 @@ import {
   type Langue,
   type StatutMission,
   type StatutPaiement,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import {
   DEVISES,
@@ -63,9 +64,10 @@ export function statutMission(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return langue !== "fr"
-    ? { ...base, libelle: STATUT_MISSION_PORTAIL_EN[statut as StatutMission] ?? base.libelle }
-    : base;
+  return traduireValeurs(langue, base, {
+    ...base,
+    libelle: STATUT_MISSION_PORTAIL_EN[statut as StatutMission] ?? base.libelle,
+  });
 }
 
 /** Période d'une mission : « Du 12 janv. 2027 au 30 juin 2027 », ou ce qui est connu. */
@@ -132,10 +134,10 @@ export function etatPaiement(
     libelle: "—",
     tonalite: "neutre",
   };
-  const s =
-    langue !== "fr"
-      ? { ...base, libelle: STATUT_PAIEMENT_PORTAIL_EN[f.paiement.statut_paiement] ?? base.libelle }
-      : base;
+  const s = traduireValeurs(langue, base, {
+    ...base,
+    libelle: STATUT_PAIEMENT_PORTAIL_EN[f.paiement.statut_paiement] ?? base.libelle,
+  });
   const retard = f.paiement.jours_retard;
   if (f.paiement.statut_paiement === "en_retard" && retard > 0) {
     return {
@@ -185,4 +187,4 @@ const TYPES_LIVRABLE_EN: Record<string, string> = {
 };
 
 export const libelleTypeLivrable = (type: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? TYPES_LIVRABLE_EN : TYPES_LIVRABLE)[type] ?? "Document";
+  traduireValeurs(langue, TYPES_LIVRABLE, TYPES_LIVRABLE_EN)[type] ?? "Document";

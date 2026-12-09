@@ -60,7 +60,7 @@ function NotePubliable({
       <h4 className="mp-dd-element__titre">{note.titre}</h4>
       <p className="mp-texte-doux mp-texte-petit">
         {t(
-          `Version ${note.version} · validée le ${formaterDate(note.valide_le)}`,
+          `Version ${note.version} · validée le ${formaterDate(note.valide_le, "UTC", langue)}`,
           `Version ${note.version} · approved on ${formaterDate(note.valide_le, "UTC", langue)}`,
         )}
       </p>
@@ -85,7 +85,7 @@ function NotePubliable({
                 <CaseACocher
                   key={r.id}
                   libelle={t(
-                    `${libelleRapport(r)} · généré le ${formaterDate(r.genere_le)}`,
+                    `${libelleRapport(r, langue)} · généré le ${formaterDate(r.genere_le, "UTC", langue)}`,
                     `${libelleRapport(r, langue)} · generated on ${formaterDate(r.genere_le, "UTC", langue)}`,
                   )}
                   checked={choisis.includes(r.id)}

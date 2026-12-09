@@ -165,18 +165,20 @@ const RATIO_EN: Record<string, string> = {
 };
 
 export const libelleStatutCloture = (s: RedStatutCloture, langue: Langue = "fr") =>
-  langue !== "fr" ? (STATUT_CLOTURE_EN[s] ?? s) : (RED_STATUT_CLOTURE_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_STATUT_CLOTURE_LIBELLES[s] ?? s, STATUT_CLOTURE_EN[s] ?? s);
 export const libelleEvolution = (e: RedEvolutionCloture, langue: Langue = "fr") =>
-  langue !== "fr" ? (EVOLUTION_EN[e] ?? e) : (RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e);
+  creerTraduire(langue)(RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e, EVOLUTION_EN[e] ?? e);
 export const libelleChangementClasse = (c: RedChangementClasse, langue: Langue = "fr") =>
-  langue !== "fr" ? (CHANGEMENT_CLASSE_EN[c] ?? c) : (RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c);
+  creerTraduire(langue)(RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c, CHANGEMENT_CLASSE_EN[c] ?? c);
 export const libelleStatutReNotation = (s: RedStatutReNotation, langue: Langue = "fr") =>
-  langue !== "fr" ? (STATUT_RENOTATION_EN[s] ?? s) : (RED_STATUT_RENOTATION_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_STATUT_RENOTATION_LIBELLES[s] ?? s, STATUT_RENOTATION_EN[s] ?? s);
 
 /** Libellé d'un code de contrôle (repli : le code lui-même). */
 export function libelleControle(code: string, langue: Langue = "fr"): string {
-  if (langue !== "fr") return CONTROLES_EN[code] ?? code;
-  return RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code;
+  return creerTraduire(langue)(
+    RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code,
+    CONTROLES_EN[code] ?? code,
+  );
 }
 
 export function tonaliteStatutCloture(s: RedStatutCloture): TonaliteStatut {
@@ -227,7 +229,7 @@ export function formaterVariationRatio(
   const forme = FORME_RATIO[cle];
   if (forme === "jours") {
     const plusieurs = Math.abs(variation) > 1;
-    const unite = langue !== "fr" ? (plusieurs ? "days" : "day") : plusieurs ? "jours" : "jour";
+    const unite = creerTraduire(langue)(plusieurs ? "jours" : "jour", plusieurs ? "days" : "day");
     return `${avecSigne(formaterNombre(variation, 0, langue), variation)} ${unite}`;
   }
   if (forme === "pourcentage") {
@@ -237,7 +239,7 @@ export function formaterVariationRatio(
 }
 
 export const libelleRatioCloture = (cle: RedCleRatio, langue: Langue = "fr") =>
-  langue !== "fr" ? (RATIO_EN[cle] ?? cle) : (RED_RATIO_LIBELLES[cle] ?? cle);
+  creerTraduire(langue)(RED_RATIO_LIBELLES[cle] ?? cle, RATIO_EN[cle] ?? cle);
 
 /** Montant signé en unités mineures : « +1 500 000 FCFA ». */
 export function formaterVariationMontant(
@@ -262,13 +264,15 @@ export function formaterEcartDixiemes(d: number | null | undefined, langue: Lang
 
 /** « Semaine 4 » ou « Aucune » pour la première semaine de tension. */
 export function libelleSemaineTension(s: number | null | undefined, langue: Langue = "fr"): string {
-  if (langue !== "fr") return typeof s === "number" ? `week ${s}` : "none";
-  return typeof s === "number" ? `semaine ${s}` : "aucune";
+  return creerTraduire(langue)(
+    typeof s === "number" ? `semaine ${s}` : "aucune",
+    typeof s === "number" ? `week ${s}` : "none",
+  );
 }
 
 /** « 3 sur 8 » : décompte déjà calculé par le serveur. */
 export const libelleSurTotal = (n: number, total: number, langue: Langue = "fr") =>
-  `${formaterNombre(n, 0, langue)} ${langue !== "fr" ? "of" : "sur"} ${formaterNombre(total, 0, langue)}`;
+  `${formaterNombre(n, 0, langue)} ${creerTraduire(langue)("sur", "of")} ${formaterNombre(total, 0, langue)}`;
 
 // --- Messages d'erreur ------------------------------------------------------------------------------
 

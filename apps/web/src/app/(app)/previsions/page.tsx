@@ -62,7 +62,7 @@ async function Contenu({ donnees: d }: { donnees: ReponsePrevisions }) {
         titre={
           premier && dernier
             ? t(
-                `De ${libelleMois(premier)} à ${libelleMois(dernier)}`,
+                `De ${libelleMois(premier, langue)} à ${libelleMois(dernier, langue)}`,
                 `From ${libelleMois(premier, langue)} to ${libelleMois(dernier, langue)}`,
               )
             : t("Horizon", "Horizon")

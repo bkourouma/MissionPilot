@@ -8,6 +8,8 @@ import {
   TYPE_SOURCE_PREUVE_LIBELLES,
   type Langue,
   type LectureSoliditeApi,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { SensApi } from "./preuves-types";
@@ -36,7 +38,7 @@ export const TONALITE_LECTURE: Record<LectureSoliditeApi, TonaliteStatut> = {
 };
 
 export function libelleLecture(lecture: LectureSoliditeApi, langue: Langue = "fr"): string {
-  return (langue !== "fr" ? LECTURES_EN : LECTURES)[lecture];
+  return creerTraduire(langue)(LECTURES[lecture], LECTURES_EN[lecture]);
 }
 
 // --- Libellés en anglais (le français ci-dessus reste la référence) -------------------------
@@ -93,7 +95,7 @@ function choisir(
   cle: string,
   langue: Langue,
 ) {
-  return (langue !== "fr" ? en : fr)[cle] ?? cle;
+  return traduireValeurs(langue, fr, en)[cle] ?? cle;
 }
 
 export const libelleTypeSourcePreuve = (type: string, langue: Langue = "fr") =>
@@ -122,4 +124,4 @@ const CLASSE_RISQUE_LIBELLES_EN: Record<keyof typeof CLASSE_RISQUE_LIBELLES, str
 export const libelleClasseRisque = (
   c: keyof typeof CLASSE_RISQUE_LIBELLES,
   langue: Langue = "fr",
-) => `${c} · ${(langue !== "fr" ? CLASSE_RISQUE_LIBELLES_EN : CLASSE_RISQUE_LIBELLES)[c]}`;
+) => `${c} · ${creerTraduire(langue)(CLASSE_RISQUE_LIBELLES[c], CLASSE_RISQUE_LIBELLES_EN[c])}`;

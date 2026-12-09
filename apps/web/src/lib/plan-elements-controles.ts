@@ -275,4 +275,4 @@ export const MESSAGE_CONTENU_IDENTIQUE =
 export const MESSAGE_CONTENU_IDENTIQUE_EN =
   "No changes: the content is identical to the current version.";
 export const messageContenuIdentique = (langue: Langue = "fr") =>
-  langue !== "fr" ? MESSAGE_CONTENU_IDENTIQUE_EN : MESSAGE_CONTENU_IDENTIQUE;
+  creerTraduire(langue)(MESSAGE_CONTENU_IDENTIQUE, MESSAGE_CONTENU_IDENTIQUE_EN);

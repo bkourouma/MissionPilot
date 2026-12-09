@@ -18,6 +18,7 @@ import {
   type ActiviteInterne,
   type UniteSaisie,
 } from "../../../../lib/temps";
+import { creerTraduire } from "@missionpilot/shared";
 
 const VIDE: SaisieCorrection = { cible: "", date: "", valeur: "", motif: "" };
 
@@ -60,7 +61,7 @@ export function DemandeCorrection({
             ).values(),
           ].map((l) => ({
             valeur: `t:${l.tache.id}`,
-            libelle: `${l.tache.libelle} — ${l.mission.intitule ?? (langue !== "fr" ? "Engagement" : "Mission")}`,
+            libelle: `${l.tache.libelle} — ${l.mission.intitule ?? creerTraduire(langue)("Mission", "Engagement")}`,
           })),
         ),
       )
@@ -137,7 +138,7 @@ export function DemandeCorrection({
         />
         <Champ
           libelle={t(
-            `Nouvelle valeur (${nomUnite(unite)})`,
+            `Nouvelle valeur (${nomUnite(unite, langue)})`,
             `New value (${nomUnite(unite, langue)})`,
           )}
           inputMode="decimal"

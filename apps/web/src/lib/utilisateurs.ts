@@ -6,6 +6,8 @@ import {
   ROLE_LIBELLES,
   type Langue,
   type Role,
+  traduireValeurs,
+  flecheFin,
 } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { FORMAT_EMAIL, type Resultat } from "./saisie";
@@ -154,9 +156,9 @@ export const ACTION_LIBELLES_EN: Record<string, string> = {
 
 /** Libellés des éléments et des actions du journal, dans la langue de l'interface. */
 export const entiteLibelles = (langue: Langue = "fr") =>
-  langue !== "fr" ? ENTITE_LIBELLES_EN : ENTITE_LIBELLES;
+  traduireValeurs(langue, ENTITE_LIBELLES, ENTITE_LIBELLES_EN);
 export const actionLibelles = (langue: Langue = "fr") =>
-  langue !== "fr" ? ACTION_LIBELLES_EN : ACTION_LIBELLES;
+  traduireValeurs(langue, ACTION_LIBELLES, ACTION_LIBELLES_EN);
 
 export const libelleEntite = (e: string, langue: Langue = "fr") => entiteLibelles(langue)[e] ?? e;
 export const libelleAction = (a: string, langue: Langue = "fr") => actionLibelles(langue)[a] ?? a;
@@ -295,7 +297,9 @@ export function lignesDetails(details: unknown, langue: Langue = "fr"): string[]
     const champs = [...new Set([...Object.keys(avant ?? {}), ...Object.keys(apres ?? {})])];
     for (const c of champs) {
       if (avant && apres)
-        lignes.push(`${libelle(c)}${sep}${valeur(avant[c])} → ${valeur(apres[c])}`);
+        lignes.push(
+          `${libelle(c)}${sep}${valeur(avant[c])} ${flecheFin(langue)} ${valeur(apres[c])}`,
+        );
       else lignes.push(`${libelle(c)}${sep}${valeur((avant ?? apres)?.[c])}`);
     }
   }

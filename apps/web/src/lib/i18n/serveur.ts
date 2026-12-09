@@ -19,10 +19,16 @@ export { creerChargeurCatalogue } from "./chargeur-catalogue";
  * Langue de la requête, côté serveur (Server Components, layouts, `generateMetadata`) : cookie
  * du sélecteur, sinon `Accept-Language`, sinon français. À ne pas importer dans un composant
  * client (dépend de `next/headers`) : côté client, `useLangue` / `useT`.
+ *
+ * Publie aussi le catalogue de la langue (`publierCatalogueServeur`) : tout code serveur qui a obtenu
+ * la langue peut appeler `creerTraduire(langue)` sans catalogue (bibliothèques de `lib/`) et
+ * traduire en es / ar, même rendu avant le layout racine (`generateMetadata`, segments parallèles).
  */
 export async function obtenirLangue(): Promise<Langue> {
   const choix = (await cookies()).get(COOKIE_LANGUE)?.value;
-  return resoudreLangue(choix, (await headers()).get("accept-language"));
+  const langue = resoudreLangue(choix, (await headers()).get("accept-language"));
+  publierCatalogueServeur(langue);
+  return langue;
 }
 
 // Un chargeur par processus, créé à la première utilisation (le dossier se résout au premier appel).
@@ -59,5 +65,6 @@ export function publierCatalogueServeur(langue: Langue): void {
   const catalogue = chargerCatalogue(langue);
   if (!catalogue) return;
   const g = globalThis as { __MP_CATALOGUE__?: Record<string, Catalogue> };
+  if (g.__MP_CATALOGUE__?.[langue] === catalogue) return; // déjà publié (appel à chaque requête)
   g.__MP_CATALOGUE__ = { ...g.__MP_CATALOGUE__, [langue]: catalogue };
 }

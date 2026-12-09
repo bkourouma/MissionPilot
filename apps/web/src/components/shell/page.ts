@@ -1,6 +1,7 @@
 /** Aides pures pour le changement de page : annonce vocale et reprise du focus. */
 
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Retire le suffixe de marque (« Missions — CabinetPilot » devient « Missions »). */
 export function titreDePage(titreDocument: string): string {
@@ -12,7 +13,7 @@ export function titreDePage(titreDocument: string): string {
 export function annonceChangementPage(titreDocument: string, langue: Langue): string {
   const titre = titreDePage(titreDocument);
   if (!titre || titre === "CabinetPilot") return "";
-  return langue !== "fr" ? `Page: ${titre}` : `Page : ${titre}`;
+  return creerTraduire(langue)(`Page : ${titre}`, `Page: ${titre}`);
 }
 
 /**

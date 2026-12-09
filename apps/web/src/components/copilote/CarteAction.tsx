@@ -20,6 +20,7 @@ import { Alerte } from "../ui/Alerte";
 import { BadgeStatut, type TonaliteStatut } from "../ui/BadgeStatut";
 import { Bouton } from "../ui/Bouton";
 import { ListeElements } from "./ReponseVue";
+import { creerTraduire } from "@missionpilot/shared";
 
 const TONALITES: Record<EtatAction, TonaliteStatut> = {
   proposee: "attention",
@@ -89,7 +90,10 @@ export function CarteAction({
       <div>
         <h3 className="mp-copilote__action-titre">{action.libelle}</h3>
         <BadgeStatut tonalite={TONALITES[etatAffiche]}>
-          {(langue !== "fr" ? LIBELLES_ETAT_ACTION_EN : LIBELLES_ETAT_ACTION)[etatAffiche]}
+          {creerTraduire(langue)(
+            LIBELLES_ETAT_ACTION[etatAffiche],
+            LIBELLES_ETAT_ACTION_EN[etatAffiche],
+          )}
         </BadgeStatut>
       </div>
       <p className="mp-copilote__action-resume">{action.resume}</p>

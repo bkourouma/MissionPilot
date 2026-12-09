@@ -4,6 +4,8 @@ import {
   MODES_QUESTIONNAIRE,
   type Langue,
   type ModeEnvoiQuestionnaire,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterDate, formaterDateHeure } from "./format";
@@ -63,18 +65,19 @@ export function libelleStatut<S extends string>(
   langue: Langue = "fr",
 ): Libelle {
   if (!Object.prototype.hasOwnProperty.call(table, statut)) {
-    return langue !== "fr" ? { libelle: "Unknown status", tonalite: "neutre" } : inconnu;
+    return traduireValeurs(langue, inconnu, { libelle: "Unknown status", tonalite: "neutre" });
   }
   const l = table[statut as S];
-  return langue !== "fr" ? { libelle: l.en ?? l.libelle, tonalite: l.tonalite } : l;
+  return traduireValeurs(langue, l, { libelle: l.en ?? l.libelle, tonalite: l.tonalite });
 }
 
 export const origineModele = (o: string, langue: Langue = "fr") =>
   Object.prototype.hasOwnProperty.call(ORIGINE_MODELE, o)
-    ? (langue !== "fr" ? ORIGINE_MODELE_EN : ORIGINE_MODELE)[o as OrigineModele]
-    : langue !== "fr"
-      ? "Unknown origin"
-      : "Origine inconnue";
+    ? creerTraduire(langue)(
+        ORIGINE_MODELE[o as OrigineModele],
+        ORIGINE_MODELE_EN[o as OrigineModele],
+      )
+    : creerTraduire(langue)("Origine inconnue", "Unknown origin");
 
 export const MODE_QUESTIONNAIRE_LIBELLES_EN: Record<ModeEnvoiQuestionnaire, string> = {
   individuel: "Individual",
@@ -84,9 +87,10 @@ export const MODE_QUESTIONNAIRE_LIBELLES_EN: Record<ModeEnvoiQuestionnaire, stri
 
 export const libelleMode = (m: string, langue: Langue = "fr") =>
   (MODES_QUESTIONNAIRE as readonly string[]).includes(m)
-    ? (langue !== "fr" ? MODE_QUESTIONNAIRE_LIBELLES_EN : MODE_QUESTIONNAIRE_LIBELLES)[
-        m as ModeEnvoiQuestionnaire
-      ]
+    ? creerTraduire(langue)(
+        MODE_QUESTIONNAIRE_LIBELLES[m as ModeEnvoiQuestionnaire],
+        MODE_QUESTIONNAIRE_LIBELLES_EN[m as ModeEnvoiQuestionnaire],
+      )
     : m;
 
 export const AIDE_MODE: Record<ModeEnvoiQuestionnaire, string> = {
@@ -170,8 +174,22 @@ export function datesEnvoi(
   >,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    return [
+  return creerTraduire(langue)(
+    [
+      e.envoye_le
+        ? `envoyé le ${formaterDateHeure(e.envoye_le, undefined, langue)}`
+        : `créé le ${formaterDateHeure(e.cree_le, undefined, langue)}`,
+      e.date_limite ? `date limite : ${formaterDate(e.date_limite, undefined, langue)}` : null,
+      e.clos_le ? `clos le ${formaterDateHeure(e.clos_le, undefined, langue)}` : null,
+      e.statut === "envoye"
+        ? e.relances_auto
+          ? "relances automatiques actives"
+          : "relances automatiques désactivées"
+        : null,
+    ]
+      .filter(Boolean)
+      .join(" · "),
+    [
       e.envoye_le
         ? `sent on ${formaterDateHeure(e.envoye_le, undefined, langue)}`
         : `created on ${formaterDateHeure(e.cree_le, undefined, langue)}`,
@@ -184,20 +202,6 @@ export function datesEnvoi(
         : null,
     ]
       .filter(Boolean)
-      .join(" · ");
-  }
-  return [
-    e.envoye_le
-      ? `envoyé le ${formaterDateHeure(e.envoye_le)}`
-      : `créé le ${formaterDateHeure(e.cree_le)}`,
-    e.date_limite ? `date limite : ${formaterDate(e.date_limite)}` : null,
-    e.clos_le ? `clos le ${formaterDateHeure(e.clos_le)}` : null,
-    e.statut === "envoye"
-      ? e.relances_auto
-        ? "relances automatiques actives"
-        : "relances automatiques désactivées"
-      : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
+      .join(" · "),
+  );
 }

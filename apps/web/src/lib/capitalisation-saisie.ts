@@ -5,6 +5,7 @@ import {
   type Langue,
   type RetourVersion,
   type SectionRetour,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { Resultat } from "./saisie";
@@ -187,7 +188,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageCapitalisation(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue !== "fr" ? MESSAGES_EN : MESSAGES;
+  const messages = traduireValeurs(langue, MESSAGES, MESSAGES_EN);
   if (e instanceof ErreurApi && messages[e.code]) return messages[e.code] as string;
   return messageErreur(e);
 }

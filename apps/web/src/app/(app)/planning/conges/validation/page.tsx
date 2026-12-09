@@ -15,10 +15,11 @@ import {
 } from "../../../../../lib/planification";
 import { exigerPermission } from "../../../../../lib/session";
 import { DecisionAbsence } from "../Conges";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue !== "fr" ? "Leave to approve" : "Congés à valider" };
+  return { title: creerTraduire(langue)("Congés à valider", "Leave to approve") };
 }
 
 const CURSEUR = /^[A-Za-z0-9_=-]{1,500}$/;
@@ -29,9 +30,9 @@ export default async function PageCongesAValider({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const libType = (type: Absence["type"]) =>
-    (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[type];
+    creerTraduire(langue)(TYPE_ABSENCE_LIBELLES[type], TYPE_ABSENCE_LIBELLES_EN[type]);
   const { utilisateur } = await exigerPermission("conges.valider");
   const brut = (await searchParams).curseur;
   const curseur = typeof brut === "string" && CURSEUR.test(brut) ? brut : "";
@@ -67,7 +68,7 @@ export default async function PageCongesAValider({
         <ul className="mp-liste-cartes">
           {liste.donnees.elements.map((a) => {
             const libelle = t(
-              `${a.collaborateur_nom}, ${TYPE_ABSENCE_LIBELLES[a.type].toLowerCase()} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`,
+              `${a.collaborateur_nom}, ${TYPE_ABSENCE_LIBELLES[a.type].toLowerCase()} du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)}`,
               `${a.collaborateur_nom}, ${libType(a.type).toLowerCase()} from ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)}`,
             );
             return (
@@ -91,7 +92,7 @@ export default async function PageCongesAValider({
                         <dt>{t("Période", "Period")}</dt>
                         <dd>
                           {t(
-                            `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`,
+                            `Du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)}`,
                             `From ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)}`,
                           )}
                         </dd>

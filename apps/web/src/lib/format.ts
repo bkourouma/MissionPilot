@@ -1,4 +1,4 @@
-import { LOCALES_INTL, type Langue } from "@missionpilot/shared";
+import { LOCALES_INTL, type Langue, creerTraduire } from "@missionpilot/shared";
 
 /**
  * Formatage d'affichage, en fr-FR par défaut ; selon `langue` : en-GB (en), es-ES (es), ar-u-nu-latn
@@ -77,7 +77,7 @@ export function formaterMontantMineur(
 /** Durées en jours de travail : 2.5 → « 2,5 j », 1 → « 1 j ». */
 export function formaterJours(valeur: number | null | undefined, langue: Langue = "fr"): string {
   if (!nombreValide(valeur)) return VALEUR_ABSENTE;
-  return `${formaterNombre(valeur, 2, langue)}${NBSP}${langue === "fr" ? "j" : "d"}`;
+  return `${formaterNombre(valeur, 2, langue)}${NBSP}${creerTraduire(langue)("j", "d")}`;
 }
 
 /** Ratio 0..1 → « 12,5 % ». */
@@ -139,5 +139,5 @@ export function formaterDateHeure(
     minute: "2-digit",
     timeZone: fuseau,
   }).format(date);
-  return `${jour} ${langue === "fr" ? "à" : "at"} ${heure}`;
+  return `${jour} ${creerTraduire(langue)("à", "at")} ${heure}`;
 }

@@ -54,6 +54,7 @@ import {
   type Langue,
   type Traduire,
   creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi, messageErreur } from "./api";
@@ -804,32 +805,75 @@ export const CODE_AVERTISSEMENT_NOTE_LIBELLES_EN: Record<CodeAvertissementNote, 
 
 /** Tables de libellés d'un vocabulaire, dans la langue demandée (français par défaut). */
 export function libellesDd(langue: Langue = "fr") {
-  const en = langue !== "fr";
   return {
-    ANALYSE: en ? ANALYSE_DD_LIBELLES_EN : ANALYSE_DD_LIBELLES,
-    CATEGORIE: en ? CATEGORIE_ANALYSE_DD_LIBELLES_EN : CATEGORIE_ANALYSE_DD_LIBELLES,
-    FAMILLE: en ? FAMILLE_RISQUE_DD_LIBELLES_EN : FAMILLE_RISQUE_DD_LIBELLES,
-    NIVEAU_RISQUE: en ? NIVEAU_RISQUE_DD_LIBELLES_EN : NIVEAU_RISQUE_DD_LIBELLES,
-    VERDICT: en ? VERDICT_DD_LIBELLES_EN : VERDICT_DD_LIBELLES,
-    SENS_LIEN: en ? SENS_LIEN_DD_LIBELLES_EN : SENS_LIEN_DD_LIBELLES,
-    METHODE: en ? METHODE_DIMENSIONNEMENT_LIBELLES_EN : METHODE_DIMENSIONNEMENT_LIBELLES,
-    RECOMMANDATION: en ? RECOMMANDATION_NOTE_LIBELLES_EN : RECOMMANDATION_NOTE_LIBELLES,
-    VARIANTE: en ? VARIANTE_NOTE_LIBELLES_EN : VARIANTE_NOTE_LIBELLES,
-    STATUT_ACTION: en ? STATUT_ACTION_100J_LIBELLES_EN : STATUT_ACTION_100J_LIBELLES,
-    ETAT_CONSTAT: en ? ETAT_CONSTAT_SIGNAL_LIBELLES_EN : ETAT_CONSTAT_SIGNAL_LIBELLES,
-    DECISION_EXCLUSION: en ? DECISION_EXCLUSION_LIBELLES_EN : DECISION_EXCLUSION_LIBELLES,
-    NIVEAU_ES: en ? NIVEAU_ES_LIBELLES_EN : NIVEAU_ES_LIBELLES,
-    THEME_ES: en ? THEME_ES_LIBELLES_EN : THEME_ES_LIBELLES,
-    TYPE_OPERATION: en ? TYPE_OPERATION_DD_LIBELLES_EN : TYPE_OPERATION_DD_LIBELLES,
-    PARAMETRE: en ? PARAMETRE_DIMENSIONNEMENT_LIBELLES_EN : PARAMETRE_DIMENSIONNEMENT_LIBELLES,
-    CODE_BLOQUANT: en ? CODE_BLOQUANT_NOTE_LIBELLES_EN : CODE_BLOQUANT_NOTE_LIBELLES,
-    CODE_AVERTISSEMENT: en ? CODE_AVERTISSEMENT_NOTE_LIBELLES_EN : CODE_AVERTISSEMENT_NOTE_LIBELLES,
-    ETAT_HYPOTHESE: en ? ETAT_HYPOTHESE_LIBELLES_EN : ETAT_HYPOTHESE_LIBELLES,
-    ETAT_NOTE: en ? ETAT_NOTE_LIBELLES_EN : ETAT_NOTE_LIBELLES,
-    LECTURE: en ? LECTURE_SOLIDITE_DD_LIBELLES_EN : LECTURE_SOLIDITE_DD_LIBELLES,
-    PHASE: en ? PHASE_PLAN_LIBELLES_EN : PHASE_PLAN_LIBELLES,
-    CRITERE: en ? CRITERE_TOUCHE_LIBELLES_EN : CRITERE_TOUCHE_LIBELLES,
-    CIBLE_AJUSTEMENT: en ? CIBLE_AJUSTEMENT_LIBELLES_EN : CIBLE_AJUSTEMENT_LIBELLES,
+    ANALYSE: traduireValeurs(langue, ANALYSE_DD_LIBELLES, ANALYSE_DD_LIBELLES_EN),
+    CATEGORIE: traduireValeurs(
+      langue,
+      CATEGORIE_ANALYSE_DD_LIBELLES,
+      CATEGORIE_ANALYSE_DD_LIBELLES_EN,
+    ),
+    FAMILLE: traduireValeurs(langue, FAMILLE_RISQUE_DD_LIBELLES, FAMILLE_RISQUE_DD_LIBELLES_EN),
+    NIVEAU_RISQUE: traduireValeurs(langue, NIVEAU_RISQUE_DD_LIBELLES, NIVEAU_RISQUE_DD_LIBELLES_EN),
+    VERDICT: traduireValeurs(langue, VERDICT_DD_LIBELLES, VERDICT_DD_LIBELLES_EN),
+    SENS_LIEN: traduireValeurs(langue, SENS_LIEN_DD_LIBELLES, SENS_LIEN_DD_LIBELLES_EN),
+    METHODE: traduireValeurs(
+      langue,
+      METHODE_DIMENSIONNEMENT_LIBELLES,
+      METHODE_DIMENSIONNEMENT_LIBELLES_EN,
+    ),
+    RECOMMANDATION: traduireValeurs(
+      langue,
+      RECOMMANDATION_NOTE_LIBELLES,
+      RECOMMANDATION_NOTE_LIBELLES_EN,
+    ),
+    VARIANTE: traduireValeurs(langue, VARIANTE_NOTE_LIBELLES, VARIANTE_NOTE_LIBELLES_EN),
+    STATUT_ACTION: traduireValeurs(
+      langue,
+      STATUT_ACTION_100J_LIBELLES,
+      STATUT_ACTION_100J_LIBELLES_EN,
+    ),
+    ETAT_CONSTAT: traduireValeurs(
+      langue,
+      ETAT_CONSTAT_SIGNAL_LIBELLES,
+      ETAT_CONSTAT_SIGNAL_LIBELLES_EN,
+    ),
+    DECISION_EXCLUSION: traduireValeurs(
+      langue,
+      DECISION_EXCLUSION_LIBELLES,
+      DECISION_EXCLUSION_LIBELLES_EN,
+    ),
+    NIVEAU_ES: traduireValeurs(langue, NIVEAU_ES_LIBELLES, NIVEAU_ES_LIBELLES_EN),
+    THEME_ES: traduireValeurs(langue, THEME_ES_LIBELLES, THEME_ES_LIBELLES_EN),
+    TYPE_OPERATION: traduireValeurs(
+      langue,
+      TYPE_OPERATION_DD_LIBELLES,
+      TYPE_OPERATION_DD_LIBELLES_EN,
+    ),
+    PARAMETRE: traduireValeurs(
+      langue,
+      PARAMETRE_DIMENSIONNEMENT_LIBELLES,
+      PARAMETRE_DIMENSIONNEMENT_LIBELLES_EN,
+    ),
+    CODE_BLOQUANT: traduireValeurs(
+      langue,
+      CODE_BLOQUANT_NOTE_LIBELLES,
+      CODE_BLOQUANT_NOTE_LIBELLES_EN,
+    ),
+    CODE_AVERTISSEMENT: traduireValeurs(
+      langue,
+      CODE_AVERTISSEMENT_NOTE_LIBELLES,
+      CODE_AVERTISSEMENT_NOTE_LIBELLES_EN,
+    ),
+    ETAT_HYPOTHESE: traduireValeurs(langue, ETAT_HYPOTHESE_LIBELLES, ETAT_HYPOTHESE_LIBELLES_EN),
+    ETAT_NOTE: traduireValeurs(langue, ETAT_NOTE_LIBELLES, ETAT_NOTE_LIBELLES_EN),
+    LECTURE: traduireValeurs(langue, LECTURE_SOLIDITE_DD_LIBELLES, LECTURE_SOLIDITE_DD_LIBELLES_EN),
+    PHASE: traduireValeurs(langue, PHASE_PLAN_LIBELLES, PHASE_PLAN_LIBELLES_EN),
+    CRITERE: traduireValeurs(langue, CRITERE_TOUCHE_LIBELLES, CRITERE_TOUCHE_LIBELLES_EN),
+    CIBLE_AJUSTEMENT: traduireValeurs(
+      langue,
+      CIBLE_AJUSTEMENT_LIBELLES,
+      CIBLE_AJUSTEMENT_LIBELLES_EN,
+    ),
   };
 }
 
@@ -935,9 +979,10 @@ export const RAISON_VERDICT_LIBELLES: Record<string, string> = {
 };
 
 export const libelleRaisonVerdict = (raison: string, langue: Langue = "fr"): string =>
-  langue !== "fr"
-    ? (RAISON_VERDICT_LIBELLES_EN[raison] ?? "Engine indication.")
-    : (RAISON_VERDICT_LIBELLES[raison] ?? "Indication du moteur.");
+  creerTraduire(langue)(
+    RAISON_VERDICT_LIBELLES[raison] ?? "Indication du moteur.",
+    RAISON_VERDICT_LIBELLES_EN[raison] ?? "Engine indication.",
+  );
 
 /** Lecture du moteur → tonalité du badge (le texte est toujours affiché). */
 export const TONALITE_LECTURE_DD: Record<LectureSolidite, TonaliteStatut> = {
@@ -1090,14 +1135,14 @@ export async function chargerVersionCouranteListe(
 /** Phrase de l'écran du filtrage pour les exclusions antérieures non levées (`null` s'il n'y en a pas). */
 export function phraseExclusionsAnterieures(n: number, langue: Langue = "fr"): string | null {
   if (n <= 0) return null;
-  if (langue !== "fr") {
-    return n === 1
+  return creerTraduire(langue)(
+    n === 1
+      ? "1 exclusion confirmée lors d'une revue antérieure n'a pas été levée dans la dernière revue : elle reste bloquante."
+      : `${n} exclusions confirmées lors d'une revue antérieure n'ont pas été levées dans la dernière revue : elles restent bloquantes.`,
+    n === 1
       ? "1 exclusion confirmed in an earlier review was not cleared in the latest review: it remains blocking."
-      : `${n} exclusions confirmed in an earlier review were not cleared in the latest review: they remain blocking.`;
-  }
-  return n === 1
-    ? "1 exclusion confirmée lors d'une revue antérieure n'a pas été levée dans la dernière revue : elle reste bloquante."
-    : `${n} exclusions confirmées lors d'une revue antérieure n'ont pas été levées dans la dernière revue : elles restent bloquantes.`;
+      : `${n} exclusions confirmed in an earlier review were not cleared in the latest review: they remain blocking.`,
+  );
 }
 
 /** Plafond de `limite` des routes paginées du module (R24, R35, R53) et de la route des taxonomies. */
@@ -1398,8 +1443,7 @@ export function codesManquants(e: unknown): CodeBloquantNote[] {
 
 /** Message français pour un refus de l'API du module (le code sert au test, le texte à l'écran). */
 export function messageDd(e: unknown, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
-  const messages = en ? MESSAGES_DD_EN : MESSAGES_DD;
+  const messages = traduireValeurs(langue, MESSAGES_DD, MESSAGES_DD_EN);
   if (e instanceof ErreurApi) {
     if (e.code === "NOTE_BLOQUEE") {
       const manquants = codesManquants(e);
@@ -1412,7 +1456,7 @@ export function messageDd(e: unknown, langue: Langue = "fr"): string {
       return messageRapport(e, langue);
     const specifique = messages[e.code];
     if (specifique) return specifique;
-    if (e.statut === 404) return en ? MESSAGE_INTROUVABLE_EN : MESSAGE_INTROUVABLE;
+    if (e.statut === 404) return creerTraduire(langue)(MESSAGE_INTROUVABLE, MESSAGE_INTROUVABLE_EN);
     if (e.statut === 409 || (e.statut === 400 && e.message !== "Données invalides.")) {
       return e.message;
     }
@@ -1432,9 +1476,10 @@ const NBSP = String.fromCharCode(0xa0);
 /** Points de base → « 25,5 % » (affichage seulement ; les parts viennent des moteurs). */
 export function formaterBp(bp: number | null | undefined, langue: Langue = "fr"): string {
   if (typeof bp !== "number" || !Number.isFinite(bp)) return VALEUR_ABSENTE;
-  return langue !== "fr"
-    ? `${formaterNombre(bp / 100, 2, langue)}%`
-    : `${formaterNombre(bp / 100, 2)}${NBSP}%`;
+  return creerTraduire(langue)(
+    `${formaterNombre(bp / 100, 2, langue)}${NBSP}%`,
+    `${formaterNombre(bp / 100, 2, langue)}%`,
+  );
 }
 
 /** Valeur d'un paramètre de dimensionnement selon son unité (nombre, pourcentage, montant). */
@@ -1610,7 +1655,7 @@ export function messageCoherenceChaine(
 ): string | null {
   if (!s) return null;
   const t = creerTraduire(langue);
-  const coherence = langue !== "fr" ? COHERENCE_LIBELLES_EN : COHERENCE_LIBELLES;
+  const coherence = traduireValeurs(langue, COHERENCE_LIBELLES, COHERENCE_LIBELLES_EN);
   const messages: string[] = [];
   if (s.coherence_cout === "incomplete" || s.coherence_cout === "incoherente") {
     messages.push(

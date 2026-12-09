@@ -18,6 +18,7 @@ import {
   type StatutGeneration,
   type TacheIa,
   type TermeSensible,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -155,7 +156,7 @@ const STATUT_CONTENU_IA_EN: Record<StatutContenu, PresentationStatut> = {
 export const presentationStatutContenu = (
   statut: StatutContenu,
   langue: Langue = "fr",
-): PresentationStatut => (langue !== "fr" ? STATUT_CONTENU_IA_EN : STATUT_CONTENU_IA)[statut];
+): PresentationStatut => traduireValeurs(langue, STATUT_CONTENU_IA, STATUT_CONTENU_IA_EN)[statut];
 
 export const STATUT_GENERATION_IA: Record<StatutGeneration, Omit<PresentationStatut, "aide">> = {
   en_file: { libelle: "En file d'attente", tonalite: "neutre", icone: "horloge" },
@@ -178,7 +179,7 @@ export const presentationStatutGeneration = (
   statut: StatutGeneration,
   langue: Langue = "fr",
 ): Omit<PresentationStatut, "aide"> =>
-  (langue !== "fr" ? STATUT_GENERATION_IA_EN : STATUT_GENERATION_IA)[statut];
+  traduireValeurs(langue, STATUT_GENERATION_IA, STATUT_GENERATION_IA_EN)[statut];
 
 /** Essai fait avec un prompt « exemple » : jamais livrable au client, même validé. */
 export const estEssai = (g: Pick<GenerationIa, "prompt">) => g.prompt.exemple === true;
@@ -260,7 +261,7 @@ export function messageEchecGeneration(
     erreur?.message?.trim() ||
     creerTraduire(langue)("Échec de la génération.", "Generation failed.");
   const conseil = erreur
-    ? (langue !== "fr" ? CONSEILS_ECHEC_EN : CONSEILS_ECHEC)[erreur.code]
+    ? traduireValeurs(langue, CONSEILS_ECHEC, CONSEILS_ECHEC_EN)[erreur.code]
     : undefined;
   return conseil ? `${base} ${conseil}` : base;
 }
@@ -343,7 +344,7 @@ export function lignesTracabilite(
     lignes.push([
       tr("Jetons", "Tokens"),
       tr(
-        `${formaterNombre(t.tokens_entree, 0)} en entrée, ${formaterNombre(t.tokens_sortie, 0)} en sortie`,
+        `${formaterNombre(t.tokens_entree, 0, langue)} en entrée, ${formaterNombre(t.tokens_sortie, 0, langue)} en sortie`,
         `${formaterNombre(t.tokens_entree, 0, langue)} in, ${formaterNombre(t.tokens_sortie, 0, langue)} out`,
       ),
     ]);
@@ -371,7 +372,7 @@ export function libelleVersion(v: VersionContenuIa, langue: Langue = "fr"): stri
         : t("IA", "AI")
       : (v.auteur_nom ?? t("auteur inconnu", "unknown author"));
   return t(
-    `Version ${v.version} · ${statut} · par ${auteur} · ${formaterDateHeure(v.cree_le)}`,
+    `Version ${v.version} · ${statut} · par ${auteur} · ${formaterDateHeure(v.cree_le, undefined, langue)}`,
     `Version ${v.version} · ${statut} · by ${auteur} · ${formaterDateHeure(v.cree_le, undefined, langue)}`,
   );
 }
@@ -429,12 +430,9 @@ export function raisonExclusionValidation(
   langue: Langue = "fr",
 ): string | null {
   if (!u || u.roles.includes("associe")) return null;
-  const en = langue !== "fr";
-  if (g.demandeur.id === u.id) return en ? RAISON_DEMANDEUR_EN : RAISON_DEMANDEUR;
+  if (g.demandeur.id === u.id) return creerTraduire(langue)(RAISON_DEMANDEUR, RAISON_DEMANDEUR_EN);
   return (g.versions ?? []).some((v) => v.auteur_id === u.id)
-    ? en
-      ? RAISON_AUTEUR_VERSION_EN
-      : RAISON_AUTEUR_VERSION
+    ? creerTraduire(langue)(RAISON_AUTEUR_VERSION, RAISON_AUTEUR_VERSION_EN)
     : null;
 }
 
@@ -531,7 +529,7 @@ export function validerAcquittement(
   if (!acquitte) {
     return {
       ok: false,
-      erreurs: { acquittement: langue !== "fr" ? ERREUR_ACQUITTEMENT_EN : ERREUR_ACQUITTEMENT },
+      erreurs: { acquittement: creerTraduire(langue)(ERREUR_ACQUITTEMENT, ERREUR_ACQUITTEMENT_EN) },
     };
   }
   return { ok: true, charge: { acquitte_chiffres: true } };

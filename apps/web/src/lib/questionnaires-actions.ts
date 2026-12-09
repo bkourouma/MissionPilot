@@ -1,5 +1,11 @@
 /** Sous-module de `questionnaires.ts` : droits, actions d'un envoi et répondants. */
-import { aPermission, type Langue, type RepondantEligible, type Role } from "@missionpilot/shared";
+import {
+  aPermission,
+  type Langue,
+  type RepondantEligible,
+  type Role,
+  creerTraduire,
+} from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import {
   type RepondantEnvoi,
@@ -106,7 +112,7 @@ export const ROLE_REPONDANT_LIBELLES_EN: Record<(typeof ROLES_REPONDANTS)[number
 
 export function rolesRepondant(c: { roles: readonly string[] }, langue: Langue = "fr"): string {
   return ROLES_REPONDANTS.filter((r) => c.roles.includes(r))
-    .map((r) => (langue !== "fr" ? ROLE_REPONDANT_LIBELLES_EN : ROLE_REPONDANT_LIBELLES)[r])
+    .map((r) => creerTraduire(langue)(ROLE_REPONDANT_LIBELLES[r], ROLE_REPONDANT_LIBELLES_EN[r]))
     .join(", ");
 }
 
@@ -187,8 +193,6 @@ export function estRefusRepondant(e: unknown): boolean {
 /** Message d'une création d'envoi refusée (sinon `null` : message générique). */
 export function messageCreationEnvoi(e: unknown, langue: Langue = "fr"): string | null {
   return estRefusRepondant(e)
-    ? langue !== "fr"
-      ? MESSAGE_REPONDANT_REFUSE_EN
-      : MESSAGE_REPONDANT_REFUSE
+    ? creerTraduire(langue)(MESSAGE_REPONDANT_REFUSE, MESSAGE_REPONDANT_REFUSE_EN)
     : messageQuestionnaire(e, langue);
 }

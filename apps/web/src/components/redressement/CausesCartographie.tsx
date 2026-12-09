@@ -107,14 +107,14 @@ export function CausesCartographie({
         ) : null}
         <span className="mp-texte-doux">
           {t(
-            `Proposée par ${v.cree_par.nom}, le ${formaterDateHeure(v.cree_le)}`,
+            `Proposée par ${v.cree_par.nom}, le ${formaterDateHeure(v.cree_le, undefined, langue)}`,
             `Proposed by ${v.cree_par.nom}, on ${formaterDateHeure(v.cree_le, undefined, langue)}`,
           )}
         </span>
         {v.valide_par ? (
           <span className="mp-texte-doux">
             {t(
-              `Validée par ${v.valide_par.nom}, le ${formaterDateHeure(v.valide_le)}`,
+              `Validée par ${v.valide_par.nom}, le ${formaterDateHeure(v.valide_le, undefined, langue)}`,
               `Approved by ${v.valide_par.nom}, on ${formaterDateHeure(v.valide_le, undefined, langue)}`,
             )}
           </span>

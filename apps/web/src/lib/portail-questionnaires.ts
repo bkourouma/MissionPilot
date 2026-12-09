@@ -15,6 +15,7 @@
 import type { Langue, QuestionQuestionnaire } from "@missionpilot/shared";
 import { formaterDate, formaterDateHeure, formaterNombre } from "./format";
 import type { ValeurReponse } from "./portail-questionnaires-contrats";
+import { creerTraduire } from "@missionpilot/shared";
 
 export * from "./portail-questionnaires-contrats";
 export * from "./portail-questionnaires-fins";
@@ -34,8 +35,7 @@ export function libelleReponse(
   v: ValeurReponse | null | undefined,
   langue: Langue = "fr",
 ): string {
-  const en = langue !== "fr";
-  const SANS_REPONSE = en ? SANS_REPONSE_EN : SANS_REPONSE_FR;
+  const SANS_REPONSE = creerTraduire(langue)(SANS_REPONSE_FR, SANS_REPONSE_EN);
   if (v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0)) {
     return SANS_REPONSE;
   }
@@ -43,13 +43,10 @@ export function libelleReponse(
     case "likert": {
       if (typeof v !== "number") return SANS_REPONSE;
       const texte = q.libelles[v - 1];
-      return en
-        ? texte
-          ? `${v} out of ${q.points}: ${texte}`
-          : `${v} out of ${q.points}`
-        : texte
-          ? `${v} sur ${q.points} : ${texte}`
-          : `${v} sur ${q.points}`;
+      return creerTraduire(langue)(
+        texte ? `${v} sur ${q.points} : ${texte}` : `${v} sur ${q.points}`,
+        texte ? `${v} out of ${q.points}: ${texte}` : `${v} out of ${q.points}`,
+      );
     }
     case "choix_unique":
       return q.options.find((o) => o.code === v)?.libelle ?? String(v);
@@ -58,7 +55,11 @@ export function libelleReponse(
       return codes.map((c) => q.options.find((o) => o.code === c)?.libelle ?? c).join(", ");
     }
     case "oui_non":
-      return v === true ? (en ? "Yes" : "Oui") : v === false ? (en ? "No" : "Non") : SANS_REPONSE;
+      return v === true
+        ? creerTraduire(langue)("Oui", "Yes")
+        : v === false
+          ? creerTraduire(langue)("Non", "No")
+          : SANS_REPONSE;
     case "numerique": {
       if (typeof v !== "number") return SANS_REPONSE;
       const nombre = formaterNombre(v, 4, langue);
@@ -115,7 +116,7 @@ export function texteSauvegarde(
   switch (etat) {
     case "a_jour":
       return derniereSauvegarde
-        ? `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau)}.`
+        ? `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`
         : "Aucune modification à enregistrer.";
     case "modifie":
       return "Modifications en attente d'enregistrement…";

@@ -25,6 +25,7 @@ import {
   type StatutContenuPlan,
   type StatutInitiative,
   type TypeElementPlan,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -140,12 +141,12 @@ export function presentationStatutPlan(
   langue: Langue = "fr",
 ): PresentationStatutPlan {
   const base = STATUT_CONTENU_PLAN[statut];
-  return langue !== "fr" ? { ...base, ...STATUT_CONTENU_PLAN_EN[statut] } : base;
+  return traduireValeurs(langue, base, { ...base, ...STATUT_CONTENU_PLAN_EN[statut] });
 }
 
 export function libelleStatutContenu(statut: string, langue: Langue = "fr"): string {
   const connu = STATUT_CONTENU_PLAN[statut as StatutContenuPlan];
-  if (!connu) return langue !== "fr" ? "Unknown status" : "Statut inconnu";
+  if (!connu) return creerTraduire(langue)("Statut inconnu", "Unknown status");
   return presentationStatutPlan(statut as StatutContenuPlan, langue).libelle;
 }
 
@@ -181,16 +182,19 @@ const TYPE_ELEMENT_PLAN_LIBELLES_EN: Record<TypeElementPlan, string> = {
 };
 
 export const libellePerspective = (p: unknown, langue: Langue = "fr") =>
-  (langue !== "fr" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES)[p as PerspectivePlan] ??
-  (langue !== "fr" ? "Perspective not specified" : "Perspective non précisée");
+  creerTraduire(langue)(
+    PERSPECTIVE_LIBELLES[p as PerspectivePlan],
+    PERSPECTIVE_LIBELLES_EN[p as PerspectivePlan],
+  ) ?? creerTraduire(langue)("Perspective non précisée", "Perspective not specified");
 
 export const libelleStatutInitiative = (s: unknown, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_INITIATIVE_LIBELLES_EN : STATUT_INITIATIVE_LIBELLES)[
-    s as StatutInitiative
-  ] ?? (langue !== "fr" ? "Status not specified" : "Statut non précisé");
+  creerTraduire(langue)(
+    STATUT_INITIATIVE_LIBELLES[s as StatutInitiative],
+    STATUT_INITIATIVE_LIBELLES_EN[s as StatutInitiative],
+  ) ?? creerTraduire(langue)("Statut non précisé", "Status not specified");
 
 export const libelleType = (t: TypeElementPlan, langue: Langue = "fr") =>
-  (langue !== "fr" ? TYPE_ELEMENT_PLAN_LIBELLES_EN : TYPE_ELEMENT_PLAN_LIBELLES)[t] ?? t;
+  creerTraduire(langue)(TYPE_ELEMENT_PLAN_LIBELLES[t], TYPE_ELEMENT_PLAN_LIBELLES_EN[t]) ?? t;
 
 /** Nombre maximal de contenus par plan (API : 409 au-delà). */
 export const ELEMENTS_PLAN_MAX = 300;
@@ -198,9 +202,10 @@ export const ELEMENTS_PLAN_MAX = 300;
 export const MESSAGE_ELEMENTS_MAX = `Ce plan compte ${ELEMENTS_PLAN_MAX} contenus, le maximum : retirez ou regroupez des contenus existants plutôt que d'en ajouter.`;
 
 export const messageElementsMax = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? `This plan has ${ELEMENTS_PLAN_MAX} items, the maximum: remove or merge existing items rather than adding more.`
-    : MESSAGE_ELEMENTS_MAX;
+  creerTraduire(langue)(
+    MESSAGE_ELEMENTS_MAX,
+    `This plan has ${ELEMENTS_PLAN_MAX} items, the maximum: remove or merge existing items rather than adding more.`,
+  );
 
 /** Types présents au plus une fois par plan (index unique de l'API). */
 export const TYPES_UNIQUES: readonly TypeElementPlan[] = ["diagnostic", "swot", "vision_mission"];
@@ -213,14 +218,12 @@ export const DEVISES_PLAN: readonly { valeur: Devise; libelle: string }[] = [
 ];
 
 export const devisesPlan = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? [
-        { valeur: "XOF" as Devise, libelle: "CFA franc (WAEMU, XOF)" },
-        { valeur: "XAF" as Devise, libelle: "CFA franc (CEMAC, XAF)" },
-        { valeur: "EUR" as Devise, libelle: "Euro (EUR)" },
-        { valeur: "USD" as Devise, libelle: "US dollar (USD)" },
-      ]
-    : DEVISES_PLAN;
+  traduireValeurs(langue, DEVISES_PLAN, [
+    { valeur: "XOF" as Devise, libelle: "CFA franc (WAEMU, XOF)" },
+    { valeur: "XAF" as Devise, libelle: "CFA franc (CEMAC, XAF)" },
+    { valeur: "EUR" as Devise, libelle: "Euro (EUR)" },
+    { valeur: "USD" as Devise, libelle: "US dollar (USD)" },
+  ]);
 
 /** Horizons proposés à la création (DECISIONS.md, PLA-06) : 3 à 5 ans, 5 par défaut. */
 export const OPTIONS_HORIZON = [3, 4, 5]
@@ -235,10 +238,10 @@ export function optionsHorizon(langue: Langue = "fr") {
     .filter((h) => h >= HORIZON_PLAN.min && h <= HORIZON_PLAN.max)
     .map((h) => ({
       valeur: String(h),
-      libelle:
-        langue !== "fr"
-          ? `${h} years${h === HORIZON_PLAN.defaut ? " (default)" : ""}`
-          : `${h} ans${h === HORIZON_PLAN.defaut ? " (par défaut)" : ""}`,
+      libelle: creerTraduire(langue)(
+        `${h} ans${h === HORIZON_PLAN.defaut ? " (par défaut)" : ""}`,
+        `${h} years${h === HORIZON_PLAN.defaut ? " (default)" : ""}`,
+      ),
     }));
 }
 
@@ -292,9 +295,9 @@ export function libelleElement(
 ): string {
   const titre = lireTexte(e.donnees, "titre");
   const type = libelleType(e.type, langue);
-  const guillemets = (x: string) => (langue !== "fr" ? `\u201c${x}\u201d` : `« ${x} »`);
+  const guillemets = (x: string) => creerTraduire(langue)(`« ${x} »`, `\u201c${x}\u201d`);
   const base = titre ? `${type} ${guillemets(titre)}` : type;
-  return e.retire ? `${base} ${langue !== "fr" ? "(removed)" : "(retiré)"}` : base;
+  return e.retire ? `${base} ${creerTraduire(langue)("(retiré)", "(removed)")}` : base;
 }
 
 /** « Version 3 · Validé · par Awa Koné · 12 janv. 2027 à 14:05 ». */
@@ -302,10 +305,10 @@ export function libelleVersionElement(
   v: Pick<VersionElementPlan, "version" | "statut_contenu" | "auteur_nom" | "cree_le">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    return `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu, langue)} · by ${v.auteur_nom} · ${formaterDateHeure(v.cree_le, undefined, langue)}`;
-  }
-  return `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu)} · par ${v.auteur_nom} · ${formaterDateHeure(v.cree_le)}`;
+  return creerTraduire(langue)(
+    `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu, langue)} · par ${v.auteur_nom} · ${formaterDateHeure(v.cree_le, undefined, langue)}`,
+    `Version ${v.version} · ${libelleStatutContenu(v.statut_contenu, langue)} · by ${v.auteur_nom} · ${formaterDateHeure(v.cree_le, undefined, langue)}`,
+  );
 }
 
 // --- Droits d'affichage (l'API décide) --------------------------------------------------------
@@ -351,9 +354,10 @@ export const MESSAGE_MISSION_CLOTUREE =
   "La mission est clôturée : le plan reste consultable mais ne se modifie plus.";
 
 export const messageMissionCloturee = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? "The engagement is closed: the plan can still be viewed but can no longer be edited."
-    : MESSAGE_MISSION_CLOTUREE;
+  creerTraduire(langue)(
+    MESSAGE_MISSION_CLOTUREE,
+    "The engagement is closed: the plan can still be viewed but can no longer be edited.",
+  );
 
 /** Pourquoi le formulaire de création n'est pas proposé (null s'il l'est). */
 export function raisonCreationImpossible(ctx: ContextePlan, langue: Langue = "fr"): string | null {
@@ -392,7 +396,7 @@ export function raisonValidationElement(
   const d = droitsPlan(ctx);
   if (!d.valider || e.statut_contenu === "valide") return null;
   if (!d.dispense && e.auteur_id === ctx.utilisateurId) {
-    return langue !== "fr" ? RAISON_AUTEUR_CONTENU_EN : RAISON_AUTEUR_CONTENU;
+    return creerTraduire(langue)(RAISON_AUTEUR_CONTENU, RAISON_AUTEUR_CONTENU_EN);
   }
   return null;
 }
@@ -411,7 +415,7 @@ export function raisonValidationModele(
   const d = droitsPlan(ctx);
   if (!d.valider || v.validation) return null;
   if (!d.dispense && v.cree_par === ctx.utilisateurId) {
-    return langue !== "fr" ? RAISON_AUTEUR_MODELE_EN : RAISON_AUTEUR_MODELE;
+    return creerTraduire(langue)(RAISON_AUTEUR_MODELE, RAISON_AUTEUR_MODELE_EN);
   }
   return null;
 }
@@ -508,9 +512,10 @@ export function manquesPartage(
   for (const e of plan.elements) {
     if (e.statut_contenu !== "valide") {
       manques.push(
-        langue !== "fr"
-          ? `${libelleElement(e, langue)}: version ${e.version} with status \u201c${libelleStatutContenu(e.statut_contenu, langue)}\u201d, to be approved.`
-          : `${libelleElement(e)} : version ${e.version} au statut « ${libelleStatutContenu(e.statut_contenu)} », à faire valider.`,
+        creerTraduire(langue)(
+          `${libelleElement(e, langue)} : version ${e.version} au statut « ${libelleStatutContenu(e.statut_contenu, langue)} », à faire valider.`,
+          `${libelleElement(e, langue)}: version ${e.version} with status \u201c${libelleStatutContenu(e.statut_contenu, langue)}\u201d, to be approved.`,
+        ),
       );
     }
   }
@@ -567,7 +572,7 @@ export const AVERTISSEMENT_PARTAGE_EN =
   "This plan is shared with the client. Any change (new content, new version, removal, new financial model version) immediately withdraws this sharing: everything must be approved and then shared again.";
 
 export const avertissementPartage = (langue: Langue = "fr") =>
-  langue !== "fr" ? AVERTISSEMENT_PARTAGE_EN : AVERTISSEMENT_PARTAGE;
+  creerTraduire(langue)(AVERTISSEMENT_PARTAGE, AVERTISSEMENT_PARTAGE_EN);
 
 // --- Messages d'erreur ------------------------------------------------------------------------
 
@@ -606,19 +611,23 @@ export function messagePlan(
   action: ActionPlan = "rediger",
   langue: Langue = "fr",
 ): string {
-  const en = langue !== "fr";
   if (e instanceof ErreurApi) {
     if (e.code === "VALIDATION_REQUISE") {
-      return en ? `Segregation of duties: ${e.message}` : `Séparation des tâches : ${e.message}`;
+      return creerTraduire(langue)(
+        `Séparation des tâches : ${e.message}`,
+        `Segregation of duties: ${e.message}`,
+      );
     }
     if (e.code === "CONTENU_NON_VALIDE") {
-      return en
-        ? `${e.message} Have each item (and the latest financial model version) approved before sharing.`
-        : `${e.message} Faites valider chaque contenu (et la dernière version du modèle financier) avant de partager.`;
+      return creerTraduire(langue)(
+        `${e.message} Faites valider chaque contenu (et la dernière version du modèle financier) avant de partager.`,
+        `${e.message} Have each item (and the latest financial model version) approved before sharing.`,
+      );
     }
-    if (e.statut === 404) return en ? MESSAGE_INTROUVABLE_PLAN_EN : MESSAGE_INTROUVABLE_PLAN;
+    if (e.statut === 404)
+      return creerTraduire(langue)(MESSAGE_INTROUVABLE_PLAN, MESSAGE_INTROUVABLE_PLAN_EN);
     if (e.statut === 409) return e.message;
-    if (e.statut === 403) return (en ? REFUS_403_EN : REFUS_403)[action];
+    if (e.statut === 403) return creerTraduire(langue)(REFUS_403[action], REFUS_403_EN[action]);
     if (e.code === "REQUETE_INVALIDE" && e.message !== "Données invalides.") return e.message;
   }
   return messageErreur(e);

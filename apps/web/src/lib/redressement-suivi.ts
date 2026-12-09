@@ -119,30 +119,32 @@ const RATIO_SUIVI_EN: Record<string, string> = {
 };
 
 export const libelleStatutJalon = (s: RedSuiviStatutJalon, langue: Langue = "fr") =>
-  langue !== "fr" ? (STATUT_JALON_EN[s] ?? s) : (RED_SUIVI_STATUT_JALON_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_SUIVI_STATUT_JALON_LIBELLES[s] ?? s, STATUT_JALON_EN[s] ?? s);
 export const libelleTypeAlerteSuivi = (t: RedSuiviTypeAlerte, langue: Langue = "fr") =>
-  langue !== "fr" ? (TYPE_ALERTE_EN[t] ?? t) : (RED_SUIVI_TYPE_ALERTE_LIBELLES[t] ?? t);
+  creerTraduire(langue)(RED_SUIVI_TYPE_ALERTE_LIBELLES[t] ?? t, TYPE_ALERTE_EN[t] ?? t);
 export const libelleGraviteSuivi = (g: RedSuiviGravite, langue: Langue = "fr") =>
-  langue !== "fr" ? (GRAVITE_EN[g] ?? g) : (RED_SUIVI_GRAVITE_LIBELLES[g] ?? g);
+  creerTraduire(langue)(RED_SUIVI_GRAVITE_LIBELLES[g] ?? g, GRAVITE_EN[g] ?? g);
 export const libelleSensSuivi = (s: RedSuiviSens, langue: Langue = "fr") =>
-  langue !== "fr" ? (SENS_EN[s] ?? s) : (RED_SUIVI_SENS_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_SUIVI_SENS_LIBELLES[s] ?? s, SENS_EN[s] ?? s);
 export const libelleSourceReleve = (s: RedSuiviSourceReleve, langue: Langue = "fr") =>
-  langue !== "fr" ? (SOURCE_RELEVE_EN[s] ?? s) : (RED_SUIVI_SOURCE_RELEVE_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_SUIVI_SOURCE_RELEVE_LIBELLES[s] ?? s, SOURCE_RELEVE_EN[s] ?? s);
 export const libelleRatioSuivi = (r: RedSuiviRatio, langue: Langue = "fr") =>
-  langue !== "fr" ? (RATIO_SUIVI_EN[r] ?? r) : (RED_SUIVI_RATIO_LIBELLES[r] ?? r);
+  creerTraduire(langue)(RED_SUIVI_RATIO_LIBELLES[r] ?? r, RATIO_SUIVI_EN[r] ?? r);
 
 export const libelleTypeEvenementSuivi = (t: string, langue: Langue = "fr") =>
-  langue !== "fr"
-    ? ((
-        { realise: "Milestone completed", reporte: "Milestone postponed" } as Record<string, string>
-      )[t] ?? t)
-    : ((RED_SUIVI_TYPE_EVENEMENT_LIBELLES as Record<string, string>)[t] ?? t);
+  creerTraduire(langue)(
+    (RED_SUIVI_TYPE_EVENEMENT_LIBELLES as Record<string, string>)[t] ?? t,
+    ({ realise: "Milestone completed", reporte: "Milestone postponed" } as Record<string, string>)[
+      t
+    ] ?? t,
+  );
 
 /** Mention fixe du suivi. */
 export const mentionSuivi = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? "Firm-internal follow-up: alerts are arithmetic observations computed at each reading; they do not characterize the client's situation."
-    : MENTION_SUIVI;
+  creerTraduire(langue)(
+    MENTION_SUIVI,
+    "Firm-internal follow-up: alerts are arithmetic observations computed at each reading; they do not characterize the client's situation.",
+  );
 
 export function tonaliteStatutJalon(s: RedSuiviStatutJalon): TonaliteStatut {
   if (s === "realise") return "succes";
@@ -194,19 +196,18 @@ export const libelleReports = (n: number, langue: Langue = "fr") =>
   n === 0
     ? null
     : n === 1
-      ? langue !== "fr"
-        ? "Postponed once"
-        : "Reporté 1 fois"
-      : langue !== "fr"
-        ? `Postponed ${formaterNombre(n, 0, langue)} times`
-        : `Reporté ${formaterNombre(n, 0)} fois`;
+      ? creerTraduire(langue)("Reporté 1 fois", "Postponed once")
+      : creerTraduire(langue)(
+          `Reporté ${formaterNombre(n, 0, langue)} fois`,
+          `Postponed ${formaterNombre(n, 0, langue)} times`,
+        );
 
 /** Rang et libellé d'un jalon, pour les listes déroulantes. */
 export const libelleJalon = (
   j: Pick<RedSuiviJalonVue, "rang" | "libelle">,
   langue: Langue = "fr",
 ) =>
-  `${langue !== "fr" ? "Milestone" : "Jalon"} ${j.rang}${langue !== "fr" ? ":" : " :"} ${j.libelle}`;
+  `${creerTraduire(langue)("Jalon", "Milestone")} ${j.rang}${langue !== "fr" ? ":" : " :"} ${j.libelle}`;
 
 export type EtatSuivi = "non_clos" | "a_creer" | "actif";
 

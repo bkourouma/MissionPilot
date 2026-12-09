@@ -68,10 +68,10 @@ export function saisieDepuisObjectif(
   aujourdhui: string,
   langue: Langue = "fr",
 ): SaisieKpiObjectif {
-  const description =
-    langue !== "fr"
-      ? `From the objective \u201c${o.titre}\u201d${o.cible ? ` (target: ${o.cible})` : ""}.`
-      : `Issu de l'objectif « ${o.titre} »${o.cible ? ` (cible : ${o.cible})` : ""}.`;
+  const description = creerTraduire(langue)(
+    `Issu de l'objectif « ${o.titre} »${o.cible ? ` (cible : ${o.cible})` : ""}.`,
+    `From the objective \u201c${o.titre}\u201d${o.cible ? ` (target: ${o.cible})` : ""}.`,
+  );
   return {
     libelle: (o.indicateur ?? o.titre).slice(0, 200),
     description: description.slice(0, DESCRIPTION_MAX),
@@ -99,13 +99,13 @@ export function objectifsActifs(p: Pick<KpiPlan, "objectifs">): ObjectifAvecKpi[
 export function decompteObjectifsKpi(p: Pick<KpiPlan, "objectifs">, langue: Langue = "fr"): string {
   const actifs = objectifsActifs(p);
   if (actifs.length === 0) {
-    return langue !== "fr" ? "No objectives in this plan." : "Aucun objectif dans ce plan.";
+    return creerTraduire(langue)("Aucun objectif dans ce plan.", "No objectives in this plan.");
   }
   const avec = actifs.filter((o) => o.kpis.length > 0).length;
-  if (langue !== "fr") {
-    return `${avec} of ${actifs.length} objective${actifs.length > 1 ? "s" : ""} ${avec > 1 ? "have" : "has"} at least one KPI.`;
-  }
-  return `${avec} objectif${avec > 1 ? "s" : ""} sur ${actifs.length} ${avec > 1 ? "ont" : "a"} au moins un KPI.`;
+  return creerTraduire(langue)(
+    `${avec} objectif${avec > 1 ? "s" : ""} sur ${actifs.length} ${avec > 1 ? "ont" : "a"} au moins un KPI.`,
+    `${avec} of ${actifs.length} objective${actifs.length > 1 ? "s" : ""} ${avec > 1 ? "have" : "has"} at least one KPI.`,
+  );
 }
 
 /** Créer un KPI depuis le plan : « plan.ecrire » ET « kpi.gerer » (l'API décide). */

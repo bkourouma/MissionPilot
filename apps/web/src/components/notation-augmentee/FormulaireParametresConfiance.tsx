@@ -75,7 +75,7 @@ export function FormulaireParametresConfiance({
           onChange={(e) => setSaisie((s) => ({ ...s, seuil: e.target.value }))}
           erreur={f.erreurs.seuil_confiance}
           aide={t(
-            `Entre ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} (plancher) et 1, quatre décimales au plus. Sous ce seuil, une notation ne se publie pas.`,
+            `Entre ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} (plancher) et 1, quatre décimales au plus. Sous ce seuil, une notation ne se publie pas.`,
             `Between ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} (floor) and 1, four decimals at most. Below this threshold, a rating cannot be published.`,
           )}
         />

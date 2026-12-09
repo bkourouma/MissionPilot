@@ -162,7 +162,7 @@ export function formaterPointsDeBaseLangue(bp: number | null | undefined, langue
     .padStart(2, "0")
     .replace(/0+$/, "");
   const corps = `${Math.trunc(a / 100)}${dec ? `${langue !== "fr" ? "." : ","}${dec}` : ""}`;
-  return langue !== "fr" ? `${signe}${corps}%` : `${signe}${corps} %`;
+  return creerTraduire(langue)(`${signe}${corps} %`, `${signe}${corps}%`);
 }
 
 export function validerMotif(motif: string, langue: Langue = "fr"): Resultat<string, "motif"> {

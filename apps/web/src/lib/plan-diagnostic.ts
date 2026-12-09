@@ -59,7 +59,7 @@ export function libelleNotation(n: NotationPubliee, langue: Langue = "fr"): stri
       : "";
     return `Version ${n.numero} of \u201c${n.mission_intitule}\u201d${dateEn}`;
   }
-  const date = n.publiee_le ? `, publiée le ${formaterDate(n.publiee_le)}` : "";
+  const date = n.publiee_le ? `, publiée le ${formaterDate(n.publiee_le, undefined, langue)}` : "";
   return `Version ${n.numero} de « ${n.mission_intitule} »${date}`;
 }
 
@@ -74,18 +74,17 @@ export function libelleScoreNotation(
       "Overall score cannot be computed (insufficient answers).",
     );
   }
-  return langue !== "fr"
-    ? `${formaterScore(n.score, langue)} out of 100 — ${libelleClasse(n.classe, langue)}`
-    : `${formaterScore(n.score)} sur 100 — ${libelleClasse(n.classe)}`;
+  return creerTraduire(langue)(
+    `${formaterScore(n.score, langue)} sur 100 — ${libelleClasse(n.classe, langue)}`,
+    `${formaterScore(n.score, langue)} out of 100 — ${libelleClasse(n.classe, langue)}`,
+  );
 }
 
 /** Dimensions en liste lisible (« Pilotage (82,0), Finances (70,0) »), « aucune » sinon. */
 export function listeDimensions(d: readonly DimensionNotee[], langue: Langue = "fr"): string {
   return d.length
     ? d.map((x) => `${x.libelle} (${formaterScore(x.score, langue)})`).join(", ")
-    : langue !== "fr"
-      ? "none"
-      : "aucune";
+    : creerTraduire(langue)("aucune", "none");
 }
 
 /** Options du choix : versions publiées, la plus récente d'abord (ordre de l'API). */
@@ -98,10 +97,10 @@ export function optionsNotations(p: Pick<NotationsProposees, "elements">, langue
 
 /** Mention du lien (« Lié par Awa Koné le 12/03/2027 à 10:15 »). */
 export function mentionLien(l: NonNullable<LienNotation["lien"]>, langue: Langue = "fr"): string {
-  if (langue !== "fr") {
-    return `Linked by ${l.lie_par.nom} on ${formaterDateHeure(l.lie_le, undefined, langue)}`;
-  }
-  return `Lié par ${l.lie_par.nom} le ${formaterDateHeure(l.lie_le)}`;
+  return creerTraduire(langue)(
+    `Lié par ${l.lie_par.nom} le ${formaterDateHeure(l.lie_le, undefined, langue)}`,
+    `Linked by ${l.lie_par.nom} on ${formaterDateHeure(l.lie_le, undefined, langue)}`,
+  );
 }
 
 /** Lire le lien : « plan.lire » et « notation.lire ». */

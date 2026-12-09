@@ -6,6 +6,7 @@ import {
   type FerieCreation,
   type Langue,
   type UniteSaisieTemps,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { DEVISES, type Devise } from "./format";
 import { lireNombre, type Resultat } from "./saisie";
@@ -99,7 +100,7 @@ const DEVISE_LIBELLES_EN: Record<Devise, string> = {
 export function optionsDevises(langue: Langue = "fr"): { valeur: Devise; libelle: string }[] {
   return DEVISES.map((d) => ({
     valeur: d,
-    libelle: langue !== "fr" ? DEVISE_LIBELLES_EN[d] : DEVISE_LIBELLES[d],
+    libelle: creerTraduire(langue)(DEVISE_LIBELLES[d], DEVISE_LIBELLES_EN[d]),
   }));
 }
 
@@ -115,7 +116,7 @@ const UNITE_LIBELLES_EN: Record<UniteSaisieTemps, string> = {
 
 /** Unités de saisie proposées, libellées dans la langue de l'interface. */
 export function optionsUnites(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
-  const table = langue !== "fr" ? UNITE_LIBELLES_EN : UNITE_LIBELLES;
+  const table = traduireValeurs(langue, UNITE_LIBELLES, UNITE_LIBELLES_EN);
   return Object.entries(table).map(([valeur, libelle]) => ({ valeur, libelle }));
 }
 
@@ -144,7 +145,7 @@ const JOURS_SEMAINE_EN = [
 export function optionsJours(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
   return JOURS_SEMAINE.map((j) => ({
     valeur: String(j.numero),
-    libelle: langue !== "fr" ? (JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom) : j.nom,
+    libelle: creerTraduire(langue)(j.nom, JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom),
   }));
 }
 

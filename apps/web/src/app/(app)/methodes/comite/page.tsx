@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { STATUT_PROPOSITION_LIBELLES, type StatutPropositionStandard } from "@missionpilot/shared";
+import {
+  STATUT_PROPOSITION_LIBELLES,
+  type StatutPropositionStandard,
+  creerTraduire,
+} from "@missionpilot/shared";
 import { BoutonAction } from "../../../../components/methodes/BoutonAction";
 import {
   DecisionProposition,
@@ -131,11 +135,10 @@ export default async function PageComite({
                 <div className="mp-pile">
                   <div className="mp-badges">
                     <BadgeStatut tonalite={TONALITES[p.statut]}>
-                      {
-                        (langue !== "fr"
-                          ? STATUT_PROPOSITION_LIBELLES_EN
-                          : STATUT_PROPOSITION_LIBELLES)[p.statut]
-                      }
+                      {creerTraduire(langue)(
+                        STATUT_PROPOSITION_LIBELLES[p.statut],
+                        STATUT_PROPOSITION_LIBELLES_EN[p.statut],
+                      )}
                     </BadgeStatut>
                     {p.methode_libelle ? (
                       <BadgeStatut tonalite="neutre">

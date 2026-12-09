@@ -8,6 +8,7 @@ import {
   type VueVersionNotation,
 } from "../../lib/notation";
 import { Tableau, type ColonneTableau } from "../ui/Tableau";
+import { flecheFin } from "@missionpilot/shared";
 
 export interface HistoriqueAjustementsProps {
   vue: VueVersionNotation;
@@ -41,7 +42,8 @@ export async function HistoriqueAjustements({ vue }: HistoriqueAjustementsProps)
       alignement: "droite",
       rendu: (a) => (
         <>
-          {formaterScore(a.score_avant, langue)} → {formaterScore(a.score_apres, langue)}
+          {formaterScore(a.score_avant, langue)} {flecheFin(langue)}{" "}
+          {formaterScore(a.score_apres, langue)}
           {a.plafonne ? (
             <>
               {" "}

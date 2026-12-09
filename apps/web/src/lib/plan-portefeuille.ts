@@ -103,8 +103,8 @@ const MOTIFS_EN: Record<MotifMoteur, string> = {
   score_nul: "Dropped: zero score",
 };
 export const libelleMotifMoteur = (m: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? MOTIFS_EN : MOTIFS)[m as MotifMoteur] ??
-  (langue !== "fr" ? "Engine decision" : "Décision du moteur");
+  creerTraduire(langue)(MOTIFS[m as MotifMoteur], MOTIFS_EN[m as MotifMoteur]) ??
+  creerTraduire(langue)("Décision du moteur", "Engine decision");
 
 /* ----- Évaluation ----- */
 
@@ -267,9 +267,10 @@ export const MESSAGE_MOTIF_REQUIS =
   "Le motif de cet écart à la proposition du moteur est obligatoire.";
 
 export const messageMotifRequis = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? "The reason for this deviation from the engine's proposal is required."
-    : MESSAGE_MOTIF_REQUIS;
+  creerTraduire(langue)(
+    MESSAGE_MOTIF_REQUIS,
+    "The reason for this deviation from the engine's proposal is required.",
+  );
 
 /** Erreur à afficher sous chaque champ « Motif » manquant (initiative → message). */
 export function erreursMotifs(

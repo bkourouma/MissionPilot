@@ -13,6 +13,7 @@ import {
   TYPES_FICHIER_EN_LIGNE,
   type Langue,
   type TypeFichier,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import { LOCALES_INTL } from "@missionpilot/shared";
@@ -94,12 +95,16 @@ const LIBELLES_TYPES_EN: Record<TypeFichier, string> = {
 
 /** Libellé d'un type MIME (français par défaut) ; repli sur l'extension du nom. */
 export function libelleType(typeMime: string, nom = "", langue: Langue = "fr"): string {
-  const en = langue !== "fr";
-  const connu = (en ? LIBELLES_TYPES_EN : LIBELLES_TYPES)[typeMime as TypeFichier];
+  const connu = creerTraduire(langue)(
+    LIBELLES_TYPES[typeMime as TypeFichier],
+    LIBELLES_TYPES_EN[typeMime as TypeFichier],
+  );
   if (connu) return connu;
   const ext = extensionDe(nom);
-  if (en) return ext ? `${ext.toUpperCase()} file` : "File";
-  return ext ? `Fichier ${ext.toUpperCase()}` : "Fichier";
+  return creerTraduire(langue)(
+    ext ? `Fichier ${ext.toUpperCase()}` : "Fichier",
+    ext ? `${ext.toUpperCase()} file` : "File",
+  );
 }
 
 const nombreFr = (n: number, decimales: number, langue: Langue = "fr") =>
@@ -107,17 +112,17 @@ const nombreFr = (n: number, decimales: number, langue: Langue = "fr") =>
 
 /** Taille lisible : « 820 octets », « 12 Ko », « 1,4 Mo » (« 820 bytes », « 12 KB », « 1.4 MB »). */
 export function formaterTaille(octets: number, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
   if (!Number.isFinite(octets) || octets < 0) return "—";
   if (octets < 1024) {
-    return en
-      ? `${octets} byte${octets > 1 ? "s" : ""}`
-      : `${octets} octet${octets > 1 ? "s" : ""}`;
+    return creerTraduire(langue)(
+      `${octets} octet${octets > 1 ? "s" : ""}`,
+      `${octets} byte${octets > 1 ? "s" : ""}`,
+    );
   }
   if (octets < 1024 * 1024) {
-    return `${nombreFr(Math.max(1, Math.round(octets / 1024)), 0, langue)} ${en ? "KB" : "Ko"}`;
+    return `${nombreFr(Math.max(1, Math.round(octets / 1024)), 0, langue)} ${creerTraduire(langue)("Ko", "KB")}`;
   }
-  return `${nombreFr(octets / (1024 * 1024), 1, langue)} ${en ? "MB" : "Mo"}`;
+  return `${nombreFr(octets / (1024 * 1024), 1, langue)} ${creerTraduire(langue)("Mo", "MB")}`;
 }
 
 const MO_MAX = Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024));
@@ -131,7 +136,7 @@ export function extensionsLisibles(
     .flatMap((t) => EXTENSIONS_FICHIER[t])
     .map((e) => (e === "webp" ? "WebP" : e.toUpperCase()));
   if (ext.length <= 1) return ext.join("");
-  return `${ext.slice(0, -1).join(", ")} ${langue !== "fr" ? "or" : "ou"} ${ext[ext.length - 1]}`;
+  return `${ext.slice(0, -1).join(", ")} ${creerTraduire(langue)("ou", "or")} ${ext[ext.length - 1]}`;
 }
 
 export type ControleFichier = { ok: true } | { ok: false; message: string };
@@ -146,21 +151,22 @@ export function controlerFichier(
   tailleMax: number = TAILLE_MAX_OCTETS,
   langue: Langue = "fr",
 ): ControleFichier {
-  const en = langue !== "fr";
   if (f.size <= 0) {
     return {
       ok: false,
-      message: en
-        ? "This file is empty: choose another one."
-        : "Ce fichier est vide : choisissez-en un autre.",
+      message: creerTraduire(langue)(
+        "Ce fichier est vide : choisissez-en un autre.",
+        "This file is empty: choose another one.",
+      ),
     };
   }
   if (f.size > tailleMax) {
     return {
       ok: false,
-      message: en
-        ? `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`
-        : `Fichier trop volumineux (${formaterTaille(f.size)}) : ${MO_MAX} Mo au plus.`,
+      message: creerTraduire(langue)(
+        `Fichier trop volumineux (${formaterTaille(f.size, langue)}) : ${MO_MAX} Mo au plus.`,
+        `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`,
+      ),
     };
   }
   const ext = extensionDe(f.name);
@@ -168,9 +174,10 @@ export function controlerFichier(
   if (!ext || !admises.includes(ext)) {
     return {
       ok: false,
-      message: en
-        ? `File type not accepted: choose a ${extensionsLisibles(types, langue)} file.`
-        : `Type de fichier non accepté : choisissez un fichier ${extensionsLisibles(types)}.`,
+      message: creerTraduire(langue)(
+        `Type de fichier non accepté : choisissez un fichier ${extensionsLisibles(types, langue)}.`,
+        `File type not accepted: choose a ${extensionsLisibles(types, langue)} file.`,
+      ),
     };
   }
   return { ok: true };

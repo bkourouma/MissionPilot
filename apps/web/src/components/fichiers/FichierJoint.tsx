@@ -10,6 +10,7 @@ import {
 import { useLangue } from "../i18n/FournisseurLangue";
 import { T } from "../i18n/T";
 import { Icone } from "../ui/Icone";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface FichierJointProps {
   fichier: Pick<FichierMeta, "id" | "nom" | "type_mime" | "taille">;
@@ -47,7 +48,7 @@ export function FichierJoint({ fichier: f, prefixe, contexte }: FichierJointProp
             href={hrefFichier(f.id, "inline")}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`${langue !== "fr" ? "Open" : "Ouvrir"} ${f.nom}${suffixe} ${langue !== "fr" ? "(new tab)" : "(nouvel onglet)"}`}
+            aria-label={`${creerTraduire(langue)("Ouvrir", "Open")} ${f.nom}${suffixe} ${creerTraduire(langue)("(nouvel onglet)", "(new tab)")}`}
           >
             <Icone nom="oeil" taille={18} />
             <span>
@@ -61,7 +62,7 @@ export function FichierJoint({ fichier: f, prefixe, contexte }: FichierJointProp
           target="_blank"
           rel="noopener noreferrer"
           download={f.nom}
-          aria-label={`${langue !== "fr" ? "Download" : "Télécharger"} ${f.nom}${suffixe}`}
+          aria-label={`${creerTraduire(langue)("Télécharger", "Download")} ${f.nom}${suffixe}`}
         >
           <Icone nom="telechargement" taille={18} />
           <span>

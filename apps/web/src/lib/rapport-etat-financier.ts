@@ -6,7 +6,7 @@
  * du consultant, ajouté tel quel. Le rapport est un brouillon à relire avant diffusion. Rien
  * n'est conservé dans le navigateur.
  */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { LIMITE_PAGE_MAX } from "./pagination";
 import { messageRapport, type RapportMission } from "./rapports";
@@ -32,7 +32,7 @@ export const FORMATS_ETAT_FINANCIER_LIBELLES_EN: Record<
 
 /** Libellé et aide d'un format dans la langue demandée. */
 export const formatEtatFinancier = (f: FormatEtatFinancier, langue: Langue = "fr") =>
-  (langue !== "fr" ? FORMATS_ETAT_FINANCIER_LIBELLES_EN : FORMATS_ETAT_FINANCIER_LIBELLES)[f];
+  traduireValeurs(langue, FORMATS_ETAT_FINANCIER_LIBELLES, FORMATS_ETAT_FINANCIER_LIBELLES_EN)[f];
 
 export const estFormatEtatFinancier = (v: unknown): v is FormatEtatFinancier =>
   typeof v === "string" && (FORMATS_ETAT_FINANCIER as readonly string[]).includes(v);
@@ -98,7 +98,7 @@ export function erreurCommentaire(texte: string, langue: Langue = "fr"): string 
 
 /** Compteur annoncé : « 12 / 4000 caractères ». */
 export const compteurCommentaire = (texte: string, langue: Langue = "fr") =>
-  `${longueurCommentaire(texte)} / ${COMMENTAIRE_MAX} ${langue !== "fr" ? "characters" : "caractères"}`;
+  `${longueurCommentaire(texte)} / ${COMMENTAIRE_MAX} ${creerTraduire(langue)("caractères", "characters")}`;
 
 export interface DemandeEtatFinancier {
   missionId: string;

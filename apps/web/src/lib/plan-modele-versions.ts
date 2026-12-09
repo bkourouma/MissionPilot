@@ -2,6 +2,7 @@
 import type { Langue } from "@missionpilot/shared";
 import { formaterDate, formaterDateHeure } from "./format";
 import { VERSIONS_MODELE_MAX, type ResumeModele } from "./plan-modele-types";
+import { creerTraduire } from "@missionpilot/shared";
 
 // --- Versions, validation ---------------------------------------------------------------------
 
@@ -9,10 +10,10 @@ export function libelleVersionModele(
   v: Pick<ResumeModele, "version" | "auteur_nom" | "calcule_le">,
   langue: Langue = "fr",
 ) {
-  if (langue !== "fr") {
-    return `Version ${v.version} · computed on ${formaterDateHeure(v.calcule_le, undefined, langue)} by ${v.auteur_nom}`;
-  }
-  return `Version ${v.version} · calculée le ${formaterDateHeure(v.calcule_le)} par ${v.auteur_nom}`;
+  return creerTraduire(langue)(
+    `Version ${v.version} · calculée le ${formaterDateHeure(v.calcule_le, undefined, langue)} par ${v.auteur_nom}`,
+    `Version ${v.version} · computed on ${formaterDateHeure(v.calcule_le, undefined, langue)} by ${v.auteur_nom}`,
+  );
 }
 
 export function libelleValidationModele(
@@ -26,7 +27,7 @@ export function libelleValidationModele(
   }
   if (!v.validation) return "Non validée";
   const qui = v.validation.valideur_nom ?? "un responsable";
-  return `Validée par ${qui} le ${formaterDate(v.validation.valide_le, "Africa/Abidjan")}`;
+  return `Validée par ${qui} le ${formaterDate(v.validation.valide_le, "Africa/Abidjan", langue)}`;
 }
 
 /**
@@ -40,7 +41,7 @@ export const TEXTE_REGLE_VALIDATION_MODELE_EN =
   "It must be approved by an engagement lead other than its author; however, the partner and the engagement director may approve their own version.";
 
 export const texteRegleValidationModele = (langue: Langue = "fr") =>
-  langue !== "fr" ? TEXTE_REGLE_VALIDATION_MODELE_EN : TEXTE_REGLE_VALIDATION_MODELE;
+  creerTraduire(langue)(TEXTE_REGLE_VALIDATION_MODELE, TEXTE_REGLE_VALIDATION_MODELE_EN);
 
 /** Annonce affichée au retour d'un enregistrement (`?enregistree=1`). */
 export function messageVersionEnregistree(
@@ -67,6 +68,6 @@ export const plafondAtteint = (derniere: number | null | undefined) =>
 export const MESSAGE_PLAFOND_EN = `This plan has reached ${VERSIONS_MODELE_MAX} financial model versions: no new version can be saved. Simulation is still possible; to start over, create a new plan.`;
 
 export const messagePlafond = (langue: Langue = "fr") =>
-  langue !== "fr" ? MESSAGE_PLAFOND_EN : MESSAGE_PLAFOND;
+  creerTraduire(langue)(MESSAGE_PLAFOND, MESSAGE_PLAFOND_EN);
 
 export const MESSAGE_PLAFOND = `Ce plan a atteint ${VERSIONS_MODELE_MAX} versions du modèle financier : aucune nouvelle version ne peut être enregistrée. La simulation reste possible ; pour repartir de zéro, créez un nouveau plan.`;

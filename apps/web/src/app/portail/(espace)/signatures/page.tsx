@@ -99,7 +99,7 @@ export default async function SignaturesPortail({
                 >
                   <p className="mp-texte-doux">
                     {t(
-                      `${libelleStatutPortail(d.statut)} · ${avancementPortail(d)} · échéance : ${libelleEcheance(d.expire_le)}`,
+                      `${libelleStatutPortail(d.statut, langue)} · ${avancementPortail(d, langue)} · échéance : ${libelleEcheance(d.expire_le, langue)}`,
                       `${libelleStatutPortail(d.statut, langue)} · ${avancementPortail(d, langue)} · due: ${libelleEcheance(d.expire_le, langue)}`,
                     )}
                   </p>

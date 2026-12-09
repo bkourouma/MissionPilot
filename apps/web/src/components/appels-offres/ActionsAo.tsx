@@ -35,7 +35,7 @@ export function ActionsStatutAo({ id, statut }: { id: string; statut: StatutAppe
           key={s}
           variante={s === "perdu" ? "danger" : "primaire"}
           confirmation={t(
-            `Passer l'appel d'offres à « ${libelleStatutAo(s)} » ?`,
+            `Passer l'appel d'offres à « ${libelleStatutAo(s, langue)} » ?`,
             `Change the tender status to “${libelleStatutAo(s, langue)}”?`,
           )}
           action={() => api.post(`/api/appels-offres/${seg(id)}/statut`, { statut: s })}
@@ -43,7 +43,7 @@ export function ActionsStatutAo({ id, statut }: { id: string; statut: StatutAppe
           {s === "depose"
             ? t("Marquer déposé", "Mark as submitted")
             : t(
-                `Marquer ${libelleStatutAo(s).toLowerCase()}`,
+                `Marquer ${libelleStatutAo(s, langue).toLowerCase()}`,
                 `Mark as ${libelleStatutAo(s, langue).toLowerCase()}`,
               )}
         </BoutonActionAo>

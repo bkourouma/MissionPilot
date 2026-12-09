@@ -24,6 +24,7 @@ import {
   type IndicateurCompare,
   type SerieComparee,
 } from "./plan-modele";
+import { creerTraduire } from "@missionpilot/shared";
 
 const NBSP = " ";
 const MOINS = "−";
@@ -52,7 +53,7 @@ export const LIBELLES_SENS_EN: Record<SensEcart, string> = {
 };
 
 export const libelleSens = (s: SensEcart, langue: Langue = "fr") =>
-  (langue !== "fr" ? LIBELLES_SENS_EN : LIBELLES_SENS)[s];
+  creerTraduire(langue)(LIBELLES_SENS[s], LIBELLES_SENS_EN[s]);
 
 function signe(ecart: number, texte: string): string {
   if (ecart > 0) return `+${texte}`;
@@ -93,7 +94,7 @@ export function formaterEcart(
     case "taux": {
       // Fraction → points de pourcentage (0,015 → 1,5 pt), écriture décimale exacte du moteur.
       const points = formaterNombre(absolu * 100, 2, langue);
-      return signe(ecart, `${points}${NBSP}${langue !== "fr" ? "pt" : "pt"}`);
+      return signe(ecart, `${points}${NBSP}${creerTraduire(langue)("pt", "pt")}`);
     }
     case "nombre":
       return signe(ecart, formaterNombre(absolu, 0, langue));
@@ -154,29 +155,29 @@ export function tableauxSynthese(
 ): { scenario: string; titre: string; lignes: LigneEcart[] }[] {
   return (c.synthese ?? []).map((s) => ({
     scenario: s.scenario,
-    titre:
-      langue !== "fr"
-        ? `${libelleScenario(s.scenario, langue)} scenario`
-        : `Scénario ${libelleScenario(s.scenario).toLowerCase()}`,
+    titre: creerTraduire(langue)(
+      `Scénario ${libelleScenario(s.scenario, langue).toLowerCase()}`,
+      `${libelleScenario(s.scenario, langue)} scenario`,
+    ),
     lignes: s.indicateurs.map((i) => ligne(i.cle, i.libelle, i, i.nature, devise, langue)),
   }));
 }
 
 /** Valeur brute d'une hypothèse, lisible (nombre, liste par année, objet modifié). */
 export function formaterHypothese(v: unknown, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
-  if (v === null || v === undefined) return en ? "not provided" : "non renseignée";
+  if (v === null || v === undefined) return creerTraduire(langue)("non renseignée", "not provided");
   if (typeof v === "number") return formaterNombre(v, 4, langue);
   if (typeof v === "string") return v;
   if (Array.isArray(v)) {
     if (v.every((x) => typeof x === "number")) {
       return v.map((x) => formaterNombre(x as number, 4, langue)).join(" / ");
     }
-    return en
-      ? `${v.length} item${v.length > 1 ? "s" : ""}`
-      : `${v.length} élément${v.length > 1 ? "s" : ""}`;
+    return creerTraduire(langue)(
+      `${v.length} élément${v.length > 1 ? "s" : ""}`,
+      `${v.length} item${v.length > 1 ? "s" : ""}`,
+    );
   }
-  return en ? "detailed values" : "valeurs détaillées";
+  return creerTraduire(langue)("valeurs détaillées", "detailed values");
 }
 
 /** Hypothèses modifiées : libellé français, valeur de départ et d'arrivée. */

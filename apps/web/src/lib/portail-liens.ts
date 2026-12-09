@@ -67,20 +67,20 @@ export function resumePartages(
   if (nbMissions > 0) {
     elements.push({
       id: "missions",
-      texte:
-        langue !== "fr"
-          ? `${nbMissions} shared engagement${nbMissions > 1 ? "s" : ""}`
-          : pluriel(nbMissions, "mission partagée", "missions partagées"),
+      texte: creerTraduire(langue)(
+        pluriel(nbMissions, "mission partagée", "missions partagées"),
+        `${nbMissions} shared engagement${nbMissions > 1 ? "s" : ""}`,
+      ),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,
     });
   }
   if (nbDocuments > 0) {
     elements.push({
       id: "documents",
-      texte:
-        langue !== "fr"
-          ? `${nbDocuments} document${nbDocuments > 1 ? "s" : ""} made available`
-          : pluriel(nbDocuments, "document mis à disposition", "documents mis à disposition"),
+      texte: creerTraduire(langue)(
+        pluriel(nbDocuments, "document mis à disposition", "documents mis à disposition"),
+        `${nbDocuments} document${nbDocuments > 1 ? "s" : ""} made available`,
+      ),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,
     });
   }

@@ -19,6 +19,7 @@ import {
   type SaisieAbsence,
 } from "../../../../lib/planification";
 import { validerMotif } from "../../../../lib/temps";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Demande d'absence pour soi (PLN-07). */
 export function DemandeAbsence({ aujourdhui }: { aujourdhui: string }) {
@@ -31,9 +32,10 @@ export function DemandeAbsence({ aujourdhui }: { aujourdhui: string }) {
 
   async function soumettre(ev: FormEvent<HTMLFormElement>) {
     ev.preventDefault();
-    const typeLibelle = (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[
-      saisie.type as keyof typeof TYPE_ABSENCE_LIBELLES
-    ]?.toLowerCase();
+    const typeLibelle = creerTraduire(langue)(
+      TYPE_ABSENCE_LIBELLES[saisie.type as keyof typeof TYPE_ABSENCE_LIBELLES],
+      TYPE_ABSENCE_LIBELLES_EN[saisie.type as keyof typeof TYPE_ABSENCE_LIBELLES],
+    )?.toLowerCase();
     await f.envoyer(validerAbsence(saisie, langue), (c) => api.post("/api/absences", c), {
       succes: t(
         `Demande de ${typeLibelle ?? "absence"} envoyée : elle attend la validation du responsable des ressources.`,
@@ -134,7 +136,7 @@ export function AnnulationAbsence({ id, libelle }: { id: string; libelle: string
       />
       <BoutonConfirmation
         libelle={t("Annuler la demande", "Cancel the request")}
-        ariaLabel={`${t("Annuler la demande", "Cancel the request")} : ${libelle}`}
+        ariaLabel={`${t("Annuler la demande", "Cancel the request")}${t(" :", ":")} ${libelle}`}
         question={t(`Annuler cette demande (${libelle}) ?`, `Cancel this request (${libelle})?`)}
         libelleConfirmation={t("Oui, annuler", "Yes, cancel")}
         texteChargement={t("Annulation…", "Cancelling…")}
@@ -210,7 +212,7 @@ export function DecisionAbsence({ id, libelle }: { id: string; libelle: string }
             icone="succes"
             chargement={f.enCours}
             texteChargement={t("Validation…", "Approving…")}
-            aria-label={`${t("Valider la demande", "Approve the request")} : ${libelle}`}
+            aria-label={`${t("Valider la demande", "Approve the request")}${t(" :", ":")} ${libelle}`}
             onClick={() =>
               f.envoyer({ ok: true, charge: null }, () => api.post(`${base}/valider`), {
                 succes: t(
@@ -225,7 +227,7 @@ export function DecisionAbsence({ id, libelle }: { id: string; libelle: string }
           <Bouton
             variante="secondaire"
             icone="fermer"
-            aria-label={`${t("Refuser la demande", "Reject the request")} : ${libelle}`}
+            aria-label={`${t("Refuser la demande", "Reject the request")}${t(" :", ":")} ${libelle}`}
             onClick={() => setRefus(true)}
           >
             {t("Refuser…", "Reject…")}

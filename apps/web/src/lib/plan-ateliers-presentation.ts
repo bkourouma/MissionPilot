@@ -9,6 +9,7 @@ import {
   type MethodeAtelier,
   type Role,
   type StatutAtelier,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterNombre } from "./format";
@@ -28,16 +29,20 @@ export const STATUT_ATELIER_LIBELLES_EN: Record<StatutAtelier, string> = {
   clos: "Closed",
 };
 export const libelleStatutAtelier = (s: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_ATELIER_LIBELLES_EN : STATUT_ATELIER_LIBELLES)[s as StatutAtelier] ??
-  "—";
+  creerTraduire(langue)(
+    STATUT_ATELIER_LIBELLES[s as StatutAtelier],
+    STATUT_ATELIER_LIBELLES_EN[s as StatutAtelier],
+  ) ?? "—";
 export const METHODE_ATELIER_LIBELLES_EN: Record<MethodeAtelier, string> = {
   vote: "Point voting",
   priorisation: "Ranking",
   matrice: "Impact / effort matrix",
 };
 export const libelleMethode = (m: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? METHODE_ATELIER_LIBELLES_EN : METHODE_ATELIER_LIBELLES)[m as MethodeAtelier] ??
-  m;
+  creerTraduire(langue)(
+    METHODE_ATELIER_LIBELLES[m as MethodeAtelier],
+    METHODE_ATELIER_LIBELLES_EN[m as MethodeAtelier],
+  ) ?? m;
 
 export const QUADRANT_LIBELLES: Record<string, string> = {
   gains_rapides: "Gains rapides",
@@ -52,8 +57,8 @@ export const QUADRANT_LIBELLES_EN: Record<string, string> = {
   a_ecarter: "To drop",
 };
 export const libelleQuadrant = (q: string | null, langue: Langue = "fr") => {
-  if (q === null) return langue !== "fr" ? "Not placed" : "Non placée";
-  return (langue !== "fr" ? QUADRANT_LIBELLES_EN : QUADRANT_LIBELLES)[q] ?? q;
+  if (q === null) return creerTraduire(langue)("Non placée", "Not placed");
+  return traduireValeurs(langue, QUADRANT_LIBELLES, QUADRANT_LIBELLES_EN)[q] ?? q;
 };
 
 /** Centièmes de pourcent du moteur → « 66,67 % » (présentation seule). */
@@ -86,7 +91,7 @@ export const libelleOption = (
   langue: Langue = "fr",
 ) =>
   options.find((o) => o.id === id)?.libelle ??
-  (langue !== "fr" ? "Option removed" : "Option retirée");
+  creerTraduire(langue)("Option retirée", "Option removed");
 
 /** Lignes d'un tableau de résultats, dans l'ordre des rangs (le moteur a déjà tranché les égalités). */
 export function lignesParRang<T extends { rang: number }>(lignes: readonly T[]): T[] {

@@ -1,5 +1,6 @@
 /** Indicateurs : définitions du PRD (libellé, définition, niveaux, fréquence, droit requis). */
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 // --- Définitions (PRD) ---------------------------------------------------------------------
 
@@ -204,8 +205,8 @@ export function definitionLocalisee(
   d: DefinitionIndicateur,
   langue: Langue = "fr",
 ): DefinitionIndicateur {
-  return langue !== "fr" ? { ...d, ...DEFINITIONS_EN[d.id] } : d;
+  return traduireValeurs(langue, d, { ...d, ...DEFINITIONS_EN[d.id] });
 }
 
 export const messageReserve = (langue: Langue = "fr") =>
-  langue !== "fr" ? MESSAGE_RESERVE_EN : MESSAGE_RESERVE;
+  creerTraduire(langue)(MESSAGE_RESERVE, MESSAGE_RESERVE_EN);

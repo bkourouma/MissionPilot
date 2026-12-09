@@ -17,6 +17,7 @@ import {
 import { Tableau } from "../ui/Tableau";
 import { HistogrammeVan } from "./HistogrammeVan";
 import { RejeuSimulation } from "./RejeuSimulation";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Résultat d'une simulation enregistrée (PLA-16) : tous les chiffres sont ceux du moteur, tels
@@ -30,7 +31,7 @@ export async function ResultatSimulation({
   devise: Devise;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const r = simulation.resultat;
   const m = (v: number) => formaterMontantMineur(v, devise, langue);
   const chiffres: [string, string][] = [

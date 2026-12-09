@@ -85,7 +85,7 @@ export async function FinancementPlanTableau({
     <div className="mp-fin-bloc">
       <p className="mp-texte-doux">
         {t(
-          `Version ${version.version} : ${version.nombre_periodes} ${typePeriode} à partir du ${formaterDate(version.date_debut)}.`,
+          `Version ${version.version} : ${version.nombre_periodes} ${typePeriode} à partir du ${formaterDate(version.date_debut, "UTC", langue)}.`,
           `Version ${version.version}: ${version.nombre_periodes} ${typePeriode} starting ${formaterDate(version.date_debut, "UTC", langue)}.`,
         )}
       </p>

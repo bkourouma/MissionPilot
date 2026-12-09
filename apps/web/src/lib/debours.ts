@@ -16,6 +16,7 @@ import {
   type CategorieDebours,
   type Role,
   type StatutDebours,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { FichierMeta } from "./fichiers";
@@ -76,7 +77,7 @@ export const CATEGORIE_LIBELLES_EN: Record<CategorieDebours, string> = {
 };
 
 export const libelleCategorie = (c: CategorieDebours, langue: Langue = "fr") =>
-  (langue !== "fr" ? CATEGORIE_LIBELLES_EN : CATEGORIE_LIBELLES)[c];
+  creerTraduire(langue)(CATEGORIE_LIBELLES[c], CATEGORIE_LIBELLES_EN[c]);
 
 export const OPTIONS_CATEGORIES = CATEGORIES_DEBOURS.map((c) => ({
   valeur: c,
@@ -105,7 +106,7 @@ export const STATUT_DEBOURS_EN: Record<
 };
 
 export const statutDebours = (s: StatutDebours, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_DEBOURS_EN : STATUT_DEBOURS)[s];
+  traduireValeurs(langue, STATUT_DEBOURS, STATUT_DEBOURS_EN)[s];
 
 export const OPTIONS_STATUTS_DEBOURS = STATUTS_DEBOURS.map((s) => ({
   valeur: s,

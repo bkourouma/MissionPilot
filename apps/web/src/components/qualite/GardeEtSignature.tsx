@@ -17,6 +17,7 @@ import { Bouton } from "../ui/Bouton";
 import { ZoneTexte } from "../ui/ZoneTexte";
 import { RetourAction } from "./RetourAction";
 import { useActionQualite } from "./useActionQualite";
+import { creerTraduire } from "@missionpilot/shared";
 
 const QUALITES_SIGNATAIRE_EN: Record<string, string> = {
   directeur_mission: "engagement director",
@@ -64,8 +65,8 @@ export function GardeEtSignature({ detail, droits }: GardeEtSignatureProps) {
           commentaire: v.charge.commentaire,
         }),
       t(
-        `Étape franchie : ${libelleEtape(etape)}.`,
-        `Step completed: ${libelleEtape(etape, "en")}.`,
+        `Étape franchie : ${libelleEtape(etape, langue)}.`,
+        `Step completed: ${libelleEtape(etape, langue)}.`,
       ),
     );
     if (r !== undefined) setCommentaire("");
@@ -166,9 +167,10 @@ export function GardeEtSignature({ detail, droits }: GardeEtSignatureProps) {
           <p>
             <strong>{t("Signé", "Signed")}</strong> {t("par", "by")}{" "}
             {signature.signataire_nom ?? "—"} (
-            {langue !== "fr"
-              ? (QUALITES_SIGNATAIRE_EN[signature.qualite] ?? signature.qualite.replace("_", " "))
-              : signature.qualite.replace("_", " ")}
+            {creerTraduire(langue)(
+              signature.qualite.replace("_", " "),
+              QUALITES_SIGNATAIRE_EN[signature.qualite] ?? signature.qualite.replace("_", " "),
+            )}
             ) {t("le", "on")} {formaterDateHeure(signature.signe_le, undefined, langue)},{" "}
             {t("version", "version")} {signature.version}.
           </p>
@@ -217,8 +219,8 @@ export function GardeEtSignature({ detail, droits }: GardeEtSignatureProps) {
                 texteChargement={t("Validation…", "Approving…")}
               >
                 {t(
-                  `Valider : ${libelleEtape(prochaine)}`,
-                  `Approve: ${libelleEtape(prochaine, "en")}`,
+                  `Valider : ${libelleEtape(prochaine, langue)}`,
+                  `Approve: ${libelleEtape(prochaine, langue)}`,
                 )}
               </Bouton>
             ) : (

@@ -19,6 +19,7 @@ import {
   type SaisieTache,
   type TacheCollaboration,
 } from "../../../lib/taches-collaboration";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface FormulaireTacheProps {
   initial: SaisieTache;
@@ -43,9 +44,10 @@ function messageTache(e: unknown, langue: Langue = "fr"): string | null {
   )
     return e.message;
   if (e instanceof ErreurApi && e.statut === 404)
-    return langue !== "fr"
-      ? "The linked item is no longer accessible: remove it or choose another one."
-      : "L'élément lié n'est plus accessible : retirez-le ou choisissez-en un autre.";
+    return creerTraduire(langue)(
+      "L'élément lié n'est plus accessible : retirez-le ou choisissez-en un autre.",
+      "The linked item is no longer accessible: remove it or choose another one.",
+    );
   return null;
 }
 

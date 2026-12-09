@@ -1,5 +1,5 @@
 /** Sous-module de `questionnaires-definition.ts` : mise en forme des réponses. */
-import { type Langue } from "@missionpilot/shared";
+import { type Langue, creerTraduire } from "@missionpilot/shared";
 import { formaterDate } from "./format";
 import { type Question } from "./questionnaires-definition-socle";
 import { decrireValeur } from "./questionnaires-definition-conditions";
@@ -26,12 +26,8 @@ export function formaterReponse(q: Question, v: unknown, langue: Langue = "fr"):
     case "oui_non":
       return typeof v === "boolean"
         ? v
-          ? langue !== "fr"
-            ? "Yes"
-            : "Oui"
-          : langue !== "fr"
-            ? "No"
-            : "Non"
+          ? creerTraduire(langue)("Oui", "Yes")
+          : creerTraduire(langue)("Non", "No")
         : String(v);
     case "numerique":
       return typeof v === "number" ? decrireValeur(q, v, langue) : String(v);

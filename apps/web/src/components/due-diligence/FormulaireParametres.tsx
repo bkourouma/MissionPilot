@@ -5,6 +5,7 @@ import {
   PARAMETRES_DIMENSIONNEMENT,
   type Langue,
   type MethodeDimensionnement,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { api, ErreurApi } from "../../lib/api";
 import {
@@ -135,7 +136,10 @@ export function FormulaireParametres({
     () => [
       {
         valeur: SOURCE_AVIS,
-        libelle: langue !== "fr" ? "Expert opinion (no evidence)" : "Avis d'expert (sans preuve)",
+        libelle: creerTraduire(langue)(
+          "Avis d'expert (sans preuve)",
+          "Expert opinion (no evidence)",
+        ),
       },
       ...preuves.map((p) => ({
         valeur: p.id,

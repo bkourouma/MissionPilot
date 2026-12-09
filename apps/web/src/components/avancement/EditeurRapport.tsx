@@ -33,6 +33,7 @@ import { Bouton } from "../ui/Bouton";
 import { Carte } from "../ui/Carte";
 import { ZoneTexte } from "../ui/ZoneTexte";
 import "./avancement.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 function Compteur({ valeur, max }: { valeur: string; max: number }) {
   const t = useT();
@@ -198,9 +199,10 @@ export function EditeurRapport({ rapport }: { rapport: RapportAvancement }) {
       setSucces(null);
       setErreur(
         r.suggestion.raison
-          ? (langue !== "fr" ? LIBELLES_RAISON_SUGGESTION_EN : LIBELLES_RAISON_SUGGESTION)[
-              r.suggestion.raison
-            ]
+          ? creerTraduire(langue)(
+              LIBELLES_RAISON_SUGGESTION[r.suggestion.raison],
+              LIBELLES_RAISON_SUGGESTION_EN[r.suggestion.raison],
+            )
           : t("Aucune suggestion n'a été proposée.", "No suggestion was proposed."),
       );
     }

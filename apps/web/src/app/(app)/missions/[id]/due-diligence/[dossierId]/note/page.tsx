@@ -95,7 +95,7 @@ export default async function PageNotesDd({
                 </span>
                 <p className="mp-texte-doux mp-texte-petit">
                   {t(
-                    `Créée le ${formaterDate(n.cree_le)}`,
+                    `Créée le ${formaterDate(n.cree_le, "UTC", langue)}`,
                     `Created on ${formaterDate(n.cree_le, "UTC", langue)}`,
                   )}
                 </p>

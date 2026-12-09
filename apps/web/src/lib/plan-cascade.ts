@@ -13,6 +13,7 @@ import {
   STATUTS_JALON,
   STATUTS_PROJET,
   type Langue,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
@@ -88,7 +89,7 @@ export const TYPE_NOEUD_LIBELLES_EN: Record<TypeNoeud, string> = {
 };
 
 export const libelleTypeNoeud = (t: TypeNoeud, langue: Langue = "fr") =>
-  (langue !== "fr" ? TYPE_NOEUD_LIBELLES_EN : TYPE_NOEUD_LIBELLES)[t];
+  creerTraduire(langue)(TYPE_NOEUD_LIBELLES[t], TYPE_NOEUD_LIBELLES_EN[t]);
 
 const STATUT_PROJET_LIBELLES_EN: Record<(typeof STATUTS_PROJET)[number], string> = {
   a_lancer: "To launch",
@@ -131,8 +132,8 @@ const TROUS: Record<string, string> = {
 };
 
 export const libelleTrou = (code: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? TROUS_EN : TROUS)[code] ??
-  (langue !== "fr" ? "Unrecognized gap" : "Écart non reconnu");
+  traduireValeurs(langue, TROUS, TROUS_EN)[code] ??
+  creerTraduire(langue)("Écart non reconnu", "Unrecognized gap");
 
 export const GRAVITE_LIBELLES: Record<Gravite, string> = {
   bloquant: "Bloquant",
@@ -147,7 +148,7 @@ export const GRAVITE_LIBELLES_EN: Record<Gravite, string> = {
 };
 
 export const libelleGravite = (g: Gravite, langue: Langue = "fr") =>
-  (langue !== "fr" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
+  creerTraduire(langue)(GRAVITE_LIBELLES[g], GRAVITE_LIBELLES_EN[g]);
 
 export const TONALITE_GRAVITE: Record<Gravite, TonaliteStatut> = {
   bloquant: "danger",
@@ -166,9 +167,10 @@ export function trousParGravite(c: Pick<CascadePlan, "trous" | "noeuds">, langue
         .map((t) => {
           const n = t.noeud_id ? titres.get(t.noeud_id) : undefined;
           const quoi = n
-            ? langue !== "fr"
-              ? `${libelleTypeNoeud(n.type, langue)} \u201c${n.titre}\u201d`
-              : `${TYPE_NOEUD_LIBELLES[n.type]} « ${n.titre} »`
+            ? creerTraduire(langue)(
+                `${TYPE_NOEUD_LIBELLES[n.type]} « ${n.titre} »`,
+                `${libelleTypeNoeud(n.type, langue)} \u201c${n.titre}\u201d`,
+              )
             : "Plan";
           return {
             ...t,
@@ -197,19 +199,20 @@ export function libelleStatutNoeud(
   langue: Langue = "fr",
 ): string | null {
   if (!statut) return null;
-  const en = langue !== "fr";
   if (type === "projet") {
     return (
-      (en ? STATUT_PROJET_LIBELLES_EN : STATUT_PROJET_LIBELLES)[
-        statut as keyof typeof STATUT_PROJET_LIBELLES
-      ] ?? statut
+      creerTraduire(langue)(
+        STATUT_PROJET_LIBELLES[statut as keyof typeof STATUT_PROJET_LIBELLES],
+        STATUT_PROJET_LIBELLES_EN[statut as keyof typeof STATUT_PROJET_LIBELLES],
+      ) ?? statut
     );
   }
   if (type === "jalon") {
     return (
-      (en ? STATUT_JALON_LIBELLES_EN : STATUT_JALON_LIBELLES)[
-        statut as keyof typeof STATUT_JALON_LIBELLES
-      ] ?? statut
+      creerTraduire(langue)(
+        STATUT_JALON_LIBELLES[statut as keyof typeof STATUT_JALON_LIBELLES],
+        STATUT_JALON_LIBELLES_EN[statut as keyof typeof STATUT_JALON_LIBELLES],
+      ) ?? statut
     );
   }
   return null;
@@ -267,15 +270,14 @@ export const SAISIE_NOEUD_VIDE: SaisieNoeud = {
 };
 
 export const optionsStatut = (type: TypeNoeudSaisi, langue: Langue = "fr") => {
-  const en = langue !== "fr";
   return type === "projet"
     ? STATUTS_PROJET.map((s) => ({
         valeur: s,
-        libelle: (en ? STATUT_PROJET_LIBELLES_EN : STATUT_PROJET_LIBELLES)[s],
+        libelle: creerTraduire(langue)(STATUT_PROJET_LIBELLES[s], STATUT_PROJET_LIBELLES_EN[s]),
       }))
     : STATUTS_JALON.map((s) => ({
         valeur: s,
-        libelle: (en ? STATUT_JALON_LIBELLES_EN : STATUT_JALON_LIBELLES)[s],
+        libelle: creerTraduire(langue)(STATUT_JALON_LIBELLES[s], STATUT_JALON_LIBELLES_EN[s]),
       }));
 };
 
@@ -354,9 +356,10 @@ export function validerNoeud(
 export function messageCascade(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (e.statut === 404) {
-      return langue !== "fr"
-        ? "This plan or item cannot be found or is no longer accessible to you."
-        : "Ce plan ou cet élément est introuvable ou ne vous est plus accessible.";
+      return creerTraduire(langue)(
+        "Ce plan ou cet élément est introuvable ou ne vous est plus accessible.",
+        "This plan or item cannot be found or is no longer accessible to you.",
+      );
     }
     if (e.statut === 409) return e.message;
     if (e.statut === 400 && e.code === "REQUETE_INVALIDE" && e.message !== "Données invalides.") {

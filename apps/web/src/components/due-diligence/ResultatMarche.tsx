@@ -16,6 +16,7 @@ import { Alerte } from "../ui/Alerte";
 import { BadgeStatut } from "../ui/BadgeStatut";
 import { Calcule } from "../ui/Calcule";
 import "./due-diligence-lecture.css";
+import { traduireValeurs } from "@missionpilot/shared";
 
 const ETAGES: Record<string, string> = {
   marche_total: "Marché total",
@@ -93,7 +94,7 @@ export function TornadoSensibilite({
               value={p.part_amplitude_bp}
               aria-label={t(`Influence de ${nom}`, `Influence of ${nom}`)}
               aria-valuetext={t(
-                `${formaterBp(p.part_amplitude_bp)} de l'influence maximale`,
+                `${formaterBp(p.part_amplitude_bp, langue)} de l'influence maximale`,
                 `${formaterBp(p.part_amplitude_bp, langue)} of the maximum influence`,
               )}
             >
@@ -101,7 +102,7 @@ export function TornadoSensibilite({
             </meter>
             <span className="mp-tornado__valeur">
               {t(
-                `${formaterMontantMineur(p.resultat_bas, devise)} à ${formaterMontantMineur(p.resultat_haut, devise)}`,
+                `${formaterMontantMineur(p.resultat_bas, devise, langue)} à ${formaterMontantMineur(p.resultat_haut, devise, langue)}`,
                 `${formaterMontantMineur(p.resultat_bas, devise, langue)} to ${formaterMontantMineur(p.resultat_haut, devise, langue)}`,
               )}
             </span>
@@ -148,7 +149,7 @@ export function ResultatMarche({
 }) {
   const t = useT();
   const langue = useLangue();
-  const etages = langue !== "fr" ? ETAGES_EN : ETAGES;
+  const etages = traduireValeurs(langue, ETAGES, ETAGES_EN);
   const etageDefaut = t("Étage", "Tier");
   return (
     <div className="mp-dd-pile">
@@ -181,7 +182,7 @@ export function ResultatMarche({
         {resultat.ajuste ? (
           <p className="mp-texte-doux mp-texte-petit">
             {t(
-              `Avant ajustement : ${formaterMontantMineur(resultat.avant_ajustement.bas, devise)} à ${formaterMontantMineur(resultat.avant_ajustement.haut, devise)}.`,
+              `Avant ajustement : ${formaterMontantMineur(resultat.avant_ajustement.bas, devise, langue)} à ${formaterMontantMineur(resultat.avant_ajustement.haut, devise, langue)}.`,
               `Before adjustment: ${formaterMontantMineur(resultat.avant_ajustement.bas, devise, langue)} to ${formaterMontantMineur(resultat.avant_ajustement.haut, devise, langue)}.`,
             )}
           </p>
@@ -195,7 +196,7 @@ export function ResultatMarche({
           {resultat.ajustements_appliques.map((a) => (
             <li key={a.libelle}>
               {t(
-                `${a.libelle} : facteur ${formaterBp(a.facteur_bp)}`,
+                `${a.libelle} : facteur ${formaterBp(a.facteur_bp, langue)}`,
                 `${a.libelle}: factor ${formaterBp(a.facteur_bp, langue)}`,
               )}
             </li>
@@ -246,7 +247,7 @@ export function RecoupementMarche({ recoupement }: { recoupement: Recoupement })
       </span>
       <p>
         {t(
-          `Écart relatif des résultats centraux : ${formaterBp(recoupement.ecart_bp)}. ${plusEleve}`,
+          `Écart relatif des résultats centraux : ${formaterBp(recoupement.ecart_bp, langue)}. ${plusEleve}`,
           `Relative gap between the central results: ${formaterBp(recoupement.ecart_bp, langue)}. ${plusEleve}`,
         )}
       </p>

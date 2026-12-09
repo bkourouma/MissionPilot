@@ -108,7 +108,7 @@ export function SuppressionFerie({ ferie }: { ferie: Ferie }) {
       <BoutonConfirmation
         libelle={t("Supprimer", "Delete")}
         ariaLabel={t(
-          `Supprimer ${ferie.libelle} du ${formaterDate(ferie.date)}`,
+          `Supprimer ${ferie.libelle} du ${formaterDate(ferie.date, "UTC", langue)}`,
           `Delete ${ferie.libelle} on ${formaterDate(ferie.date, "UTC", langue)}`,
         )}
         icone="corbeille"
@@ -197,7 +197,7 @@ export function ValidationFerie({ ferie }: { ferie: Ferie }) {
         chargement={f.enCours}
         texteChargement={t("Validation…", "Approving…")}
         aria-label={t(
-          `Valider ${ferie.libelle} du ${formaterDate(ferie.date)}`,
+          `Valider ${ferie.libelle} du ${formaterDate(ferie.date, "UTC", langue)}`,
           `Approve ${ferie.libelle} on ${formaterDate(ferie.date, "UTC", langue)}`,
         )}
         onClick={() =>

@@ -16,6 +16,7 @@ import {
 } from "./kpi-pilotage";
 import type { MissionDetaillee } from "./missions";
 import { chargerPersonnes } from "./referentiels-serveur";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Listes de choix communes aux écrans du pilotage augmenté (arbres, actions, revues), chargées
@@ -98,9 +99,10 @@ export async function chargerDecisionsPourAction(
   return {
     decisions: optionsDecisions(lisibles, langue),
     erreur: incomplet
-      ? langue !== "fr"
-        ? "Some review decisions could not be loaded."
-        : "Certaines décisions de revue n'ont pas pu être chargées."
+      ? creerTraduire(langue)(
+          "Certaines décisions de revue n'ont pas pu être chargées.",
+          "Some review decisions could not be loaded.",
+        )
       : null,
   };
 }

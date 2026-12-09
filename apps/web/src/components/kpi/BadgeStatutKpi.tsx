@@ -1,6 +1,7 @@
 import type { Langue } from "@missionpilot/shared";
 import { libelleStatutKpi, type StatutKpi } from "../../lib/kpi";
 import { BadgeStatut } from "../ui/BadgeStatut";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface BadgeStatutKpiProps {
   statut: StatutKpi | string | null | undefined;
@@ -19,7 +20,7 @@ export function BadgeStatutKpi({ statut, prefixe, langue = "fr" }: BadgeStatutKp
   return (
     <BadgeStatut tonalite={s.tonalite}>
       <span className="mp-visuellement-cache">
-        {prefixe ?? (langue !== "fr" ? "Status: " : "Statut : ")}
+        {prefixe ?? creerTraduire(langue)("Statut : ", "Status: ")}
       </span>
       {s.libelle}
     </BadgeStatut>

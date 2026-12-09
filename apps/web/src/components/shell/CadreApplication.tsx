@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { libelleRole, type Langue, type Role } from "@missionpilot/shared";
+import { libelleRole, type Langue, type Role, creerTraduire } from "@missionpilot/shared";
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { SelecteurLangue } from "../i18n/SelecteurLangue";
 import type { EntreeNavigation } from "../../lib/navigation";
@@ -10,7 +10,7 @@ import { Marque } from "./Marque";
 import { BarreNavigationBasse, NavigationLaterale } from "./Navigation";
 
 export function libellesRoles(roles: readonly Role[], langue: Langue = "fr"): string {
-  if (roles.length === 0) return langue !== "fr" ? "No role" : "Aucun rôle";
+  if (roles.length === 0) return creerTraduire(langue)("Aucun rôle", "No role");
   return roles.map((r) => libelleRole(r, langue)).join(", ");
 }
 
@@ -24,18 +24,17 @@ export interface CadreApplicationProps {
 /** En-tête, navigation latérale (grand écran) ou barre basse (téléphone), contenu principal. */
 export async function CadreApplication({ nom, roles, entrees, children }: CadreApplicationProps) {
   const langue = await obtenirLangue();
-  const en = langue !== "fr";
   const libelles = libellesRoles(roles, langue);
   return (
     <div className="mp-cadre">
       <a className="mp-lien-evitement" href="#contenu">
-        {en ? "Skip to main content" : "Aller au contenu principal"}
+        {creerTraduire(langue)("Aller au contenu principal", "Skip to main content")}
       </a>
       <header className="mp-entete">
         <Link
           href="/"
           className="mp-entete__marque"
-          aria-label={en ? "CabinetPilot, home" : "CabinetPilot, accueil"}
+          aria-label={creerTraduire(langue)("CabinetPilot, accueil", "CabinetPilot, home")}
         >
           <Marque />
         </Link>

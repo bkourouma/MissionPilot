@@ -135,7 +135,7 @@ export const CONSEQUENCES_IMPORT_EN =
   "The imported timesheets are approved automatically, in your name: they can no longer be edited, only corrected through a tracked correction request. They do not count toward entry discipline.";
 
 export const consequencesImport = (langue: Langue = "fr") =>
-  langue !== "fr" ? CONSEQUENCES_IMPORT_EN : CONSEQUENCES_IMPORT;
+  creerTraduire(langue)(CONSEQUENCES_IMPORT, CONSEQUENCES_IMPORT_EN);
 
 /** Au-delà, la liste des erreurs se déplie à la demande (téléphones modestes). */
 export const ERREURS_AFFICHEES_MAX = 100;

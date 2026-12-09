@@ -54,7 +54,7 @@ export async function LectureItemBanque({ contenu }: { contenu: ItemBanqueDonnee
             <dt>{t("Étalonnage observé", "Observed calibration")}</dt>
             <dd>
               {t(
-                `${formaterNombre(e.echantillon, 0)} cotations, moyenne ${formaterNombre(e.moyenne, 2)}, écart-type ${formaterNombre(e.ecartType, 2)}`,
+                `${formaterNombre(e.echantillon, 0, langue)} cotations, moyenne ${formaterNombre(e.moyenne, 2, langue)}, écart-type ${formaterNombre(e.ecartType, 2, langue)}`,
                 `${formaterNombre(e.echantillon, 0, langue)} ratings, mean ${formaterNombre(e.moyenne, 2, langue)}, standard deviation ${formaterNombre(e.ecartType, 2, langue)}`,
               )}
             </dd>

@@ -72,12 +72,11 @@ export const facteurSeuilCovenant = (r: RedCovenantRatio) =>
 /** Écriture du seuil dans l'aide : « rapport (1,20) » ou « pourcentage (25) ». */
 export const uniteSeuilCovenant = (r: RedCovenantRatio, langue: Langue = "fr") =>
   formeCovenant(r) === "pourcentage"
-    ? langue !== "fr"
-      ? "percentage (for example 25 for 25%)"
-      : "pourcentage (par exemple 25 pour 25 %)"
-    : langue !== "fr"
-      ? "ratio (for example 1.2)"
-      : "rapport (par exemple 1,2)";
+    ? creerTraduire(langue)(
+        "pourcentage (par exemple 25 pour 25 %)",
+        "percentage (for example 25 for 25%)",
+      )
+    : creerTraduire(langue)("rapport (par exemple 1,2)", "ratio (for example 1.2)");
 
 export function covenantVide(): SaisieCovenant {
   return {
@@ -163,7 +162,7 @@ export function corpsCovenantsDepuisFormulaire(
     if (seuil === null || Number.isNaN(seuil)) {
       const pourcent = formeCovenant(c.ratio) === "pourcentage";
       erreurs.covenants = t(
-        `Covenant ${numero} : saisissez un seuil lisible (${uniteSeuilCovenant(c.ratio)}, au plus ${pourcent ? "deux" : "quatre"} décimales).`,
+        `Covenant ${numero} : saisissez un seuil lisible (${uniteSeuilCovenant(c.ratio, langue)}, au plus ${pourcent ? "deux" : "quatre"} décimales).`,
         `Covenant ${numero}: enter a readable threshold (${uniteSeuilCovenant(c.ratio, langue)}, at most ${pourcent ? "two" : "four"} decimals).`,
       );
       return;

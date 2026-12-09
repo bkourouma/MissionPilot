@@ -71,8 +71,8 @@ export default async function PageVersion({ params }: { params: Promise<{ id: st
         soustitre={t(
           `Code ${v.code} · version ${v.version} · ${
             v.statut === "valide" && v.valide_le
-              ? `validée le ${formaterDateHeure(v.valide_le)}`
-              : `modifiée le ${formaterDateHeure(v.modifie_le)}`
+              ? `validée le ${formaterDateHeure(v.valide_le, undefined, langue)}`
+              : `modifiée le ${formaterDateHeure(v.modifie_le, undefined, langue)}`
           }`,
           `Code ${v.code} · version ${v.version} · ${
             v.statut === "valide" && v.valide_le

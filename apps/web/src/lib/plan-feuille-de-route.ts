@@ -7,7 +7,7 @@
  * initiatives à lancer ou suspendues décalées, conflits des initiatives en cours ou terminées,
  * chemin critique) vient TEL QUEL du moteur de l'API ; ce module le met en forme.
  */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import { formaterDate, formaterNombre } from "./format";
 import { cheminPlan, hrefPlan } from "./plan-strategique";
@@ -20,12 +20,10 @@ export const PAS_FEUILLE_DE_ROUTE: readonly { valeur: PasFeuilleDeRoute; libelle
 ];
 
 export const optionsPasFeuilleDeRoute = (langue: Langue = "fr") =>
-  langue !== "fr"
-    ? [
-        { valeur: "trimestre" as PasFeuilleDeRoute, libelle: "By quarter" },
-        { valeur: "semestre" as PasFeuilleDeRoute, libelle: "By half-year" },
-      ]
-    : PAS_FEUILLE_DE_ROUTE;
+  traduireValeurs(langue, PAS_FEUILLE_DE_ROUTE, [
+    { valeur: "trimestre" as PasFeuilleDeRoute, libelle: "By quarter" },
+    { valeur: "semestre" as PasFeuilleDeRoute, libelle: "By half-year" },
+  ]);
 
 export interface InitiativeFeuilleDeRoute {
   id: string;
@@ -86,7 +84,7 @@ export function lirePas(v: string | string[] | undefined): PasFeuilleDeRoute {
 export function libellePeriodeFeuille(cle: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-([TS])(\d)$/.exec(cle);
   if (!m) return cle;
-  const lettre = langue !== "fr" ? (m[2] === "T" ? "Q" : "H") : m[2];
+  const lettre = traduireValeurs(langue, m[2], m[2] === "T" ? "Q" : "H");
   return `${lettre}${m[3]} ${m[1]}`;
 }
 
@@ -96,7 +94,7 @@ export function libelleDecalage(jours: number, langue: Langue = "fr"): string {
     return jours <= 0 ? "none" : `+${formaterNombre(jours, 0, langue)} day${jours > 1 ? "s" : ""}`;
   }
   if (jours <= 0) return "aucun";
-  return `+${formaterNombre(jours, 0)} jour${jours > 1 ? "s" : ""}`;
+  return `+${formaterNombre(jours, 0, langue)} jour${jours > 1 ? "s" : ""}`;
 }
 
 /** Période affichée d'une initiative, aux dates recalées (« Du 16/04/2027 au 16/05/2027 »). */
@@ -104,14 +102,14 @@ export function periodeInitiative(
   i: Pick<InitiativeFeuilleDeRoute, "debut_recale" | "echeance_recalee">,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    return i.debut_recale
+  return creerTraduire(langue)(
+    i.debut_recale
+      ? `Du ${formaterDate(i.debut_recale, "UTC", langue)} au ${formaterDate(i.echeance_recalee, "UTC", langue)}`
+      : `Jalon au ${formaterDate(i.echeance_recalee, "UTC", langue)}`,
+    i.debut_recale
       ? `From ${formaterDate(i.debut_recale, "UTC", langue)} to ${formaterDate(i.echeance_recalee, "UTC", langue)}`
-      : `Milestone on ${formaterDate(i.echeance_recalee, "UTC", langue)}`;
-  }
-  return i.debut_recale
-    ? `Du ${formaterDate(i.debut_recale)} au ${formaterDate(i.echeance_recalee)}`
-    : `Jalon au ${formaterDate(i.echeance_recalee)}`;
+      : `Milestone on ${formaterDate(i.echeance_recalee, "UTC", langue)}`,
+  );
 }
 
 /** Dates prévues d'une initiative recalée (« prévue du … au … »), null sans décalage. */
@@ -120,14 +118,14 @@ export function datesPrevues(
   langue: Langue = "fr",
 ): string | null {
   if (!i.recalee) return null;
-  if (langue !== "fr") {
-    return i.debut
+  return creerTraduire(langue)(
+    i.debut
+      ? `prévue du ${formaterDate(i.debut, "UTC", langue)} au ${formaterDate(i.echeance, "UTC", langue)}`
+      : `prévue au ${formaterDate(i.echeance, "UTC", langue)}`,
+    i.debut
       ? `planned from ${formaterDate(i.debut, "UTC", langue)} to ${formaterDate(i.echeance, "UTC", langue)}`
-      : `planned on ${formaterDate(i.echeance, "UTC", langue)}`;
-  }
-  return i.debut
-    ? `prévue du ${formaterDate(i.debut)} au ${formaterDate(i.echeance)}`
-    : `prévue au ${formaterDate(i.echeance)}`;
+      : `planned on ${formaterDate(i.echeance, "UTC", langue)}`,
+  );
 }
 
 /** Titre d'une initiative de la feuille de route, ou « initiative retirée du plan ». */
@@ -138,7 +136,7 @@ export function titreInitiative(
 ): string {
   return (
     f.initiatives.find((i) => i.id === id)?.titre ??
-    (langue !== "fr" ? "initiative removed from the plan" : "initiative retirée du plan")
+    creerTraduire(langue)("initiative retirée du plan", "initiative removed from the plan")
   );
 }
 
@@ -226,7 +224,7 @@ export function resumeRecalage(f: Pick<FeuilleDeRoute, "recalage">, langue: Lang
     r.nombre_conflits === 0
       ? "aucun conflit"
       : `${r.nombre_conflits} conflit${r.nombre_conflits > 1 ? "s" : ""}`;
-  const fin = r.fin ? ` ; fin des initiatives au ${formaterDate(r.fin)}` : "";
+  const fin = r.fin ? ` ; fin des initiatives au ${formaterDate(r.fin, undefined, langue)}` : "";
   return `${recalees}, ${conflits}${fin}.`;
 }
 

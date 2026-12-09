@@ -136,7 +136,7 @@ export function CovenantsFormulaire({
                 value={c.seuil}
                 onChange={(e) => maj(c.cle, { seuil: e.target.value })}
                 aide={t(
-                  `Unité : ${uniteSeuilCovenant(c.ratio)}.`,
+                  `Unité : ${uniteSeuilCovenant(c.ratio, langue)}.`,
                   `Unit: ${uniteSeuilCovenant(c.ratio, langue)}.`,
                 )}
               />
@@ -156,7 +156,7 @@ export function CovenantsFormulaire({
               <Bouton
                 variante="discret"
                 aria-label={t(
-                  `Retirer le covenant ${i + 1} (${libelleRatioCovenant(c.ratio)})`,
+                  `Retirer le covenant ${i + 1} (${libelleRatioCovenant(c.ratio, langue)})`,
                   `Remove covenant ${i + 1} (${libelleRatioCovenant(c.ratio, langue)})`,
                 )}
                 onClick={() => {
