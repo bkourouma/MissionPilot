@@ -73863,6 +73863,12 @@
       "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
     },
     {
+      "fr": "an",
+      "en": "year",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-format.ts"]
+    },
+    {
       "fr": "an(s)",
       "en": "yr(s)",
       "motif": false,
@@ -73900,6 +73906,12 @@
       "en": "year(s)",
       "motif": false,
       "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "ans",
+      "en": "years",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-format.ts"]
     },
     {
       "fr": "août",
@@ -78811,12 +78823,6 @@
       "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
     },
     {
-      "fr": "{0}{1}an{2}",
-      "en": "{0}{1}year{2}",
-      "motif": true,
-      "fichiers": ["apps/web/src/lib/plan-modele-format.ts"]
-    },
-    {
       "fr": "{0} heure{1}",
       "en": "{0} hour{1}",
       "motif": true,
@@ -81111,5 +81117,5 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
     }
   ],
-  "total": 12254
+  "total": 12255
 }
