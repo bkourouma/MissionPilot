@@ -9,6 +9,26 @@ Le suivi anomalie par anomalie vit dans le bus d'agents (`.agent-bus/`).
 
 ---
 
+## Branche `orch/2026-12-09-multilangue` — 2026-12-09 (interface en quatre langues : fr, en, es, ar)
+
+Base `main` @ `ec4ea2d` (PR n° 28 UX fusionnée). Chantier orchestré en 5 lots (0 socle, 1 RTL, 2a espagnol, 2b arabe, 4 intégration). ADR-015.
+
+**Fait.**
+- `t(fr, en)` inchangé ; pour es/ar, catalogue indexé par le texte français (exact + motifs à `{n}`), repli anglais, jamais français. Catalogues : `apps/web/src/i18n/catalogues/{es,ar}.json`, `apps/api/src/i18n/catalogues/{es,ar}.json` (messages d'erreur), servis au client par `public/i18n/<langue>.js?v=hash` (script bloquant, cache immuable, ~270-295 Ko gzip). Middleware : `i18n/` exclu du matcher.
+- Codemod `=== "en"` → `!== "fr"` (927 sites). Arabe RTL : CSS en propriétés logiques (test `rtl-css.test.ts`), police `@fontsource-variable/noto-sans-arabic`, chiffres latins (`ar-u-nu-latn`), saisie des nombres es/ar, menu de langue à 4 entrées.
+- Chaîne de travail : `pnpm i18n:extraire` → traduire les manquants → `scripts/i18n-assembler.cjs es` / `scripts/i18n-assembler-ar.cjs` → `pnpm i18n:catalogues` (RUNBOOK). Test de fraîcheur `fraicheur.test.ts` : un nouveau `t()` sans traduction es/ar échoue.
+- Vérifié : typecheck, lint, format, shared 561, web 2 890, `next build`, recette de `/connexion` en 4 langues (hydratation sans erreur, menu, RTL), API ciblée i18n sur PostgreSQL jetable.
+
+**Reste.**
+- Recette visuelle des écrans métier connectés en ar (RTL, flèches « → » dans les textes, fragments concaténés, graphiques SVG) et en es : non faite (pas de session API).
+- Suite API complète non rejouée ; CI à surveiller.
+- Relecture par locuteurs : espagnol (« despacho », « recuperación » pour l'Amérique latine), arabe (termes de finance, OHADA, « التعافي »).
+- ~19 appels `t()` restent au repli anglais ; valeurs capturées par motifs (dates formatées en français, libellés de tables françaises) non traduites ; `{0} an(s)` ; pluriel arabe (« 3 يوم »). Un nouveau message d'API sans fichier d'accueil dans l'assembleur es.
+
+**Pièges.** Un texte français modifié perd sa traduction (repli anglais) : relancer extraction et assemblage. Les assembleurs es et ar ne sont pas unifiés. `ar.js` ≈ 294 Ko gzip : marge faible.
+
+---
+
 ## Branche `orch/2026-11-21-ux` — 2026-11-21 (refonte ergonomique UI/UX, sans changement fonctionnel)
 
 Base `main` @ `4490bbb` (PR n° 27 bilingue fusionnée). Six lots en parallèle, 252 fichiers web, aucune modification d'API, de `packages/*`, de route ni de règle métier.
