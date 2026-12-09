@@ -1,5 +1,6 @@
 /** Ateliers stratégiques (PLA-15) : contrats de l'API (cabinet et portail). */
 import type { Langue, MethodeAtelier, StatutAtelier } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 /* ----- Contrats de l'API (cabinet) ----- */
 
@@ -84,9 +85,10 @@ export interface MethodeMasquee {
 
 /** Message affiché pour une méthode (ou l’atelier) dont les agrégats sont masqués. */
 export const phraseMasque = (seuil: number | undefined, langue: Langue = "fr"): string =>
-  langue !== "fr"
-    ? `Aggregates hidden: at least ${seuil ?? 3} participants required.`
-    : `Agrégats masqués : au moins ${seuil ?? 3} participants requis.`;
+  creerTraduire(langue)(
+    `Agrégats masqués : au moins ${seuil ?? 3} participants requis.`,
+    `Aggregates hidden: at least ${seuil ?? 3} participants required.`,
+  );
 
 /** Agrégats figés à la clôture (sortie du moteur `synthetiserAtelier`). */
 export interface ResultatsAtelier {

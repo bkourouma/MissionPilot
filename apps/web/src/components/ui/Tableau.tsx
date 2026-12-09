@@ -70,6 +70,25 @@ function valeurParDefaut<T>(ligne: T, cle: string): ReactNode {
   return v == null ? "—" : String(v);
 }
 
+const LETTRE_LATINE = /[A-Za-z]/;
+const LETTRE_ARABE = /[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufefc]/;
+
+/**
+ * Texte latin d'une cellule isolé du sens du tableau (`<bdi>`, ADR-015) : en arabe, un fragment
+ * latin (nom, code, texte resté en anglais faute de traduction) garde son ordre au lieu d'être
+ * réordonné avec la ponctuation voisine. Un texte qui contient de l'arabe, ou sans lettre (nombres,
+ * montants, plages avec flèche), suit le sens du tableau ; un contenu JSX est rendu tel quel.
+ * Sans effet visible en français, anglais et espagnol (texte latin dans un tableau de gauche à droite).
+ */
+function isolerTexte(contenu: ReactNode): ReactNode {
+  if (typeof contenu !== "string") return contenu;
+  return LETTRE_LATINE.test(contenu) && !LETTRE_ARABE.test(contenu) ? (
+    <bdi>{contenu}</bdi>
+  ) : (
+    contenu
+  );
+}
+
 /** Icône de sens : flèche haut (croissant), bas (décroissant), double chevron (non trié). */
 function IconeSens({ sens }: { sens: SensTri | null }) {
   if (sens === "asc") return <Icone nom="flecheHaut" taille={16} className="mp-tableau__sens" />;
@@ -215,7 +234,7 @@ export function Tableau<T>({
             <tr key={cleLigne(ligne)} className={classeLigne?.(ligne) || undefined}>
               {colonnes.map((c) => (
                 <td key={c.cle} data-libelle={c.entete} className={classeAlignement(c.alignement)}>
-                  {c.rendu ? c.rendu(ligne) : valeurParDefaut(ligne, c.cle)}
+                  {isolerTexte(c.rendu ? c.rendu(ligne) : valeurParDefaut(ligne, c.cle))}
                 </td>
               ))}
             </tr>
@@ -226,7 +245,7 @@ export function Tableau<T>({
             <tr className="mp-tableau__pied">
               {colonnes.map((c) => (
                 <td key={c.cle} data-libelle={c.entete} className={classeAlignement(c.alignement)}>
-                  {pied[c.cle] ?? null}
+                  {isolerTexte(pied[c.cle] ?? null)}
                 </td>
               ))}
             </tr>

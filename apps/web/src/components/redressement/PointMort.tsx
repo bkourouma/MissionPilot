@@ -17,6 +17,7 @@ import { RetourFormulaire } from "../formulaires/RetourFormulaire";
 import { useFormulaire } from "../formulaires/useFormulaire";
 import { Bouton } from "../ui/Bouton";
 import { Champ } from "../ui/Champ";
+import { creerTraduire } from "@missionpilot/shared";
 
 const STATUTS: Record<RedPointMortVue["statut"], string> = {
   beneficiaire: "Bénéficiaire",
@@ -145,7 +146,10 @@ export function PointMort({
         <dl className="mp-liste-def" aria-live="polite">
           <div>
             <dt>{t("Statut", "Status")}</dt>
-            <dd>{(langue !== "fr" ? STATUTS_EN : STATUTS)[resultat.statut] ?? resultat.statut}</dd>
+            <dd>
+              {creerTraduire(langue)(STATUTS[resultat.statut], STATUTS_EN[resultat.statut]) ??
+                resultat.statut}
+            </dd>
           </div>
           <div>
             <dt>{t("Marge sur coûts variables", "Contribution margin")}</dt>
@@ -176,7 +180,7 @@ export function PointMort({
             <dd className="mp-red-valeur">
               {resultat.point_mort_jours !== null
                 ? t(
-                    `${formaterNombre(resultat.point_mort_jours, 0)} jours sur ${resultat.periode_jours}`,
+                    `${formaterNombre(resultat.point_mort_jours, 0, langue)} jours sur ${resultat.periode_jours}`,
                     `${formaterNombre(resultat.point_mort_jours, 0, langue)} days out of ${resultat.periode_jours}`,
                   )
                 : "—"}

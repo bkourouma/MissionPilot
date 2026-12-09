@@ -18,6 +18,7 @@ import {
 import { formaterDateHeure } from "../../../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../../../lib/i18n/serveur";
 import { exigerPermission } from "../../../../../../../lib/session";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -42,7 +43,7 @@ export default async function PageAjustementsDd({
   const langue = await obtenirLangue();
   const t = await obtenirT();
   const L = libellesDd(langue);
-  const champs = langue !== "fr" ? CHAMP_AJUSTEMENT_LIBELLES_EN : CHAMP_AJUSTEMENT_LIBELLES;
+  const champs = traduireValeurs(langue, CHAMP_AJUSTEMENT_LIBELLES, CHAMP_AJUSTEMENT_LIBELLES_EN);
   await exigerPermission("dd.lire");
   const cible = lireCibleAjustement(await searchParams);
   const r = await chargerServeur<{ elements: AjustementDd[] }>(cheminAjustements(dossierId));

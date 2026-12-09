@@ -87,7 +87,7 @@ export function CleApiIa({ parametres }: { parametres: ParametresIa }) {
             {!parametres.cle_configuree
               ? t("Aucune", "None")
               : t(
-                  `Enregistrée${parametres.cle_modifiee_le ? ` le ${formaterDateHeure(parametres.cle_modifiee_le)}` : ""} ; chiffrée, elle n'est jamais réaffichée.`,
+                  `Enregistrée${parametres.cle_modifiee_le ? ` le ${formaterDateHeure(parametres.cle_modifiee_le, undefined, langue)}` : ""} ; chiffrée, elle n'est jamais réaffichée.`,
                   `Saved${parametres.cle_modifiee_le ? ` on ${formaterDateHeure(parametres.cle_modifiee_le, undefined, langue)}` : ""}; encrypted, it is never shown again.`,
                 )}
           </dd>

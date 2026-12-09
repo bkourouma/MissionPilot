@@ -14,6 +14,7 @@ import {
   type Role,
   type StatutTacheCollaboration,
   type TypeEntiteCollaboration,
+  creerTraduire,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -59,7 +60,7 @@ const STATUT_TACHE_EN: Record<StatutTacheCollaboration, string> = {
 
 /** Libellé d'un statut de tâche dans la langue de l'interface. */
 export const libelleStatutTache = (s: StatutTacheCollaboration, langue: Langue = "fr"): string =>
-  langue !== "fr" ? STATUT_TACHE_EN[s] : STATUT_TACHE[s].libelle;
+  creerTraduire(langue)(STATUT_TACHE[s].libelle, STATUT_TACHE_EN[s]);
 
 export const optionsStatutsTache = (langue: Langue = "fr") =>
   STATUTS_TACHE_COLLABORATION.map((s) => ({ valeur: s, libelle: libelleStatutTache(s, langue) }));
@@ -89,7 +90,7 @@ export const ENTITE_LIBELLES_EN: Record<TypeEntiteCollaboration, string> = {
 
 /** Libellé d'un type d'élément lié dans la langue de l'interface. */
 export const libelleEntite = (type: TypeEntiteCollaboration, langue: Langue = "fr"): string =>
-  langue !== "fr" ? ENTITE_LIBELLES_EN[type] : ENTITE_LIBELLES[type];
+  creerTraduire(langue)(ENTITE_LIBELLES[type], ENTITE_LIBELLES_EN[type]);
 
 export const ENTITE_ICONES: Record<TypeEntiteCollaboration, NomIcone> = {
   mission: "dossier",
@@ -298,7 +299,7 @@ export function validerTache(
   s: SaisieTache,
   langue: Langue = "fr",
 ): Resultat<ChargeTache, ChampTache> {
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const erreurs: Partial<Record<ChampTache, string>> = {};
   const titre = s.titre.trim();
   if (titre === "") erreurs.titre = t("Donnez un titre à la tâche.", "Give the task a title.");

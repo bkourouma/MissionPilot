@@ -24,6 +24,7 @@ interface Extracteur {
   extraireDeSource(
     texte: string,
     chemin: string,
+    racine?: string,
   ): {
     paires: Paire[];
     nonExtractibles: { fichier: string; ligne: number; source: string }[];
@@ -122,6 +123,110 @@ describe("extraireDeSource", () => {
     const r = extraireDeSource('t("Objet {a}", "Object {a}"); t(`{${x}}`, `{${x}}`);', "b.ts");
     expect(r.paires).toHaveLength(2);
     expect(r.accolades).toHaveLength(2);
+  });
+});
+
+describe("traductions par catalogue (ADR-015) : creerTraduire, traduireValeurs, tables", () => {
+  it("creerTraduire(l)(fr, en) et raccourci local const tr = creerTraduire(l)", () => {
+    const r = extraireDeSource(
+      'const a = creerTraduire(langue)("Oui", "Yes");\n' +
+        "const tr = creerTraduire(langue);\n" +
+        "const b = tr(`Reste ${n} jours`, `${n} days left`);\n" +
+        'const c = autre("Non", "No");',
+      "x.ts",
+    );
+    expect(r.appels).toBe(2);
+    expect(r.paires.map(({ fr, en, motif }) => ({ fr, en, motif }))).toEqual([
+      { fr: "Oui", en: "Yes", motif: false },
+      { fr: "Reste {0} jours", en: "{0} days left", motif: true },
+    ]);
+  });
+
+  it("ternaires et ?? appariés branche à branche", () => {
+    expect(
+      paires(
+        't(ok ? "Ouvert" : "Fermé", ok ? "Open" : "Closed"); t(x ?? "Aucun", y ?? "None");',
+        "x.ts",
+      ),
+    ).toEqual([
+      { fr: "Ouvert", en: "Open", motif: false },
+      { fr: "Fermé", en: "Closed", motif: false },
+      { fr: "Aucun", en: "None", motif: false },
+    ]);
+  });
+
+  it("tables du fichier : traduireValeurs et accès par clé dynamique", () => {
+    const src = `
+      const LIB = { brouillon: "Brouillon", code: "B1", n: 3, f: (x: number) => x } as const;
+      const LIB_EN: Record<string, string> = { brouillon: "Draft", code: "B1", n: 3, f: "x" };
+      const OPTIONS = [{ valeur: "a", libelle: "Annuel" }];
+      const OPTIONS_EN = [{ valeur: "a", libelle: "Yearly" }];
+      export const a = traduireValeurs(langue, LIB, LIB_EN);
+      export const b = (k: string) => creerTraduire(langue)(LIB[k], LIB_EN[k]);
+      export const c = traduireValeurs(langue, OPTIONS, OPTIONS_EN);
+      export const d = creerTraduire(langue)(LIB.brouillon, LIB_EN.brouillon);
+    `;
+    const r = extraireDeSource(src, "x.ts");
+    expect(r.paires.map((p) => [p.fr, p.en])).toEqual([
+      ["Brouillon", "Draft"],
+      ["Brouillon", "Draft"],
+      ["Annuel", "Yearly"],
+      ["Brouillon", "Draft"],
+    ]);
+    expect(r.nonExtractibles).toHaveLength(0);
+  });
+
+  it("paramètre de fonction : non résoluble, donc non extractible", () => {
+    const r = extraireDeSource(
+      "const LIB = { a: 'A' }; function f(LIB: Record<string, string>, en: Record<string, string>) { return traduireValeurs(l, LIB, en); }",
+      "x.ts",
+    );
+    expect(r.paires).toHaveLength(0);
+    expect(r.nonExtractibles).toHaveLength(1);
+  });
+
+  it("objets portant leurs deux versions : libelle / libelleEn, fr / en (sans es ni ar)", () => {
+    const src = `
+      const NAV = [{ id: "a", libelle: "Tableau de bord", libelleEn: "Dashboard", code: "x" }];
+      const P = { fr: "Bonjour", en: "Hello" };
+      const LANGUES = { fr: "Français", en: "English", es: "Español", ar: "العربية" };
+      const MEME = { libelle: "Audit", libelleEn: "Audit" };
+    `;
+    expect(paires(src, "x.ts")).toEqual([
+      { fr: "Tableau de bord", en: "Dashboard", motif: false },
+      { fr: "Bonjour", en: "Hello", motif: false },
+    ]);
+  });
+
+  it("suit les imports relatifs et @missionpilot/shared (ré-exports compris)", () => {
+    const racine = fs.mkdtempSync(path.join(os.tmpdir(), "i18n-imports-"));
+    try {
+      const lib = path.join(racine, "apps/web/src/lib");
+      const partage = path.join(racine, "packages/shared/src");
+      fs.mkdirSync(lib, { recursive: true });
+      fs.mkdirSync(partage, { recursive: true });
+      fs.writeFileSync(
+        path.join(lib, "tables.ts"),
+        'export const ETAT = { ok: "Conforme" };\nexport const ETAT_EN = { ok: "Compliant" };\n',
+      );
+      fs.writeFileSync(path.join(partage, "index.ts"), 'export * from "./roles";\n');
+      fs.writeFileSync(
+        path.join(partage, "roles.ts"),
+        'export const ROLES_FR = { associe: "Associé" };\nexport const ROLES_EN = { associe: "Partner" };\n',
+      );
+      const src =
+        'import { ETAT, ETAT_EN } from "./tables";\n' +
+        'import { ROLES_FR, ROLES_EN } from "@missionpilot/shared";\n' +
+        "export const a = traduireValeurs(l, ETAT, ETAT_EN);\n" +
+        "export const b = (r: string) => creerTraduire(l)(ROLES_FR[r], ROLES_EN[r]);\n";
+      const r = extraireDeSource(src, "apps/web/src/lib/page.ts", racine);
+      expect(r.paires.map((p) => [p.fr, p.en])).toEqual([
+        ["Conforme", "Compliant"],
+        ["Associé", "Partner"],
+      ]);
+    } finally {
+      fs.rmSync(racine, { recursive: true, force: true });
+    }
   });
 });
 

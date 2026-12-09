@@ -35,6 +35,7 @@ import {
 import { exigerLectureAo } from "../../../../../lib/appels-offres-serveur";
 import { formaterDateHeure } from "../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../lib/i18n/serveur";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -52,7 +53,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export default async function PageMatrice({ params }: { params: Promise<{ id: string }> }) {
   const t = await obtenirT();
   const langue = await obtenirLangue();
-  const signaux = langue !== "fr" ? LIBELLES_SIGNAUX_EN : LIBELLES_SIGNAUX;
+  const signaux = traduireValeurs(langue, LIBELLES_SIGNAUX, LIBELLES_SIGNAUX_EN);
   const session = await exigerLectureAo();
   const droits = droitsAppelsOffres(session.utilisateur.roles);
   const { id } = await params;
@@ -219,7 +220,7 @@ export default async function PageMatrice({ params }: { params: Promise<{ id: st
                     {libelleCategorie(e.categorie, langue)} ·{" "}
                     {e.obligatoire ? t("obligatoire", "mandatory") : t("facultative", "optional")}
                     {e.responsable_nom ? ` · ${e.responsable_nom}` : ""}
-                    {e.piece ? ` · ${t("pièce", "document")} : ${e.piece}` : ""}
+                    {e.piece ? ` · ${t("pièce", "document")}${t(" :", ":")} ${e.piece}` : ""}
                     {e.commentaire ? ` · ${e.commentaire}` : ""}
                   </span>
                   {modifiable ? <SuiviExigenceAo exigence={e} /> : null}

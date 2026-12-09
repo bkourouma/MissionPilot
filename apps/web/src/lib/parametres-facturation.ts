@@ -77,7 +77,7 @@ export const BASE_RETENUE_LIBELLES_EN: Record<BaseRetenue, string> = {
 export const optionsBasesRetenue = (langue: Langue = "fr") =>
   BASES_RETENUE.map((b) => ({
     valeur: b,
-    libelle: (langue !== "fr" ? BASE_RETENUE_LIBELLES_EN : BASE_RETENUE_LIBELLES)[b],
+    libelle: creerTraduire(langue)(BASE_RETENUE_LIBELLES[b], BASE_RETENUE_LIBELLES_EN[b]),
   }));
 
 export const OPTIONS_BASES_RETENUE = BASES_RETENUE.map((b) => ({

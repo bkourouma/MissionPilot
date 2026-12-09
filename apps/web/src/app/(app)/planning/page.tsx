@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { NavigationSemaine } from "../../../components/temps/NavigationSemaine";
 import { Alerte } from "../../../components/ui/Alerte";
 import { BadgeStatut } from "../../../components/ui/BadgeStatut";
@@ -30,7 +30,7 @@ import { exigerPermission } from "../../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue !== "fr" ? "My schedule" : "Mon planning" };
+  return { title: creerTraduire(langue)("Mon planning", "My schedule") };
 }
 
 export default async function PageMonPlanning({
@@ -39,7 +39,7 @@ export default async function PageMonPlanning({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const { utilisateur } = await exigerPermission("temps.saisir");
   const semaine = lireSemaine((await searchParams).semaine);
   const r = await chargerServeur<MonPlanning>(
@@ -176,7 +176,7 @@ export default async function PageMonPlanning({
                                 {[
                                   l.tache.phase_libelle,
                                   t(
-                                    `affectation de ${formaterJours(l.affectation.jours_alloues)} du ${formaterDate(l.affectation.date_debut)} au ${formaterDate(l.affectation.date_fin)}`,
+                                    `affectation de ${formaterJours(l.affectation.jours_alloues, langue)} du ${formaterDate(l.affectation.date_debut, "UTC", langue)} au ${formaterDate(l.affectation.date_fin, "UTC", langue)}`,
                                     `assignment of ${formaterJours(l.affectation.jours_alloues, langue)} from ${formaterDate(l.affectation.date_debut, "UTC", langue)} to ${formaterDate(l.affectation.date_fin, "UTC", langue)}`,
                                   ),
                                 ]
@@ -239,7 +239,7 @@ export default async function PageMonPlanning({
                         <BadgeStatut key={f.date + f.libelle} tonalite="neutre" sansIcone>
                           <span className="mp-badge__interne">
                             <Icone nom="drapeau" taille={14} />
-                            {`${t("Férié", "Holiday")} : ${f.libelle}`}
+                            {`${t("Férié", "Holiday")}${t(" :", ":")} ${f.libelle}`}
                           </span>
                         </BadgeStatut>
                       ))}
@@ -248,7 +248,7 @@ export default async function PageMonPlanning({
                           key={a.id}
                           tonalite={presentationStatutAbsence(a.statut, langue).tonalite}
                         >
-                          {`${(langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[a.type]} (${presentationStatutAbsence(a.statut, langue).libelle.toLowerCase()})`}
+                          {`${creerTraduire(langue)(TYPE_ABSENCE_LIBELLES[a.type], TYPE_ABSENCE_LIBELLES_EN[a.type])} (${presentationStatutAbsence(a.statut, langue).libelle.toLowerCase()})`}
                         </BadgeStatut>
                       ))}
                       {feries.length === 0 && absences.length === 0 ? (

@@ -15,6 +15,7 @@ import {
   NIVEAUX_INDICATEURS,
   type Langue,
   type NiveauIndicateurs,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { aujourdhui, lirePeriode, type Periode } from "./periode";
 import { ajouterJoursIso, lundiDe } from "./semaine";
@@ -94,7 +95,7 @@ export const OPTIONS_NIVEAUX = NIVEAUX_INDICATEURS.map((n) => ({
 export const optionsNiveaux = (langue: Langue = "fr") =>
   NIVEAUX_INDICATEURS.map((n) => ({
     valeur: n,
-    libelle: (langue !== "fr" ? NIVEAU_LIBELLES_EN : NIVEAU_LIBELLES)[n],
+    libelle: creerTraduire(langue)(NIVEAU_LIBELLES[n], NIVEAU_LIBELLES_EN[n]),
   }));
 
 export interface FiltresIndicateurs extends Periode {

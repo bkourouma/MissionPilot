@@ -3,6 +3,7 @@ import {
   STATUT_EFFICACITE_LIBELLES,
   type Langue,
   type StatutEfficacite,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "../../lib/api";
 import { formaterDate } from "../../lib/format";
@@ -76,7 +77,7 @@ const STATUT_EFFICACITE_LIBELLES_EN: Record<StatutEfficacite, string> = {
 };
 
 export const libelleStatutEfficacite = (s: StatutEfficacite, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_EFFICACITE_LIBELLES_EN : STATUT_EFFICACITE_LIBELLES)[s];
+  creerTraduire(langue)(STATUT_EFFICACITE_LIBELLES[s], STATUT_EFFICACITE_LIBELLES_EN[s]);
 
 export function tonaliteStatutEfficacite(s: StatutEfficacite): "neutre" | "succes" | "attention" {
   return s === "mise_en_oeuvre" ? "succes" : s === "recommandee" ? "attention" : "neutre";
@@ -85,7 +86,7 @@ export function tonaliteStatutEfficacite(s: StatutEfficacite): "neutre" | "succe
 /** « Formation · Agro-industrie · PME » : le contexte d'un score, dans l'ordre des dimensions. */
 export function libelleContexte(c: Pick<ContexteScore, "valeurs">, langue: Langue = "fr"): string {
   const v = c.valeurs;
-  const tailles = langue !== "fr" ? TAILLES_EN : TAILLES;
+  const tailles = traduireValeurs(langue, TAILLES, TAILLES_EN);
   return [v.type_initiative, v.secteur, v.taille ? (tailles[v.taille] ?? v.taille) : undefined]
     .filter((x): x is string => Boolean(x))
     .join(" · ");
@@ -224,7 +225,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageEfficacite(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue !== "fr" ? MESSAGES_EN : MESSAGES;
+  const messages = traduireValeurs(langue, MESSAGES, MESSAGES_EN);
   if (e instanceof ErreurApi && messages[e.code]) return messages[e.code] as string;
   return messageErreur(e);
 }
@@ -233,7 +234,7 @@ export function messageEfficacite(e: unknown, langue: Langue = "fr"): string {
 export function libelleMiseEnOeuvre(date: string | null, langue: Langue = "fr"): string {
   return date
     ? creerTraduire(langue)(
-        ` · mise en œuvre le ${formaterDate(date)}`,
+        ` · mise en œuvre le ${formaterDate(date, "UTC", langue)}`,
         ` · implemented on ${formaterDate(date, "UTC", langue)}`,
       )
     : "";

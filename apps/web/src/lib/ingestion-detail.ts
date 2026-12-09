@@ -49,7 +49,7 @@ export function aideTeleversement(usage: UsageTeleversement, langue: Langue = "f
   const complete = aideLimitesIngestion(langue);
   return usage === "etat_financier"
     ? complete
-    : complete.replace(langue !== "fr" ? TEXTE_SCAN_OCR_EN : TEXTE_SCAN_OCR, "").trim();
+    : complete.replace(creerTraduire(langue)(TEXTE_SCAN_OCR, TEXTE_SCAN_OCR_EN), "").trim();
 }
 
 /**

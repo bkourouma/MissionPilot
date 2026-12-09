@@ -38,9 +38,10 @@ export function sousTitreUtilisateurs(
   const n = utilisateurs.length;
   if (n === 0) return libelleNombreUtilisateurs(0, langue);
   const actifs = utilisateurs.filter((u) => u.actif).length;
-  return `${libelleNombreUtilisateurs(n, langue)}, ${actifs} ${
-    langue !== "fr" ? "active" : actifs > 1 ? "actifs" : "actif"
-  }`;
+  return `${libelleNombreUtilisateurs(n, langue)}, ${actifs} ${creerTraduire(langue)(
+    actifs > 1 ? "actifs" : "actif",
+    "active",
+  )}`;
 }
 
 export const libelleEtatUtilisateur = (actif: boolean, langue: Langue = "fr"): string =>
@@ -64,7 +65,7 @@ export const ariaActionEtat = (
   langue: Langue = "fr",
 ): string =>
   creerTraduire(langue)(
-    `${libelleActionEtat(u.actif)} le compte de ${u.nom}`,
+    `${libelleActionEtat(u.actif, langue)} le compte de ${u.nom}`,
     `${libelleActionEtat(u.actif, langue)} the account of ${u.nom}`,
   );
 

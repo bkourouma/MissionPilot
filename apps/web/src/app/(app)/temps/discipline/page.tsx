@@ -150,10 +150,10 @@ export default async function PageDiscipline({
                           }
                         : connu
                           ? {
-                              libelle:
-                                langue !== "fr"
-                                  ? (ETAT_SEMAINE_EN[s.statut] ?? s.statut)
-                                  : connu.libelle,
+                              libelle: creerTraduire(langue)(
+                                connu.libelle,
+                                ETAT_SEMAINE_EN[s.statut] ?? s.statut,
+                              ),
                               tonalite: connu.tonalite,
                             }
                           : { libelle: s.statut, tonalite: "neutre" as const };

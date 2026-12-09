@@ -96,7 +96,7 @@ export function PartagePlan({
           <p>
             {partageLe
               ? t(
-                  `Partagé le ${formaterDateHeure(partageLe)}. `,
+                  `Partagé le ${formaterDateHeure(partageLe, undefined, langue)}. `,
                   `Shared on ${formaterDateHeure(partageLe, undefined, langue)}. `,
                 )
               : ""}

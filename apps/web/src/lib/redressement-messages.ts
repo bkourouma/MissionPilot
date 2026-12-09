@@ -2,20 +2,21 @@
 import type { Langue } from "@missionpilot/shared";
 import { ErreurApi, messageErreur, CODE_ORIGINE_REFUSEE, CODE_TFA_A_CONFIGURER } from "./api";
 import { libellePoste } from "./redressement-libelles";
+import { creerTraduire } from "@missionpilot/shared";
 
 // --- Messages d'erreur ------------------------------------------------------------------------------
 
 /** « Il manque des postes dans la correspondance : Stocks, Créances clients. » */
 export function messageBaseIncomplete(manquants: readonly string[], langue: Langue = "fr"): string {
   const liste = manquants.map((p) => libellePoste(p, langue)).join(", ");
-  if (langue !== "fr") {
-    return liste === ""
+  return creerTraduire(langue)(
+    liste === ""
+      ? "Il manque des postes dans la correspondance."
+      : `Il manque des postes dans la correspondance : ${liste}.`,
+    liste === ""
       ? "Items are missing from the mapping."
-      : `Items are missing from the mapping: ${liste}.`;
-  }
-  return liste === ""
-    ? "Il manque des postes dans la correspondance."
-    : `Il manque des postes dans la correspondance : ${liste}.`;
+      : `Items are missing from the mapping: ${liste}.`,
+  );
 }
 
 function manquantsDe(details: unknown): string[] {

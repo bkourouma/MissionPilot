@@ -162,7 +162,7 @@ async function ResumeMois({ c }: { c: CoutsIa }) {
             <dt>{t("Plafond appliqué", "Ceiling applied")}</dt>
             <dd>
               {t(
-                `${formaterMicroUsd(c.plafond_effectif_micro_usd)} (borné par l'opérateur pour la clé de la plateforme)`,
+                `${formaterMicroUsd(c.plafond_effectif_micro_usd, langue)} (borné par l'opérateur pour la clé de la plateforme)`,
                 `${formaterMicroUsd(c.plafond_effectif_micro_usd, langue)} (capped by the operator for the platform key)`,
               )}
             </dd>
@@ -178,7 +178,7 @@ async function ResumeMois({ c }: { c: CoutsIa }) {
       </dl>
       <p className="mp-texte-petit mp-texte-doux">
         {t(
-          `Coûts estimés d'après les tarifs publiés des modèles (en dollars US). Conversion vers la devise des missions au taux de départ du ${formaterDate(taux.date)}${taux.a_valider ? ", à valider par le métier" : ""}.`,
+          `Coûts estimés d'après les tarifs publiés des modèles (en dollars US). Conversion vers la devise des missions au taux de départ du ${formaterDate(taux.date, "UTC", langue)}${taux.a_valider ? ", à valider par le métier" : ""}.`,
           `Costs estimated from the models' published prices (in US dollars). Converted to the engagements' currency at the starting rate of ${formaterDate(taux.date, "UTC", langue)}${taux.a_valider ? ", to be validated by the business" : ""}.`,
         )}
       </p>

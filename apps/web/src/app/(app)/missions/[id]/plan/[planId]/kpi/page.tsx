@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { FormulaireKpiObjectif } from "../../../../../../../components/plan/FormulaireKpiObjectif";
 import { Alerte } from "../../../../../../../components/ui/Alerte";
 import { BadgeStatut } from "../../../../../../../components/ui/BadgeStatut";
@@ -78,7 +78,7 @@ async function Objectif({
             <li key={k.id}>
               <Link href={hrefDetailKpi(missionId, k.id)}>{k.libelle}</Link>{" "}
               <span className="mp-texte-doux mp-texte-petit">
-                {`(${k.unite} · ${(langue !== "fr" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES)[k.frequence as keyof typeof FREQUENCE_LIBELLES] ?? k.frequence} · ${perspectivePlan(k.perspective, langue)})`}
+                {`(${k.unite} · ${creerTraduire(langue)(FREQUENCE_LIBELLES[k.frequence as keyof typeof FREQUENCE_LIBELLES], FREQUENCE_LIBELLES_EN[k.frequence as keyof typeof FREQUENCE_LIBELLES]) ?? k.frequence} · ${perspectivePlan(k.perspective, langue)})`}
               </span>{" "}
               {k.actif ? null : (
                 <BadgeStatut tonalite="neutre">{t("Désactivé", "Disabled")}</BadgeStatut>

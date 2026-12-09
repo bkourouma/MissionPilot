@@ -2,6 +2,7 @@
 
 import { formaterJours } from "../../lib/format";
 import { useLangue } from "../i18n/FournisseurLangue";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface TrajectoireProps {
   /** Jours budgétés (le cap prévu). */
@@ -36,10 +37,10 @@ export function Trajectoire({
   const y = hauteur / 2;
   const xr = x(realises);
   const depasse = atterrissage > budget;
-  const libelle =
-    langue !== "fr"
-      ? `${formaterJours(realises, langue)} done of ${formaterJours(budget, langue)} budgeted, estimated landing at ${formaterJours(atterrissage, langue)}`
-      : `${formaterJours(realises)} réalisés sur ${formaterJours(budget)} budgétés, atterrissage estimé à ${formaterJours(atterrissage)}`;
+  const libelle = creerTraduire(langue)(
+    `${formaterJours(realises, langue)} réalisés sur ${formaterJours(budget, langue)} budgétés, atterrissage estimé à ${formaterJours(atterrissage, langue)}`,
+    `${formaterJours(realises, langue)} done of ${formaterJours(budget, langue)} budgeted, estimated landing at ${formaterJours(atterrissage, langue)}`,
+  );
   return (
     <svg
       className="mp-trajectoire"

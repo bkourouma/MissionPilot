@@ -203,7 +203,7 @@ export function validerSaisieCalibration(
     }
     const code = codeCas(ligne, i);
     if (!FORMAT_IDENTIFIANT.test(code)) {
-      e[`cas-code-${i}`] = langue !== "fr" ? MESSAGE_IDENTIFIANT_EN : MESSAGE_IDENTIFIANT;
+      e[`cas-code-${i}`] = creerTraduire(langue)(MESSAGE_IDENTIFIANT, MESSAGE_IDENTIFIANT_EN);
     } else if (vus.has(code)) {
       e[`cas-code-${i}`] = t(
         "Ce code est déjà utilisé par un autre cas.",

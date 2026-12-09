@@ -34,8 +34,8 @@ export async function PreuveLieeCarte({
       <EtiquettesPreuve preuve={preuve} />
       <p className="mp-texte-doux mp-texte-petit">
         {t(
-          `Version ${preuve.version} · recueillie par ${libelleAuteur(preuve.auteur)}`,
-          `Version ${preuve.version} · collected by ${libelleAuteur(preuve.auteur, "en")}`,
+          `Version ${preuve.version} · recueillie par ${libelleAuteur(preuve.auteur, langue)}`,
+          `Version ${preuve.version} · collected by ${libelleAuteur(preuve.auteur, langue)}`,
         )}
       </p>
       <ExtraitPreuve preuve={preuve} />

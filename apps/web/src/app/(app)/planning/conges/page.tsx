@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { classesBouton } from "../../../../components/ui/Bouton";
 import { BadgeStatut } from "../../../../components/ui/BadgeStatut";
 import { Carte } from "../../../../components/ui/Carte";
@@ -23,7 +23,7 @@ import { AnnulationAbsence, DemandeAbsence } from "./Conges";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue !== "fr" ? "My leave and absences" : "Mes congés et absences" };
+  return { title: creerTraduire(langue)("Mes congés et absences", "My leave and absences") };
 }
 
 const CURSEUR = /^[A-Za-z0-9_=-]{1,500}$/;
@@ -34,9 +34,9 @@ export default async function PageMesConges({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const libType = (type: Absence["type"]) =>
-    (langue !== "fr" ? TYPE_ABSENCE_LIBELLES_EN : TYPE_ABSENCE_LIBELLES)[type];
+    creerTraduire(langue)(TYPE_ABSENCE_LIBELLES[type], TYPE_ABSENCE_LIBELLES_EN[type]);
   const { utilisateur } = await exigerPermission("conges.demander");
   const brut = (await searchParams).curseur;
   const curseur = typeof brut === "string" && CURSEUR.test(brut) ? brut : "";
@@ -104,7 +104,7 @@ export default async function PageMesConges({
           <ul className="mp-liste-cartes">
             {miennes.map((a) => {
               const libelle = t(
-                `${TYPE_ABSENCE_LIBELLES[a.type]} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`,
+                `${TYPE_ABSENCE_LIBELLES[a.type]} du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)}`,
                 `${libType(a.type)} from ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)}`,
               );
               const statut = presentationStatutAbsence(a.statut, langue);
@@ -121,7 +121,7 @@ export default async function PageMesConges({
                           <dt>{t("Période", "Period")}</dt>
                           <dd>
                             {t(
-                              `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`,
+                              `Du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)}`,
                               `From ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)}`,
                             )}
                           </dd>

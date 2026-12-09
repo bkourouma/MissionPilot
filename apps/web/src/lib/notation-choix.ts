@@ -33,17 +33,15 @@ export function optionsEnvois(
   envois: readonly EnvoiQuestionnaire[],
   langue: Langue = "fr",
 ): OptionNotation[] {
-  const en = langue !== "fr";
   return envois.map((e) => {
     const reponses =
       e.reponses_soumises > 0
-        ? en
-          ? pluriel(e.reponses_soumises, "answer submitted", "answers submitted")
-          : pluriel(e.reponses_soumises, "réponse soumise", "réponses soumises")
-        : en
-          ? "no answer submitted"
-          : "aucune réponse soumise";
-    const mode = (en ? MODES_EN : MODES)[e.mode] ?? e.mode;
+        ? creerTraduire(langue)(
+            pluriel(e.reponses_soumises, "réponse soumise", "réponses soumises"),
+            pluriel(e.reponses_soumises, "answer submitted", "answers submitted"),
+          )
+        : creerTraduire(langue)("aucune réponse soumise", "no answer submitted");
+    const mode = creerTraduire(langue)(MODES[e.mode], MODES_EN[e.mode]) ?? e.mode;
     return {
       valeur: e.id,
       libelle: `${e.titre} — ${mode}, ${reponses}`,
@@ -60,11 +58,11 @@ export const LIBELLE_GRILLE_GENERIQUE = `${NOM_GRILLE_GENERIQUE} (par défaut)`;
 
 /** Nom de la grille générique dans la langue demandée. */
 export const nomGrilleGenerique = (langue: Langue = "fr") =>
-  langue !== "fr" ? "CabinetPilot generic framework" : NOM_GRILLE_GENERIQUE;
+  creerTraduire(langue)(NOM_GRILLE_GENERIQUE, "CabinetPilot generic framework");
 
 /** Libellé de la grille générique proposée par défaut au calcul. */
 export const libelleGrilleGenerique = (langue: Langue = "fr") =>
-  langue !== "fr" ? `${nomGrilleGenerique(langue)} (default)` : LIBELLE_GRILLE_GENERIQUE;
+  creerTraduire(langue)(LIBELLE_GRILLE_GENERIQUE, `${nomGrilleGenerique(langue)} (default)`);
 
 /** Grilles utilisables au calcul : la générique, puis celles du cabinet qui ont une version validée. */
 export function optionsGrillesCalcul(
@@ -86,10 +84,10 @@ export function optionsSecteurs(
   return [
     {
       valeur: "",
-      libelle:
-        langue !== "fr"
-          ? "Default weightings of the framework"
-          : "Pondérations par défaut de la grille",
+      libelle: creerTraduire(langue)(
+        "Pondérations par défaut de la grille",
+        "Default weightings of the framework",
+      ),
     },
     ...secteurs.map((s) => ({
       valeur: s.secteur,

@@ -4,6 +4,8 @@ import {
   type Langue,
   type Role,
   type StatutEvaluationOpenRouter,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { libelleRaisonCas, messageAgents } from "./agents";
@@ -146,10 +148,10 @@ export const LIBELLES_STATUT_EN: Record<StatutDemande, string> = {
 };
 
 export function libelleStatut(statut: string, langue: Langue = "fr"): string {
-  const table = langue !== "fr" ? LIBELLES_STATUT_EN : LIBELLES_STATUT;
+  const table = traduireValeurs(langue, LIBELLES_STATUT, LIBELLES_STATUT_EN);
   return (
     (table as Record<string, string>)[statut] ??
-    (langue !== "fr" ? "Unknown status" : "Statut inconnu")
+    creerTraduire(langue)("Statut inconnu", "Unknown status")
   );
 }
 
@@ -265,10 +267,10 @@ export function libelleCause(
   langue: Langue = "fr",
 ): string | null {
   if (cause === null || cause === undefined || cause === "") return null;
-  if (langue !== "fr") {
-    return LIBELLES_CAUSE_EN[cause] ?? "The evaluation stopped for an unrecognized cause.";
-  }
-  return LIBELLES_CAUSE[cause] ?? "L'évaluation s'est arrêtée pour une cause non reconnue.";
+  return creerTraduire(langue)(
+    LIBELLES_CAUSE[cause] ?? "L'évaluation s'est arrêtée pour une cause non reconnue.",
+    LIBELLES_CAUSE_EN[cause] ?? "The evaluation stopped for an unrecognized cause.",
+  );
 }
 
 /**
@@ -416,10 +418,10 @@ export function lireModeleCandidat(
     return {
       ok: false,
       erreurs: {
-        modele:
-          langue !== "fr"
-            ? 'Expected format: "provider/model".'
-            : "Format attendu : « fournisseur/modèle ».",
+        modele: creerTraduire(langue)(
+          "Format attendu : « fournisseur/modèle ».",
+          'Expected format: "provider/model".',
+        ),
       },
     };
   }
@@ -470,15 +472,15 @@ const MESSAGES_LANCEMENT_EN: Record<string, string> = {
 };
 
 export function messageLancementEvaluation(e: unknown, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
-  const table = en ? MESSAGES_LANCEMENT_EN : MESSAGES_LANCEMENT;
+  const table = traduireValeurs(langue, MESSAGES_LANCEMENT, MESSAGES_LANCEMENT_EN);
   if (e instanceof ErreurApi && table[e.code]) return table[e.code] as string;
   if (e instanceof ErreurApi && e.statut === 400 && e.code === "REQUETE_INVALIDE") {
     // « Modèle non autorisé » : le message de l'API est précis (traduit côté API).
     return e.message === "Données invalides." || e.message === "Invalid data."
-      ? en
-        ? "The model entered is refused: choose a model with known pricing (AI settings list)."
-        : "Le modèle saisi est refusé : choisissez un modèle au tarif connu (liste des paramètres IA)."
+      ? creerTraduire(langue)(
+          "Le modèle saisi est refusé : choisissez un modèle au tarif connu (liste des paramètres IA).",
+          "The model entered is refused: choose a model with known pricing (AI settings list).",
+        )
       : e.message;
   }
   return messageAgents(e, langue);
@@ -494,10 +496,10 @@ export function libelleProgression(
   langue: Langue = "fr",
 ) {
   const n = d.cas_traites;
-  if (langue !== "fr") {
-    return `${formaterNombre(n, 0, langue)} ${pluriel(n, "case evaluated", "cases evaluated")} of ${formaterNombre(d.cas_total, 0, langue)}`;
-  }
-  return `${formaterNombre(n, 0)} ${pluriel(n, "cas évalué", "cas évalués")} sur ${formaterNombre(d.cas_total, 0)}`;
+  return creerTraduire(langue)(
+    `${formaterNombre(n, 0, langue)} ${pluriel(n, "cas évalué", "cas évalués")} sur ${formaterNombre(d.cas_total, 0, langue)}`,
+    `${formaterNombre(n, 0, langue)} ${pluriel(n, "case evaluated", "cases evaluated")} of ${formaterNombre(d.cas_total, 0, langue)}`,
+  );
 }
 
 /** « 4 cas réussis sur 5 » ; null tant qu'aucune évaluation n'est enregistrée. */
@@ -507,10 +509,10 @@ export function libelleReussite(
 ): string | null {
   if (d.cas_reussis === null || d.cas_reussis === undefined) return null;
   const n = d.cas_reussis;
-  if (langue !== "fr") {
-    return `${formaterNombre(n, 0, langue)} ${pluriel(n, "case passed", "cases passed")} of ${formaterNombre(d.cas_total, 0, langue)}`;
-  }
-  return `${formaterNombre(n, 0)} ${pluriel(n, "cas réussi", "cas réussis")} sur ${formaterNombre(d.cas_total, 0)}`;
+  return creerTraduire(langue)(
+    `${formaterNombre(n, 0, langue)} ${pluriel(n, "cas réussi", "cas réussis")} sur ${formaterNombre(d.cas_total, 0, langue)}`,
+    `${formaterNombre(n, 0, langue)} ${pluriel(n, "case passed", "cases passed")} of ${formaterNombre(d.cas_total, 0, langue)}`,
+  );
 }
 
 /** « 1 régression », « 2 régressions » ; null s'il n'y en a pas ou si le compte est inconnu. */
@@ -519,10 +521,10 @@ export function libelleRegressions(
   langue: Langue = "fr",
 ): string | null {
   if (typeof regressions !== "number" || regressions <= 0) return null;
-  if (langue !== "fr") {
-    return `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, "regression", "regressions")}`;
-  }
-  return `${formaterNombre(regressions, 0)} ${pluriel(regressions, "régression", "régressions")}`;
+  return creerTraduire(langue)(
+    `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, "régression", "régressions")}`,
+    `${formaterNombre(regressions, 0, langue)} ${pluriel(regressions, "regression", "regressions")}`,
+  );
 }
 
 export type EtatCas = "reussi" | "echoue" | "non_evalue";
@@ -564,14 +566,14 @@ export function noteReference(
   langue: Langue = "fr",
 ) {
   if (c.reussi || c.reference_reussi === null || c.reference_reussi === undefined) return null;
-  if (langue !== "fr") {
-    return c.reference_reussi
+  return creerTraduire(langue)(
+    c.reference_reussi
+      ? "La version active réussissait ce cas : régression."
+      : "La version active échouait aussi ce cas.",
+    c.reference_reussi
       ? "The active version passed this case: regression."
-      : "The active version also failed this case.";
-  }
-  return c.reference_reussi
-    ? "La version active réussissait ce cas : régression."
-    : "La version active échouait aussi ce cas.";
+      : "The active version also failed this case.",
+  );
 }
 
 /* ----- Coût et jetons : seulement si l'API les fournit ----- */
@@ -593,17 +595,20 @@ export interface LigneCout {
 
 /** Lignes « coût, estimation, plafond, jetons » : seuls les champs présents, vide sans `finance.lire`. */
 export function lignesCout(d: DemandeEvaluationOpenRouter, langue: Langue = "fr"): LigneCout[] {
-  const en = langue !== "fr";
   const lignes: LigneCout[] = [];
   const cout = formaterCoutDemande(d.cout_micro_usd, langue);
-  if (cout !== null) lignes.push({ libelle: en ? "Actual cost" : "Coût réel", valeur: cout });
+  if (cout !== null)
+    lignes.push({ libelle: creerTraduire(langue)("Coût réel", "Actual cost"), valeur: cout });
   const estime = formaterCoutDemande(d.cout_estime_micro_usd, langue);
   if (estime !== null)
-    lignes.push({ libelle: en ? "Estimated maximum cost" : "Coût maximal estimé", valeur: estime });
+    lignes.push({
+      libelle: creerTraduire(langue)("Coût maximal estimé", "Estimated maximum cost"),
+      valeur: estime,
+    });
   const plafond = formaterCoutDemande(d.plafond_evaluation_micro_usd, langue);
   if (plafond !== null)
     lignes.push({
-      libelle: en ? "Evaluation cap" : "Plafond de l'évaluation",
+      libelle: creerTraduire(langue)("Plafond de l'évaluation", "Evaluation cap"),
       valeur: plafond,
     });
   if (typeof d.tokens_entree === "number" || typeof d.tokens_sortie === "number") {
@@ -612,10 +617,10 @@ export function lignesCout(d: DemandeEvaluationOpenRouter, langue: Langue = "fr"
     const s =
       typeof d.tokens_sortie === "number" ? formaterNombre(d.tokens_sortie, 0, langue) : null;
     const parts = [
-      e !== null ? (en ? `${e} input` : `${e} en entrée`) : null,
-      s !== null ? (en ? `${s} output` : `${s} en sortie`) : null,
+      e !== null ? creerTraduire(langue)(`${e} en entrée`, `${e} input`) : null,
+      s !== null ? creerTraduire(langue)(`${s} en sortie`, `${s} output`) : null,
     ].filter((x): x is string => x !== null);
-    lignes.push({ libelle: en ? "Tokens" : "Jetons", valeur: parts.join(" · ") });
+    lignes.push({ libelle: creerTraduire(langue)("Jetons", "Tokens"), valeur: parts.join(" · ") });
   }
   return lignes;
 }
@@ -627,9 +632,10 @@ export function detailCoutCas(c: ResultatCasOpenRouter, langue: Langue = "fr"): 
   if (cout !== null) parts.push(cout);
   if (typeof c.tokens_entree === "number" && typeof c.tokens_sortie === "number") {
     parts.push(
-      langue !== "fr"
-        ? `${formaterNombre(c.tokens_entree, 0, langue)} input tokens, ${formaterNombre(c.tokens_sortie, 0, langue)} output`
-        : `${formaterNombre(c.tokens_entree, 0)} jetons en entrée, ${formaterNombre(c.tokens_sortie, 0)} en sortie`,
+      creerTraduire(langue)(
+        `${formaterNombre(c.tokens_entree, 0, langue)} jetons en entrée, ${formaterNombre(c.tokens_sortie, 0, langue)} en sortie`,
+        `${formaterNombre(c.tokens_entree, 0, langue)} input tokens, ${formaterNombre(c.tokens_sortie, 0, langue)} output`,
+      ),
     );
   }
   return parts.length > 0 ? parts.join(" · ") : null;

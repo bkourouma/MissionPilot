@@ -15,6 +15,7 @@
 import type { Langue } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { messageKpi } from "./kpi";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export * from "./kpi-pilotage-types";
 export * from "./kpi-pilotage-chemins";
@@ -69,7 +70,7 @@ export const MESSAGES_PILOTAGE_EN: Record<string, string> = {
 /** Message affiché pour une erreur du pilotage augmenté (message propre, sinon celui des KPI). */
 export function messagePilotage(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const propre = (langue !== "fr" ? MESSAGES_PILOTAGE_EN : MESSAGES_PILOTAGE)[e.code];
+    const propre = traduireValeurs(langue, MESSAGES_PILOTAGE, MESSAGES_PILOTAGE_EN)[e.code];
     if (propre) return propre;
   }
   return messageKpi(e, langue);

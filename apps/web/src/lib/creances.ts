@@ -2,7 +2,7 @@
  * Créances : balance âgée et relances (FIN-09). Logique pure, testée dans `creances.test.ts`.
  * Tranches, soldes et délais viennent de l'API (moteur) ; rien n'est recalculé ici.
  */
-import { DELAIS_RELANCE_DEPART, type Langue } from "@missionpilot/shared";
+import { DELAIS_RELANCE_DEPART, type Langue, creerTraduire } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import type { Devise } from "./format";
 import { dateValide } from "./periode";
@@ -29,8 +29,10 @@ export const TRANCHES_EN: Record<CleTranche, string> = {
 };
 
 export function libelleTranche(cle: CleTranche, langue: Langue = "fr"): string {
-  if (langue !== "fr") return TRANCHES_EN[cle];
-  return TRANCHES.find((t) => t.cle === cle)?.libelle ?? cle;
+  return creerTraduire(langue)(
+    TRANCHES.find((t) => t.cle === cle)?.libelle ?? cle,
+    TRANCHES_EN[cle],
+  );
 }
 
 export type ValeursBalance = Record<CleTranche | "total", number>;
@@ -107,9 +109,10 @@ export const NIVEAU_RELANCE_LIBELLES_EN: Record<number, string> = {
 };
 
 export const libelleNiveau = (n: number, langue: Langue = "fr") =>
-  langue !== "fr"
-    ? (NIVEAU_RELANCE_LIBELLES_EN[n] ?? `Level ${n} reminder`)
-    : (NIVEAU_RELANCE_LIBELLES[n] ?? `Relance de niveau ${n}`);
+  creerTraduire(langue)(
+    NIVEAU_RELANCE_LIBELLES[n] ?? `Relance de niveau ${n}`,
+    NIVEAU_RELANCE_LIBELLES_EN[n] ?? `Level ${n} reminder`,
+  );
 
 /** « J+7, J+15, J+30 ». */
 export function libelleDelais(delais: readonly number[]): string {
@@ -120,31 +123,35 @@ export const DELAIS_DEPART_TEXTE = DELAIS_RELANCE_DEPART.join(", ");
 
 /** « 7, 15, 30 » → [7, 15, 30] : 1 à 3 délais entiers de 1 à 365, strictement croissants. */
 export function lireDelais(texte: string, langue: Langue = "fr"): number[] | string {
-  const en = langue !== "fr";
   const morceaux = decouperListe(texte.replace(/j\s*\+?/gi, ""));
   if (morceaux.length === 0)
-    return en
-      ? "Enter at least one delay (e.g. 7, 15, 30)."
-      : "Saisissez au moins un délai (ex. 7, 15, 30).";
+    return creerTraduire(langue)(
+      "Saisissez au moins un délai (ex. 7, 15, 30).",
+      "Enter at least one delay (e.g. 7, 15, 30).",
+    );
   if (morceaux.length > 3)
-    return en
-      ? "Three delays at most (one per reminder level)."
-      : "Trois délais au plus (un par niveau de relance).";
+    return creerTraduire(langue)(
+      "Trois délais au plus (un par niveau de relance).",
+      "Three delays at most (one per reminder level).",
+    );
   const delais: number[] = [];
   for (const m of morceaux) {
     if (!/^\d+$/.test(m))
-      return en
-        ? "Delays in whole days, separated by commas."
-        : "Délais en jours entiers, séparés par des virgules.";
+      return creerTraduire(langue)(
+        "Délais en jours entiers, séparés par des virgules.",
+        "Delays in whole days, separated by commas.",
+      );
     const n = Number(m);
     if (n < 1 || n > 365)
-      return en
-        ? "Each delay ranges from 1 to 365 days after the due date."
-        : "Chaque délai va de 1 à 365 jours après l'échéance.";
+      return creerTraduire(langue)(
+        "Chaque délai va de 1 à 365 jours après l'échéance.",
+        "Each delay ranges from 1 to 365 days after the due date.",
+      );
     if (delais.length > 0 && n <= (delais[delais.length - 1] as number))
-      return en
-        ? "Strictly increasing delays (e.g. 7, 15, 30)."
-        : "Délais strictement croissants (ex. 7, 15, 30).";
+      return creerTraduire(langue)(
+        "Délais strictement croissants (ex. 7, 15, 30).",
+        "Strictly increasing delays (e.g. 7, 15, 30).",
+      );
     delais.push(n);
   }
   return delais;
@@ -190,7 +197,7 @@ export function validerRelanceManuelle(
     return {
       ok: false,
       erreurs: {
-        message: langue !== "fr" ? "1,000 characters at most." : "1 000 caractères au plus.",
+        message: creerTraduire(langue)("1 000 caractères au plus.", "1,000 characters at most."),
       },
     };
   return { ok: true, charge: { envoyer_email: s.envoyer_email, message: message || null } };
@@ -201,9 +208,10 @@ export function messageRelance(e: unknown, langue: Langue = "fr"): string | null
   if (!(e instanceof ErreurApi)) return null;
   if (e.code === "CONFLIT") return e.message;
   if (e.code === "RELANCE_DEJA_ENVOYEE")
-    return langue !== "fr"
-      ? "A reminder email has already been sent to the client today for this invoice. Untick the email option to record the reminder only, or try again tomorrow."
-      : "Un e-mail de relance est déjà parti chez le client aujourd'hui pour cette facture. Décochez l'envoi de l'e-mail pour enregistrer la relance seule, ou réessayez demain.";
+    return creerTraduire(langue)(
+      "Un e-mail de relance est déjà parti chez le client aujourd'hui pour cette facture. Décochez l'envoi de l'e-mail pour enregistrer la relance seule, ou réessayez demain.",
+      "A reminder email has already been sent to the client today for this invoice. Untick the email option to record the reminder only, or try again tomorrow.",
+    );
   if (e.code === "REQUETE_INVALIDE" && e.message !== "Données invalides.") return e.message;
   return null;
 }

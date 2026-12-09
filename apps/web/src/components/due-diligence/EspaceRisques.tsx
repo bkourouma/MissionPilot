@@ -290,7 +290,7 @@ function LigneSignal({
         </p>
       ) : null}
       {signal.reference_publique ? (
-        <p className="mp-texte-doux mp-texte-petit">{`${t("Référence publique", "Public reference")} : ${signal.reference_publique}`}</p>
+        <p className="mp-texte-doux mp-texte-petit">{`${t("Référence publique", "Public reference")}${t(" :", ":")} ${signal.reference_publique}`}</p>
       ) : null}
       {peutEcrire ? (
         <>

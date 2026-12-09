@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { aPermission, creerTraduire } from "@missionpilot/shared";
+import { aPermission, creerTraduire, flecheFin } from "@missionpilot/shared";
 import { BadgeStatut } from "../../../../components/ui/BadgeStatut";
 import { Carte } from "../../../../components/ui/Carte";
 import { EnteteDePage } from "../../../../components/ui/EnteteDePage";
@@ -104,7 +104,7 @@ export default async function PageCorrections({
                         </div>
                         <div>
                           <dt>{t("Valeur", "Value")}</dt>
-                          <dd>{`${formaterJours(k.ancienne_valeur, langue)} → ${formaterJours(k.nouvelle_valeur, langue)}`}</dd>
+                          <dd>{`${formaterJours(k.ancienne_valeur, langue)} ${flecheFin(langue)} ${formaterJours(k.nouvelle_valeur, langue)}`}</dd>
                         </div>
                         <div>
                           <dt>{t("Motif", "Reason")}</dt>

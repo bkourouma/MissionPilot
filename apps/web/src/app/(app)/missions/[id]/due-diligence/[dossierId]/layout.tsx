@@ -80,7 +80,7 @@ export default async function LayoutDossierDd({
           </BadgeStatut>
           <span className="mp-texte-doux mp-texte-petit">
             {t(
-              `${resumeOperation(d)} · montants en ${libelleDevise(d.devise)}`,
+              `${resumeOperation(d, langue)} · montants en ${libelleDevise(d.devise)}`,
               `${resumeOperation(d, langue)} · amounts in ${libelleDevise(d.devise)}`,
             )}
           </span>

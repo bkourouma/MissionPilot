@@ -1,6 +1,7 @@
 /** Modèle financier du plan : types du résultat du moteur, des versions et de la comparaison. */
 import type { Langue } from "@missionpilot/shared";
 import type { Devise } from "./format";
+import { creerTraduire } from "@missionpilot/shared";
 
 export type NomScenario = "base" | "optimiste" | "pessimiste";
 export const SCENARIOS: readonly NomScenario[] = ["base", "optimiste", "pessimiste"];
@@ -16,7 +17,7 @@ export const SCENARIO_LIBELLES_EN: Record<NomScenario, string> = {
   pessimiste: "Pessimistic",
 };
 export const libelleScenario = (s: NomScenario, langue: Langue = "fr") =>
-  (langue !== "fr" ? SCENARIO_LIBELLES_EN : SCENARIO_LIBELLES)[s];
+  creerTraduire(langue)(SCENARIO_LIBELLES[s], SCENARIO_LIBELLES_EN[s]);
 
 export interface CompteResultatPlan {
   chiffreAffaires: number;

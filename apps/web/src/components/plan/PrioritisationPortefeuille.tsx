@@ -244,7 +244,7 @@ export function PrioritisationPortefeuille({
           <h4 className="mp-plan__intertitre">{t("Proposition du moteur", "Engine proposal")}</h4>
           <p>
             {t(
-              `Score total ${formaterNombre(reponse.proposition.totaux.score)} · coût ${formaterMontantMineur(reponse.proposition.totaux.cout, devise)} · charge ${formaterNombre(reponse.proposition.totaux.charge)} j-h`,
+              `Score total ${formaterNombre(reponse.proposition.totaux.score, 2, langue)} · coût ${formaterMontantMineur(reponse.proposition.totaux.cout, devise, langue)} · charge ${formaterNombre(reponse.proposition.totaux.charge, 2, langue)} j-h`,
               `Total score ${formaterNombre(reponse.proposition.totaux.score, 2, langue)} · cost ${formaterMontantMineur(reponse.proposition.totaux.cout, devise, langue)} · workload ${formaterNombre(reponse.proposition.totaux.charge, 2, langue)} person-days`,
             )}
             {reponse.proposition.optimal

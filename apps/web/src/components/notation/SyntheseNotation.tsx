@@ -18,6 +18,7 @@ import { Alerte } from "../ui/Alerte";
 import { BadgeStatut } from "../ui/BadgeStatut";
 import { Calcule } from "../ui/Calcule";
 import { BadgeClasse } from "./BadgeClasse";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface SyntheseNotationProps {
   vue: VueVersionNotation;
@@ -134,9 +135,10 @@ export async function SyntheseNotation({
                 ? t("non notable", "not rated")
                 : formaterScore(s.score_calcule, langue)}{" "}
               (
-              {langue !== "fr"
-                ? pluriel(vue.ajustements.length, "reasoned adjustment", "reasoned adjustments")
-                : pluriel(vue.ajustements.length, "ajustement motivé", "ajustements motivés")}
+              {creerTraduire(langue)(
+                pluriel(vue.ajustements.length, "ajustement motivé", "ajustements motivés"),
+                pluriel(vue.ajustements.length, "reasoned adjustment", "reasoned adjustments"),
+              )}
               )
             </dd>
           </div>
@@ -145,13 +147,14 @@ export async function SyntheseNotation({
           <dt>{t("Questionnaire", "Questionnaire")}</dt>
           <dd>
             {titreQuestionnaire ?? t("Questionnaire de la mission", "Engagement questionnaire")} —{" "}
-            {langue !== "fr"
-              ? pluriel(vue.reponses_utilisees, "submitted answer used", "submitted answers used")
-              : pluriel(
-                  vue.reponses_utilisees,
-                  "réponse soumise utilisée",
-                  "réponses soumises utilisées",
-                )}
+            {creerTraduire(langue)(
+              pluriel(
+                vue.reponses_utilisees,
+                "réponse soumise utilisée",
+                "réponses soumises utilisées",
+              ),
+              pluriel(vue.reponses_utilisees, "submitted answer used", "submitted answers used"),
+            )}
           </dd>
         </div>
         <div>

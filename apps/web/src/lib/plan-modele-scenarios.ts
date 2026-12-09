@@ -1,5 +1,5 @@
 /** Modèle financier du plan : synthèse, scénarios et alertes. */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import {
   formaterMontantMineur,
   formaterNombre,
@@ -100,14 +100,15 @@ const LIBELLES_ECARTS: Record<keyof EcartsScenario, (v: string) => string> = {
 
 /** « croissance du chiffre d'affaires +5 pts ; marge brute +2 pts ; charges fixes −5 % ». */
 export function descriptionEcarts(e: EcartsScenario | undefined, langue: Langue = "fr"): string {
-  const table = langue !== "fr" ? LIBELLES_ECARTS_EN : LIBELLES_ECARTS;
+  const table = traduireValeurs(langue, LIBELLES_ECARTS, LIBELLES_ECARTS_EN);
   const parties = (Object.keys(LIBELLES_ECARTS) as (keyof EcartsScenario)[])
     .filter((k) => typeof e?.[k] === "number" && e[k] !== 0)
     .map((k) => table[k](formaterSigne(e?.[k] as number, langue)));
   return parties.length === 0
-    ? langue !== "fr"
-      ? "No deviation: identical to the base scenario."
-      : "Aucun écart : identique au scénario de base."
+    ? creerTraduire(langue)(
+        "Aucun écart : identique au scénario de base.",
+        "No deviation: identical to the base scenario.",
+      )
     : parties.join(" ; ");
 }
 
@@ -194,7 +195,7 @@ export const ALERTES_PLAN_EN: Record<CodeAlertePlan, { libelle: string; explicat
 };
 
 export const alertePlan = (code: CodeAlertePlan, langue: Langue = "fr") =>
-  (langue !== "fr" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code];
+  traduireValeurs(langue, ALERTES_PLAN, ALERTES_PLAN_EN)[code];
 
 export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
   critique: "Critical",
@@ -202,7 +203,7 @@ export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
 };
 
 export const libelleGravite = (g: AlertePlan["gravite"], langue: Langue = "fr") =>
-  (langue !== "fr" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
+  creerTraduire(langue)(GRAVITE_LIBELLES[g], GRAVITE_LIBELLES_EN[g]);
 
 export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
   critique: "Critique",
@@ -211,8 +212,8 @@ export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
 
 export function libelleAlerte(code: string, langue: Langue = "fr"): string {
   return (
-    (langue !== "fr" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code as CodeAlertePlan]?.libelle ??
-    (langue !== "fr" ? "Model alert" : "Alerte du modèle")
+    traduireValeurs(langue, ALERTES_PLAN, ALERTES_PLAN_EN)[code as CodeAlertePlan]?.libelle ??
+    creerTraduire(langue)("Alerte du modèle", "Model alert")
   );
 }
 
@@ -223,7 +224,7 @@ export function texteAlerte(a: AlertePlan, devise: Devise, langue: Langue = "fr"
     return `${graviteEn} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${formaterMontantMineur(a.montant, devise, langue)}, threshold ${formaterMontantMineur(a.seuil, devise, langue)}.`;
   }
   const gravite = GRAVITE_LIBELLES[a.gravite] ?? "Alerte";
-  return `${gravite} — ${libelleAlerte(a.code)} en ${a.exercice} (année ${a.annee}) : ${formaterMontantMineur(a.montant, devise)}, seuil ${formaterMontantMineur(a.seuil, devise)}.`;
+  return `${gravite} — ${libelleAlerte(a.code)} en ${a.exercice} (année ${a.annee}) : ${formaterMontantMineur(a.montant, devise, langue)}, seuil ${formaterMontantMineur(a.seuil, devise, langue)}.`;
 }
 
 /** Alertes de chaque scénario, base d'abord (les scénarios sans alerte sont omis). */
@@ -243,10 +244,10 @@ export function titreAlertesScenario(
 ): string {
   const n = alertes.length;
   const critique = alertes.some((a) => a.gravite === "critique");
-  if (langue !== "fr") {
-    return `${libelleScenario(scenario, langue)} scenario: ${n} alert${n > 1 ? "s" : ""}${critique ? ", including critical alerts" : ""}`;
-  }
-  return `Scénario ${libelleScenario(scenario).toLowerCase()} : ${n} alerte${n > 1 ? "s" : ""}${critique ? ", dont des alertes critiques" : ""}`;
+  return creerTraduire(langue)(
+    `Scénario ${libelleScenario(scenario, langue).toLowerCase()} : ${n} alerte${n > 1 ? "s" : ""}${critique ? ", dont des alertes critiques" : ""}`,
+    `${libelleScenario(scenario, langue)} scenario: ${n} alert${n > 1 ? "s" : ""}${critique ? ", including critical alerts" : ""}`,
+  );
 }
 
 /** Années de trésorerie négative d'un scénario (d'après ses alertes, pas d'un calcul). */

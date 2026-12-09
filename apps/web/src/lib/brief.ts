@@ -14,6 +14,7 @@ import {
   type FamilleComposeeBriefApi,
   type GraviteBriefApi,
   type Langue,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -87,7 +88,7 @@ const PRESENTATION_FAMILLE_EN: Record<FamilleBriefApi, PresentationFamille> = {
 export const presentationFamille = (
   f: FamilleBriefApi,
   langue: Langue = "fr",
-): PresentationFamille => (langue !== "fr" ? PRESENTATION_FAMILLE_EN : PRESENTATION_FAMILLE)[f];
+): PresentationFamille => traduireValeurs(langue, PRESENTATION_FAMILLE, PRESENTATION_FAMILLE_EN)[f];
 
 /** Texte de l'état vide du brief entier. */
 export const MESSAGE_BRIEF_VIDE = "Rien à signaler";
@@ -111,7 +112,7 @@ const LIBELLES_GRAVITE_BRIEF_EN: Record<GraviteBriefApi, string> = {
 };
 
 export const libelleGravite = (g: GraviteBriefApi, langue: Langue = "fr"): string =>
-  (langue !== "fr" ? LIBELLES_GRAVITE_BRIEF_EN : LIBELLES_GRAVITE_BRIEF)[g];
+  creerTraduire(langue)(LIBELLES_GRAVITE_BRIEF[g], LIBELLES_GRAVITE_BRIEF_EN[g]);
 
 /**
  * « Aujourd'hui », « Depuis 1 jour », « Depuis 12 jours ». Pour un brief rejoué à une date passée
@@ -328,7 +329,7 @@ export function libelleRejeuBrief(date?: string, langue: Langue = "fr"): string 
   const t = creerTraduire(langue);
   return date
     ? t(
-        `Brief du ${formaterDate(date)} (rejeu)`,
+        `Brief du ${formaterDate(date, "UTC", langue)} (rejeu)`,
         `Brief of ${formaterDate(date, "UTC", langue)} (replay)`,
       )
     : t("Brief du jour", "Today's brief");

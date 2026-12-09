@@ -23,6 +23,7 @@ import {
 import { chargerTaxonomies } from "../../../../../lib/due-diligence-serveur";
 import { obtenirLangue, obtenirT } from "../../../../../lib/i18n/serveur";
 import { exigerPermission } from "../../../../../lib/session";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -50,7 +51,7 @@ export default async function PageModelesSecteurDd({
 }) {
   const langue = await obtenirLangue();
   const t = await obtenirT();
-  const analyses = langue !== "fr" ? ANALYSES_MODELE_LIBELLES_EN : ANALYSES_MODELE_LIBELLES;
+  const analyses = traduireValeurs(langue, ANALYSES_MODELE_LIBELLES, ANALYSES_MODELE_LIBELLES_EN);
   const { utilisateur } = await exigerPermission("dd.lire");
   const droits = droitsDd(utilisateur.roles);
   const sp = await searchParams;

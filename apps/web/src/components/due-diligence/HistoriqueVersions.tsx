@@ -102,7 +102,7 @@ export function HistoriqueVersions({ type, id, secteurs, pays }: HistoriqueVersi
                   {formaterDateHeure(v.cree_le, undefined, langue)}
                 </p>
                 {v.motif ? (
-                  <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.motif}`}</p>
+                  <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.motif}`}</p>
                 ) : null}
                 {"gravite_indicative" in v ? (
                   <>

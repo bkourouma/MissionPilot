@@ -9,6 +9,8 @@ import {
   type Role,
   type StatutVersionNotation,
   type StrategieNotation,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { VALEUR_ABSENTE } from "./format";
 import type { ActionRevue, Classe, Evolution } from "./notation-types";
@@ -61,7 +63,7 @@ export function detailClasse(
   langue: Langue = "fr",
 ): { libelle: string; plage: string; tonalite: TonaliteNotation } {
   const base = CLASSES[classe];
-  return langue !== "fr" ? { ...base, ...CLASSES_EN[classe] } : base;
+  return traduireValeurs(langue, base, { ...base, ...CLASSES_EN[classe] });
 }
 
 export const LISTE_CLASSES: readonly Classe[] = ["A", "B", "C", "D", "E"];
@@ -71,9 +73,11 @@ export const estClasse = (v: unknown): v is Classe =>
 
 /** « Classe B — Avancé » ; « Non notable » sans classe. */
 export function libelleClasse(classe: Classe | null | undefined, langue: Langue = "fr"): string {
-  if (!estClasse(classe)) return langue !== "fr" ? "Not rated" : "Non notable";
-  if (langue !== "fr") return `Class ${classe} — ${CLASSES_EN[classe].libelle}`;
-  return `Classe ${classe} — ${CLASSES[classe].libelle}`;
+  if (!estClasse(classe)) return creerTraduire(langue)("Non notable", "Not rated");
+  return creerTraduire(langue)(
+    `Classe ${classe} — ${CLASSES[classe].libelle}`,
+    `Class ${classe} — ${CLASSES_EN[classe].libelle}`,
+  );
 }
 
 export const tonaliteClasse = (classe: Classe | null | undefined): TonaliteNotation =>
@@ -94,8 +98,10 @@ const STATUT_VERSION_EN: Record<string, string> = {
 };
 
 export function libelleStatutVersion(statut: string, langue: Langue = "fr"): string {
-  if (langue !== "fr") return STATUT_VERSION_EN[statut] ?? "Unknown status";
-  return (STATUT_VERSION_NOTATION_LIBELLES as Record<string, string>)[statut] ?? "Statut inconnu";
+  return creerTraduire(langue)(
+    (STATUT_VERSION_NOTATION_LIBELLES as Record<string, string>)[statut] ?? "Statut inconnu",
+    STATUT_VERSION_EN[statut] ?? "Unknown status",
+  );
 }
 
 export const tonaliteStatutVersion = (statut: string): TonaliteNotation =>
@@ -125,11 +131,11 @@ export const STRATEGIES_EN: Record<StrategieNotation, { libelle: string; aide: s
 
 /** Libellé et aide d'une stratégie dans la langue demandée. */
 export const detailStrategie = (s: StrategieNotation, langue: Langue = "fr") =>
-  langue !== "fr" ? STRATEGIES_EN[s] : STRATEGIES[s];
+  traduireValeurs(langue, STRATEGIES[s], STRATEGIES_EN[s]);
 
 export const libelleStrategie = (s: string, langue: Langue = "fr") =>
-  ((langue !== "fr" ? STRATEGIES_EN : STRATEGIES) as Record<string, { libelle: string }>)[s]
-    ?.libelle ?? (langue !== "fr" ? "Unknown strategy" : "Stratégie inconnue");
+  (traduireValeurs(langue, STRATEGIES, STRATEGIES_EN) as Record<string, { libelle: string }>)[s]
+    ?.libelle ?? creerTraduire(langue)("Stratégie inconnue", "Unknown strategy");
 
 const FAMILLES: Record<string, string> = {
   excellence: "Excellence opérationnelle",
@@ -143,8 +149,8 @@ const FAMILLES_EN: Record<string, string> = {
 
 /** Libellé d'une famille de dimensions ; le code brut si la grille du cabinet en a ajouté une. */
 export const libelleFamille = (code: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? FAMILLES_EN : FAMILLES)[code] ??
-  (code.trim() === "" ? (langue !== "fr" ? "No family" : "Sans famille") : code);
+  traduireValeurs(langue, FAMILLES, FAMILLES_EN)[code] ??
+  (code.trim() === "" ? creerTraduire(langue)("Sans famille", "No family") : code);
 
 export const EVOLUTIONS: Record<Evolution, string> = {
   hausse: "En hausse",
@@ -161,7 +167,7 @@ export const EVOLUTIONS_EN: Record<Evolution, string> = {
 };
 
 export const libelleEvolution = (e: string, langue: Langue = "fr") => {
-  const table = (langue !== "fr" ? EVOLUTIONS_EN : EVOLUTIONS) as Record<string, string>;
+  const table = traduireValeurs(langue, EVOLUTIONS, EVOLUTIONS_EN) as Record<string, string>;
   return table[e] ?? table.non_comparable;
 };
 
@@ -178,8 +184,8 @@ export const ACTIONS_REVUE_EN: Record<ActionRevue, string> = {
 };
 
 export const libelleActionRevue = (a: string, langue: Langue = "fr") =>
-  ((langue !== "fr" ? ACTIONS_REVUE_EN : ACTIONS_REVUE) as Record<string, string>)[a] ??
-  (langue !== "fr" ? "Review step" : "Étape de revue");
+  (traduireValeurs(langue, ACTIONS_REVUE, ACTIONS_REVUE_EN) as Record<string, string>)[a] ??
+  creerTraduire(langue)("Étape de revue", "Review step");
 
 const SECTEURS_EN: Record<string, string> = {
   agro_industrie: "Agribusiness",
@@ -191,7 +197,7 @@ const SECTEURS_EN: Record<string, string> = {
 
 /** Libellé d'un secteur de la grille générique dans la langue demandée. */
 export const libelleSecteurGenerique = (code: string, libelle: string, langue: Langue = "fr") =>
-  langue !== "fr" ? (SECTEURS_EN[code] ?? libelle) : libelle;
+  creerTraduire(langue)(libelle, SECTEURS_EN[code] ?? libelle);
 
 /** Libellé d'un secteur : celui de la liste fournie, sinon celui de la grille générique. */
 export function libelleSecteur(
@@ -199,7 +205,7 @@ export function libelleSecteur(
   secteurs: readonly { secteur: string; libelle?: string }[] = [],
   langue: Langue = "fr",
 ): string {
-  if (code === null) return langue !== "fr" ? "Default weightings" : "Pondérations par défaut";
+  if (code === null) return creerTraduire(langue)("Pondérations par défaut", "Default weightings");
   const s = secteurs.find((x) => x.secteur === code);
   const generique = SECTEURS_GRILLE_GENERIQUE.find((x) => x.code === code);
   if (s?.libelle) return generique ? libelleSecteurGenerique(code, s.libelle, langue) : s.libelle;
@@ -241,11 +247,13 @@ export function formaterCouverture(v: number | null | undefined, langue: Langue 
 /** Écart de classes fourni par l'API : 1 → « +1 classe », −2 → « −2 classes ». */
 export function formaterEcartClasses(v: number | null | undefined, langue: Langue = "fr"): string {
   if (!nombre(v)) return VALEUR_ABSENTE;
-  if (v === 0) return langue !== "fr" ? "Same class" : "Même classe";
+  if (v === 0) return creerTraduire(langue)("Même classe", "Same class");
   const n = Math.abs(v);
   const signe = v > 0 ? "+" : "−";
-  if (langue !== "fr") return `${signe}${n} ${n > 1 ? "classes" : "class"}`;
-  return `${signe}${n} classe${n > 1 ? "s" : ""}`;
+  return creerTraduire(langue)(
+    `${signe}${n} classe${n > 1 ? "s" : ""}`,
+    `${signe}${n} ${n > 1 ? "classes" : "class"}`,
+  );
 }
 
 /** « 1 réponse soumise », « 3 réponses soumises ». */

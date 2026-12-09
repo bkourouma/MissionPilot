@@ -10,6 +10,7 @@ import {
   type Langue,
   type Role,
   type RoleClient,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { FORMAT_EMAIL, type Resultat } from "./saisie";
@@ -122,7 +123,7 @@ export function optionsRolesPortail(langue: Langue = "fr") {
   return ROLES_CLIENT.map((r) => ({
     valeur: r,
     libelle: libelleRole(r, langue),
-    aide: (langue !== "fr" ? ROLE_PORTAIL_DESCRIPTIONS_EN : ROLE_PORTAIL_DESCRIPTIONS)[r],
+    aide: creerTraduire(langue)(ROLE_PORTAIL_DESCRIPTIONS[r], ROLE_PORTAIL_DESCRIPTIONS_EN[r]),
   }));
 }
 
@@ -160,9 +161,10 @@ export function statutUtilisateurPortail(
       libelle: creerTraduire(langue)("Statut inconnu", "Unknown status"),
       tonalite: "neutre",
     };
-  return langue !== "fr"
-    ? { ...base, libelle: STATUT_UTILISATEUR_PORTAIL_EN[statut as StatutUtilisateurPortail] }
-    : base;
+  return traduireValeurs(langue, base, {
+    ...base,
+    libelle: STATUT_UTILISATEUR_PORTAIL_EN[statut as StatutUtilisateurPortail],
+  });
 }
 
 // --- Invitation ------------------------------------------------------------------------------

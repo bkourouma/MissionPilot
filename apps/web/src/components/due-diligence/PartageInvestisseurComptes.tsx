@@ -62,7 +62,7 @@ export function PartageInvestisseurComptes({
                 {c.invite_le ? (
                   <span className="mp-texte-doux mp-texte-petit">
                     {t(
-                      `Invité le ${formaterDate(c.invite_le)}`,
+                      `Invité le ${formaterDate(c.invite_le, "UTC", langue)}`,
                       `Invited on ${formaterDate(c.invite_le, "UTC", langue)}`,
                     )}
                   </span>

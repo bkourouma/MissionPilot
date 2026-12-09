@@ -1,7 +1,7 @@
 import type { CorrectionOcr } from "@missionpilot/shared";
 import { formaterMontantMineur, type Devise } from "../../lib/format";
 import { libellePosteEtat } from "../../lib/codes-lisibles";
-import { LOCALES_INTL } from "@missionpilot/shared";
+import { LOCALES_INTL, creerTraduire } from "@missionpilot/shared";
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { decrireConfusionsOcr } from "../../lib/ingestion";
 import { Carte } from "../ui/Carte";
@@ -29,7 +29,7 @@ export const MENTION_CORRECTION_NON_APPLIQUEE_EN =
 export async function CorrectionsOcr({ corrections, devise = null }: CorrectionsOcrProps) {
   if (!corrections || corrections.length === 0) return null;
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const t = creerTraduire(langue);
   const mention = t(MENTION_CORRECTION_NON_APPLIQUEE, MENTION_CORRECTION_NON_APPLIQUEE_EN);
   return (
     <Carte titre={t("Corrections proposées", "Proposed corrections")}>

@@ -10,6 +10,7 @@
 import type { Langue } from "@missionpilot/shared";
 import type { NomScenario, ResultatScenarios } from "./plan-modele";
 import { exercicesTresorerieNegative, libelleScenario, SCENARIOS } from "./plan-modele";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface PointTresorerie {
   exercice: number;
@@ -138,7 +139,7 @@ export const TRAITS_EN: Record<NomScenario, string> = {
 };
 
 export const libelleTrait = (s: NomScenario, langue: Langue = "fr") =>
-  (langue !== "fr" ? TRAITS_EN : TRAITS)[s];
+  creerTraduire(langue)(TRAITS[s], TRAITS_EN[s]);
 
 export function descriptionGraphique(
   r: Pick<ResultatScenarios, NomScenario>,

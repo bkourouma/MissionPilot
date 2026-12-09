@@ -124,7 +124,7 @@ export default async function PageNoteDd({
           >
             <div className="mp-dd-pile">
               <p>
-                <strong>{`${t("Recommandation", "Recommendation")} : ${libelleRecommandation(n.contenu.recommandation, langue)}`}</strong>
+                <strong>{`${t("Recommandation", "Recommendation")}${t(" :", ":")} ${libelleRecommandation(n.contenu.recommandation, langue)}`}</strong>
               </p>
               <p className="mp-dd-texte">{n.contenu.synthese}</p>
               {n.contenu.conditions.length > 0 ? (
@@ -137,7 +137,7 @@ export default async function PageNoteDd({
               {n.contenu.soumise_le ? (
                 <p className="mp-texte-doux mp-texte-petit">
                   {t(
-                    `Soumise le ${formaterDateHeure(n.contenu.soumise_le)}`,
+                    `Soumise le ${formaterDateHeure(n.contenu.soumise_le, undefined, langue)}`,
                     `Submitted on ${formaterDateHeure(n.contenu.soumise_le, undefined, langue)}`,
                   )}
                 </p>
@@ -171,7 +171,7 @@ export default async function PageNoteDd({
                   ? base.marche.dimensionnements.map((d) => (
                       <p key={`${d.methode}-${d.libelle}`} className="mp-texte-petit">
                         {t(
-                          `${d.libelle} : ${formaterMontantMineur(d.resultat.bas, devise)} à ${formaterMontantMineur(d.resultat.haut, devise)} (central ${formaterMontantMineur(d.resultat.base, devise)})`,
+                          `${d.libelle} : ${formaterMontantMineur(d.resultat.bas, devise, langue)} à ${formaterMontantMineur(d.resultat.haut, devise, langue)} (central ${formaterMontantMineur(d.resultat.base, devise, langue)})`,
                           `${d.libelle}: ${formaterMontantMineur(d.resultat.bas, devise, langue)} to ${formaterMontantMineur(d.resultat.haut, devise, langue)} (base ${formaterMontantMineur(d.resultat.base, devise, langue)})`,
                         )}
                       </p>
@@ -209,7 +209,7 @@ export default async function PageNoteDd({
                     </span>
                   </span>
                   {v.motif ? (
-                    <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.motif}`}</p>
+                    <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.motif}`}</p>
                   ) : null}
                 </li>
               ))}
@@ -231,7 +231,7 @@ export default async function PageNoteDd({
                       {formaterDateHeure(v.valide_le, undefined, langue)}
                     </p>
                     {v.motif ? (
-                      <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.motif}`}</p>
+                      <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.motif}`}</p>
                     ) : null}
                   </li>
                 ))}

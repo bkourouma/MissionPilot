@@ -37,6 +37,7 @@ import {
   type StatutSignataireApi,
   type TypeDocument,
   type VerificationChaineApi,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi, messageErreur } from "./api";
@@ -89,7 +90,7 @@ export const LIMITE_LISTE_SIGNATURES = PLAFONDS_SIGNATURES.listeLimiteMax;
 /** Avertissement fixe de la signature simulée, dans la langue demandée. */
 export const AVERTISSEMENT_SIGNATURE_SIMULEE_EN = "Simulated signature: no legal value";
 export const avertissementSignatureSimulee = (langue: Langue = "fr") =>
-  langue !== "fr" ? AVERTISSEMENT_SIGNATURE_SIMULEE_EN : AVERTISSEMENT_SIGNATURE_SIMULEE;
+  creerTraduire(langue)(AVERTISSEMENT_SIGNATURE_SIMULEE, AVERTISSEMENT_SIGNATURE_SIMULEE_EN);
 
 const LIBELLES_OBJET_SIGNATURE_EN: Record<ObjetSignature, string> = {
   lettre_mission: "Engagement letter",
@@ -143,7 +144,7 @@ const libelleDe = (
   tableEn: Record<string, string>,
   cle: string | null | undefined,
   langue: Langue,
-): string => (cle ? (langue !== "fr" ? tableEn : table)[cle] : undefined) ?? "—";
+): string => (cle ? traduireValeurs(langue, table, tableEn)[cle] : undefined) ?? "—";
 
 export const libelleObjetSignature = (o: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(LIBELLES_OBJET_SIGNATURE, LIBELLES_OBJET_SIGNATURE_EN, o, langue);
@@ -193,7 +194,7 @@ export function avancement(
   d: { signataires_signes: number; signataires_total: number },
   langue: Langue = "fr",
 ): string {
-  return `${d.signataires_signes} ${langue !== "fr" ? "of" : "sur"} ${d.signataires_total}`;
+  return `${d.signataires_signes} ${creerTraduire(langue)("sur", "of")} ${d.signataires_total}`;
 }
 
 /** Avancement en toutes lettres pour lecteur d'écran : « 1 signature sur 2 ». */
@@ -205,9 +206,10 @@ export function avancementAccessible(
   langue: Langue = "fr",
 ): string {
   const n = d.signataires_signes;
-  return langue !== "fr"
-    ? `${n} signature${n > 1 ? "s" : ""} out of ${d.signataires_total}`
-    : `${n} signature${n > 1 ? "s" : ""} sur ${d.signataires_total}`;
+  return creerTraduire(langue)(
+    `${n} signature${n > 1 ? "s" : ""} sur ${d.signataires_total}`,
+    `${n} signature${n > 1 ? "s" : ""} out of ${d.signataires_total}`,
+  );
 }
 
 /** Échéance affichée : « JJ/MM/AAAA » ; une demande en brouillon n'en a pas encore. */
@@ -217,9 +219,7 @@ export function libelleEcheance(
 ): string {
   return expireLe
     ? dateCourte(expireLe, langue)
-    : langue !== "fr"
-      ? "Set when sent"
-      : "Fixée à l'envoi";
+    : creerTraduire(langue)("Fixée à l'envoi", "Set when sent");
 }
 
 // --- Documents et signataires proposés -------------------------------------------------------
@@ -266,7 +266,7 @@ export function libelleDocumentSignable(
   d: Pick<VersionDocument, "nom" | "version">,
   langue: Langue = "fr",
 ): string {
-  return `${d.nom} (${langue !== "fr" ? "version" : "version"} ${d.version})`;
+  return `${d.nom} (${creerTraduire(langue)("version", "version")} ${d.version})`;
 }
 
 /** Un signataire proposé dans le formulaire : une personne et sa partie. */
@@ -555,8 +555,11 @@ export function grouperFrise(
   langue: Langue = "fr",
 ): EtapeFrise[] {
   const t = creerTraduire(langue);
-  const authentifications =
-    langue !== "fr" ? LIBELLES_AUTHENTIFICATION_EN : LIBELLES_AUTHENTIFICATION;
+  const authentifications = traduireValeurs(
+    langue,
+    LIBELLES_AUTHENTIFICATION,
+    LIBELLES_AUTHENTIFICATION_EN,
+  );
   const triees = [...preuves].sort((a, b) => a.rang - b.rang);
   const etapes: EtapeFrise[] = [];
   for (let i = 0; i < triees.length; i++) {
@@ -623,7 +626,7 @@ export function libelleVerification(
     };
   }
   const cause =
-    (langue !== "fr" ? LIBELLES_CAUSE_CHAINE_INVALIDE_EN : LIBELLES_CAUSE_CHAINE_INVALIDE)[
+    traduireValeurs(langue, LIBELLES_CAUSE_CHAINE_INVALIDE, LIBELLES_CAUSE_CHAINE_INVALIDE_EN)[
       v.cause
     ] ?? t("Chaîne incohérente", "Inconsistent chain");
   const causeMin = `${cause.charAt(0).toLowerCase()}${cause.slice(1)}`;

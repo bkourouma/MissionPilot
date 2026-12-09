@@ -157,8 +157,8 @@ export default async function PageSuivi({ params }: { params: Promise<{ id: stri
           {s.en_attente > 0 ? (
             <p className="mp-texte-doux">
               {t(
-                `${formaterJours(s.en_attente)} saisis attendent une validation : ils ne comptent pas encore dans le réalisé.`,
-                `${formaterJours(s.en_attente, "en")} entered are awaiting approval: they do not count in the actual yet.`,
+                `${formaterJours(s.en_attente, langue)} saisis attendent une validation : ils ne comptent pas encore dans le réalisé.`,
+                `${formaterJours(s.en_attente, langue)} entered are awaiting approval: they do not count in the actual yet.`,
               )}
             </p>
           ) : null}

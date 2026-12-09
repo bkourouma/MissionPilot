@@ -76,7 +76,7 @@ function Noeud({ n, c }: { n: NoeudArbre; c: ContexteArbre }) {
         <span className="mp-dd-meta" id={idMeta}>
           <BadgeVerdict etat={etat} />
           <BadgeStatut tonalite="neutre" sansIcone>
-            {`${t("Indication du moteur", "Engine indication")} : ${L.VERDICT[noeud.indication.indication].toLowerCase()}`}
+            {`${t("Indication du moteur", "Engine indication")}${t(" :", ":")} ${L.VERDICT[noeud.indication.indication].toLowerCase()}`}
           </BadgeStatut>
           <BadgeLecture lecture={lectureMinimale(noeud.liens)} />
           <span className="mp-texte-doux mp-texte-petit">

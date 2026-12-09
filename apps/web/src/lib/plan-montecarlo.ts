@@ -143,7 +143,7 @@ export const MENTION_INDICATIVE_EN =
   "of the financial model, with distributions you choose. It changes neither the plan nor the " +
   "model version, and does not replace the consultant's judgment.";
 export const mentionIndicative = (langue: Langue = "fr") =>
-  langue !== "fr" ? MENTION_INDICATIVE_EN : MENTION_INDICATIVE;
+  creerTraduire(langue)(MENTION_INDICATIVE, MENTION_INDICATIVE_EN);
 
 export const LIBELLE_TYPE_LOI: Record<TypeLoiMonteCarlo, string> = {
   uniforme: "Uniforme",
@@ -156,7 +156,7 @@ export const LIBELLE_TYPE_LOI_EN: Record<TypeLoiMonteCarlo, string> = {
   normale: "Truncated normal",
 };
 export const libelleTypeLoi = (t: TypeLoiMonteCarlo, langue: Langue = "fr") =>
-  (langue !== "fr" ? LIBELLE_TYPE_LOI_EN : LIBELLE_TYPE_LOI)[t];
+  creerTraduire(langue)(LIBELLE_TYPE_LOI[t], LIBELLE_TYPE_LOI_EN[t]);
 
 export const CIBLE_MONTE_CARLO_LIBELLES_EN: Record<CibleMonteCarlo, string> = {
   croissanceChiffreAffaires: "Revenue growth",
@@ -166,7 +166,7 @@ export const CIBLE_MONTE_CARLO_LIBELLES_EN: Record<CibleMonteCarlo, string> = {
   delaiClientsJours: "Client payment terms",
 };
 export const libelleCible = (c: CibleMonteCarlo, langue: Langue = "fr") =>
-  (langue !== "fr" ? CIBLE_MONTE_CARLO_LIBELLES_EN : CIBLE_MONTE_CARLO_LIBELLES)[c];
+  creerTraduire(langue)(CIBLE_MONTE_CARLO_LIBELLES[c], CIBLE_MONTE_CARLO_LIBELLES_EN[c]);
 
 export const CENTILES = [
   ["p5", "5 %"],
@@ -190,7 +190,7 @@ export const libelleCentile = (
   cle: (typeof CENTILES)[number][0],
   libelleFr: string,
   langue: Langue = "fr",
-) => (langue !== "fr" ? CENTILES_EN[cle] : libelleFr);
+) => creerTraduire(langue)(libelleFr, CENTILES_EN[cle]);
 export type CleCentile = (typeof CENTILES)[number][0];
 
 /** Unité d'un paramètre de loi, pour l'aide à la saisie. */
@@ -414,14 +414,14 @@ export function validerSimulation(
   const graine = graineTexte === "" ? null : entier(graineTexte, 0, GRAINE_MONTE_CARLO_MAX);
   if (graineTexte !== "" && graine === null) {
     erreurs.graine = t(
-      `Entier de 0 à ${formaterNombre(GRAINE_MONTE_CARLO_MAX, 0)}, ou laisser vide.`,
+      `Entier de 0 à ${formaterNombre(GRAINE_MONTE_CARLO_MAX, 0, langue)}, ou laisser vide.`,
       `Whole number from 0 to ${formaterNombre(GRAINE_MONTE_CARLO_MAX, 0, langue)}, or leave empty.`,
     );
   }
   const tirages = entier(s.tirages, TIRAGES_MONTE_CARLO_MIN, TIRAGES_MONTE_CARLO_MAX);
   if (tirages === null) {
     erreurs.tirages = t(
-      `Entier de ${TIRAGES_MONTE_CARLO_MIN} à ${formaterNombre(TIRAGES_MONTE_CARLO_MAX, 0)}.`,
+      `Entier de ${TIRAGES_MONTE_CARLO_MIN} à ${formaterNombre(TIRAGES_MONTE_CARLO_MAX, 0, langue)}.`,
       `Whole number from ${TIRAGES_MONTE_CARLO_MIN} to ${formaterNombre(TIRAGES_MONTE_CARLO_MAX, 0, langue)}.`,
     );
   }
@@ -543,7 +543,7 @@ export const LIBELLE_SIGNE_EN: Record<BarreHistogramme["signe"], string> = {
   mixte: "class straddling zero",
 };
 export const libelleSigne = (s: BarreHistogramme["signe"], langue: Langue = "fr") =>
-  (langue !== "fr" ? LIBELLE_SIGNE_EN : LIBELLE_SIGNE)[s];
+  creerTraduire(langue)(LIBELLE_SIGNE[s], LIBELLE_SIGNE_EN[s]);
 
 /** Lignes du tableau équivalent à l'histogramme (une par classe). */
 export function lignesHistogramme(h: HistogrammeVan, devise: Devise, langue: Langue = "fr") {
@@ -561,19 +561,15 @@ export function descriptionHistogramme(
   devise: Devise,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") {
-    return (
-      `Distribution of the net present value over ${formaterNombre(r.tiragesValides, 0, langue)} valid draws, ` +
+  return creerTraduire(langue)(
+    `Répartition de la valeur actuelle nette sur ${formaterNombre(r.tiragesValides, 0, langue)} tirages valides, ` +
+      `de ${formaterMontantMineur(r.van.minimum, devise, langue)} à ${formaterMontantMineur(r.van.maximum, devise, langue)}, ` +
+      `médiane ${formaterMontantMineur(r.van.percentiles.p50, devise, langue)}. ` +
+      `Probabilité d'une VAN négative : ${formaterProbabilite(r.probabiliteVanNegative, langue)}.`,
+    `Distribution of the net present value over ${formaterNombre(r.tiragesValides, 0, langue)} valid draws, ` +
       `from ${formaterMontantMineur(r.van.minimum, devise, langue)} to ${formaterMontantMineur(r.van.maximum, devise, langue)}, ` +
       `median ${formaterMontantMineur(r.van.percentiles.p50, devise, langue)}. ` +
-      `Probability of a negative NPV: ${formaterProbabilite(r.probabiliteVanNegative, langue)}.`
-    );
-  }
-  return (
-    `Répartition de la valeur actuelle nette sur ${formaterNombre(r.tiragesValides, 0)} tirages valides, ` +
-    `de ${formaterMontantMineur(r.van.minimum, devise)} à ${formaterMontantMineur(r.van.maximum, devise)}, ` +
-    `médiane ${formaterMontantMineur(r.van.percentiles.p50, devise)}. ` +
-    `Probabilité d'une VAN négative : ${formaterProbabilite(r.probabiliteVanNegative)}.`
+      `Probability of a negative NPV: ${formaterProbabilite(r.probabiliteVanNegative, langue)}.`,
   );
 }
 
@@ -586,7 +582,7 @@ export const formaterProbabilite = (p: number, langue: Langue = "fr") =>
 export function lignesTensionParAnnee(r: ResultatMonteCarlo, langue: Langue = "fr") {
   return r.probabiliteTensionParAnnee.map((p, i) => ({
     cle: String(i + 1),
-    annee: `${langue !== "fr" ? "Year" : "Année"} ${i + 1}`,
+    annee: `${creerTraduire(langue)("Année", "Year")} ${i + 1}`,
     probabilite: p,
   }));
 }

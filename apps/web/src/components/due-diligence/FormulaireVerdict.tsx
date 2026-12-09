@@ -110,7 +110,7 @@ export function FormulaireVerdict({
         titreErreur={t("Verdict refusé", "Verdict refused")}
       />
       <p className="mp-dd-texte">
-        <strong>{`${t("Indication du moteur", "Engine indication")} : ${L.VERDICT[indication.indication].toLowerCase()}. `}</strong>
+        <strong>{`${t("Indication du moteur", "Engine indication")}${t(" :", ":")} ${L.VERDICT[indication.indication].toLowerCase()}. `}</strong>
         {libelleRaisonVerdict(indication.raison, langue)}
       </p>
       <Select

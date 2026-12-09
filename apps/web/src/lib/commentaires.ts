@@ -13,6 +13,7 @@ import {
   TAILLE_COMMENTAIRE_MAX,
   type Langue,
   type TypeEntiteCollaboration,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { Resultat } from "./saisie";
@@ -64,13 +65,10 @@ export function secondesRestantes(modifiableJusquAu: string, maintenant: number)
 /** « Modifiable encore 12 min » / « … 45 s » ; null une fois la fenêtre close. */
 export function libelleDelaiModification(secondes: number, langue: Langue = "fr"): string | null {
   if (secondes <= 0) return null;
-  if (langue !== "fr") {
-    return secondes < 60
-      ? `Editable for ${secondes} s more`
-      : `Editable for ${Math.ceil(secondes / 60)} min more`;
-  }
-  if (secondes < 60) return `Modifiable encore ${secondes} s`;
-  return `Modifiable encore ${Math.ceil(secondes / 60)} min`;
+  const t = creerTraduire(langue);
+  if (secondes < 60) return t(`Modifiable encore ${secondes} s`, `Editable for ${secondes} s more`);
+  const minutes = Math.ceil(secondes / 60);
+  return t(`Modifiable encore ${minutes} min`, `Editable for ${minutes} min more`);
 }
 
 export interface ActionsCommentaire {
@@ -108,30 +106,33 @@ export function validerTexteCommentaire(
   texte: string,
   langue: Langue = "fr",
 ): Resultat<string, "texte"> {
-  const en = langue !== "fr";
   const t = texte.trim();
   if (t === "") {
     return {
       ok: false,
-      erreurs: { texte: en ? "Write your comment." : "Écrivez votre commentaire." },
+      erreurs: {
+        texte: creerTraduire(langue)("Écrivez votre commentaire.", "Write your comment."),
+      },
     };
   }
   if (t.length > TAILLE_COMMENTAIRE_MAX)
     return {
       ok: false,
       erreurs: {
-        texte: en
-          ? `${TAILLE_COMMENTAIRE_MAX.toLocaleString(LOCALES_INTL[langue])} characters at most.`
-          : `${TAILLE_COMMENTAIRE_MAX.toLocaleString("fr-FR")} caractères au plus.`,
+        texte: creerTraduire(langue)(
+          `${TAILLE_COMMENTAIRE_MAX.toLocaleString("fr-FR")} caractères au plus.`,
+          `${TAILLE_COMMENTAIRE_MAX.toLocaleString(LOCALES_INTL[langue])} characters at most.`,
+        ),
       },
     };
   if (CONTROLES.test(t))
     return {
       ok: false,
       erreurs: {
-        texte: en
-          ? "The text contains a character that is not allowed."
-          : "Le texte contient un caractère non autorisé.",
+        texte: creerTraduire(langue)(
+          "Le texte contient un caractère non autorisé.",
+          "The text contains a character that is not allowed.",
+        ),
       },
     };
   return { ok: true, charge: t };
@@ -139,21 +140,23 @@ export function validerTexteCommentaire(
 
 /** Message d'erreur propre aux commentaires (fenêtre dépassée, commentaire figé). */
 export function messageCommentaire(e: unknown, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
   if (e instanceof ErreurApi) {
     if (e.code === "DELAI_MODIFICATION_DEPASSE")
-      return en
-        ? `The ${DELAI_MODIFICATION_COMMENTAIRE_MINUTES}-minute window has passed: this comment can no longer be edited.`
-        : `Le délai de ${DELAI_MODIFICATION_COMMENTAIRE_MINUTES} minutes est dépassé : ce commentaire ne peut plus être modifié.`;
+      return creerTraduire(langue)(
+        `Le délai de ${DELAI_MODIFICATION_COMMENTAIRE_MINUTES} minutes est dépassé : ce commentaire ne peut plus être modifié.`,
+        `The ${DELAI_MODIFICATION_COMMENTAIRE_MINUTES}-minute window has passed: this comment can no longer be edited.`,
+      );
     if (e.code === "COMMENTAIRE_FIGE") {
-      return en
-        ? "This comment can no longer be edited."
-        : "Ce commentaire ne peut plus être modifié.";
+      return creerTraduire(langue)(
+        "Ce commentaire ne peut plus être modifié.",
+        "This comment can no longer be edited.",
+      );
     }
     if (e.statut === 404) {
-      return en
-        ? "This comment or the commented item is no longer accessible."
-        : "Ce commentaire ou l'élément commenté n'est plus accessible.";
+      return creerTraduire(langue)(
+        "Ce commentaire ou l'élément commenté n'est plus accessible.",
+        "This comment or the commented item is no longer accessible.",
+      );
     }
   }
   return messageErreur(e, langue);

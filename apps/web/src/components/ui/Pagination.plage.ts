@@ -1,5 +1,6 @@
 /** Aide pure de `Pagination` : la plage d'éléments affichée (« 21–40 sur 134 »). */
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface PlageAffichee {
   /** Premier élément affiché (numéroté à partir de 1). */
@@ -36,5 +37,5 @@ export function libellePlage(plage: PlageAffichee, langue: Langue): string {
   const fin = nombre.format(plage.fin);
   const total = nombre.format(plage.total);
   const portee = plage.debut === plage.fin ? debut : `${debut}–${fin}`;
-  return `${portee} ${langue !== "fr" ? "of" : "sur"} ${total}`;
+  return `${portee} ${creerTraduire(langue)("sur", "of")} ${total}`;
 }

@@ -1,5 +1,5 @@
 /** Sous-module de `questionnaires.ts` : messages d'erreur et anomalies. */
-import { type Langue } from "@missionpilot/shared";
+import { type Langue, creerTraduire } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { type Anomalie } from "./questionnaires-definition";
 import { DELAI_RELANCE_HEURES } from "./questionnaires-types";
@@ -38,10 +38,10 @@ export function anomaliesDepuisErreur(e: unknown, langue: Langue = "fr"): Anomal
     anomalies.push({
       code: "FORME_INVALIDE",
       chemin: "",
-      message:
-        langue !== "fr"
-          ? "Part of the definition was rejected by the server: check the required fields and the lengths."
-          : "Une partie de la définition a été refusée par le serveur : vérifiez les champs obligatoires et les longueurs.",
+      message: creerTraduire(langue)(
+        "Une partie de la définition a été refusée par le serveur : vérifiez les champs obligatoires et les longueurs.",
+        "Part of the definition was rejected by the server: check the required fields and the lengths.",
+      ),
     });
   }
   return anomalies.length > 0 ? anomalies : null;
@@ -52,20 +52,20 @@ export function messageQuestionnaire(e: unknown, langue: Langue = "fr"): string 
   if (!(e instanceof ErreurApi)) return null;
   const anomalies = anomaliesDepuisErreur(e, langue);
   if (anomalies) {
-    if (langue !== "fr") {
-      return anomalies.length === 1
+    return creerTraduire(langue)(
+      anomalies.length === 1
+        ? "La définition comporte une anomalie : corrigez-la puis enregistrez de nouveau."
+        : `La définition comporte ${anomalies.length} anomalies : corrigez-les puis enregistrez de nouveau.`,
+      anomalies.length === 1
         ? "The definition contains an issue: fix it, then save again."
-        : `The definition contains ${anomalies.length} issues: fix them, then save again.`;
-    }
-    return anomalies.length === 1
-      ? "La définition comporte une anomalie : corrigez-la puis enregistrez de nouveau."
-      : `La définition comporte ${anomalies.length} anomalies : corrigez-les puis enregistrez de nouveau.`;
+        : `The definition contains ${anomalies.length} issues: fix them, then save again.`,
+    );
   }
   if (e.statut === 404) {
-    if (langue !== "fr") {
-      return "Questionnaire not found: it was removed, or you no longer have access to it.";
-    }
-    return "Questionnaire introuvable : il a été retiré, ou vous n'y avez plus accès.";
+    return creerTraduire(langue)(
+      "Questionnaire introuvable : il a été retiré, ou vous n'y avez plus accès.",
+      "Questionnaire not found: it was removed, or you no longer have access to it.",
+    );
   }
   // 409 (version figée, envoi clos, mission clôturée, brouillon existant, code déjà pris) et
   // 400 métier (répondant invalide) : le message de l'API est en français et précis.

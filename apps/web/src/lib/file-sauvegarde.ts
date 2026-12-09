@@ -10,6 +10,7 @@
  */
 import type { Langue } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Sous-ensemble de `localStorage`, injectable pour les tests. */
 export interface Stockage {
@@ -139,4 +140,4 @@ export const MESSAGE_SYNCHRO_EN: Record<EtatSynchro, string> = {
 };
 
 export const messageSynchro = (e: EtatSynchro, langue: Langue = "fr") =>
-  (langue !== "fr" ? MESSAGE_SYNCHRO_EN : MESSAGE_SYNCHRO)[e];
+  creerTraduire(langue)(MESSAGE_SYNCHRO[e], MESSAGE_SYNCHRO_EN[e]);

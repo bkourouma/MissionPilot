@@ -1,5 +1,5 @@
 /** Sous-module de `questionnaires-definition.ts` : conditions d'affichage. */
-import { type Langue, type ValeurConditionAffichage } from "@missionpilot/shared";
+import { type Langue, type ValeurConditionAffichage, creerTraduire } from "@missionpilot/shared";
 import { formaterDate, formaterNombre } from "./format";
 import { tronquer } from "./questionnaires-definition-utilitaires";
 import {
@@ -274,9 +274,9 @@ export function decrireValeur(
   }
   if (typeof v === "boolean") return v ? "Oui" : "Non";
   if (q?.type === "date" && typeof v === "string")
-    return v === "" ? "(date à choisir)" : formaterDate(v);
+    return v === "" ? "(date à choisir)" : formaterDate(v, undefined, langue);
   if (typeof v === "number")
-    return `${formaterNombre(v, 4)}${q?.type === "numerique" && q.unite ? `${ESPACE_INSECABLE}${q.unite}` : ""}`;
+    return `${formaterNombre(v, 4, langue)}${q?.type === "numerique" && q.unite ? `${ESPACE_INSECABLE}${q.unite}` : ""}`;
   return v === "" ? "(valeur à saisir)" : v;
 }
 
@@ -286,7 +286,6 @@ export function decrireCondition(
   questions: ReadonlyMap<string, Question>,
   langue: Langue = "fr",
 ): string {
-  const en = langue !== "fr";
   switch (c.op) {
     case "et":
     case "ou": {
@@ -294,15 +293,19 @@ export function decrireCondition(
         const t = decrireCondition(s, questions, langue);
         return estComparaison(s) ? t : `(${t})`;
       });
-      return parties.join(c.op === "et" ? (en ? " and " : " et ") : en ? " or " : " ou ");
+      return parties.join(
+        c.op === "et"
+          ? creerTraduire(langue)(" et ", " and ")
+          : creerTraduire(langue)(" ou ", " or "),
+      );
     }
     case "non":
-      return `${en ? "not" : "non"} (${decrireCondition(c.condition, questions, langue)})`;
+      return `${creerTraduire(langue)("non", "not")} (${decrireCondition(c.condition, questions, langue)})`;
     default: {
       const q = questions.get(c.question);
       const nom = q
         ? `« ${tronquer(q.libelle.trim() || q.id)} »`
-        : `« ${c.question} » ${en ? "(unknown question)" : "(question inconnue)"}`;
+        : `« ${c.question} » ${creerTraduire(langue)("(question inconnue)", "(unknown question)")}`;
       const op = libelleOperateur(c.op, q, langue);
       if (c.op === "vide") return `${nom} ${op}`;
       if (c.op === "dans")

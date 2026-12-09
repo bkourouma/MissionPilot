@@ -13,6 +13,7 @@ import {
   type Langue,
   type StatutDemandeSalle,
   type StatutPieceSalle,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi } from "./api";
@@ -107,9 +108,10 @@ export function statutPiece(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return langue !== "fr"
-    ? { ...base, libelle: STATUT_PIECE_PORTAIL_EN[statut as StatutPieceSalle] ?? base.libelle }
-    : base;
+  return traduireValeurs(langue, base, {
+    ...base,
+    libelle: STATUT_PIECE_PORTAIL_EN[statut as StatutPieceSalle] ?? base.libelle,
+  });
 }
 
 /** Le client peut-il déposer sur cette pièce ? (demande ouverte, pièce non acceptée) */

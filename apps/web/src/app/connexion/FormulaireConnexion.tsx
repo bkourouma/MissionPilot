@@ -21,14 +21,16 @@ import {
   type EtatConnexion,
   type EvenementConnexion,
 } from "../../lib/double-authentification";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Message affiché pour une erreur de l'API ; l'API fournit déjà des messages traduits. */
 function messageErreur(e: unknown, langue: Langue): string {
   if (!(e instanceof ErreurApi)) return messageErreurLangue(e, langue);
   if (e.code === "REQUETE_INVALIDE")
-    return langue !== "fr"
-      ? "Check the email address and password you entered."
-      : "Vérifiez l'adresse e-mail et le mot de passe saisis.";
+    return creerTraduire(langue)(
+      "Vérifiez l'adresse e-mail et le mot de passe saisis.",
+      "Check the email address and password you entered.",
+    );
   return messageErreurLangue(e, langue);
 }
 

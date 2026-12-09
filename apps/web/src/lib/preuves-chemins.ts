@@ -1,4 +1,5 @@
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Chemins d'API et liens des écrans du registre des preuves. */
 
@@ -44,22 +45,25 @@ export const hrefContradictions = (missionId: string) => `${base(missionId)}/con
 
 /** Sous-pages de l'onglet « Preuves » (l'onglet actif est celui dont le href est le plus long). */
 export function sousPagesPreuves(missionId: string, langue: Langue = "fr") {
-  const en = langue !== "fr";
   return [
-    { id: "registre", libelle: en ? "Register" : "Registre", href: base(missionId) },
+    {
+      id: "registre",
+      libelle: creerTraduire(langue)("Registre", "Register"),
+      href: base(missionId),
+    },
     {
       id: "assertions",
-      libelle: en ? "Assertions" : "Assertions",
+      libelle: creerTraduire(langue)("Assertions", "Assertions"),
       href: hrefAssertions(missionId),
     },
     {
       id: "triangulation",
-      libelle: en ? "Triangulation" : "Triangulation",
+      libelle: creerTraduire(langue)("Triangulation", "Triangulation"),
       href: hrefTriangulation(missionId),
     },
     {
       id: "contradictions",
-      libelle: en ? "Contradictions" : "Contradictions",
+      libelle: creerTraduire(langue)("Contradictions", "Contradictions"),
       href: hrefContradictions(missionId),
     },
   ] as const;

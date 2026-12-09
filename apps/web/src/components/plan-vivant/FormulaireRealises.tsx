@@ -22,6 +22,7 @@ import { Champ } from "../ui/Champ";
 import { ZoneTexte } from "../ui/ZoneTexte";
 import { useRafraichir } from "../formulaires/useRafraichir";
 import { useLangue, useT } from "../i18n/FournisseurLangue";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface FormulaireRealisesProps {
   planId: string;
@@ -122,9 +123,10 @@ function FormulaireTrimestre({
         v.corps,
       );
       setConfirmation(
-        langue !== "fr"
-          ? `${libTrimestre} saved (version ${r.version}).`
-          : `${libTrimestre} enregistré (version ${r.version}).`,
+        creerTraduire(langue)(
+          `${libTrimestre} enregistré (version ${r.version}).`,
+          `${libTrimestre} saved (version ${r.version}).`,
+        ),
       );
       rafraichir();
     } catch (err) {

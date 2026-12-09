@@ -5,6 +5,7 @@ import {
   type Langue,
   type Permission,
   type Role,
+  creerTraduire,
 } from "@missionpilot/shared";
 import type { NomIcone } from "../components/ui/Icone";
 import { CHEMIN_PORTAIL, CHEMIN_SECURITE_PORTAIL } from "./portail-routes";
@@ -157,7 +158,7 @@ export function libelleEntreePortail(
   entree: Pick<EntreePortail, "id" | "libelle">,
   langue: Langue = "fr",
 ): string {
-  return langue !== "fr" ? (LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle) : entree.libelle;
+  return creerTraduire(langue)(entree.libelle, LIBELLES_PORTAIL_EN[entree.id] ?? entree.libelle);
 }
 
 function rolesConnus(roles: readonly string[]): Role[] {

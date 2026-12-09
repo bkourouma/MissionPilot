@@ -12,6 +12,7 @@ import {
   type Role,
   type StatutDemandeSalle,
   type StatutPieceSalle,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi } from "./api";
@@ -157,15 +158,15 @@ const PALIER_RELANCE_EN: Record<PalierRelanceSalle, string> = {
 /** Libellé et tonalité d'un statut de demande, dans la langue demandée. */
 export function statutDemande(s: StatutDemandeSalle, langue: Langue = "fr"): Libelle {
   const base = STATUT_DEMANDE[s];
-  return langue !== "fr" ? { ...base, libelle: STATUT_DEMANDE_EN[s] } : base;
+  return traduireValeurs(langue, base, { ...base, libelle: STATUT_DEMANDE_EN[s] });
 }
 /** Libellé et tonalité d'un statut de pièce, dans la langue demandée. */
 export function statutPiece(s: StatutPieceSalle, langue: Langue = "fr"): Libelle {
   const base = STATUT_PIECE[s];
-  return langue !== "fr" ? { ...base, libelle: STATUT_PIECE_EN[s] } : base;
+  return traduireValeurs(langue, base, { ...base, libelle: STATUT_PIECE_EN[s] });
 }
 export const libellePalierRelance = (p: PalierRelanceSalle, langue: Langue = "fr") =>
-  (langue !== "fr" ? PALIER_RELANCE_EN : PALIER_RELANCE)[p];
+  creerTraduire(langue)(PALIER_RELANCE[p], PALIER_RELANCE_EN[p]);
 
 export const cheminSalle = (missionId: string) =>
   `/api/missions/${encodeURIComponent(missionId)}/salle`;
@@ -282,7 +283,7 @@ export const MESSAGE_ACCEPTATION_PAR_DEPOSANT =
 export const MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN =
   "You uploaded this file: another team member (or a partner) must accept it. You can reject it.";
 export const messageAcceptationParDeposant = (langue: Langue = "fr") =>
-  langue !== "fr" ? MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN : MESSAGE_ACCEPTATION_PAR_DEPOSANT;
+  creerTraduire(langue)(MESSAGE_ACCEPTATION_PAR_DEPOSANT, MESSAGE_ACCEPTATION_PAR_DEPOSANT_EN);
 
 /**
  * Un dépôt non retenu (ni accepté, ni versé au dossier) dont le fichier est encore là peut être
@@ -358,18 +359,19 @@ export function avancement(s: SynthesePieces, langue: Langue = "fr"): string {
 
 /** Détail court : « 2 à examiner · 1 rejetée · 4 attendues ». */
 export function detailAvancement(s: SynthesePieces, langue: Langue = "fr"): string {
-  const en = langue !== "fr";
   const morceaux = [
-    s.recue > 0 ? (en ? `${s.recue} to review` : `${s.recue} à examiner`) : null,
+    s.recue > 0 ? creerTraduire(langue)(`${s.recue} à examiner`, `${s.recue} to review`) : null,
     s.rejetee > 0
-      ? en
-        ? `${s.rejetee} rejected`
-        : `${s.rejetee} rejetée${s.rejetee > 1 ? "s" : ""}`
+      ? creerTraduire(langue)(
+          `${s.rejetee} rejetée${s.rejetee > 1 ? "s" : ""}`,
+          `${s.rejetee} rejected`,
+        )
       : null,
     s.demandee > 0
-      ? en
-        ? `${s.demandee} awaited`
-        : `${s.demandee} attendue${s.demandee > 1 ? "s" : ""}`
+      ? creerTraduire(langue)(
+          `${s.demandee} attendue${s.demandee > 1 ? "s" : ""}`,
+          `${s.demandee} awaited`,
+        )
       : null,
   ].filter((x): x is string => x !== null);
   return morceaux.join(" · ");

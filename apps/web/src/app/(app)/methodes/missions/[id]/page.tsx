@@ -21,7 +21,7 @@ import { chargerServeur } from "../../../../../lib/api-serveur";
 import { formaterDate } from "../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../lib/i18n/serveur";
 import { estIdentifiant } from "../../../../../lib/identifiant";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import {
   hrefMissionMethode,
   texteSourcesDossier,
@@ -241,9 +241,10 @@ export default async function PageMethodeMission({ params }: { params: Promise<{
               {(m.historique ?? []).map((h) => (
                 <li key={h.id}>
                   {formaterDate(h.cree_le, undefined, langue)} —{" "}
-                  {(langue !== "fr" ? EVENEMENTS_EN : EVENEMENTS)[
-                    h.evenement as keyof typeof EVENEMENTS
-                  ] ?? h.evenement}{" "}
+                  {creerTraduire(langue)(
+                    EVENEMENTS[h.evenement as keyof typeof EVENEMENTS],
+                    EVENEMENTS_EN[h.evenement as keyof typeof EVENEMENTS],
+                  ) ?? h.evenement}{" "}
                   ({t("version", "version")} {h.version})
                   {h.cree_par_nom ? t(` par ${h.cree_par_nom}`, ` by ${h.cree_par_nom}`) : ""}
                   {h.motif ? ` : ${h.motif}` : ""}

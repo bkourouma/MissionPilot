@@ -5,6 +5,7 @@
  * coûteuse pour le navigateur d'un téléphone). Logique pure, testée dans `ia-diff.test.ts`.
  */
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 export type NatureSegment = "egal" | "ajout" | "retrait";
 
@@ -126,11 +127,12 @@ export function libelleResumeDiff(segments: readonly SegmentDiff[], langue: Lang
   const changementEspaces = segments.some((s) => s.nature !== "egal");
   if (ajouts === 0 && retraits === 0) {
     if (changementEspaces) {
-      return en
-        ? "Only spaces or line breaks change."
-        : "Seuls des espaces ou des retours à la ligne changent.";
+      return creerTraduire(langue)(
+        "Seuls des espaces ou des retours à la ligne changent.",
+        "Only spaces or line breaks change.",
+      );
     }
-    return en ? "Identical text." : "Texte identique.";
+    return creerTraduire(langue)("Texte identique.", "Identical text.");
   }
   const parties: string[] = [];
   if (en) {

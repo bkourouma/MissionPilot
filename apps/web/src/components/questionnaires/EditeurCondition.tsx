@@ -26,6 +26,7 @@ import { Champ } from "../ui/Champ";
 import { Icone } from "../ui/Icone";
 import { Select } from "../ui/Select";
 import { ChampNombre } from "./ChampNombre";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Nombre maximal d'éléments d'une combinaison (schéma partagé). */
 const ELEMENTS_MAX = 20;
@@ -111,7 +112,7 @@ export function EditeurCondition({
           value={forme}
           options={FORMES.map((f) => ({
             valeur: f.valeur,
-            libelle: langue !== "fr" ? f.en : f.libelle,
+            libelle: creerTraduire(langue)(f.libelle, f.en),
             desactivee: f.valeur !== "comparaison" && f.valeur !== forme && !combinaisonOk,
           }))}
           onChange={(e) => changerForme(e.target.value as Forme)}
@@ -158,7 +159,7 @@ export function EditeurCondition({
           <Icone nom="info" taille={16} />
           <span>
             {t(
-              `Résumé : affichée si ${decrireCondition(condition, questions)}.`,
+              `Résumé : affichée si ${decrireCondition(condition, questions, langue)}.`,
               `Summary: displayed if ${decrireCondition(condition, questions, langue)}.`,
             )}
           </span>
@@ -321,7 +322,7 @@ function valeursProposees(
   if (q?.type === "likert") {
     return q.libelles.map((l, i) => ({
       valeur: String(i + 1),
-      libelle: `${i + 1} — ${l || (langue !== "fr" ? "(no label)" : "(sans libellé)")}`,
+      libelle: `${i + 1} — ${l || creerTraduire(langue)("(sans libellé)", "(no label)")}`,
     }));
   }
   if (q?.type === "choix_unique" || q?.type === "choix_multiple") {

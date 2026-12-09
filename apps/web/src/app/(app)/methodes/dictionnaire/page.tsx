@@ -1,6 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { TAXONOMIE_LIBELLES, TAXONOMIES, type Taxonomie } from "@missionpilot/shared";
+import {
+  TAXONOMIE_LIBELLES,
+  TAXONOMIES,
+  type Taxonomie,
+  creerTraduire,
+} from "@missionpilot/shared";
 import { FormulaireFacteur } from "../../../../components/methodes/DictionnaireComiteFormulaires";
 import { FormulaireModificationFacteur } from "../../../../components/methodes/FormulaireModificationFacteur";
 import { BadgeStatut } from "../../../../components/ui/BadgeStatut";
@@ -98,7 +103,7 @@ export default async function PageDictionnaire({
                 <div className="mp-liste-lignes__texte">
                   <strong>{x.libelle}</strong>
                   <span className="mp-texte-doux mp-texte-petit">
-                    {x.code} · {(langue !== "fr" ? TYPES_EN : TYPES)[x.type]} ·{" "}
+                    {x.code} · {creerTraduire(langue)(TYPES[x.type], TYPES_EN[x.type])} ·{" "}
                     {t("porté par", "carried by")}{" "}
                     {x.porte_par === "dossier"
                       ? t("le dossier client", "the client file")

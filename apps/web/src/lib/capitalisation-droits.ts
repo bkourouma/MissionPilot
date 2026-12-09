@@ -1,4 +1,10 @@
-import { aPermission, type Langue, type Permission, type Role } from "@missionpilot/shared";
+import {
+  aPermission,
+  type Langue,
+  type Permission,
+  type Role,
+  traduireValeurs,
+} from "@missionpilot/shared";
 
 /** Sous-pages de la rubrique « Connaissances » et droits d'affichage. */
 
@@ -83,7 +89,7 @@ export function sousPagesConnaissances(
   return SOUS_PAGES_CONNAISSANCES.filter(
     (p) => aPermission(roles, p.permission) && (!p.aussi || aPermission(roles, p.aussi)),
   ).map((p) =>
-    langue !== "fr" ? { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle } : p,
+    traduireValeurs(langue, p, { ...p, libelle: LIBELLES_SOUS_PAGES_EN[p.id] ?? p.libelle }),
   );
 }
 

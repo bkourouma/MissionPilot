@@ -1,12 +1,20 @@
 #!/usr/bin/env node
 /**
- * Extracteur des textes à traduire de apps/web/src (ADR-015).
+ * Extracteur des textes à traduire de apps/web/src et packages/shared/src (ADR-015).
  *
  * Parse l'AST (compilateur `typescript`, sans type-checker) des .ts/.tsx hors tests et .d.ts, et
  * relève les paires (fr, en) de :
  *   - `t("fr", "en")` : appel de l'identifiant exact `t` à 2 arguments (`useT()` / `obtenirT()`
  *     renvoient `t`) ; `foo.t(...)` et `t` à un autre nombre d'arguments sont ignorés ;
- *   - `<T fr="…" en="…" />` (attributs chaîne, `{"…"}` ou gabarits).
+ *   - `creerTraduire(l)("fr", "en")`, et `tr("fr", "en")` pour un raccourci local
+ *     `const tr = creerTraduire(l)` ;
+ *   - `traduireValeurs(l, FR, EN)` : deux valeurs de même forme (tables de libellés, listes) ;
+ *   - `<T fr="…" en="…" />` (attributs chaîne, `{"…"}` ou gabarits) ;
+ *   - les objets qui portent leurs deux versions côte à côte : `{ libelle: "…", libelleEn: "…" }`,
+ *     `{ fr: "…", en: "…" }`.
+ * Les deux versions sont appariées par leur forme : ternaires et `??` / `||` branche à branche ;
+ * références à des tables (`LIB`, `LIB[k]`, `LIB.a`, constantes du fichier ou importées en relatif
+ * ou depuis `@missionpilot/shared`) clé à clé et indice à indice.
  * Les gabarits `${expr}` deviennent `{0}`, `{1}`… dans l'ordre du français ; l'anglais est
  * ré-indexé sur la même expression côté français (réordonnancement géré).
  *
@@ -22,6 +30,7 @@ const path = require("node:path");
 const ts = require("typescript");
 
 const TAILLE_DECOUPAGE_DEFAUT = 350;
+const DOSSIERS_SOURCE = ["apps/web/src", "packages/shared/src"];
 const LONGUEUR_SOURCE_MAX = 160;
 
 /* ------------------------------------------------------------------ analyse d'un fichier --- */
@@ -126,61 +135,397 @@ function segmentsAttribut(attr, sf) {
   return null;
 }
 
+/* ------------------------------------------------------- résolution des tables (ADR-015) --- */
+
+const PROFONDEUR_MAX = 8;
+const cacheFichiers = new Map();
+
+function lireSource(chemin) {
+  if (cacheFichiers.has(chemin)) return cacheFichiers.get(chemin);
+  let sf = null;
+  try {
+    const texte = fs.readFileSync(chemin, "utf8");
+    sf = ts.createSourceFile(
+      chemin,
+      texte,
+      ts.ScriptTarget.Latest,
+      true,
+      /\.(tsx|jsx)$/.test(chemin) ? ts.ScriptKind.TSX : ts.ScriptKind.TS,
+    );
+  } catch {
+    sf = null;
+  }
+  cacheFichiers.set(chemin, sf);
+  return sf;
+}
+
+/** Spécificateur d'import → fichier absolu (relatif, ou `@missionpilot/shared`), ou null. */
+function resoudreModule(specif, depuis, racine) {
+  let base;
+  if (specif === "@missionpilot/shared") base = path.join(racine, "packages/shared/src/index");
+  else if (specif.startsWith(".")) base = path.resolve(path.dirname(depuis), specif);
+  else return null;
+  for (const c of [base, `${base}.ts`, `${base}.tsx`, path.join(base, "index.ts")]) {
+    if (/\.(ts|tsx)$/.test(c) && fs.existsSync(c)) return c;
+  }
+  return null;
+}
+
+/** Déballe parenthèses, `as`, `satisfies`, `!`. */
+function deballer(n) {
+  let x = n;
+  for (;;) {
+    if (ts.isParenthesizedExpression(x) || ts.isAsExpression(x) || ts.isNonNullExpression(x)) {
+      x = x.expression;
+    } else if (ts.isSatisfiesExpression && ts.isSatisfiesExpression(x)) x = x.expression;
+    else if (ts.isTypeAssertionExpression(x)) x = x.expression;
+    else return x;
+  }
+}
+
+function initialiseurConst(st, nom) {
+  if (!ts.isVariableStatement(st) || !(st.declarationList.flags & ts.NodeFlags.Const)) return null;
+  for (const d of st.declarationList.declarations) {
+    if (ts.isIdentifier(d.name) && d.name.text === nom && d.initializer) return d.initializer;
+  }
+  return null;
+}
+
+/** Export `nom` d'un fichier : initialiseur de `export const`, ré-exports suivis. */
+function exporteDe(chemin, nom, racine, profondeur) {
+  if (profondeur > PROFONDEUR_MAX) return null;
+  const sf = lireSource(chemin);
+  if (!sf) return null;
+  for (const st of sf.statements) {
+    const init = initialiseurConst(st, nom);
+    if (init) return init;
+  }
+  for (const st of sf.statements) {
+    if (!ts.isExportDeclaration(st)) continue;
+    const specif = st.moduleSpecifier && ts.isStringLiteral(st.moduleSpecifier) ? st.moduleSpecifier.text : null;
+    if (!st.exportClause) {
+      const cible = specif && resoudreModule(specif, chemin, racine);
+      const r = cible && exporteDe(cible, nom, racine, profondeur + 1);
+      if (r) return r;
+    } else if (ts.isNamedExports(st.exportClause)) {
+      for (const e of st.exportClause.elements) {
+        if (e.name.text !== nom) continue;
+        const source = (e.propertyName ?? e.name).text;
+        if (specif) {
+          const cible = resoudreModule(specif, chemin, racine);
+          return cible ? exporteDe(cible, source, racine, profondeur + 1) : null;
+        }
+        return resoudreNom(sf, source, sf, racine, profondeur + 1);
+      }
+    }
+  }
+  return null;
+}
+
+/**
+ * Identifiant `nom` vu depuis `site` : const de la portée lexicale (bloc englobant, puis fichier),
+ * sinon import nommé. Un paramètre de fonction du même nom masque tout (non résoluble).
+ */
+function resoudreNom(site, nom, sf, racine, profondeur) {
+  if (profondeur > PROFONDEUR_MAX) return null;
+  for (let n = site; n; n = n.parent) {
+    if (ts.isFunctionLike(n) && n.parameters) {
+      for (const p of n.parameters) if (ts.isIdentifier(p.name) && p.name.text === nom) return null;
+    }
+    const instructions = ts.isBlock(n) || ts.isSourceFile(n) || ts.isModuleBlock(n) ? n.statements : null;
+    if (instructions) {
+      for (const st of instructions) {
+        const init = initialiseurConst(st, nom);
+        if (init) return init;
+      }
+    }
+  }
+  for (const st of sf.statements) {
+    if (!ts.isImportDeclaration(st) || !st.importClause || !ts.isStringLiteral(st.moduleSpecifier)) continue;
+    const nb = st.importClause.namedBindings;
+    if (!nb || !ts.isNamedImports(nb)) continue;
+    for (const e of nb.elements) {
+      if (e.name.text !== nom) continue;
+      const cible = resoudreModule(st.moduleSpecifier.text, sf.fileName, racine);
+      return cible ? exporteDe(cible, (e.propertyName ?? e.name).text, racine, profondeur + 1) : null;
+    }
+  }
+  return null;
+}
+
+function nomPropriete(nom) {
+  if (ts.isIdentifier(nom) || ts.isStringLiteral(nom) || ts.isNumericLiteral(nom)) return nom.text;
+  if (ts.isComputedPropertyName(nom) && ts.isStringLiteral(nom.expression)) return nom.expression.text;
+  return null;
+}
+
+/** Valeur d'une référence (identifiant, `X.a`, `X["a"]`) → noeud littéral, ou null. */
+function valeurDe(n, racine, profondeur) {
+  const x = deballer(n);
+  if (profondeur > PROFONDEUR_MAX) return null;
+  if (ts.isIdentifier(x)) {
+    const init = resoudreNom(x, x.text, x.getSourceFile(), racine, profondeur + 1);
+    return init ? valeurDe(init, racine, profondeur + 1) : null;
+  }
+  if (ts.isPropertyAccessExpression(x) || (ts.isElementAccessExpression(x) && ts.isStringLiteral(deballer(x.argumentExpression)))) {
+    const objet = valeurDe(x.expression, racine, profondeur + 1);
+    if (!objet || !ts.isObjectLiteralExpression(objet)) return null;
+    const cle = ts.isPropertyAccessExpression(x) ? x.name.text : deballer(x.argumentExpression).text;
+    const v = proprietes(objet, racine, profondeur + 1).get(cle);
+    return v ? valeurDe(v, racine, profondeur + 1) : null;
+  }
+  return x;
+}
+
+/** Propriétés d'un objet littéral (décompositions `...X` résolues), clé → noeud valeur. */
+function proprietes(objet, racine, profondeur) {
+  const sortie = new Map();
+  if (profondeur > PROFONDEUR_MAX) return sortie;
+  for (const p of objet.properties) {
+    if (ts.isPropertyAssignment(p)) {
+      const cle = nomPropriete(p.name);
+      if (cle !== null) sortie.set(cle, p.initializer);
+    } else if (ts.isShorthandPropertyAssignment(p)) {
+      sortie.set(p.name.text, p.name);
+    } else if (ts.isSpreadAssignment(p)) {
+      const v = valeurDe(p.expression, racine, profondeur + 1);
+      if (v && ts.isObjectLiteralExpression(v))
+        for (const [k, val] of proprietes(v, racine, profondeur + 1)) sortie.set(k, val);
+    }
+  }
+  return sortie;
+}
+
+/**
+ * Apparie une expression française et sa version anglaise de même forme ; ajoute les paires (fr, en)
+ * trouvées à `acc`. Texte statique ou gabarit : une paire. Ternaires et `??` / `||` : branche à
+ * branche. Références à des tables (`LIB`, `LIB[k]`, `LIB.a`, imports compris) : clé à clé, indice à
+ * indice. Retourne le nombre de feuilles non appariées.
+ */
+function apparier(frN, enN, acc, racine, profondeur = 0, dansTable = false) {
+  if (profondeur > PROFONDEUR_MAX) return 1;
+  const fr = deballer(frN);
+  const en = deballer(enN);
+  const segFr = segmentsDe(fr, fr.getSourceFile());
+  const segEn = segmentsDe(en, en.getSourceFile());
+  if (segFr && segEn) {
+    const g = gabarits(segFr, segEn);
+    if (!g) return 1;
+    if (!(dansTable && g.fr === g.en)) acc.push(g);
+    return 0;
+  }
+  if (ts.isConditionalExpression(fr) && ts.isConditionalExpression(en)) {
+    return (
+      apparier(fr.whenTrue, en.whenTrue, acc, racine, profondeur + 1, dansTable) +
+      apparier(fr.whenFalse, en.whenFalse, acc, racine, profondeur + 1, dansTable)
+    );
+  }
+  const OU = [ts.SyntaxKind.QuestionQuestionToken, ts.SyntaxKind.BarBarToken];
+  if (
+    ts.isBinaryExpression(fr) &&
+    ts.isBinaryExpression(en) &&
+    fr.operatorToken.kind === en.operatorToken.kind &&
+    OU.includes(fr.operatorToken.kind)
+  ) {
+    return (
+      apparier(fr.left, en.left, acc, racine, profondeur + 1, dansTable) +
+      apparier(fr.right, en.right, acc, racine, profondeur + 1, dansTable)
+    );
+  }
+  // Table indexée par une clé dynamique : toutes les valeurs, clé à clé.
+  const tableDe = (x) =>
+    ts.isElementAccessExpression(x) && !ts.isStringLiteral(deballer(x.argumentExpression))
+      ? valeurDe(x.expression, racine, profondeur + 1)
+      : null;
+  if (ts.isElementAccessExpression(fr) && ts.isElementAccessExpression(en)) {
+    const tFr = tableDe(fr);
+    const tEn = tableDe(en);
+    if (tFr && tEn) return apparierValeurs(tFr, tEn, acc, racine, profondeur + 1);
+  }
+  const vFr = valeurDe(fr, racine, profondeur + 1);
+  const vEn = valeurDe(en, racine, profondeur + 1);
+  if (!vFr || !vEn) return 1;
+  if (vFr === fr && vEn === en) return apparierValeurs(fr, en, acc, racine, profondeur + 1, dansTable);
+  return apparier(vFr, vEn, acc, racine, profondeur + 1, dansTable);
+}
+
+/** Objets clé à clé, tableaux indice à indice ; nombres et booléens ignorés. */
+function apparierValeurs(fr, en, acc, racine, profondeur, dansTable = true) {
+  if (ts.isObjectLiteralExpression(fr) && ts.isObjectLiteralExpression(en)) {
+    const pFr = proprietes(fr, racine, profondeur + 1);
+    let echecs = 0;
+    for (const [cle, valeur] of proprietes(en, racine, profondeur + 1)) {
+      const f = pFr.get(cle);
+      if (f) echecs += apparierFeuille(f, valeur, acc, racine, profondeur + 1);
+    }
+    return echecs;
+  }
+  if (ts.isArrayLiteralExpression(fr) && ts.isArrayLiteralExpression(en)) {
+    let echecs = 0;
+    en.elements.forEach((e, i) => {
+      const f = fr.elements[i];
+      if (f) echecs += apparierFeuille(f, e, acc, racine, profondeur + 1);
+    });
+    return echecs;
+  }
+  if (!dansTable) return 1;
+  return estScalaire(fr) && estScalaire(en) ? 0 : 1;
+}
+
+function estScalaire(n) {
+  const x = deballer(n);
+  return (
+    ts.isNumericLiteral(x) ||
+    x.kind === ts.SyntaxKind.TrueKeyword ||
+    x.kind === ts.SyntaxKind.FalseKeyword ||
+    x.kind === ts.SyntaxKind.NullKeyword ||
+    (ts.isPrefixUnaryExpression(x) && ts.isNumericLiteral(x.operand))
+  );
+}
+
+function apparierFeuille(f, e, acc, racine, profondeur) {
+  if (estScalaire(f) && estScalaire(e)) return 0;
+  // Fonctions de libellé (`(n) => …`) : hors catalogue statique, ignorées sans échec.
+  if (ts.isArrowFunction(deballer(f)) || ts.isFunctionExpression(deballer(f))) return 0;
+  return apparier(f, e, acc, racine, profondeur, true);
+}
+
+/** Nom local d'un raccourci `const tr = creerTraduire(...)` (appels `tr(fr, en)` extraits). */
+function estAppelCreerTraduire(n) {
+  return n && ts.isCallExpression(n) && ts.isIdentifier(n.expression) && n.expression.text === "creerTraduire";
+}
+
+/**
+ * Branches (fr, en) d'un appel de traduction : `t(fr, en)`, `tr(fr, en)` (raccourci local de
+ * `creerTraduire`), `creerTraduire(l)(fr, en)`, `traduireValeurs(l, fr, en)`. null sinon.
+ */
+function branchesAppel(noeud, raccourcis) {
+  const c = noeud.expression;
+  const n = noeud.arguments.length;
+  if (ts.isIdentifier(c) && (c.text === "t" || raccourcis.has(c.text)) && n === 2) return noeud.arguments;
+  if (estAppelCreerTraduire(c) && n === 2) return noeud.arguments;
+  if (ts.isIdentifier(c) && c.text === "traduireValeurs" && (n === 3 || n === 4))
+    return [noeud.arguments[1], noeud.arguments[2]];
+  return null;
+}
+
 /**
  * @returns {{ paires: {fr:string,en:string,motif:boolean,ligne:number}[],
  *   nonExtractibles: {fichier:string,ligne:number,source:string}[],
  *   accolades: {fichier:string,ligne:number,fr:string,en:string}[], appels: number }}
+ *
+ * `racine` : racine du dépôt, pour suivre les imports des tables (relatifs, `@missionpilot/shared`).
  */
-function extraireDeSource(texte, cheminFichier) {
+function extraireDeSource(texte, cheminFichier, racine = path.resolve(__dirname, "..")) {
   const tsx = /\.(tsx|jsx)$/.test(cheminFichier);
+  const absolu = path.resolve(racine, cheminFichier);
   const sf = ts.createSourceFile(
-    cheminFichier,
+    absolu,
     texte,
     ts.ScriptTarget.Latest,
-    false,
+    true,
     tsx ? ts.ScriptKind.TSX : ts.ScriptKind.TS,
   );
   const resultat = { paires: [], nonExtractibles: [], accolades: [], appels: 0 };
 
   const ligneDe = (n) => sf.getLineAndCharacterOfPosition(n.getStart(sf)).line + 1;
 
-  function traiter(noeud, segFr, segEn) {
-    const ligne = ligneDe(noeud);
-    const g = segFr && segEn ? gabarits(segFr, segEn) : null;
-    if (!g) {
-      resultat.nonExtractibles.push({
-        fichier: cheminFichier,
-        ligne,
-        source: tronquer(noeud.getText(sf)),
-      });
-      return;
-    }
+  function ajouter(g, ligne) {
     resultat.paires.push({ fr: g.fr, en: g.en, motif: g.motif, ligne });
     if (aAccoladeLitterale(g.fr, g.motif) || aAccoladeLitterale(g.en, g.motif)) {
       resultat.accolades.push({ fichier: cheminFichier, ligne, fr: g.fr, en: g.en });
     }
   }
 
+  function nonExtractible(noeud) {
+    resultat.nonExtractibles.push({
+      fichier: cheminFichier,
+      ligne: ligneDe(noeud),
+      source: tronquer(noeud.getText(sf)),
+    });
+  }
+
+  /** Appel ou balise : apparie (fr, en) ; non extractible si aucune paire n'en sort. */
+  function traiter(noeud, fr, en) {
+    if (!fr || !en) return nonExtractible(noeud);
+    const acc = [];
+    const echecs = apparier(fr, en, acc, racine);
+    if (acc.length === 0 || (echecs > 0 && !estTable(fr, en))) return nonExtractible(noeud);
+    const ligne = ligneDe(noeud);
+    for (const g of acc) ajouter(g, ligne);
+  }
+
+  // Une table partiellement appariable (valeurs calculées) garde ses paires sans être signalée.
+  function estTable(fr, en) {
+    const f = deballer(fr);
+    const e = deballer(en);
+    return !segmentsDe(f, sf) && !segmentsDe(e, sf);
+  }
+
+  // Raccourcis locaux : const tr = creerTraduire(langue).
+  const raccourcis = new Set();
+  (function v(n) {
+    if (ts.isVariableDeclaration(n) && ts.isIdentifier(n.name) && n.name.text !== "t") {
+      if (n.initializer && estAppelCreerTraduire(deballer(n.initializer))) raccourcis.add(n.name.text);
+    }
+    ts.forEachChild(n, v);
+  })(sf);
+
   function visiter(noeud) {
-    if (
-      ts.isCallExpression(noeud) &&
-      ts.isIdentifier(noeud.expression) &&
-      noeud.expression.text === "t" &&
-      noeud.arguments.length === 2
-    ) {
-      resultat.appels++;
-      const [a, b] = noeud.arguments;
-      traiter(noeud, segmentsDe(a, sf), segmentsDe(b, sf));
+    if (ts.isCallExpression(noeud)) {
+      const br = branchesAppel(noeud, raccourcis);
+      if (br) {
+        resultat.appels++;
+        traiter(noeud, br[0], br[1]);
+      }
     } else if (ts.isJsxSelfClosingElement(noeud) || ts.isJsxOpeningElement(noeud)) {
       if (ts.isIdentifier(noeud.tagName) && noeud.tagName.text === "T") {
         resultat.appels++;
-        const fr = segmentsAttribut(attributJsx(noeud.attributes, "fr"), sf);
-        const en = segmentsAttribut(attributJsx(noeud.attributes, "en"), sf);
-        traiter(noeud, fr, en);
+        const fr = attributJsx(noeud.attributes, "fr");
+        const en = attributJsx(noeud.attributes, "en");
+        const valeur = (a) =>
+          a && a.initializer
+            ? ts.isStringLiteral(a.initializer)
+              ? a.initializer
+              : ts.isJsxExpression(a.initializer)
+                ? a.initializer.expression
+                : null
+            : null;
+        traiter(noeud, valeur(fr), valeur(en));
       }
+    } else if (ts.isObjectLiteralExpression(noeud)) {
+      extraireVoisins(noeud);
     }
     ts.forEachChild(noeud, visiter);
   }
+
+  /**
+   * Objet portant ses deux versions côte à côte : `{ libelle: "…", libelleEn: "…" }` (suffixe `En`)
+   * ou `{ fr: "…", en: "…" }` (sans clé es / ar : un objet indexé par langue n'est pas une paire).
+   * Seules les valeurs statiques (chaînes, gabarits) sont relevées.
+   */
+  function extraireVoisins(objet) {
+    const props = new Map();
+    for (const p of objet.properties) {
+      if (!ts.isPropertyAssignment(p)) continue;
+      const cle = nomPropriete(p.name);
+      if (cle !== null) props.set(cle, p.initializer);
+    }
+    const couples = [];
+    for (const [cle, valeur] of props) {
+      if (cle.endsWith("En") && cle.length > 2 && props.has(cle.slice(0, -2)))
+        couples.push([props.get(cle.slice(0, -2)), valeur]);
+    }
+    if (props.has("fr") && props.has("en") && !props.has("es") && !props.has("ar"))
+      couples.push([props.get("fr"), props.get("en")]);
+    for (const [fr, en] of couples) {
+      const segFr = segmentsDe(deballer(fr), sf);
+      const segEn = segmentsDe(deballer(en), sf);
+      const g = segFr && segEn ? gabarits(segFr, segEn) : null;
+      if (g && g.fr !== g.en) ajouter(g, ligneDe(fr));
+    }
+  }
+
   visiter(sf);
   return resultat;
 }
@@ -298,8 +643,11 @@ async function ecrire(fichier, valeur) {
 async function principal(argv) {
   const debut = Date.now();
   const opts = analyserArgs(argv);
-  const src = path.join(opts.racine, "apps/web/src");
-  const fichiers = listerFichiers(src, opts.racine)
+  // Le partagé (libellés de rôles…) est lu aussi : ses tables fr / en s'affichent dans le web.
+  const fichiers = DOSSIERS_SOURCE.flatMap((d) => {
+    const dossier = path.join(opts.racine, d);
+    return fs.existsSync(dossier) ? listerFichiers(dossier, opts.racine) : [];
+  })
     .map((f) => path.relative(opts.racine, f).split(path.sep).join("/"))
     .sort(comparer);
 
@@ -309,7 +657,7 @@ async function principal(argv) {
   const accolades = [];
   for (const rel of fichiers) {
     const texte = fs.readFileSync(path.join(opts.racine, rel), "utf8");
-    const r = extraireDeSource(texte, rel);
+    const r = extraireDeSource(texte, rel, opts.racine);
     appels += r.appels;
     nonExtractibles.push(...r.nonExtractibles);
     accolades.push(...r.accolades);

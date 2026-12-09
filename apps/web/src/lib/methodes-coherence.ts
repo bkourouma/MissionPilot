@@ -3,7 +3,7 @@
  * chaque code d'anomalie, regroupement par catégorie, texte des pastilles. Logique pure, testée
  * dans `methodes-coherence.test.ts`. Le contrôle lui-même est fait par l'API (moteurs).
  */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import type { AnomalieVersion, CategorieValidation, ValidationVersion } from "./methodes";
 
 /** Libellé court (expert métier) de chaque code d'anomalie que l'API peut rendre. */
@@ -106,7 +106,7 @@ export const LIBELLES_ANOMALIE_EN: Readonly<Record<string, string>> = {
 
 export function libelleAnomalie(code: string, langue: Langue = "fr"): string {
   return (
-    (langue !== "fr" ? LIBELLES_ANOMALIE_EN : LIBELLES_ANOMALIE)[code] ??
+    traduireValeurs(langue, LIBELLES_ANOMALIE, LIBELLES_ANOMALIE_EN)[code] ??
     creerTraduire(langue)(LIBELLE_ANOMALIE_INCONNUE, "Consistency issue")
   );
 }
@@ -223,7 +223,10 @@ export function grouperAnomalies(
   langue: Langue = "fr",
 ): GroupeAnomalies[] {
   return CATEGORIES_COHERENCE.map((base) => {
-    const c = langue !== "fr" ? { ...base, ...CATEGORIES_COHERENCE_EN[base.categorie] } : base;
+    const c = traduireValeurs(langue, base, {
+      ...base,
+      ...CATEGORIES_COHERENCE_EN[base.categorie],
+    });
     const anomalies = v.anomalies
       .filter((a) => categorieAnomalie(a) === c.categorie)
       .sort((a, b) => Number(b.gravite === "erreur") - Number(a.gravite === "erreur"));

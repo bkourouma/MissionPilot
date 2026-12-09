@@ -83,7 +83,7 @@ export default async function PageTableauDeBord({ params }: { params: Promise<{ 
         <p className="mp-texte-doux">
           {t.dossier.client.raison_sociale} · {t.dossier.mission.intitule} ·{" "}
           {tr(
-            `situation au ${formaterDate(t.date_calcul)}`,
+            `situation au ${formaterDate(t.date_calcul, undefined, langue)}`,
             `position as of ${formaterDate(t.date_calcul, "UTC", langue)}`,
           )}
         </p>

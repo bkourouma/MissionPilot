@@ -93,7 +93,7 @@ export default async function PagePlan100jDd({
       ) : (
         <p className="mp-texte-doux">
           {t(
-            `Date d'opération : ${formaterDate(dateOperation)}.`,
+            `Date d'opération : ${formaterDate(dateOperation, "UTC", langue)}.`,
             `Transaction date: ${formaterDate(dateOperation, "UTC", langue)}.`,
           )}
         </p>
@@ -136,10 +136,10 @@ export default async function PagePlan100jDd({
                   annonce="aucune"
                 >
                   {s.sans_responsable.length > 0 ? (
-                    <p>{`${t("Sans responsable", "No owner")} : ${nommer(s.sans_responsable)}.`}</p>
+                    <p>{`${t("Sans responsable", "No owner")}${t(" :", ":")} ${nommer(s.sans_responsable)}.`}</p>
                   ) : null}
                   {s.sans_indicateur.length > 0 ? (
-                    <p>{`${t("Sans indicateur", "No KPI")} : ${nommer(s.sans_indicateur)}.`}</p>
+                    <p>{`${t("Sans indicateur", "No KPI")}${t(" :", ":")} ${nommer(s.sans_indicateur)}.`}</p>
                   ) : null}
                 </Alerte>
               ) : null}

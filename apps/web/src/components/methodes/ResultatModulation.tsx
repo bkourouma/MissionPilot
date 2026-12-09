@@ -1,4 +1,4 @@
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, flecheFin } from "@missionpilot/shared";
 import { decrireEffet, type Differentiel, type ResultatModulation } from "../../lib/methodes";
 import { creerLibelles, type LibellesApercu } from "../../lib/methodes-apercu";
 import { BadgeStatut } from "../ui/BadgeStatut";
@@ -53,7 +53,8 @@ export function VueDifferentiel({ d, langue = "fr" }: { d: Differentiel; langue?
         {d.modifies.map((m) => (
           <li key={`m-${m.cle}`}>
             <BadgeStatut tonalite="attention">{t("Modifié", "Modified")}</BadgeStatut>{" "}
-            {decrireEffet(m.avant.effet, langue)} → {decrireEffet(m.apres.effet, langue)}
+            {decrireEffet(m.avant.effet, langue)} {flecheFin(langue)}{" "}
+            {decrireEffet(m.apres.effet, langue)}
           </li>
         ))}
       </ul>

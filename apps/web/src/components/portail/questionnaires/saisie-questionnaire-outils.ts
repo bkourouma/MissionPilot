@@ -29,6 +29,7 @@ import {
   type Saisies,
 } from "../../../lib/portail-questionnaires-saisie";
 import type { ErreurAffichee } from "./EnvoiQuestionnaire";
+import { creerTraduire } from "@missionpilot/shared";
 
 export const ETATS_ALERTE = new Set(["hors_ligne", "indisponible", "session", "refuse", "bloque"]);
 
@@ -168,9 +169,10 @@ export const MESSAGE_ENVOI_SUSPENDU_EN =
   "Your latest responses could not be saved: sending is suspended. Check the draft status above, then try again.";
 
 export const annonceEnvoiImpossible = (n: number, langue: Langue = "fr") =>
-  langue !== "fr"
-    ? `Sending impossible: ${n === 1 ? "one question needs" : `${n} questions need`} your attention.`
-    : `Envoi impossible : ${n === 1 ? "une question demande" : `${n} questions demandent`} votre attention.`;
+  creerTraduire(langue)(
+    `Envoi impossible : ${n === 1 ? "une question demande" : `${n} questions demandent`} votre attention.`,
+    `Sending impossible: ${n === 1 ? "one question needs" : `${n} questions need`} your attention.`,
+  );
 
 /** Annonce regroupée après intégration d'une vue du serveur (collègues, questions affichées). */
 export const annonceIntegration = (

@@ -30,6 +30,7 @@ import {
 import { avertissementOcrPertinent } from "../../../../../../../lib/ingestion-detail";
 import { obtenirLangue, obtenirT } from "../../../../../../../lib/i18n/serveur";
 import { exigerPermission } from "../../../../../../../lib/session";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -114,7 +115,7 @@ export default async function PageDocumentEtat({
           titre={t("Lu par reconnaissance de caractères", "Read by character recognition")}
           annonce="aucune"
         >
-          <p>{langue !== "fr" ? AVERTISSEMENT_OCR_EN : AVERTISSEMENT_OCR}</p>
+          <p>{creerTraduire(langue)(AVERTISSEMENT_OCR, AVERTISSEMENT_OCR_EN)}</p>
         </Alerte>
       ) : null}
 

@@ -8,6 +8,7 @@ import {
   type Devise,
 } from "./format";
 import { JOURS_EXERCICE } from "./plan-modele-types";
+import { creerTraduire } from "@missionpilot/shared";
 
 const NBSP = " ";
 
@@ -30,9 +31,10 @@ export function formaterValeur(
     case "multiple":
       return formaterNombre(valeur, 2, langue);
     case "annees":
-      return en
-        ? `${formaterNombre(valeur, 2, langue)}${NBSP}year${Math.abs(valeur) >= 2 ? "s" : ""}`
-        : `${formaterNombre(valeur, 2)}${NBSP}an${Math.abs(valeur) >= 2 ? "s" : ""}`;
+      return creerTraduire(langue)(
+        `${formaterNombre(valeur, 2, langue)}${NBSP}an${Math.abs(valeur) >= 2 ? "s" : ""}`,
+        `${formaterNombre(valeur, 2, langue)}${NBSP}year${Math.abs(valeur) >= 2 ? "s" : ""}`,
+      );
     case "jours":
       if (en) {
         return valeur > JOURS_EXERCICE
@@ -40,8 +42,8 @@ export function formaterValeur(
           : `${formaterNombre(valeur, 0, langue)}${NBSP}days`;
       }
       return valeur > JOURS_EXERCICE
-        ? `${formaterNombre(valeur, 0)}${NBSP}jours (non atteint dans l'exercice)`
-        : `${formaterNombre(valeur, 0)}${NBSP}jours`;
+        ? `${formaterNombre(valeur, 0, langue)}${NBSP}jours (non atteint dans l'exercice)`
+        : `${formaterNombre(valeur, 0, langue)}${NBSP}jours`;
   }
 }
 

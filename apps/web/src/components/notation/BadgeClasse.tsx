@@ -1,5 +1,6 @@
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { detailClasse, estClasse, tonaliteClasse, type Classe } from "../../lib/notation";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface BadgeClasseProps {
   classe: Classe | null | undefined;
@@ -13,22 +14,25 @@ export interface BadgeClasseProps {
  */
 export async function BadgeClasse({ classe, grand = false }: BadgeClasseProps) {
   const langue = await obtenirLangue();
-  const en = langue !== "fr";
   if (!estClasse(classe)) {
-    return <span className="mp-badge mp-badge--neutre">{en ? "Not rated" : "Non notable"}</span>;
+    return (
+      <span className="mp-badge mp-badge--neutre">
+        {creerTraduire(langue)("Non notable", "Not rated")}
+      </span>
+    );
   }
   const { libelle } = detailClasse(classe, langue);
   if (!grand) {
     return (
       <span className={`mp-badge mp-badge--${tonaliteClasse(classe)}`}>
-        <span className="mp-visuellement-cache">{en ? "Class " : "Classe "}</span>
+        <span className="mp-visuellement-cache">{creerTraduire(langue)("Classe ", "Class ")}</span>
         {classe} — {libelle}
       </span>
     );
   }
   return (
     <span className={`mp-notation-classe mp-notation-classe--${tonaliteClasse(classe)}`}>
-      <span className="mp-visuellement-cache">{en ? "Class " : "Classe "}</span>
+      <span className="mp-visuellement-cache">{creerTraduire(langue)("Classe ", "Class ")}</span>
       <span className="mp-notation-classe__lettre">{classe}</span>
       <span>{libelle}</span>
     </span>

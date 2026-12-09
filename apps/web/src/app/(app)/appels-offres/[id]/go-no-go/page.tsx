@@ -31,6 +31,7 @@ import {
 import { exigerLectureAo } from "../../../../../lib/appels-offres-serveur";
 import { formaterDateHeure } from "../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../lib/i18n/serveur";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -48,7 +49,6 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export default async function PageGoNoGo({ params }: { params: Promise<{ id: string }> }) {
   const t = await obtenirT();
   const langue = await obtenirLangue();
-  const en = langue !== "fr";
   const session = await exigerLectureAo();
   const droits = droitsAppelsOffres(session.utilisateur.roles);
   const { id } = await params;
@@ -78,8 +78,8 @@ export default async function PageGoNoGo({ params }: { params: Promise<{ id: str
   const derniere = evaluations[0];
   const evaluable = f.statut === "detecte" || f.statut === "go_no_go";
   const decidable = derniere && (f.statut === "go_no_go" || f.statut === "en_reponse");
-  const criteres = en ? LIBELLES_CRITERES_EN : LIBELLES_CRITERES;
-  const eliminatoires = en ? LIBELLES_ELIMINATOIRES_EN : LIBELLES_ELIMINATOIRES;
+  const criteres = traduireValeurs(langue, LIBELLES_CRITERES, LIBELLES_CRITERES_EN);
+  const eliminatoires = traduireValeurs(langue, LIBELLES_ELIMINATOIRES, LIBELLES_ELIMINATOIRES_EN);
 
   return (
     <div className="mp-page">

@@ -161,10 +161,10 @@ export default async function PageCadrageDd({
                   {formaterDateHeure(v.cree_le, undefined, langue)}
                 </p>
                 {v.motif ? (
-                  <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.motif}`}</p>
+                  <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.motif}`}</p>
                 ) : null}
                 <p className="mp-texte-petit">
-                  {`${v.titre} · ${L.TYPE_OPERATION[v.type_operation]} · ${libelleTaxonomie(taxonomies.secteurs, v.secteur_code, langue)} · ${libelleTaxonomie(taxonomies.pays, v.pays_code, langue)}${v.cible_nom ? ` · ${t("cible", "target")} : ${v.cible_nom}` : ""} · ${libelleDevise(v.devise)}`}
+                  {`${v.titre} · ${L.TYPE_OPERATION[v.type_operation]} · ${libelleTaxonomie(taxonomies.secteurs, v.secteur_code, langue)} · ${libelleTaxonomie(taxonomies.pays, v.pays_code, langue)}${v.cible_nom ? ` · ${t("cible", "target")}${t(" :", ":")} ${v.cible_nom}` : ""} · ${libelleDevise(v.devise)}`}
                 </p>
               </li>
             ))}

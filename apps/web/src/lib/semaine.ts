@@ -5,7 +5,7 @@
  * jours alloués viennent toujours de l'API.
  */
 
-import { LOCALES_INTL, type Langue } from "@missionpilot/shared";
+import { LOCALES_INTL, type Langue, creerTraduire } from "@missionpilot/shared";
 
 const DATE_ISO = /^(\d{4})-(\d{2})-(\d{2})$/;
 const JOUR_MS = 86_400_000;
@@ -107,9 +107,9 @@ export function libelleJourCourt(date: string, langue: Langue = "fr"): string {
 export function libelleSemaine(debut: string, fin: string, langue: Langue = "fr"): string {
   const d = versDate(debut);
   const f = versDate(fin);
-  const en = langue !== "fr";
   const { JOUR_MOIS } = FORMATEURS[langue];
-  if (!d || !f) return en ? `Week of ${debut} to ${fin}` : `Semaine du ${debut} au ${fin}`;
+  if (!d || !f)
+    return creerTraduire(langue)(`Semaine du ${debut} au ${fin}`, `Week of ${debut} to ${fin}`);
   const memeMois = d.getUTCMonth() === f.getUTCMonth() && d.getUTCFullYear() === f.getUTCFullYear();
   const memeAnnee = d.getUTCFullYear() === f.getUTCFullYear();
   const gauche = memeMois
@@ -118,7 +118,10 @@ export function libelleSemaine(debut: string, fin: string, langue: Langue = "fr"
       ? JOUR_MOIS.format(d)
       : `${JOUR_MOIS.format(d)} ${d.getUTCFullYear()}`;
   const droite = `${JOUR_MOIS.format(f)} ${f.getUTCFullYear()}`;
-  return en ? `Week of ${gauche} to ${droite}` : `Semaine du ${gauche} au ${droite}`;
+  return creerTraduire(langue)(
+    `Semaine du ${gauche} au ${droite}`,
+    `Week of ${gauche} to ${droite}`,
+  );
 }
 
 /** « 5 oct. » : date courte sans année. */

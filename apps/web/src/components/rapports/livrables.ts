@@ -6,7 +6,7 @@
  * `plan.ts`) : une notation n'est rendue que publiée ; un plan ne reproduit que ses contenus
  * validés. Rien n'est conservé dans le navigateur.
  */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { ErreurApi } from "../../lib/api";
 import type { FichierMeta } from "../../lib/fichiers";
 import { messageRapport } from "../../lib/rapports";
@@ -46,7 +46,7 @@ const VARIANTES_LIVRABLE_LIBELLES_EN: Record<VarianteLivrable, { libelle: string
 
 /** Libellé et aide d'une variante dans la langue demandée. */
 export const varianteLivrable = (v: VarianteLivrable, langue: Langue = "fr") =>
-  (langue !== "fr" ? VARIANTES_LIVRABLE_LIBELLES_EN : VARIANTES_LIVRABLE_LIBELLES)[v];
+  traduireValeurs(langue, VARIANTES_LIVRABLE_LIBELLES, VARIANTES_LIVRABLE_LIBELLES_EN)[v];
 
 export const estVarianteLivrable = (v: unknown): v is VarianteLivrable =>
   typeof v === "string" && (VARIANTES_LIVRABLE as readonly string[]).includes(v);
@@ -178,7 +178,7 @@ const LIVRABLES_EN: Record<
 
 /** Textes d'un type de livrable (titre, bouton, explication, version) dans la langue demandée. */
 export const livrable = (type: TypeLivrable, langue: Langue = "fr") =>
-  langue !== "fr" ? { ...LIVRABLES[type], ...LIVRABLES_EN[type] } : LIVRABLES[type];
+  traduireValeurs(langue, LIVRABLES[type], { ...LIVRABLES[type], ...LIVRABLES_EN[type] });
 
 const FORMATS_LIVRABLE_LIBELLES_EN: Record<FormatLivrable, { libelle: string; aide: string }> = {
   pdf: { libelle: "PDF", aide: "For reading and printing. Longer rendering: up to 30 seconds." },
@@ -187,7 +187,7 @@ const FORMATS_LIVRABLE_LIBELLES_EN: Record<FormatLivrable, { libelle: string; ai
 
 /** Libellé et aide d'un format dans la langue demandée. */
 export const formatLivrable = (f: FormatLivrable, langue: Langue = "fr") =>
-  (langue !== "fr" ? FORMATS_LIVRABLE_LIBELLES_EN : FORMATS_LIVRABLE_LIBELLES)[f];
+  traduireValeurs(langue, FORMATS_LIVRABLE_LIBELLES, FORMATS_LIVRABLE_LIBELLES_EN)[f];
 
 export const FORMATS_LIVRABLE_LIBELLES: Record<FormatLivrable, { libelle: string; aide: string }> =
   {
@@ -238,11 +238,13 @@ export function hrefFacturePdf(factureId: string): string {
 const STATUTS: Record<string, string> = { brouillon: "Brouillon", valide: "Validé" };
 const STATUTS_EN: Record<string, string> = { brouillon: "Draft", valide: "Approved" };
 export const libelleStatutLivrable = (s: string, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUTS_EN : STATUTS)[s] ??
-  (langue !== "fr" ? "Unrecognized status" : "Statut non reconnu");
+  traduireValeurs(langue, STATUTS, STATUTS_EN)[s] ??
+  creerTraduire(langue)("Statut non reconnu", "Unrecognized status");
 
 export const libelleFormatLivrable = (f: string, langue: Langue = "fr") =>
-  estFormatLivrable(f) ? formatLivrable(f, langue).libelle : langue !== "fr" ? "File" : "Fichier";
+  estFormatLivrable(f)
+    ? formatLivrable(f, langue).libelle
+    : creerTraduire(langue)("Fichier", "File");
 
 /** Phrase de succès après génération. */
 export function messageLivrableCree(

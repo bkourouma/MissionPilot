@@ -130,7 +130,7 @@ export default async function PageDossiersDd({ params }: { params: Promise<{ id:
                   <p className="mp-texte-doux mp-texte-petit">
                     {d.date_operation
                       ? t(
-                          `Opération prévue le ${formaterDate(d.date_operation)}`,
+                          `Opération prévue le ${formaterDate(d.date_operation, "UTC", langue)}`,
                           `Transaction planned on ${formaterDate(d.date_operation, "UTC", langue)}`,
                         )
                       : t("Date d'opération non précisée", "Transaction date not specified")}

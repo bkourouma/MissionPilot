@@ -15,6 +15,7 @@ import {
   type Langue,
   type NatureKpiApi,
   type SensLectureKpiApi,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi } from "./api";
@@ -123,14 +124,14 @@ const SENS_EN: Record<SensLectureKpiApi, string> = {
 };
 
 export const libelleFrequence = (f: string, langue: Langue = "fr"): string =>
-  (langue !== "fr" ? FREQUENCES_EN : FREQUENCES)[f as FrequenceKpiApi] ??
+  creerTraduire(langue)(FREQUENCES[f as FrequenceKpiApi], FREQUENCES_EN[f as FrequenceKpiApi]) ??
   creerTraduire(langue)("Fréquence à préciser", "Frequency to be specified");
 
 export const libelleNature = (n: string, langue: Langue = "fr"): string =>
-  (langue !== "fr" ? NATURES_EN : NATURES)[n as NatureKpiApi] ?? "";
+  creerTraduire(langue)(NATURES[n as NatureKpiApi], NATURES_EN[n as NatureKpiApi]) ?? "";
 
 export const libelleSens = (s: string, langue: Langue = "fr"): string =>
-  (langue !== "fr" ? SENS_EN : SENS)[s as SensLectureKpiApi] ?? "";
+  creerTraduire(langue)(SENS[s as SensLectureKpiApi], SENS_EN[s as SensLectureKpiApi]) ?? "";
 
 export interface EtatSaisieKpi {
   /** Une saisie est-elle possible (KPI actif et suivi commencé) ? */
@@ -216,9 +217,9 @@ const MESSAGE_INTROUVABLE_EN =
 /** Message affichable (français par défaut, sans jargon) pour un refus de saisie ou de correction. */
 export function messagePortailKpi(e: unknown, langue: Langue = "fr"): string | null {
   if (!(e instanceof ErreurApi)) return null;
-  const specifique = (langue !== "fr" ? MESSAGES_KPI_EN : MESSAGES_KPI)[e.code];
+  const specifique = traduireValeurs(langue, MESSAGES_KPI, MESSAGES_KPI_EN)[e.code];
   if (specifique && e.code !== "KPI_DEBUT_SUIVI_TROP_ANCIEN") return specifique;
-  if (e.statut === 404) return langue !== "fr" ? MESSAGE_INTROUVABLE_EN : MESSAGE_INTROUVABLE;
+  if (e.statut === 404) return creerTraduire(langue)(MESSAGE_INTROUVABLE, MESSAGE_INTROUVABLE_EN);
   if (e.statut === 403) {
     return creerTraduire(langue)(
       "Vous ne pouvez pas modifier cette mesure : elle n'est pas de vous.",

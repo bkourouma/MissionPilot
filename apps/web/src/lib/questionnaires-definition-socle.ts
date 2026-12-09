@@ -7,6 +7,8 @@ import {
   type DefinitionQuestionnaireDonnees,
   type QuestionQuestionnaire,
   type SectionQuestionnaire,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 
 export type Definition = DefinitionQuestionnaireDonnees;
@@ -58,12 +60,8 @@ export const libelleEchelleType = (
   langue: Langue = "fr",
 ) =>
   id === "accord"
-    ? langue !== "fr"
-      ? "Agreement scale"
-      : "Échelle d'accord"
-    : langue !== "fr"
-      ? "Maturity scale"
-      : "Échelle de maturité";
+    ? creerTraduire(langue)("Échelle d'accord", "Agreement scale")
+    : creerTraduire(langue)("Échelle de maturité", "Maturity scale");
 export type ModeleQuestion = (typeof MODELES_QUESTION)[number];
 
 export const MODELE_QUESTION: Record<ModeleQuestion, { libelle: string; aide: string }> = {
@@ -102,7 +100,7 @@ export const MODELE_QUESTION_EN: Record<ModeleQuestion, { libelle: string; aide:
 
 /** Libellé et aide d'un type de question dans la langue demandée. */
 export const modeleQuestionTexte = (m: ModeleQuestion, langue: Langue = "fr") =>
-  (langue !== "fr" ? MODELE_QUESTION_EN : MODELE_QUESTION)[m];
+  traduireValeurs(langue, MODELE_QUESTION, MODELE_QUESTION_EN)[m];
 
 export const estModeleQuestion = (v: string): v is ModeleQuestion =>
   (MODELES_QUESTION as readonly string[]).includes(v);

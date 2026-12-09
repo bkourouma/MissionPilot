@@ -2,7 +2,7 @@
 
 import { useRafraichir } from "../formulaires/useRafraichir";
 import { useState } from "react";
-import { DEVISES } from "@missionpilot/shared";
+import { DEVISES, creerTraduire } from "@missionpilot/shared";
 import { Alerte } from "../ui/Alerte";
 import { Champ } from "../ui/Champ";
 import { Select } from "../ui/Select";
@@ -58,7 +58,7 @@ export function ImportEtatDocument({ clientId }: { clientId: string }) {
         annonce="aucune"
       >
         <p>{texteAcceptationAuto(langue)}</p>
-        <p>{langue !== "fr" ? TEXTE_SCAN_OCR_EN : TEXTE_SCAN_OCR}</p>
+        <p>{creerTraduire(langue)(TEXTE_SCAN_OCR, TEXTE_SCAN_OCR_EN)}</p>
       </Alerte>
       <TeleversementDocument
         usage="etat_financier"

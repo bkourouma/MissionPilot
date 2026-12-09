@@ -89,7 +89,7 @@ export function ElementCommentaire({
         <p className="mp-commentaire__texte mp-texte-doux">
           {c.supprime_le
             ? t(
-                `Commentaire supprimé le ${formaterDateHeure(c.supprime_le)}.`,
+                `Commentaire supprimé le ${formaterDateHeure(c.supprime_le, undefined, langue)}.`,
                 `Comment deleted on ${formaterDateHeure(c.supprime_le, undefined, langue)}.`,
               )
             : t("Commentaire supprimé.", "Comment deleted.")}
@@ -119,7 +119,7 @@ export function ElementCommentaire({
               icone="crayon"
               onClick={() => setEdition(true)}
               aria-label={t(
-                `Modifier votre commentaire du ${formaterDateHeure(c.cree_le)}`,
+                `Modifier votre commentaire du ${formaterDateHeure(c.cree_le, undefined, langue)}`,
                 `Edit your comment from ${formaterDateHeure(c.cree_le, undefined, langue)}`,
               )}
             >
@@ -132,7 +132,7 @@ export function ElementCommentaire({
               variante="discret"
               icone="corbeille"
               ariaLabel={t(
-                `Supprimer le commentaire de ${c.auteur_nom} du ${formaterDateHeure(c.cree_le)}`,
+                `Supprimer le commentaire de ${c.auteur_nom} du ${formaterDateHeure(c.cree_le, undefined, langue)}`,
                 `Delete the comment by ${c.auteur_nom} from ${formaterDateHeure(c.cree_le, undefined, langue)}`,
               )}
               question={t(

@@ -140,7 +140,7 @@ export default async function PageBibliothequePlan({
                       {[
                         libelleOrigine(ty.origine, langue),
                         t(
-                          `Coût type ${formaterMontantMineur(ty.cout_type, ty.devise)} (de ${formaterMontantMineur(ty.cout_min, ty.devise)} à ${formaterMontantMineur(ty.cout_max, ty.devise)})`,
+                          `Coût type ${formaterMontantMineur(ty.cout_type, ty.devise, langue)} (de ${formaterMontantMineur(ty.cout_min, ty.devise, langue)} à ${formaterMontantMineur(ty.cout_max, ty.devise, langue)})`,
                           `Standard cost ${formaterMontantMineur(ty.cout_type, ty.devise, langue)} (from ${formaterMontantMineur(ty.cout_min, ty.devise, langue)} to ${formaterMontantMineur(ty.cout_max, ty.devise, langue)})`,
                         ),
                         libelleDuree(ty.duree_type_jours, langue),

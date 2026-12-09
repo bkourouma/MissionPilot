@@ -3,7 +3,7 @@
  * `contradicteur.test.ts`. La revue est un brouillon IA à part : elle informe, ne bloque jamais et
  * ne modifie pas le brouillon relu. L'API reste seule juge des droits et des règles.
  */
-import { aPermission, creerTraduire, type Langue } from "@missionpilot/shared";
+import { aPermission, creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { messageErreurIa } from "./ia";
 import type { UtilisateurIa } from "./ia-contenu";
@@ -139,7 +139,7 @@ export const MESSAGES_ERREURS_REVUE: Readonly<Record<string, string>> = {
 
 /** Message français d'une erreur d'appel de contre-analyse. */
 export function messageErreurRevue(e: unknown, langue: Langue = "fr"): string {
-  const messages = langue !== "fr" ? MESSAGES_ERREURS_REVUE_EN : MESSAGES_ERREURS_REVUE;
+  const messages = traduireValeurs(langue, MESSAGES_ERREURS_REVUE, MESSAGES_ERREURS_REVUE_EN);
   if (e instanceof ErreurApi) {
     const fixe = messages[e.code];
     if (fixe) return fixe;

@@ -27,10 +27,14 @@ import {
   libelleDevise,
 } from "../../../../lib/format";
 import { montantVersSaisie } from "../../../../lib/saisie";
+import { creerTraduire } from "@missionpilot/shared";
 
 const NBSP = " ";
 const pct = (n: number, langue: Langue) =>
-  langue !== "fr" ? formaterNombre(n, 4, langue) + "%" : formaterNombre(n, 4) + NBSP + "%";
+  creerTraduire(langue)(
+    formaterNombre(n, 4, langue) + NBSP + "%",
+    formaterNombre(n, 4, langue) + "%",
+  );
 
 function libelleRemise(
   type: TypeRemise | null,

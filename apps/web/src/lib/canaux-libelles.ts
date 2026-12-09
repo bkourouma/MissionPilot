@@ -22,6 +22,8 @@ import {
   type StatutEnvoiCanal,
   type StatutSaisieKpi,
   type VraisemblanceSaisieKpi,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 
@@ -50,7 +52,7 @@ export function dateHeureCourte(valeur: string | null | undefined, langue: Langu
     minute: "2-digit",
     timeZone: "Africa/Abidjan",
   }).format(d);
-  return `${dateCourte(valeur, langue)} ${langue !== "fr" ? "at" : "à"} ${heure}`;
+  return `${dateCourte(valeur, langue)} ${creerTraduire(langue)("à", "at")} ${heure}`;
 }
 
 /** Date de mesure « AAAA-MM-JJ » → « JJ/MM/AAAA » (jour calendaire, sans décalage de fuseau). */
@@ -74,13 +76,11 @@ export const RIEN_A_SIGNALER_EN = "Nothing to report: no message would be sent";
 
 /** Textes de `TEXTES_CANAUX` dans la langue demandée. */
 export function textesCanaux(langue: Langue = "fr") {
-  return langue !== "fr"
-    ? {
-        bandeauSimule: BANDEAU_SIMULE_EN,
-        apercuAucunEnvoi: APERCU_AUCUN_ENVOI_EN,
-        rienASignaler: RIEN_A_SIGNALER_EN,
-      }
-    : TEXTES_CANAUX;
+  return traduireValeurs(langue, TEXTES_CANAUX, {
+    bandeauSimule: BANDEAU_SIMULE_EN,
+    apercuAucunEnvoi: APERCU_AUCUN_ENVOI_EN,
+    rienASignaler: RIEN_A_SIGNALER_EN,
+  });
 }
 
 const libelleDe = (table: Record<string, string>, cle: string | null | undefined): string =>
@@ -183,7 +183,7 @@ const choisir = (
   langue: Langue,
   fr: Record<string, string>,
   en: Record<string, string>,
-): Record<string, string> => (langue !== "fr" ? en : fr);
+): Record<string, string> => traduireValeurs(langue, fr, en);
 
 export const libelleCanal = (c: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(choisir(langue, LIBELLES_CANAL, LIBELLES_CANAL_EN), c);
@@ -197,9 +197,11 @@ export const libelleCodeRefus = (c: string | null | undefined, langue: Langue = 
 const LIBELLES_GABARIT_SERVICE: Record<string, string> = { reponse_session: "Réponse de service" };
 export const libelleGabarit = (g: string | null | undefined, langue: Langue = "fr") =>
   libelleDe(
-    langue !== "fr"
-      ? LIBELLES_CODE_GABARIT_EN
-      : { ...LIBELLES_CODE_GABARIT_CANAL, ...LIBELLES_GABARIT_SERVICE },
+    traduireValeurs(
+      langue,
+      { ...LIBELLES_CODE_GABARIT_CANAL, ...LIBELLES_GABARIT_SERVICE },
+      LIBELLES_CODE_GABARIT_EN,
+    ),
     g,
   );
 
@@ -248,8 +250,8 @@ export const libelleOrigineSaisie = (o: string | null | undefined, langue: Langu
 
 /** Rôle d'un destinataire en français ; un rôle inconnu de cette version reste lisible. */
 export function libelleRole(role: string, langue: Langue = "fr"): string {
-  const table = (langue !== "fr" ? ROLE_LIBELLES_EN : ROLE_LIBELLES) as Record<string, string>;
-  return table[role] ?? (langue !== "fr" ? "User" : "Utilisateur");
+  const table = traduireValeurs(langue, ROLE_LIBELLES, ROLE_LIBELLES_EN) as Record<string, string>;
+  return table[role] ?? creerTraduire(langue)("Utilisateur", "User");
 }
 
 export function tonaliteStatutEnvoi(s: StatutEnvoiCanal | string): TonaliteStatut {

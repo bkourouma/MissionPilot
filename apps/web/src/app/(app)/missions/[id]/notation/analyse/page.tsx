@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission, creerTraduire, type Langue } from "@missionpilot/shared";
+import { aPermission, creerTraduire, type Langue, flecheFin } from "@missionpilot/shared";
 import { BadgeClasse } from "../../../../../../components/notation/BadgeClasse";
 import "../../../../../../components/notation/notation.css";
 import { Alerte } from "../../../../../../components/ui/Alerte";
@@ -369,7 +369,7 @@ function ExplicationNote({
                   cle: "points",
                   entete: t("Points", "Points"),
                   rendu: (x) =>
-                    `${formaterScore(x.points_avant, langue)} → ${formaterScore(x.points_apres, langue)}`,
+                    `${formaterScore(x.points_avant, langue)} ${flecheFin(langue)} ${formaterScore(x.points_apres, langue)}`,
                 },
                 { cle: "paliers", entete: t("Paliers", "Steps"), alignement: "droite" },
                 {
@@ -437,9 +437,10 @@ function CombinaisonsMinimales({ c, langue }: { c: CombinaisonsNotation; langue:
           annonce="aucune"
         >
           <p>
-            {langue !== "fr"
-              ? AVERTISSEMENT_RECHERCHE_TRONQUEE_EN
-              : AVERTISSEMENT_RECHERCHE_TRONQUEE}
+            {creerTraduire(langue)(
+              AVERTISSEMENT_RECHERCHE_TRONQUEE,
+              AVERTISSEMENT_RECHERCHE_TRONQUEE_EN,
+            )}
           </p>
         </Alerte>
       ) : null}

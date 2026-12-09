@@ -14,10 +14,11 @@ import { obtenirSession } from "../../../../lib/session";
 import { actionsTache, type TacheCollaboration } from "../../../../lib/taches-collaboration";
 import { CarteTache } from "../CarteTache";
 import { EditionTache } from "./EditionTache";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue !== "fr" ? "Task" : "Tâche" };
+  return { title: creerTraduire(langue)("Tâche", "Task") };
 }
 
 /** Fiche d'une tâche assignée : visible de son créateur et de la personne assignée seulement. */
@@ -29,7 +30,7 @@ export default async function PageTache({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const tr = (fr: string, en: string) => (langue !== "fr" ? en : fr);
+  const tr = creerTraduire(langue);
   const { id } = await params;
   if (!estIdentifiant(id)) notFound();
   const { utilisateur } = await obtenirSession();
@@ -79,7 +80,7 @@ export default async function PageTache({
         )}
         <p className="mp-texte-doux mp-texte-petit">
           {tr(
-            `Créée le ${formaterDateHeure(t.cree_le)} · dernière modification le ${formaterDateHeure(t.modifie_le)}`,
+            `Créée le ${formaterDateHeure(t.cree_le, undefined, langue)} · dernière modification le ${formaterDateHeure(t.modifie_le, undefined, langue)}`,
             `Created on ${formaterDateHeure(t.cree_le, undefined, langue)} · last modified on ${formaterDateHeure(t.modifie_le, undefined, langue)}`,
           )}
         </p>

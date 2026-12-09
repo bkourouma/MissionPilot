@@ -1,7 +1,13 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { aPermission, creerTraduire, type Langue, type Traduire } from "@missionpilot/shared";
+import {
+  aPermission,
+  creerTraduire,
+  type Langue,
+  type Traduire,
+  traduireValeurs,
+} from "@missionpilot/shared";
 import { CarteCommentaires } from "../../../../components/collaboration/CarteCommentaires";
 import { BadgePaiement } from "../../../../components/finance/BadgePaiement";
 import { LienFacturePdf } from "../../../../components/rapports/LienFacturePdf";
@@ -217,7 +223,11 @@ function Bandeaux({
   langue: Langue;
 }) {
   const t: Traduire = creerTraduire(langue);
-  const approbateurs = langue !== "fr" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES;
+  const approbateurs = traduireValeurs(
+    langue,
+    ROLE_APPROBATEUR_LIBELLES,
+    ROLE_APPROBATEUR_LIBELLES_EN,
+  );
   return (
     <>
       {f.statut === "brouillon" && f.motif_rejet ? (

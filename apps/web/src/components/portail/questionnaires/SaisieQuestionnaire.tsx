@@ -57,6 +57,7 @@ import {
 } from "./saisie-questionnaire-outils";
 import { useSauvegardeQuestionnaire, type Envoye } from "./useSauvegardeQuestionnaire";
 import "./questionnaires.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface SaisieQuestionnaireProps {
   questionnaire: QuestionnaireComplet;
@@ -308,7 +309,7 @@ export function SaisieQuestionnaire({
       if (!(await sauvegarde.envoyer())) {
         setConfirmation(false);
         setErreurEnvoi({
-          message: langue !== "fr" ? MESSAGE_ENVOI_SUSPENDU_EN : MESSAGE_ENVOI_SUSPENDU,
+          message: creerTraduire(langue)(MESSAGE_ENVOI_SUSPENDU, MESSAGE_ENVOI_SUSPENDU_EN),
           n: Date.now(),
         });
         return;

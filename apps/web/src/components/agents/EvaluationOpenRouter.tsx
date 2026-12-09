@@ -49,6 +49,7 @@ import { Bouton } from "../ui/Bouton";
 import { Champ } from "../ui/Champ";
 import { EtatVide } from "../ui/EtatListe";
 import { Select } from "../ui/Select";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 /*
  * Rejeu réel d'une évaluation de non-régression sur OpenRouter (AGT-04) : choix de la version
@@ -237,7 +238,7 @@ export function EvaluationOpenRouter({
     <div className="mp-pile mp-evaluation-or">
       <Alerte tonalite="info" titre={t("Règle en production", "Production rule")} annonce="aucune">
         <ul className="mp-evaluation-or__regle">
-          {(langue !== "fr" ? REGLE_PRODUCTION_EN : REGLE_PRODUCTION).map((ligne) => (
+          {traduireValeurs(langue, REGLE_PRODUCTION, REGLE_PRODUCTION_EN).map((ligne) => (
             <li key={ligne}>{ligne}</li>
           ))}
         </ul>
@@ -543,7 +544,7 @@ function ResultatsParCas({ resultats }: { resultats: ResultatCasOpenRouter[] | n
               {cout ? <span className="mp-texte-petit mp-texte-doux">{cout}</span> : null}
             </div>
             <BadgeStatut tonalite={TONALITES_ETAT_CAS[e]}>
-              {(langue !== "fr" ? LIBELLES_ETAT_CAS_EN : LIBELLES_ETAT_CAS)[e]}
+              {creerTraduire(langue)(LIBELLES_ETAT_CAS[e], LIBELLES_ETAT_CAS_EN[e])}
             </BadgeStatut>
           </li>
         );

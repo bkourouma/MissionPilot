@@ -25,6 +25,8 @@ import {
   type RedChecklistStatutVersion,
   type RedNiveauConfianceCause,
   type StatutContenu,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi } from "./api";
@@ -131,24 +133,23 @@ const CONFIANCE_CAUSE_EN: Record<RedNiveauConfianceCause, string> = {
 };
 
 export const libelleReponseChecklist = (r: RedChecklistReponse, langue: Langue = "fr") =>
-  (langue !== "fr" ? REPONSE_CHECKLIST_EN : RED_CHECKLIST_REPONSE_LIBELLES)[r] ?? r;
+  creerTraduire(langue)(RED_CHECKLIST_REPONSE_LIBELLES[r], REPONSE_CHECKLIST_EN[r]) ?? r;
 export const libelleOrigineChecklist = (o: RedChecklistOrigine, langue: Langue = "fr") =>
-  (langue !== "fr" ? ORIGINE_CHECKLIST_EN : RED_CHECKLIST_ORIGINE_LIBELLES)[o] ?? o;
+  creerTraduire(langue)(RED_CHECKLIST_ORIGINE_LIBELLES[o], ORIGINE_CHECKLIST_EN[o]) ?? o;
 export const libelleStatutChecklist = (s: RedChecklistStatut, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_CHECKLIST_EN : RED_CHECKLIST_STATUT_LIBELLES)[s] ?? s;
+  creerTraduire(langue)(RED_CHECKLIST_STATUT_LIBELLES[s], STATUT_CHECKLIST_EN[s]) ?? s;
 export const libelleStatutVersionChecklist = (
   s: RedChecklistStatutVersion,
   langue: Langue = "fr",
 ) =>
-  (langue !== "fr" ? STATUT_VERSION_CHECKLIST_EN : RED_CHECKLIST_STATUT_VERSION_LIBELLES)[s] ?? s;
+  creerTraduire(langue)(RED_CHECKLIST_STATUT_VERSION_LIBELLES[s], STATUT_VERSION_CHECKLIST_EN[s]) ??
+  s;
 export const libelleStatutContenuCauses = (s: StatutContenu, langue: Langue = "fr") =>
-  (langue !== "fr" ? STATUT_CONTENU_CAUSES_EN : RED_STATUT_CONTENU_CAUSES_LIBELLES)[s] ?? s;
+  creerTraduire(langue)(RED_STATUT_CONTENU_CAUSES_LIBELLES[s], STATUT_CONTENU_CAUSES_EN[s]) ?? s;
 export const libelleConfianceCause = (c: RedNiveauConfianceCause | null, langue: Langue = "fr") =>
   c === null
-    ? langue !== "fr"
-      ? "Confidence not indicated"
-      : "Confiance non indiquée"
-    : ((langue !== "fr" ? CONFIANCE_CAUSE_EN : RED_NIVEAU_CONFIANCE_CAUSE_LIBELLES)[c] ?? c);
+    ? creerTraduire(langue)("Confiance non indiquée", "Confidence not indicated")
+    : (creerTraduire(langue)(RED_NIVEAU_CONFIANCE_CAUSE_LIBELLES[c], CONFIANCE_CAUSE_EN[c]) ?? c);
 
 export const OPTIONS_REPONSES_CHECKLIST = RED_CHECKLIST_REPONSES.map((r) => ({
   valeur: r,
@@ -219,9 +220,10 @@ export function raisonValidationBloquee(
   langue: Langue = "fr",
 ): string | null {
   if (!acquittementRequis(v) || coche) return null;
-  return langue !== "fr"
-    ? "Tick the attestation for unverified numbers to be able to approve."
-    : "Cochez l'attestation des nombres non vérifiés pour pouvoir valider.";
+  return creerTraduire(langue)(
+    "Cochez l'attestation des nombres non vérifiés pour pouvoir valider.",
+    "Tick the attestation for unverified numbers to be able to approve.",
+  );
 }
 
 export function libelleRangHistorique(
@@ -233,9 +235,10 @@ export function libelleRangHistorique(
   langue: Langue = "fr",
 ): string {
   const statut = libelleStatutContenuCauses(r.statut_contenu, langue);
-  return langue !== "fr"
-    ? `Rank ${r.rang}: ${statut}, by ${r.auteur.nom}`
-    : `Rang ${r.rang} : ${statut}, par ${r.auteur.nom}`;
+  return creerTraduire(langue)(
+    `Rang ${r.rang} : ${statut}, par ${r.auteur.nom}`,
+    `Rank ${r.rang}: ${statut}, by ${r.auteur.nom}`,
+  );
 }
 
 // --- Messages d'erreur ------------------------------------------------------------------------------
@@ -297,7 +300,7 @@ const MESSAGES_DIAGNOSTIC_EN: Record<string, string> = {
 /** Message d'une erreur d'API de l'onglet Diagnostic ou des modèles de check-lists. */
 export function messageDiagnostic(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const fixe = (langue !== "fr" ? MESSAGES_DIAGNOSTIC_EN : MESSAGES_DIAGNOSTIC)[e.code];
+    const fixe = traduireValeurs(langue, MESSAGES_DIAGNOSTIC, MESSAGES_DIAGNOSTIC_EN)[e.code];
     if (fixe) return fixe;
   }
   return messageRedressement(e, langue);

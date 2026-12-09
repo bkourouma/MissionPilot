@@ -40,7 +40,7 @@ export const libelleStatutRecuSimule = (valeur: string, langue: Langue = "fr"): 
     echec: "Failed",
   };
   const x = STATUTS_RECUS_SIMULES.find((s) => s.valeur === valeur);
-  return langue !== "fr" ? (en[valeur] ?? valeur) : (x?.libelle ?? valeur);
+  return creerTraduire(langue)(x?.libelle ?? valeur, en[valeur] ?? valeur);
 };
 
 export interface SaisieEntrantSimule {

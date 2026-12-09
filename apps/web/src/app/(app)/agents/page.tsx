@@ -146,7 +146,7 @@ function FicheAgent({
       {a.restriction ? (
         <p className="mp-texte-petit mp-texte-doux">
           {t(
-            `Restreint le ${formaterDate(a.restriction.cree_le)} : ${a.restriction.motif}`,
+            `Restreint le ${formaterDate(a.restriction.cree_le, "UTC", langue)} : ${a.restriction.motif}`,
             `Restricted on ${formaterDate(a.restriction.cree_le, "UTC", langue)}: ${a.restriction.motif}`,
           )}
         </p>

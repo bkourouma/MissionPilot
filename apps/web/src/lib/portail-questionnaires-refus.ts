@@ -1,6 +1,7 @@
 /** Questionnaires du portail : refus de l'API (issues, messages, erreurs par question). */
 import type { Langue } from "@missionpilot/shared";
 import { CODE_TFA_A_CONFIGURER, ErreurApi, messageInattendu } from "./api";
+import { creerTraduire } from "@missionpilot/shared";
 
 // --- Refus de l'API ------------------------------------------------------------------------
 
@@ -189,10 +190,10 @@ export function erreursQuestionsServeur(
     if (!idsConnus.has(id)) continue;
     const premier = Array.isArray(messages) ? messages[0] : undefined;
     const code = typeof premier === "string" ? (premier.split(" : ", 1)[0] ?? "") : "";
-    erreurs[id] =
-      langue !== "fr"
-        ? (MESSAGES_CODES_EN[code] ?? MESSAGE_REFUS_SERVEUR_EN)
-        : (MESSAGES_CODES[code] ?? MESSAGE_REFUS_SERVEUR);
+    erreurs[id] = creerTraduire(langue)(
+      MESSAGES_CODES[code] ?? MESSAGE_REFUS_SERVEUR,
+      MESSAGES_CODES_EN[code] ?? MESSAGE_REFUS_SERVEUR_EN,
+    );
   }
   return erreurs;
 }

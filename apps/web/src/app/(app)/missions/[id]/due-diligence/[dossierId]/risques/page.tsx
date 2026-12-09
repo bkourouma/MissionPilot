@@ -179,7 +179,7 @@ export default async function PageRisquesDd({
                             </BadgeStatut>
                           ) : null}
                           {libelleEtape(r.etape_id) ? (
-                            <span className="mp-texte-doux mp-texte-petit">{`${t("Étape", "Step")} : ${libelleEtape(r.etape_id)}`}</span>
+                            <span className="mp-texte-doux mp-texte-petit">{`${t("Étape", "Step")}${t(" :", ":")} ${libelleEtape(r.etape_id)}`}</span>
                           ) : null}
                         </span>
                         <p className="mp-dd-texte">{r.enonce}</p>

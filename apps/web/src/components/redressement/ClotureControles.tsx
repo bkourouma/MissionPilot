@@ -3,6 +3,7 @@ import { obtenirLangue, obtenirT } from "../../lib/i18n/serveur";
 import { libelleControle } from "../../lib/redressement-cloture";
 import { BadgeStatut } from "../ui/BadgeStatut";
 import { Carte } from "../ui/Carte";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Contrôles de complétude du bilan : les contrôles bloquants non satisfaits empêchent la
@@ -33,7 +34,7 @@ export async function ClotureControles({ contenu }: { contenu: RedClotureContenu
           {contenu.controles.map((c) => (
             <li key={c.code}>
               <span className="mp-clo-controles__libelle">
-                {langue !== "fr" ? libelleControle(c.code, langue) : c.libelle}
+                {creerTraduire(langue)(c.libelle, libelleControle(c.code, langue))}
               </span>
               <BadgeStatut tonalite="neutre" sansIcone>
                 {c.bloquant ? t("Bloquant", "Blocking") : t("Informatif", "Informational")}

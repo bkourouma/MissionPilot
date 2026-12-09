@@ -45,7 +45,17 @@ accepté — 2026-12-09 (étend ADR-014 ; les règles de `t(fr, en)` d'ADR-014 r
    `<T>` ne changent pas. `creerTraduire(langue, catalogue)` se comporte ainsi :
    - `fr` rend son argument français ; `en` rend l'anglais ;
    - `es` et `ar` cherchent le texte français dans le catalogue généré ; à défaut, ils rendent
-     l'**anglais**, jamais le français.
+     l'**anglais**, jamais le français ;
+   - sans catalogue passé en argument (appel `creerTraduire(langue)` d'une fonction de `lib/`),
+     la recherche se fait, à chaque appel, dans le catalogue publié sur
+     `globalThis.__MP_CATALOGUE__[langue]` (navigateur : script `/i18n/<langue>.js` ; serveur :
+     `obtenirLangue()` le publie), puis en anglais ; `catalogue === null` force l'anglais ;
+   - un choix entre deux valeurs structurées (tables de libellés, listes d'options) passe par
+     `traduireValeurs(langue, fr, en)` : chaque chaîne de la valeur anglaise est traduite par
+     `t(fr[k], en[k])`, les fonctions et valeurs non textuelles sont gardées. Ne jamais écrire
+     `langue !== "fr" ? EN : FR` : la branche anglaise court-circuite le catalogue
+     (codemod `scripts/i18n-codemod-ternaires.cjs`, 2026-12-09) ;
+   - `flecheFin(langue)` rend la flèche d'une plage (« → », « ← » isolée par des marques RLM en arabe).
 6. **Catalogue es / ar** (`Catalogue`, `packages/shared/src/langue-catalogue.ts`) :
    - `exact` : texte français complet → traduction ;
    - `motifs` : gabarit français à placeholders `{0}`, `{1}`… (valeurs variables d'un
@@ -80,8 +90,13 @@ accepté — 2026-12-09 (étend ADR-014 ; les règles de `t(fr, en)` d'ADR-014 r
    typée `langue === "en"` devient `langue !== "fr"` (et l'inverse). Elle ne vaut que pour une union
    de codes de langue contenant `en`. Règle : es et ar retombent sur l'anglais, donc toute condition
    qui choisit entre un texte anglais et un texte français s'écrit « non français ».
-9. **Extracteurs** : `scripts/i18n-extraire.cjs` pour le web (appels `t(fr, en)` à deux arguments,
-   `<T fr en />`). L'extracteur de l'API, `scripts/i18n-extraire-api.cjs`, lit les
+9. **Extracteurs** : `scripts/i18n-extraire.cjs` pour le web et `packages/shared/src` (appels
+   `t(fr, en)` à deux arguments, raccourcis `const tr = creerTraduire(l)`, `creerTraduire(l)(fr, en)`,
+   `traduireValeurs(l, FR, EN)`, `<T fr en />`, objets portant `libelle`/`libelleEn` ou `fr`/`en`) ;
+   les tables désignées par un identifiant sont résolues dans le fichier et à travers les imports
+   relatifs et `@missionpilot/shared`, puis appariées clé à clé. Le codemod
+   `scripts/i18n-codemod-aligner-langue.cjs` aligne l'appel de formatage de la branche française
+   sur celui de la branche anglaise (même langue), pour qu'une paire reste extractible. L'extracteur de l'API, `scripts/i18n-extraire-api.cjs`, lit les
    tables anglaises (exactes et motifs, dont les regex converties en gabarits `{0}`) et produit
    `apps/api/src/i18n/source/api.json` et ses morceaux ; les motifs non convertibles (groupes
    imbriqués ou non capturants) sont listés à part.
