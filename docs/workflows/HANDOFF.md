@@ -619,6 +619,7 @@ incident majeur → N2.
 
 ## Multilangue fr/en/es/ar (PR 29, branche orch/2026-12-09-multilangue)
 
-- Fait : socle, lots R1 à R5, traductions es/ar, 3 recettes visuelles (ar RTL, es). Dernier commit : de7666f. Tests web 2925, shared 573 verts ; API non rejouée (pas de Docker).
+- Fait : socle, lots R1 à R5, traductions es/ar, 3 recettes visuelles (ar RTL, es). Dernier commit : c6074b8 (lots R6 et R7 inclus, tests web 2951). Tests web 2925, shared 573 verts ; API non rejouée (pas de Docker).
 - Reste : relecture native es/ar (hypothèse H1) ; libellés français du moteur/API (clôture, tableau de bord du redressement) ; pluriels arabes ; branches `langue !== "fr"` restantes (canaux-numeros, fichiers, plan-vivant-ecarts, noms de mois de previsions, banque-ao-libelles, etc.) ; libellé « Normale » (charge) à valider ; recette visuelle de R5 (nav portail, barre basse 375 px) non faite.
 - Chaîne de travail : `pnpm i18n:extraire`, assembleurs es/ar, `pnpm i18n:catalogues` (voir ADR-015).
+- R6/R7 faits : dernières branches `langue !== "fr"`, restes du redressement, en-tête du portail < 768 px (sur 2 lignes, « Se déconnecter » conservé : à valider). Restent : messages de `due-diligence-saisie.ts` (validateurs bruts), libellés API (« Covenants non respectés »), ancres `scroll-margin-top` du portail (56 px vs en-tête 108 px sur téléphone), R6/R7 non recettés dans un navigateur.
