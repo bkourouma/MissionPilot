@@ -85,9 +85,14 @@ export function echelle(valeurs: readonly number[], intervalles = 4): number[] {
   return Array.from({ length: n + 1 }, (_, i) => net(debut + i * pas));
 }
 
+const compactDe = (langue: Langue) =>
+  new Intl.NumberFormat(LOCALES_INTL[langue], { notation: "compact", maximumFractionDigits: 1 });
+// Chaque langue a sa notation compacte (« 1,5 M », « 1.5 مليون »), ADR-015.
 const compactParLangue: Record<Langue, Intl.NumberFormat> = {
-  fr: new Intl.NumberFormat(LOCALES_INTL.fr, { notation: "compact", maximumFractionDigits: 1 }),
-  en: new Intl.NumberFormat(LOCALES_INTL.en, { notation: "compact", maximumFractionDigits: 1 }),
+  fr: compactDe("fr"),
+  en: compactDe("en"),
+  es: compactDe("es"),
+  ar: compactDe("ar"),
 };
 
 function trait(points: readonly { x: number; y: number }[]): string {

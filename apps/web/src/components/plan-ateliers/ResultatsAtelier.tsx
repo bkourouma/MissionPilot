@@ -13,6 +13,7 @@ import {
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { Carte } from "../ui/Carte";
 import { Tableau } from "../ui/Tableau";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface ResultatsAtelierProps {
   resultats: Resultats;
@@ -27,9 +28,10 @@ const participation = (
   },
   langue: Langue,
 ) =>
-  langue === "en"
-    ? `${p.participants} ${p.participants > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.tauxCentiemesPourcent, langue)})`
-    : `${p.participants} participant${p.participants > 1 ? "s" : ""} sur ${p.invites} invité${p.invites > 1 ? "s" : ""} (${formaterTauxCentiemes(p.tauxCentiemesPourcent)})`;
+  creerTraduire(langue)(
+    `${p.participants} participant${p.participants > 1 ? "s" : ""} sur ${p.invites} invité${p.invites > 1 ? "s" : ""} (${formaterTauxCentiemes(p.tauxCentiemesPourcent, langue)})`,
+    `${p.participants} ${p.participants > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.tauxCentiemesPourcent, langue)})`,
+  );
 
 /**
  * Résultats figés d'un atelier clos : agrégats du moteur de calcul, jamais une contribution
@@ -54,7 +56,7 @@ function CarteMasquee({
 
 export async function ResultatsAtelier({ resultats, options }: ResultatsAtelierProps) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const nom = (id: string) => libelleOption(options, id, langue);
   const { vote, priorisation, matrice } = resultats;
   return (
@@ -126,7 +128,7 @@ export async function ResultatsAtelier({ resultats, options }: ResultatsAtelierP
       ) : matrice ? (
         <Carte titre={t("Matrice", "Matrix")} niveauTitre={3}>
           <p className="mp-texte-doux">
-            {`${participation(matrice.resultat.participation, langue)} · ${t("axes", "axes")} : ${matrice.resultat.axes.x.libelle} ${t("et", "and")} ${matrice.resultat.axes.y.libelle}.`}
+            {`${participation(matrice.resultat.participation, langue)} · ${t("axes", "axes")}${t(" :", ":")} ${matrice.resultat.axes.x.libelle} ${t("et", "and")} ${matrice.resultat.axes.y.libelle}.`}
           </p>
           <Tableau
             legende={t("Résultats de la matrice", "Matrix results")}

@@ -79,7 +79,7 @@ export function erreurImport(
   langue: Langue = "fr",
 ): ErreurImportAffichee {
   const t = creerTraduire(langue);
-  const note = langue === "en" ? NOTE_RESULTAT_INCERTAIN_EN : NOTE_RESULTAT_INCERTAIN;
+  const note = creerTraduire(langue)(NOTE_RESULTAT_INCERTAIN, NOTE_RESULTAT_INCERTAIN_EN);
   const titre =
     phase === "simulation"
       ? t("Simulation impossible", "Simulation not possible")
@@ -95,7 +95,7 @@ export function erreurImport(
   if (e.code === CODE_TFA_A_CONFIGURER)
     return {
       titre,
-      message: langue === "en" ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER,
+      message: creerTraduire(langue)(MESSAGE_TFA_A_CONFIGURER, MESSAGE_TFA_A_CONFIGURER_EN),
     };
   const connue = erreurImportConnue(e, phase, titre, langue);
   if (connue) return connue;
@@ -179,7 +179,7 @@ function erreurImportSuite(
   if (phase === "execution" && (e.statut === 0 || e.statut >= 500)) {
     return {
       titre: t("Résultat de l'import inconnu", "Import result unknown"),
-      message: `${messageErreur(e, langue)} ${langue === "en" ? NOTE_RESULTAT_INCERTAIN_EN : NOTE_RESULTAT_INCERTAIN}`,
+      message: `${messageErreur(e, langue)} ${creerTraduire(langue)(NOTE_RESULTAT_INCERTAIN, NOTE_RESULTAT_INCERTAIN_EN)}`,
     };
   }
   return { titre, message: messageErreur(e, langue) };

@@ -109,7 +109,7 @@ export default async function PageEncours() {
             <Carte
               actions={<Calcule />}
               titre={t(
-                `Cabinet au ${formaterDate(r.donnees.date)}`,
+                `Cabinet au ${formaterDate(r.donnees.date, "UTC", langue)}`,
                 `Firm as of ${formaterDate(r.donnees.date, "UTC", langue)}`,
               )}
             >
@@ -171,7 +171,7 @@ export default async function PageEncours() {
             <div className="mp-tableau-dense">
               <Tableau
                 legende={t(
-                  `Encours par mission au ${formaterDate(r.donnees.date)}`,
+                  `Encours par mission au ${formaterDate(r.donnees.date, "UTC", langue)}`,
                   `Work in progress by engagement as of ${formaterDate(r.donnees.date, "UTC", langue)}`,
                 )}
                 legendeVisible

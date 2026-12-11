@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { SegmentsStatut } from "../../../components/facturation/SegmentsStatut";
 import { classesBouton } from "../../../components/ui/Bouton";
 import { EnteteDePage } from "../../../components/ui/EnteteDePage";
@@ -21,7 +21,7 @@ import { CarteTache } from "./CarteTache";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "My tasks" : "Mes tâches" };
+  return { title: creerTraduire(langue)("Mes tâches", "My tasks") };
 }
 
 /**
@@ -34,7 +34,7 @@ export default async function PageMesTaches({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const { utilisateur } = await obtenirSession();
   const filtres = lireFiltresTaches(await searchParams);
   const r = await chargerServeur<PageTaches>(requeteTaches(filtres));

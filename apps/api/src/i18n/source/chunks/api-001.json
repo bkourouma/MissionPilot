@@ -1,0 +1,1611 @@
+{
+  "morceau": 1,
+  "sur": 5,
+  "entrees": [
+    {
+      "fr": "30 variables au plus par prompt.",
+      "en": "Up to 30 variables per prompt.",
+      "motif": false
+    },
+    {
+      "fr": "Abonnement : indiquer le montant périodique, la date de début, le nombre de périodes et la périodicité.",
+      "en": "Subscription: specify the periodic amount, start date, number of periods, and frequency.",
+      "motif": false
+    },
+    {
+      "fr": "Absence",
+      "en": "Absence",
+      "motif": false
+    },
+    {
+      "fr": "Acceptation refusée : un état en écart ne s'accepte qu'avec un motif, jamais automatiquement.",
+      "en": "Acceptance refused: a status with a variance can only be accepted with a reason, never automatically.",
+      "motif": false
+    },
+    {
+      "fr": "Action",
+      "en": "Action",
+      "motif": false
+    },
+    {
+      "fr": "Action réservée à un associé.",
+      "en": "Action reserved for a partner.",
+      "motif": false
+    },
+    {
+      "fr": "Action vers le client réservée à la classe R0.",
+      "en": "Client-facing action reserved for class R0.",
+      "motif": false
+    },
+    {
+      "fr": "Activation refusée : aucune évaluation de non-régression réussie pour cette version ou ce modèle.",
+      "en": "Activation refused: no successful non-regression evaluation for this version or model.",
+      "motif": false
+    },
+    {
+      "fr": "Activez d'abord votre double authentification : cette action l'exige.",
+      "en": "Enable your two-factor authentication first: this action requires it.",
+      "motif": false
+    },
+    {
+      "fr": "Activité interne",
+      "en": "Internal activity",
+      "motif": false
+    },
+    {
+      "fr": "Activité interne inconnue ou désactivée.",
+      "en": "Internal activity unknown or disabled.",
+      "motif": false
+    },
+    {
+      "fr": "Affectation",
+      "en": "Assignment",
+      "motif": false
+    },
+    {
+      "fr": "Agent",
+      "en": "Agent",
+      "motif": false
+    },
+    {
+      "fr": "Agent ou brique inconnus du registre.",
+      "en": "Agent or building block not found in the registry.",
+      "motif": false
+    },
+    {
+      "fr": "Agrégats masqués : au moins {0} participants requis pour une synthèse.",
+      "en": "Aggregates hidden: at least {0} participants are required for a summary.",
+      "motif": true
+    },
+    {
+      "fr": "Ajoutez au moins une pièce avant d'envoyer.",
+      "en": "Add at least one document before sending.",
+      "motif": false
+    },
+    {
+      "fr": "Alerte",
+      "en": "Alert",
+      "motif": false
+    },
+    {
+      "fr": "Appel d'offres",
+      "en": "Tender",
+      "motif": false
+    },
+    {
+      "fr": "Appel de l'agent ignoré : coupe-circuit de l'automatisation actif.",
+      "en": "Agent call skipped: automation circuit breaker is active.",
+      "motif": false
+    },
+    {
+      "fr": "Appel de l'agent ignoré : coupe-circuit des automatisations du cabinet actif.",
+      "en": "Agent call skipped: the firm's automation circuit breaker is active.",
+      "motif": false
+    },
+    {
+      "fr": "Appel de l'agent ignoré : l'automatisation a été désactivée.",
+      "en": "Agent call skipped: the automation has been disabled.",
+      "motif": false
+    },
+    {
+      "fr": "Arbitrage refusé : initiatives du plan et motif de chaque écart attendus.",
+      "en": "Trade-off refused: the plan initiatives and the reason for each variance are required.",
+      "motif": false
+    },
+    {
+      "fr": "Arbre d'indicateurs",
+      "en": "Indicator tree",
+      "motif": false
+    },
+    {
+      "fr": "Assertion",
+      "en": "Assertion",
+      "motif": false
+    },
+    {
+      "fr": "Assigné inconnu ou inactif.",
+      "en": "Assignee unknown or inactive.",
+      "motif": false
+    },
+    {
+      "fr": "Atelier",
+      "en": "Workshop",
+      "motif": false
+    },
+    {
+      "fr": "Atelier incohérent : au moins deux options et un participant sont requis pour l'ouvrir.",
+      "en": "Inconsistent workshop: at least two options and one participant are required to open it.",
+      "motif": false
+    },
+    {
+      "fr": "Au moins un champ à modifier est requis.",
+      "en": "At least one field to change is required.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 10 bilans de clôture par 10 minutes : réessayez plus tard.",
+      "en": "At most 10 close-out reports per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 10 propositions de causes racines par 10 minutes : réessayez plus tard.",
+      "en": "At most 10 root cause proposals per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 20 versions de covenants par 10 minutes : réessayez plus tard.",
+      "en": "At most 20 covenant versions per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 20 versions du plan de financement par 10 minutes : réessayez plus tard.",
+      "en": "At most 20 financing plan versions per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 30 relevés de suivi par 10 minutes : réessayez plus tard.",
+      "en": "At most 30 monitoring readings per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 30 scores d'alerte par 10 minutes : réessayez plus tard.",
+      "en": "At most 30 alert scores per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 30 évaluations d'urgence par 10 minutes : réessayez plus tard.",
+      "en": "At most 30 urgency assessments per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 30 événements de jalon par 10 minutes : réessayez plus tard.",
+      "en": "At most 30 milestone events per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 50 déclarations par compétence et par collaborateur.",
+      "en": "At most 50 declarations per skill and per staff member.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 60 modifications de causes racines par 10 minutes : réessayez plus tard.",
+      "en": "At most 60 root cause changes per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 60 suivis post-mission créés par 10 minutes : réessayez plus tard.",
+      "en": "At most 60 post-engagement follow-ups created per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus 60 versions de trésorerie par 10 minutes : réessayez plus tard.",
+      "en": "At most 60 cash versions per 10 minutes: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "Au plus {0} PDF de factures par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} invoice PDFs per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} automatisations actives par cabinet : désactivez-en une avant d'en activer une autre.",
+      "en": "At most {0} active automations per firm: disable one before enabling another.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} cartographies de causes racines par dossier.",
+      "en": "At most {0} root cause maps per file.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} consultations du brief par {1} minutes : réessayez dans quelques instants.",
+      "en": "At most {0} brief views per {1} minutes: try again in a few moments.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} dossiers de revue par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} review files per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} déclarations par compétence et par collaborateur.",
+      "en": "At most {0} declarations per skill and per staff member.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} dépôts par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} deposits per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} enregistrements de détention par cabinet.",
+      "en": "At most {0} shareholding records per firm.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} exports de CV par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} CV exports per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} faits par dossier.",
+      "en": "At most {0} facts per file.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} messages par {1} minutes au copilote : réessayez plus tard.",
+      "en": "At most {0} messages per {1} minutes to the copilot: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} propositions de portefeuille par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} portfolio proposals per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} rapports par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} reports per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} recherches par minute : réessayez dans un instant.",
+      "en": "At most {0} searches per minute: try again in a moment.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} rejeux par plan et par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} replays per plan per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} simulations par {1} minutes : réessayez plus tard.",
+      "en": "At most {0} simulations per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} valeurs de facteurs par dossier.",
+      "en": "At most {0} factor values per file.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} versions d'une même contribution.",
+      "en": "At most {0} versions of the same contribution.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} {1} par 10 minutes : réessayez plus tard.",
+      "en": "At most {0} {1} per 10 minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Au plus {0} états financiers par dossier.",
+      "en": "At most {0} financial statements per file.",
+      "motif": true
+    },
+    {
+      "fr": "Aucun approbateur possible pour la facture.",
+      "en": "No possible approver for the invoice.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun calcul n'a encore été lancé pour cette notation.",
+      "en": "No calculation has been run yet for this rating.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun cas type ne teste les règles de modulation.",
+      "en": "No test case covers the modulation rules.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun collaborateur actif n'est rattaché à votre compte.",
+      "en": "No active staff member is linked to your account.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun contact du client avec une adresse e-mail : relancer par un autre moyen.",
+      "en": "No client contact with an email address: send the reminder another way.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun contact du client n'a d'adresse e-mail : ajouter un contact, ou relancer sans e-mail.",
+      "en": "None of the client's contacts has an email address: add a contact, or send the reminder without email.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun dirigeant ni contributeur du client n'est actif sur le portail : invitez-en un avant d'envoyer.",
+      "en": "No executive or contributor of the client is active on the portal: invite one before sending.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun dépôt à retenir : la pièce n'a plus de fichier (retiré). La rejeter pour redemander un dépôt.",
+      "en": "No deposit to keep: the document no longer has a file (withdrawn). Reject it to request a new deposit.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun exécutant actif.",
+      "en": "No active executor.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun item validé de la banque ne répond à ces règles.",
+      "en": "No approved item in the bank matches these rules.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun jeu d'essai pour ce prompt : créez-en un d'abord.",
+      "en": "No test set for this prompt: create one first.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun questionnaire désigné.",
+      "en": "No questionnaire designated.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun ratio calculable sur le dernier état accepté : renseignez la correspondance de postes.",
+      "en": "No ratio can be calculated on the latest accepted statement: provide the line-item mapping.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun répondant en attente à relancer.",
+      "en": "No pending respondent to remind.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun valideur possible pour la révision de prolongation.",
+      "en": "No possible approver for the extension revision.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun valideur pour une partie de la feuille.",
+      "en": "No approver for part of the timesheet.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun élément obligatoire à parcourir : un livrable client (R2, R3) ne se valide pas sur une revue vide. Déposez les assertions, chiffres ou recommandations à relire.",
+      "en": "No mandatory item to review: a client deliverable (R2, R3) cannot be approved on an empty review. Submit the assertions, figures, or recommendations to review.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun état financier accepté dans le dossier de ce client.",
+      "en": "No accepted financial statement in this client's file.",
+      "motif": false
+    },
+    {
+      "fr": "Aucun état financier accepté pour ce client : l'instantané des ratios est impossible.",
+      "en": "No accepted financial statement for this client: the ratio snapshot is impossible.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune affectation possible : avenant abandonné.",
+      "en": "No assignment possible: amendment abandoned.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune clé API : l'IA fonctionne en gabarits.",
+      "en": "No API key: AI runs on templates.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune clé API d'IA n'est disponible (cabinet ou plateforme) : la revue contradictoire est impossible.",
+      "en": "No AI API key is available (firm or platform): the adversarial review is impossible.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune clé API d'IA n'est disponible (cabinet ou plateforme) : le rejeu réel est impossible.",
+      "en": "No AI API key is available (firm or platform): the real replay is impossible.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune configuration en attente : recommencez l'initialisation.",
+      "en": "No pending configuration: restart the setup.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune date ne change.",
+      "en": "No date changes.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune donnée de diagnostic (urgence, score d'alerte, ratios ou trésorerie) : renseignez-en au moins une avant de demander une proposition.",
+      "en": "No diagnostic data (urgency, alert score, ratios, or cash): enter at least one before requesting a proposal.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune décision go/no-go n'est attendue pour cet appel d'offres.",
+      "en": "No go/no-go decision is expected for this tender.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune dérogation en vigueur pour cet item.",
+      "en": "No waiver in force for this item.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune détention antérieure à terminer pour cette paire.",
+      "en": "No earlier holding to end for this pair.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune facture échue visible ne correspond à « {0} ». Indiquez son numéro exact.",
+      "en": "No visible overdue invoice matches \"{0}\". Give its exact number.",
+      "motif": true
+    },
+    {
+      "fr": "Aucune ligne de données.",
+      "en": "No data rows.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune mission clôturée n'est éligible avec ces critères.",
+      "en": "No closed engagement is eligible with these criteria.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune méthode du référentiel n'est liée à cette offre.",
+      "en": "No framework method is linked to this bid.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune méthode du référentiel n'est liée à la mission.",
+      "en": "No framework method is linked to the engagement.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune notation liée.",
+      "en": "No linked rating.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune personne à qui assigner la tâche.",
+      "en": "No person to assign the task to.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune pièce n'attend de dépôt : rien à relancer.",
+      "en": "No document is awaiting a deposit: nothing to remind.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune réponse soumise à ce questionnaire.",
+      "en": "No response submitted to this questionnaire.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune source de veille n'est activée.",
+      "en": "No monitoring source is enabled.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune version de trésorerie n'existe encore.",
+      "en": "No cash version exists yet.",
+      "motif": false
+    },
+    {
+      "fr": "Aucune échéance à facturer n'est rattachée à ce jalon.",
+      "en": "No installment to invoice is attached to this milestone.",
+      "motif": false
+    },
+    {
+      "fr": "Audio",
+      "en": "Audio",
+      "motif": false
+    },
+    {
+      "fr": "Audio refusé : un transcripteur simulé n'accepte que les conteneurs de test.",
+      "en": "Audio refused: a simulated transcriber only accepts test containers.",
+      "motif": false
+    },
+    {
+      "fr": "Automatisation",
+      "en": "Automation",
+      "motif": false
+    },
+    {
+      "fr": "Autres coordonnées : saisissez les coordonnées complètes, pas la valeur masquée.",
+      "en": "Other contact details: enter the complete details, not the masked value.",
+      "motif": false
+    },
+    {
+      "fr": "Bancabilité : {0}",
+      "en": "Bankability: {0}",
+      "motif": true
+    },
+    {
+      "fr": "Bibliothèque d'initiatives trop volumineuse : retirez des initiatives inactives.",
+      "en": "Initiative library too large: remove inactive initiatives.",
+      "motif": false
+    },
+    {
+      "fr": "Bilan de clôture",
+      "en": "Close-out report",
+      "motif": false
+    },
+    {
+      "fr": "Borne maximale resserrée : on élargit seulement.",
+      "en": "Maximum bound tightened: bounds can only be widened.",
+      "motif": false
+    },
+    {
+      "fr": "Borne minimale resserrée : on élargit seulement.",
+      "en": "Minimum bound tightened: bounds can only be widened.",
+      "motif": false
+    },
+    {
+      "fr": "Borne minimale supérieure à la maximale.",
+      "en": "Minimum bound is greater than the maximum.",
+      "motif": false
+    },
+    {
+      "fr": "Brique",
+      "en": "Building block",
+      "motif": false
+    },
+    {
+      "fr": "Brique inconnue dans cette version.",
+      "en": "Building block unknown in this version.",
+      "motif": false
+    },
+    {
+      "fr": "Brique inconnue dans la méthode de la mission.",
+      "en": "Building block unknown in the engagement's method.",
+      "motif": false
+    },
+    {
+      "fr": "Brique « {0} » : l'autonomie {1} dépasse celle du standard ({2}).",
+      "en": "Building block \"{0}\": autonomy {1} exceeds the standard's ({2}).",
+      "motif": true
+    },
+    {
+      "fr": "Brique « {0} » : la classe {1} abaisse celle du standard ({2}).",
+      "en": "Building block \"{0}\": class {1} lowers the standard's ({2}).",
+      "motif": true
+    },
+    {
+      "fr": "Brique « {0} » de classe {1} : autonomie {2} au plus.",
+      "en": "Building block \"{0}\" of class {1}: autonomy {2} at most.",
+      "motif": true
+    },
+    {
+      "fr": "Briques",
+      "en": "Building blocks",
+      "motif": false
+    },
+    {
+      "fr": "Brouillon",
+      "en": "Draft",
+      "motif": false
+    },
+    {
+      "fr": "Brouillon trop long pour une revue ({0} caractères au plus).",
+      "en": "Draft too long for a review ({0} characters at most).",
+      "motif": true
+    },
+    {
+      "fr": "Cabinet",
+      "en": "Firm",
+      "motif": false
+    },
+    {
+      "fr": "Cabinet créé introuvable à la relecture.",
+      "en": "Created firm not found on reread.",
+      "motif": false
+    },
+    {
+      "fr": "Campagne",
+      "en": "Campaign",
+      "motif": false
+    },
+    {
+      "fr": "Capacité journalière dépassée : {0}.",
+      "en": "Daily capacity exceeded: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Caractères de contrôle interdits.",
+      "en": "Control characters not allowed.",
+      "motif": false
+    },
+    {
+      "fr": "Cartographie des causes",
+      "en": "Root cause map",
+      "motif": false
+    },
+    {
+      "fr": "Cartographie validée : définitive. Demandez une nouvelle proposition pour la faire évoluer.",
+      "en": "Map approved: final. Request a new proposal to change it.",
+      "motif": false
+    },
+    {
+      "fr": "Cas types",
+      "en": "Test cases",
+      "motif": false
+    },
+    {
+      "fr": "Cas « {0} » inconnu de la session ou niveau hors échelle.",
+      "en": "Case \"{0}\" unknown in the session or level out of scale.",
+      "motif": true
+    },
+    {
+      "fr": "Catégorie inconnue pour cette analyse.",
+      "en": "Category unknown for this analysis.",
+      "motif": false
+    },
+    {
+      "fr": "Ce CV est anonymisé (ou inconnu) : aucune autre opération.",
+      "en": "This CV is anonymized (or unknown): no further operation.",
+      "motif": false
+    },
+    {
+      "fr": "Ce CV est anonymisé : il n'est plus utilisable.",
+      "en": "This CV is anonymized: it can no longer be used.",
+      "motif": false
+    },
+    {
+      "fr": "Ce KPI figure déjà dans l'arbre.",
+      "en": "This KPI is already in the tree.",
+      "motif": false
+    },
+    {
+      "fr": "Ce bilan de clôture est déjà validé.",
+      "en": "This close-out report is already approved.",
+      "motif": false
+    },
+    {
+      "fr": "Ce canal n'est pas activé pour le cabinet.",
+      "en": "This channel is not enabled for the firm.",
+      "motif": false
+    },
+    {
+      "fr": "Ce champ est figé : il ne change plus après la création.",
+      "en": "This field is frozen: it no longer changes after creation.",
+      "motif": false
+    },
+    {
+      "fr": "Ce changement de statut n'est pas admis.",
+      "en": "This status change is not allowed.",
+      "motif": false
+    },
+    {
+      "fr": "Ce client est archivé : il n'a pas accès au portail.",
+      "en": "This client is archived: it has no portal access.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code (ou cette variante) existe déjà dans le cabinet.",
+      "en": "This code (or variant) already exists in the firm.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code a expiré : demandez-en un nouveau.",
+      "en": "This code has expired: request a new one.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code de facteur existe déjà dans le standard.",
+      "en": "This factor code already exists in the standard.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code de facteur existe déjà.",
+      "en": "This factor code already exists.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code de méthode existe déjà dans le cabinet.",
+      "en": "This method code already exists in the firm.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code est celui d'une initiative du standard : en créer une variante.",
+      "en": "This code belongs to a standard initiative: create a variant of it.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code existe déjà dans cette taxonomie.",
+      "en": "This code already exists in this taxonomy.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code existe déjà dans cette version.",
+      "en": "This code already exists in this version.",
+      "motif": false
+    },
+    {
+      "fr": "Ce code existe déjà dans le standard.",
+      "en": "This code already exists in the standard.",
+      "motif": false
+    },
+    {
+      "fr": "Ce collaborateur a déjà un CV dans la banque.",
+      "en": "This staff member already has a CV in the bank.",
+      "motif": false
+    },
+    {
+      "fr": "Ce collaborateur est affecté à une mission dont le budget est signé : retirer ses affectations ou réviser le budget avant de changer son grade.",
+      "en": "This staff member is assigned to an engagement with a signed budget: remove the assignments or revise the budget before changing their grade.",
+      "motif": false
+    },
+    {
+      "fr": "Ce commentaire a déjà été supprimé.",
+      "en": "This comment has already been deleted.",
+      "motif": false
+    },
+    {
+      "fr": "Ce commentaire a été supprimé.",
+      "en": "This comment has been deleted.",
+      "motif": false
+    },
+    {
+      "fr": "Ce commentaire fait {0} caractères : le copilote en accepte {1} au plus, pour que vous puissiez relire le texte entier avant de confirmer. Raccourcissez-le, ou utilisez l'écran de la mission.",
+      "en": "This comment is {0} characters long: the copilot accepts {1} at most, so that you can read the whole text before confirming. Shorten it, or use the engagement screen.",
+      "motif": true
+    },
+    {
+      "fr": "Ce commentaire ne peut plus être modifié.",
+      "en": "This comment can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Ce compte est déjà invité sur ce dossier.",
+      "en": "This account is already invited to this file.",
+      "motif": false
+    },
+    {
+      "fr": "Ce compte est protégé par la double authentification : la connexion rapide ne la contourne pas. Connectez-vous avec l'adresse e-mail et le mot de passe.",
+      "en": "This account is protected by two-factor authentication: quick sign-in does not bypass it. Sign in with your email address and password.",
+      "motif": false
+    },
+    {
+      "fr": "Ce covenant est incohérent avec le dossier.",
+      "en": "This covenant is inconsistent with the file.",
+      "motif": false
+    },
+    {
+      "fr": "Ce critère vient d'être évalué : rechargez la page.",
+      "en": "This criterion has just been evaluated: reload the page.",
+      "motif": false
+    },
+    {
+      "fr": "Ce créancier n'a pas de créance enregistrée.",
+      "en": "This creditor has no recorded claim.",
+      "motif": false
+    },
+    {
+      "fr": "Ce document n'est pas un contenu généré à valider.",
+      "en": "This document is not generated content awaiting approval.",
+      "motif": false
+    },
+    {
+      "fr": "Ce document ne cible aucune version de méthode.",
+      "en": "This document does not target any method version.",
+      "motif": false
+    },
+    {
+      "fr": "Ce document ne peut pas faire l'objet d'une signature.",
+      "en": "This document cannot be signed.",
+      "motif": false
+    },
+    {
+      "fr": "Ce document ne se relance pas : sa proposition est tranchée.",
+      "en": "This document cannot be sent again: its proposal has been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Ce dossier a déjà un suivi post-mission.",
+      "en": "This file already has a post-engagement follow-up.",
+      "motif": false
+    },
+    {
+      "fr": "Ce débours est validé par le chef ou le directeur de la mission, ou un associé.",
+      "en": "This expense is approved by the engagement manager, the engagement director, or a partner.",
+      "motif": false
+    },
+    {
+      "fr": "Ce dépôt est déjà versé au dossier de mission.",
+      "en": "This deposit has already been added to the engagement file.",
+      "motif": false
+    },
+    {
+      "fr": "Ce dépôt est retenu (pièce acceptée ou versé au dossier) : il ne se retire pas.",
+      "en": "This deposit is retained (document accepted or added to the file): it cannot be withdrawn.",
+      "motif": false
+    },
+    {
+      "fr": "Ce facteur n'a pas de valeurs : seule une énumération ou une liste en a.",
+      "en": "This factor has no values: only an enumeration or a list has them.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fait a déjà reçu une décision.",
+      "en": "This fact has already received a decision.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fait a déjà été remplacé : partir du plus récent.",
+      "en": "This fact has already been replaced: start from the most recent one.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fichier est déjà rattaché.",
+      "en": "This file is already attached.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fichier est identique à la version courante du document.",
+      "en": "This file is identical to the current version of the document.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fichier est identique à un dépôt déjà examiné : déposez une version corrigée.",
+      "en": "This file is identical to a deposit already reviewed: submit a corrected version.",
+      "motif": false
+    },
+    {
+      "fr": "Ce fichier fait déjà l'objet d'une transcription.",
+      "en": "This file already has a transcription.",
+      "motif": false
+    },
+    {
+      "fr": "Ce groupe de dérogations n'atteint pas le seuil de fréquence.",
+      "en": "This waiver group does not reach the frequency threshold.",
+      "motif": false
+    },
+    {
+      "fr": "Ce jalon a déjà été validé.",
+      "en": "This milestone has already been approved.",
+      "motif": false
+    },
+    {
+      "fr": "Ce jalon est déjà réalisé : il ne change plus.",
+      "en": "This milestone is already achieved: it no longer changes.",
+      "motif": false
+    },
+    {
+      "fr": "Ce jalon n'est pas encore atteint : il ne se valide pas.",
+      "en": "This milestone has not been reached yet: it cannot be approved.",
+      "motif": false
+    },
+    {
+      "fr": "Ce modèle est archivé.",
+      "en": "This template is archived.",
+      "motif": false
+    },
+    {
+      "fr": "Ce modèle n'a pas de version publiée : publiez-le avant de l'activer.",
+      "en": "This template has no published version: publish it before activating it.",
+      "motif": false
+    },
+    {
+      "fr": "Ce paiement est déjà annulé.",
+      "en": "This payment has already been canceled.",
+      "motif": false
+    },
+    {
+      "fr": "Ce passage exige la décision go/no-go d'un associé sur la dernière évaluation.",
+      "en": "This transition requires a partner's go/no-go decision on the latest evaluation.",
+      "motif": false
+    },
+    {
+      "fr": "Ce plan a atteint le nombre maximal de simulations enregistrées.",
+      "en": "This plan has reached the maximum number of saved simulations.",
+      "motif": false
+    },
+    {
+      "fr": "Ce plan a atteint le nombre maximal de versions pour cet historique.",
+      "en": "This plan has reached the maximum number of versions for this history.",
+      "motif": false
+    },
+    {
+      "fr": "Ce plan a déjà un élément de ce type.",
+      "en": "This plan already has an item of this type.",
+      "motif": false
+    },
+    {
+      "fr": "Ce plan de financement est incohérent.",
+      "en": "This financing plan is inconsistent.",
+      "motif": false
+    },
+    {
+      "fr": "Ce porteur est déjà désigné.",
+      "en": "This owner is already assigned.",
+      "motif": false
+    },
+    {
+      "fr": "Ce prompt n'a pas de jeu d'essai : un agent n'exécute qu'un prompt sous non-régression.",
+      "en": "This prompt has no test set: an agent only runs a prompt under non-regression.",
+      "motif": false
+    },
+    {
+      "fr": "Ce prompt ne produit pas de contenu.",
+      "en": "This prompt produces no content.",
+      "motif": false
+    },
+    {
+      "fr": "Ce questionnaire est clos : il n'accepte plus de réponse.",
+      "en": "This questionnaire is closed: it no longer accepts responses.",
+      "motif": false
+    },
+    {
+      "fr": "Ce questionnaire est clos.",
+      "en": "This questionnaire is closed.",
+      "motif": false
+    },
+    {
+      "fr": "Ce questionnaire est déjà envoyé.",
+      "en": "This questionnaire has already been sent.",
+      "motif": false
+    },
+    {
+      "fr": "Ce secteur n'a pas de pondération dans la grille choisie.",
+      "en": "This sector has no weighting in the selected grid.",
+      "motif": false
+    },
+    {
+      "fr": "Ce suivi post-mission est incohérent.",
+      "en": "This post-engagement follow-up is inconsistent.",
+      "motif": false
+    },
+    {
+      "fr": "Ce verdict a déjà fait l'objet d'une décision.",
+      "en": "A decision has already been made on this verdict.",
+      "motif": false
+    },
+    {
+      "fr": "Ce verdict n'est plus à jour : l'hypothèse a changé ou un autre verdict l'a remplacé.",
+      "en": "This verdict is no longer current: the hypothesis has changed or another verdict has replaced it.",
+      "motif": false
+    },
+    {
+      "fr": "Ce verdict n'est plus à jour : l'hypothèse, une assertion citée ou sa solidité a changé, ou un autre verdict l'a remplacé.",
+      "en": "This verdict is no longer current: the hypothesis, a cited assertion, or its strength has changed, or another verdict has replaced it.",
+      "motif": false
+    },
+    {
+      "fr": "Ces dépendances formeraient un cycle.",
+      "en": "These dependencies would form a cycle.",
+      "motif": false
+    },
+    {
+      "fr": "Ces temps ne sont ni validés ni clôturés : corriger directement la feuille de temps.",
+      "en": "This time is neither approved nor closed: correct the timesheet directly.",
+      "motif": false
+    },
+    {
+      "fr": "Cet accord est déjà rompu.",
+      "en": "This agreement is already terminated.",
+      "motif": false
+    },
+    {
+      "fr": "Cet agent est désactivé pour le cabinet.",
+      "en": "This agent is disabled for the firm.",
+      "motif": false
+    },
+    {
+      "fr": "Cet agent ne s'exécute qu'à la demande explicite d'un consultant : ni automatisation, ni déclenchement automatique.",
+      "en": "This agent only runs at a consultant's explicit request: no automation, no automatic trigger.",
+      "motif": false
+    },
+    {
+      "fr": "Cet arbre est désactivé.",
+      "en": "This tree is disabled.",
+      "motif": false
+    },
+    {
+      "fr": "Cet atelier n'accepte pas de contributions.",
+      "en": "This workshop does not accept contributions.",
+      "motif": false
+    },
+    {
+      "fr": "Cet envoi de questionnaire ne peut plus être modifié ainsi.",
+      "en": "This questionnaire send can no longer be modified this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cet exercice a atteint le nombre maximal de re-prévisions enregistrées.",
+      "en": "This fiscal year has reached the maximum number of saved reforecasts.",
+      "motif": false
+    },
+    {
+      "fr": "Cet exercice ne fait pas partie de l'horizon de la version du modèle financier.",
+      "en": "This fiscal year is not part of the financial model version's horizon.",
+      "motif": false
+    },
+    {
+      "fr": "Cet item est contrôlé par le code : corrigez le livrable puis relancez la vérification.",
+      "en": "This item is controlled by code: correct the deliverable, then rerun the check.",
+      "motif": false
+    },
+    {
+      "fr": "Cet item est déjà conforme.",
+      "en": "This item is already compliant.",
+      "motif": false
+    },
+    {
+      "fr": "Cet item n'appartient pas à la définition de ce suivi.",
+      "en": "This item does not belong to the definition of this follow-up.",
+      "motif": false
+    },
+    {
+      "fr": "Cet item n'est pas actif dans le modèle du cabinet.",
+      "en": "This item is not active in the firm's template.",
+      "motif": false
+    },
+    {
+      "fr": "Cet objectif est retiré du plan.",
+      "en": "This objective has been removed from the plan.",
+      "motif": false
+    },
+    {
+      "fr": "Cet utilisateur est déjà dans l'équipe.",
+      "en": "This user is already on the team.",
+      "motif": false
+    },
+    {
+      "fr": "Cet utilisateur est déjà rattaché à un collaborateur.",
+      "en": "This user is already linked to a staff member.",
+      "motif": false
+    },
+    {
+      "fr": "Cet élément de l'appel d'offres est figé : l'historique est en ajout seul.",
+      "en": "This tender item is frozen: the history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "Cet élément existe déjà.",
+      "en": "This item already exists.",
+      "motif": false
+    },
+    {
+      "fr": "Cet état financier a déjà reçu une décision.",
+      "en": "This financial statement has already received a decision.",
+      "motif": false
+    },
+    {
+      "fr": "Cet état financier a déjà été remplacé : réessayer.",
+      "en": "This financial statement has already been replaced: try again.",
+      "motif": false
+    },
+    {
+      "fr": "Cet événement a déjà été traité.",
+      "en": "This event has already been processed.",
+      "motif": false
+    },
+    {
+      "fr": "Cet événement est incohérent avec l'état de la négociation.",
+      "en": "This event is inconsistent with the negotiation's state.",
+      "motif": false
+    },
+    {
+      "fr": "Cet événement n'a pas de personne à son origine : exécutez-le avec le compte d'automatisation.",
+      "en": "This event has no originating person: run it with the automation account.",
+      "motif": false
+    },
+    {
+      "fr": "Cette absence est déjà refusée ou annulée.",
+      "en": "This absence has already been refused or canceled.",
+      "motif": false
+    },
+    {
+      "fr": "Cette absence ne peut plus être modifiée.",
+      "en": "This absence can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action est close : elle est figée.",
+      "en": "This action is closed: it is frozen.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action est déjà annulée.",
+      "en": "This action has already been undone.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action est limitée à {0} demandes par {1} minutes : réessayez plus tard.",
+      "en": "This action is limited to {0} requests per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Cette action ne peut pas changer ainsi.",
+      "en": "This action cannot change this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action ne peut pas changer de statut ainsi.",
+      "en": "This action cannot change status this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action ne s'annule pas.",
+      "en": "This action cannot be undone.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action s'exécute dans sa propre file, pas dans l'exécuteur d'actions.",
+      "en": "This action runs in its own queue, not in the action executor.",
+      "motif": false
+    },
+    {
+      "fr": "Cette action vient d'être modifiée : rechargez la page.",
+      "en": "This action has just been modified: reload the page.",
+      "motif": false
+    },
+    {
+      "fr": "Cette affectation est déjà nominative.",
+      "en": "This assignment is already named.",
+      "motif": false
+    },
+    {
+      "fr": "Cette analyse est limitée à {0} demandes par {1} minutes : réessayez plus tard.",
+      "en": "This analysis is limited to {0} requests per {1} minutes: try again later.",
+      "motif": true
+    },
+    {
+      "fr": "Cette assertion est abandonnée.",
+      "en": "This assertion has been abandoned.",
+      "motif": false
+    },
+    {
+      "fr": "Cette assertion est citée par un verdict en attente ou validé : elle ne se délie, ne change de sens, ne s'abandonne, ne change d'énoncé ni ne se retire plus.",
+      "en": "This assertion is cited by a pending or approved verdict: it can no longer be unlinked, have its direction changed, be abandoned, have its wording changed, or be removed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette assertion est déjà liée dans ce sens.",
+      "en": "This assertion is already linked in this direction.",
+      "motif": false
+    },
+    {
+      "fr": "Cette assertion est déjà utilisée par un autre élément.",
+      "en": "This assertion is already used by another item.",
+      "motif": false
+    },
+    {
+      "fr": "Cette assertion n'est pas liée à l'hypothèse.",
+      "en": "This assertion is not linked to the hypothesis.",
+      "motif": false
+    },
+    {
+      "fr": "Cette automatisation standard est déjà ajoutée.",
+      "en": "This standard automation has already been added.",
+      "motif": false
+    },
+    {
+      "fr": "Cette baisse de l'échéancier (écart au budget signé) est décidée par {0}.",
+      "en": "This reduction of the payment schedule (variance from the signed budget) is decided by {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Cette brique est confiée à un autre agent.",
+      "en": "This building block is assigned to another agent.",
+      "motif": false
+    },
+    {
+      "fr": "Cette brique est déjà active.",
+      "en": "This building block is already active.",
+      "motif": false
+    },
+    {
+      "fr": "Cette brique est déjà confiée à un agent.",
+      "en": "This building block is already assigned to an agent.",
+      "motif": false
+    },
+    {
+      "fr": "Cette brique n'est pas active : rien à retirer.",
+      "en": "This building block is not active: nothing to remove.",
+      "motif": false
+    },
+    {
+      "fr": "Cette brique n'existe pas dans la méthode de la mission.",
+      "en": "This building block does not exist in the engagement's method.",
+      "motif": false
+    },
+    {
+      "fr": "Cette check-list est archivée : elle est figée.",
+      "en": "This checklist is archived: it is frozen.",
+      "motif": false
+    },
+    {
+      "fr": "Cette check-list est déjà active dans le dossier : archivez-la avant de la réactiver.",
+      "en": "This checklist is already active in the file: archive it before reactivating it.",
+      "motif": false
+    },
+    {
+      "fr": "Cette check-list est figée : elle ne se modifie plus.",
+      "en": "This checklist is frozen: it can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Cette clé d'idempotence a déjà servi pour une autre saisie.",
+      "en": "This idempotency key has already been used for another entry.",
+      "motif": false
+    },
+    {
+      "fr": "Cette compétence est désactivée.",
+      "en": "This skill is disabled.",
+      "motif": false
+    },
+    {
+      "fr": "Cette contradiction n'est plus à arbitrer : la preuve a changé ou n'est plus liée « contre ».",
+      "en": "This contradiction no longer needs to be arbitrated: the evidence has changed or is no longer linked \"against\".",
+      "motif": false
+    },
+    {
+      "fr": "Cette correction a déjà été décidée.",
+      "en": "This correction has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande a déjà été décidée.",
+      "en": "This request has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande a déjà été traitée ou annulée.",
+      "en": "This request has already been processed or canceled.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande de signature est terminée.",
+      "en": "This signature request is completed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande de signature n'est plus ouverte.",
+      "en": "This signature request is no longer open.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande est close : elle n'accepte plus de dépôt.",
+      "en": "This request is closed: it no longer accepts deposits.",
+      "motif": false
+    },
+    {
+      "fr": "Cette demande est déjà envoyée.",
+      "en": "This request has already been sent.",
+      "motif": false
+    },
+    {
+      "fr": "Cette dimension existe déjà pour la mission.",
+      "en": "This dimension already exists for the engagement.",
+      "motif": false
+    },
+    {
+      "fr": "Cette décision ne convient pas à l'état actuel du résultat.",
+      "en": "This decision does not fit the current state of the result.",
+      "motif": false
+    },
+    {
+      "fr": "Cette décision ne peut pas changer de statut ainsi.",
+      "en": "This decision cannot change status this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cette déclaration a déjà été décidée.",
+      "en": "This declaration has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette dépendance existe déjà.",
+      "en": "This dependency already exists.",
+      "motif": false
+    },
+    {
+      "fr": "Cette détention créerait un cycle de détention.",
+      "en": "This holding would create a holding cycle.",
+      "motif": false
+    },
+    {
+      "fr": "Cette extraction est déjà tranchée.",
+      "en": "This extraction has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette extraction est déjà validée ou rejetée.",
+      "en": "This extraction is already approved or rejected.",
+      "motif": false
+    },
+    {
+      "fr": "Cette facture a déjà un avoir.",
+      "en": "This invoice already has a credit note.",
+      "motif": false
+    },
+    {
+      "fr": "Cette facture est approuvée par {0}.",
+      "en": "This invoice is approved by {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Cette fonction n'est pas accessible depuis le portail client.",
+      "en": "This function is not available from the client portal.",
+      "motif": false
+    },
+    {
+      "fr": "Cette génération est terminée : plus aucun changement.",
+      "en": "This generation is finished: no further change.",
+      "motif": false
+    },
+    {
+      "fr": "Cette hypothèse porte un verdict validé : elle ne se retire plus (le verdict ne disparaît pas sans trace).",
+      "en": "This hypothesis has an approved verdict: it can no longer be removed (the verdict does not disappear without a trace).",
+      "motif": false
+    },
+    {
+      "fr": "Cette hypothèse porte un verdict validé : son libellé, sa description et son critère ne se modifient plus (posez une nouvelle hypothèse).",
+      "en": "This hypothesis has an approved verdict: its label, description, and criterion can no longer be changed (create a new hypothesis).",
+      "motif": false
+    },
+    {
+      "fr": "Cette initiative type est retirée de la bibliothèque.",
+      "en": "This template initiative has been removed from the library.",
+      "motif": false
+    },
+    {
+      "fr": "Cette liste d'exclusion est celle d'un autre investisseur que le client du dossier.",
+      "en": "This exclusion list belongs to a different investor than the file's client.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mesure a atteint le nombre maximal de corrections : annulez-la puis saisissez-la à nouveau.",
+      "en": "This measurement has reached the maximum number of corrections: cancel it, then enter it again.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mesure a déjà été corrigée ou annulée.",
+      "en": "This measure has already been corrected or canceled.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission a déjà sa notation.",
+      "en": "This engagement already has its rating.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission a déjà un budget initial.",
+      "en": "This engagement already has an initial budget.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission a déjà un dossier de redressement.",
+      "en": "This engagement already has a turnaround file.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission atteint le plafond de {0} éléments pour ce registre.",
+      "en": "This engagement reaches the cap of {0} items for this register.",
+      "motif": true
+    },
+    {
+      "fr": "Cette mission est déjà dans l'échantillon de la campagne.",
+      "en": "This engagement is already in the campaign's sample.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission n'a pas de directeur : désignez un directeur de mission avant toute validation.",
+      "en": "This engagement has no director: assign an engagement director before any approval.",
+      "motif": false
+    },
+    {
+      "fr": "Cette mission n'a pas de dossier de redressement.",
+      "en": "This engagement has no turnaround file.",
+      "motif": false
+    },
+    {
+      "fr": "Cette méthode du standard n'a aucune version publiée.",
+      "en": "This standard method has no published version.",
+      "motif": false
+    },
+    {
+      "fr": "Cette méthode n'est pas activée pour cet atelier.",
+      "en": "This method is not enabled for this workshop.",
+      "motif": false
+    },
+    {
+      "fr": "Cette notation est déjà liée au diagnostic.",
+      "en": "This rating is already linked to the diagnostic.",
+      "motif": false
+    },
+    {
+      "fr": "Cette opportunité a des propositions ou une mission : la clore plutôt.",
+      "en": "This opportunity has proposals or an engagement: close it instead.",
+      "motif": false
+    },
+    {
+      "fr": "Cette opportunité est déjà close.",
+      "en": "This opportunity is already closed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette opération est impossible dans l'état de la revue.",
+      "en": "This operation is impossible in the review's state.",
+      "motif": false
+    },
+    {
+      "fr": "Cette opération n'est plus possible dans l'état actuel de l'atelier.",
+      "en": "This operation is no longer possible in the workshop's current state.",
+      "motif": false
+    },
+    {
+      "fr": "Cette partie de la feuille est absente ou déjà décidée.",
+      "en": "This part of the timesheet is missing or already decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette personne est déjà invitée.",
+      "en": "This person is already invited.",
+      "motif": false
+    },
+    {
+      "fr": "Cette personne tient déjà un autre rôle dans la garde de cette dérogation.",
+      "en": "This person already holds another role in this waiver's approval chain.",
+      "motif": false
+    },
+    {
+      "fr": "Cette pièce compte déjà {0} dépôts : le cabinet doit en retirer ou la rejeter avant un nouveau dépôt.",
+      "en": "This document already has {0} deposits: the firm must withdraw some or reject it before a new deposit.",
+      "motif": true
+    },
+    {
+      "fr": "Cette pièce est déjà acceptée : aucun dépôt n'est attendu.",
+      "en": "This document is already accepted: no deposit is expected.",
+      "motif": false
+    },
+    {
+      "fr": "Cette pièce est déjà retirée.",
+      "en": "This document has already been withdrawn.",
+      "motif": false
+    },
+    {
+      "fr": "Cette preuve est déjà liée dans ce sens.",
+      "en": "This evidence is already linked in this direction.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition a déjà donné une mission.",
+      "en": "This proposal has already resulted in an engagement.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition a déjà été confirmée.",
+      "en": "This proposal has already been confirmed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition a expiré : reformulez votre demande pour en obtenir une nouvelle.",
+      "en": "This proposal has expired: rephrase your request to get a new one.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition a été annulée.",
+      "en": "This proposal was canceled.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition a été refusée : vos droits ne la permettent plus.",
+      "en": "This proposal was refused: your rights no longer allow it.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition est incohérente : elle est refusée.",
+      "en": "This proposal is inconsistent: it is refused.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition est terminée : elle ne peut plus être modifiée.",
+      "en": "This proposal is completed: it can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition n'est plus valable.",
+      "en": "This proposal is no longer valid.",
+      "motif": false
+    },
+    {
+      "fr": "Cette proposition ne correspond plus à ce qui avait été proposé : elle est refusée.",
+      "en": "This proposal no longer matches what was proposed: it is refused.",
+      "motif": false
+    },
+    {
+      "fr": "Cette publication est déjà retirée du portail.",
+      "en": "This publication has already been withdrawn from the portal.",
+      "motif": false
+    },
+    {
+      "fr": "Cette période est déjà clôturée.",
+      "en": "This period is already closed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette période n'est pas clôturée.",
+      "en": "This period is not closed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette recommandation est déjà décidée.",
+      "en": "This recommendation has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette recommandation ne peut pas changer de statut ainsi.",
+      "en": "This recommendation cannot change status this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cette relation est déjà déclarée (dans un sens ou l'autre).",
+      "en": "This relationship is already declared (in either direction).",
+      "motif": false
+    },
+    {
+      "fr": "Cette relation vient d'être retirée : rechargez la page.",
+      "en": "This relationship has just been removed: reload the page.",
+      "motif": false
+    },
+    {
+      "fr": "Cette revue ne peut pas changer de statut ainsi.",
+      "en": "This review cannot change status this way.",
+      "motif": false
+    },
+    {
+      "fr": "Cette règle ne figure pas parmi les règles touchées du filtrage.",
+      "en": "This rule is not among the rules affected by the filtering.",
+      "motif": false
+    },
+    {
+      "fr": "Cette réponse ne peut plus être modifiée.",
+      "en": "This response can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Cette révision doit être validée par : {0}.",
+      "en": "This revision must be approved by: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Cette révision doit être validée par le directeur de la mission ou un associé.",
+      "en": "This revision must be approved by the engagement director or a partner.",
+      "motif": false
+    },
+    {
+      "fr": "Cette saisie n'est pas à reprendre.",
+      "en": "This entry does not need to be redone.",
+      "motif": false
+    },
+    {
+      "fr": "Cette session de calibrage n'accepte pas cette écriture.",
+      "en": "This calibration session does not accept this write.",
+      "motif": false
+    },
+    {
+      "fr": "Cette session de revue est déjà terminée.",
+      "en": "This review session is already finished.",
+      "motif": false
+    },
+    {
+      "fr": "Cette transition d'adhésion n'est pas possible dans l'état actuel.",
+      "en": "This membership transition is not possible in the current state.",
+      "motif": false
+    }
+  ]
+}

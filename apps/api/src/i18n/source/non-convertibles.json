@@ -1,0 +1,14 @@
+[
+  {
+    "source": "^Fichier trop volumineux : (\\d+(?:[.,]\\d+)?) Mo au plus\\.$",
+    "raison": "groupe imbriqué"
+  },
+  {
+    "source": "^Proposition de standard invalide(?: \\((.+)\\))?\\.$",
+    "raison": "groupe non capturant, lookahead ou nommé"
+  },
+  {
+    "source": "^Un facteur de contexte s'enrichit sans rien retirer : valeurs conservées, bornes élargies\\.(?: (.+))?$",
+    "raison": "groupe non capturant, lookahead ou nommé"
+  }
+]

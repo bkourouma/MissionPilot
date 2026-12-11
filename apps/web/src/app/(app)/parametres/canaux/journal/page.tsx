@@ -122,13 +122,21 @@ export default async function PageJournalCanaux({
           legendeVisible
           cleLigne={(e) => e.id}
           colonnes={[
-            { cle: "date", entete: "Date", rendu: (e) => dateHeureCourte(e.cree_le, langue) },
+            {
+              cle: "date",
+              entete: t("Date", "Date"),
+              rendu: (e) => dateHeureCourte(e.cree_le, langue),
+            },
             {
               cle: "canal",
               entete: t("Canal", "Channel"),
               rendu: (e) => libelleCanal(e.canal, langue),
             },
-            { cle: "gabarit", entete: "Message", rendu: (e) => libelleGabarit(e.gabarit, langue) },
+            {
+              cle: "gabarit",
+              entete: t("Message", "Message"),
+              rendu: (e) => libelleGabarit(e.gabarit, langue),
+            },
             {
               cle: "destinataire",
               entete: t("Destinataire", "Recipient"),

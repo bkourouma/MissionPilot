@@ -11,6 +11,7 @@
 
 import type { Langue } from "@missionpilot/shared";
 import { langueNavigateur } from "./langue-navigateur";
+import { creerTraduire } from "@missionpilot/shared";
 
 export { langueNavigateur };
 
@@ -36,13 +37,13 @@ export const MESSAGE_ORIGINE_REFUSEE_EN =
 
 /** Message réseau (`messageReseau(langue)`) et ses semblables, dans la langue demandée. */
 export const messageReseau = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_RESEAU_EN : MESSAGE_RESEAU;
+  creerTraduire(langue)(MESSAGE_RESEAU, MESSAGE_RESEAU_EN);
 export const messageDelai = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_DELAI_EN : MESSAGE_DELAI;
+  creerTraduire(langue)(MESSAGE_DELAI, MESSAGE_DELAI_EN);
 export const messageServiceIndisponible = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_SERVICE_INDISPONIBLE_EN : MESSAGE_SERVICE_INDISPONIBLE;
+  creerTraduire(langue)(MESSAGE_SERVICE_INDISPONIBLE, MESSAGE_SERVICE_INDISPONIBLE_EN);
 export const messageInattendu = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_INATTENDU_EN : MESSAGE_INATTENDU;
+  creerTraduire(langue)(MESSAGE_INATTENDU, MESSAGE_INATTENDU_EN);
 
 export class ErreurApi extends Error {
   readonly code: string;
@@ -69,7 +70,6 @@ export function erreurDepuisReponse(
   corps: unknown,
   langue: Langue = langueNavigateur(),
 ): ErreurApi {
-  const en = langue === "en";
   const enveloppe = estObjet(corps) ? corps.erreur : undefined;
   if (estObjet(enveloppe) && typeof enveloppe.code === "string") {
     const message =
@@ -81,21 +81,27 @@ export function erreurDepuisReponse(
   if (statut === 401) {
     return new ErreurApi(
       "NON_AUTHENTIFIE",
-      en ? "Your session has expired. Sign in again." : "Votre session a expiré. Reconnectez-vous.",
+      creerTraduire(langue)(
+        "Votre session a expiré. Reconnectez-vous.",
+        "Your session has expired. Sign in again.",
+      ),
       statut,
     );
   }
   if (statut === 403) {
     return new ErreurApi(
       "ACCES_REFUSE",
-      en ? "You do not have access to this resource." : "Vous n'avez pas accès à cette ressource.",
+      creerTraduire(langue)(
+        "Vous n'avez pas accès à cette ressource.",
+        "You do not have access to this resource.",
+      ),
       statut,
     );
   }
   if (statut === 404) {
     return new ErreurApi(
       "INTROUVABLE",
-      en ? "Resource not found." : "Ressource introuvable.",
+      creerTraduire(langue)("Ressource introuvable.", "Resource not found."),
       statut,
     );
   }
@@ -149,7 +155,11 @@ function rendreErreurReseau(e: unknown): ErreurApi {
     return new ErreurApi("DELAI_DEPASSE", messageDelai(langue), 0);
   }
   if (e instanceof DOMException && e.name === "AbortError") {
-    return new ErreurApi("ANNULE", langue === "en" ? "Request cancelled." : "Requête annulée.", 0);
+    return new ErreurApi(
+      "ANNULE",
+      creerTraduire(langue)("Requête annulée.", "Request cancelled."),
+      0,
+    );
   }
   return new ErreurApi("RESEAU_INDISPONIBLE", messageReseau(langue), 0);
 }
@@ -236,26 +246,27 @@ export const MESSAGE_ORIGINE_REFUSEE =
  * langue (par défaut celle du cookie du navigateur) est "en".
  */
 export function messageErreur(e: unknown, langue: Langue = langueNavigateur()): string {
-  const en = langue === "en";
   if (!(e instanceof ErreurApi)) return messageInattendu(langue);
   if (e.code === CODE_TFA_A_CONFIGURER) {
-    return en ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER;
+    return creerTraduire(langue)(MESSAGE_TFA_A_CONFIGURER, MESSAGE_TFA_A_CONFIGURER_EN);
   }
   if (e.code === CODE_ORIGINE_REFUSEE) {
-    return en ? MESSAGE_ORIGINE_REFUSEE_EN : MESSAGE_ORIGINE_REFUSEE;
+    return creerTraduire(langue)(MESSAGE_ORIGINE_REFUSEE, MESSAGE_ORIGINE_REFUSEE_EN);
   }
   if (
     e.code === "REQUETE_INVALIDE" &&
     (e.message === "Données invalides." || e.message === "Invalid data.")
   ) {
-    return en
-      ? "Some values were rejected. Check the flagged fields and try again."
-      : "Certaines valeurs ont été refusées. Vérifiez les champs signalés puis réessayez.";
+    return creerTraduire(langue)(
+      "Certaines valeurs ont été refusées. Vérifiez les champs signalés puis réessayez.",
+      "Some values were rejected. Check the flagged fields and try again.",
+    );
   }
   if (e.statut === 403) {
-    return en
-      ? "Your role does not allow you to perform this action."
-      : "Votre rôle ne vous permet pas d'effectuer cette action.";
+    return creerTraduire(langue)(
+      "Votre rôle ne vous permet pas d'effectuer cette action.",
+      "Your role does not allow you to perform this action.",
+    );
   }
   return e.message;
 }

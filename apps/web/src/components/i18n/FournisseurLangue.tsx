@@ -4,10 +4,17 @@ import { createContext, useContext, useMemo, type ReactNode } from "react";
 import {
   COOKIE_LANGUE,
   creerTraduire,
+  estCatalogue,
   LANGUE_PAR_DEFAUT,
+  type Catalogue,
   type Langue,
   type Traduire,
 } from "@missionpilot/shared";
+
+declare global {
+  // Posé par `/i18n/<langue>.js` (navigateur) ou par `publierCatalogueServeur` (rendu serveur).
+  var __MP_CATALOGUE__: Partial<Record<Langue, unknown>> | undefined;
+}
 
 interface ContexteLangue {
   langue: Langue;
@@ -19,9 +26,29 @@ const Contexte = createContext<ContexteLangue>({
   t: creerTraduire(LANGUE_PAR_DEFAUT),
 });
 
-/** Monté au layout racine avec la langue lue côté serveur : rendu serveur et client identiques. */
-export function FournisseurLangue({ langue, children }: { langue: Langue; children: ReactNode }) {
-  const valeur = useMemo(() => ({ langue, t: creerTraduire(langue) }), [langue]);
+/**
+ * Monté au layout racine avec la langue lue côté serveur : rendu serveur et client identiques.
+ *
+ * Le catalogue (es, ar) n'est PAS passé en prop depuis le serveur : une prop de composant client
+ * est sérialisée dans le payload RSC de chaque page (des centaines de Ko répétés). Il est lu dans
+ * `globalThis.__MP_CATALOGUE__`, posé dans le navigateur par le script bloquant `/i18n/<langue>.js`
+ * (balise du `<head>`, exécutée avant l'hydratation) et, au rendu serveur, par
+ * `publierCatalogueServeur` : même contenu des deux côtés, donc pas d'écart d'hydratation.
+ * La prop `catalogue` (tests) prime sur le global ; `null` force « sans catalogue ».
+ */
+export function FournisseurLangue({
+  langue,
+  catalogue,
+  children,
+}: {
+  langue: Langue;
+  catalogue?: Catalogue | null;
+  children?: ReactNode;
+}) {
+  const valeur = useMemo(() => {
+    const source = catalogue !== undefined ? catalogue : globalThis.__MP_CATALOGUE__?.[langue];
+    return { langue, t: creerTraduire(langue, estCatalogue(source) ? source : null) };
+  }, [langue, catalogue]);
   return <Contexte.Provider value={valeur}>{children}</Contexte.Provider>;
 }
 

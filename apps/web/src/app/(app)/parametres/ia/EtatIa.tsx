@@ -1,7 +1,13 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { TACHES_GENERATIVES, type Langue, type TacheGenerative } from "@missionpilot/shared";
+import {
+  TACHES_GENERATIVES,
+  type Langue,
+  type TacheGenerative,
+  creerTraduire,
+  traduireValeurs,
+} from "@missionpilot/shared";
 import { RetourFormulaire } from "../../../../components/formulaires/RetourFormulaire";
 import { useAttenteRafraichissement } from "../../../../components/formulaires/useAttenteRafraichissement";
 import { useLangue, useT } from "../../../../components/i18n/FournisseurLangue";
@@ -183,16 +189,16 @@ export function TestConnexionIa({
 }
 
 function phraseTest(r: ResultatTestIa, langue: Langue): string {
-  const en = langue === "en";
+  const t = creerTraduire(langue);
   const modele = r.modele_servi ?? r.modele;
-  if (en) {
-    const quiEn = modele ? `The model ${modele}` : "The model";
-    const dureeEn = typeof r.duree_ms === "number" ? ` in ${libelleDuree(r.duree_ms, langue)}` : "";
-    const cleEn = r.source_cle ? `, using ${SOURCE_CLE_PHRASES_EN[r.source_cle]}` : "";
-    return `${quiEn} responded${dureeEn}${cleEn}.`;
-  }
-  const qui = modele ? `Le modèle ${modele}` : "Le modèle";
-  const duree = typeof r.duree_ms === "number" ? ` en ${libelleDuree(r.duree_ms)}` : "";
-  const cle = r.source_cle ? `, avec ${SOURCE_CLE_PHRASES[r.source_cle]}` : "";
-  return `${qui} a répondu${duree}${cle}.`;
+  const qui = modele
+    ? t(`Le modèle ${modele}`, `The model ${modele}`)
+    : t("Le modèle", "The model");
+  const temps = typeof r.duree_ms === "number" ? libelleDuree(r.duree_ms, langue) : null;
+  const duree = temps ? t(` en ${temps}`, ` in ${temps}`) : "";
+  const phrase = r.source_cle
+    ? traduireValeurs(langue, SOURCE_CLE_PHRASES, SOURCE_CLE_PHRASES_EN)[r.source_cle]
+    : null;
+  const cle = phrase ? t(`, avec ${phrase}`, `, using ${phrase}`) : "";
+  return t(`${qui} a répondu${duree}${cle}.`, `${qui} responded${duree}${cle}.`);
 }

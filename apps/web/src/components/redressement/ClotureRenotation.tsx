@@ -12,21 +12,20 @@ import {
 import { Alerte } from "../ui/Alerte";
 import { BadgeStatut } from "../ui/BadgeStatut";
 import { Carte } from "../ui/Carte";
+import { creerTraduire } from "@missionpilot/shared";
 
 type Version = RedClotureContenu["renotation"]["premiere"];
 
 function texteVersion(v: Version, langue: Langue): string {
-  const en = langue === "en";
-  if (!v) return en ? "No version" : "Aucune version";
+  if (!v) return creerTraduire(langue)("Aucune version", "No version");
   const classe = v.classe
-    ? `${en ? "class" : "classe"} ${v.classe}`
-    : en
-      ? "no class"
-      : "sans classe";
+    ? `${creerTraduire(langue)("classe", "class")} ${v.classe}`
+    : creerTraduire(langue)("sans classe", "no class");
   const score = formaterScoreDixiemes(v.score_dixiemes, langue);
-  return en
-    ? `Version ${formaterNombre(v.numero, 0, langue)}: ${score} out of 10, ${classe}`
-    : `Version ${formaterNombre(v.numero, 0)} : ${score} sur 10, ${classe}`;
+  return creerTraduire(langue)(
+    `Version ${formaterNombre(v.numero, 0, langue)} : ${score} sur 10, ${classe}`,
+    `Version ${formaterNombre(v.numero, 0, langue)}: ${score} out of 10, ${classe}`,
+  );
 }
 
 /** Re-notation : score et classe de la première et de la dernière version publiée de la notation. */

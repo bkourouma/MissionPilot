@@ -25,6 +25,7 @@ import {
 import { nomAuteurGrille } from "../../../../../lib/notation-grilles";
 import { exigerLectureNotation } from "../../../../../lib/notation-serveur";
 import { chargerPersonnes } from "../../../../../lib/referentiels-serveur";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -145,9 +146,7 @@ export default async function PageSessionCalibration({
                     "You can follow progress; your role does not allow rating.",
                   )}{" "}
               {s.cotations === null
-                ? langue === "en"
-                  ? LIBELLE_COTATIONS_MASQUEES_EN
-                  : LIBELLE_COTATIONS_MASQUEES
+                ? creerTraduire(langue)(LIBELLE_COTATIONS_MASQUEES, LIBELLE_COTATIONS_MASQUEES_EN)
                 : null}
             </p>
           </Alerte>

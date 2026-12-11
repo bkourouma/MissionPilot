@@ -4,6 +4,7 @@ import { Carte } from "../ui/Carte";
 import { formaterNombre } from "../../lib/format";
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { classeFiabilite, composantesFiabilite, type Fiabilite } from "../../lib/dossier";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Indice de fiabilité des données du client (DOS-04), calculé par le moteur de l'API :
@@ -11,7 +12,7 @@ import { classeFiabilite, composantesFiabilite, type Fiabilite } from "../../lib
  */
 export async function CarteFiabilite({ fiabilite }: { fiabilite: Fiabilite }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const classe = classeFiabilite(fiabilite.classe, langue);
   return (
     <Carte

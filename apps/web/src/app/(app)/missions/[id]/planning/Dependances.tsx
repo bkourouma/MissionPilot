@@ -74,7 +74,7 @@ export function Dependances({ missionId, dependances, taches, modifiable }: Depe
                 {d.decalage !== 0 ? (
                   <span className="mp-texte-doux">
                     {t(
-                      `Décalage : ${d.decalage > 0 ? "+" : "−"}${formaterNombre(Math.abs(d.decalage), 0)} jour(s) ouvré(s)`,
+                      `Décalage : ${d.decalage > 0 ? "+" : "−"}${formaterNombre(Math.abs(d.decalage), 0, langue)} jour(s) ouvré(s)`,
                       `Offset: ${d.decalage > 0 ? "+" : "−"}${formaterNombre(Math.abs(d.decalage), 0, langue)} business day(s)`,
                     )}
                   </span>

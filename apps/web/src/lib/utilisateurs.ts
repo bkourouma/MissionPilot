@@ -6,6 +6,8 @@ import {
   ROLE_LIBELLES,
   type Langue,
   type Role,
+  traduireValeurs,
+  flecheFin,
 } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { FORMAT_EMAIL, type Resultat } from "./saisie";
@@ -154,9 +156,9 @@ export const ACTION_LIBELLES_EN: Record<string, string> = {
 
 /** Libellés des éléments et des actions du journal, dans la langue de l'interface. */
 export const entiteLibelles = (langue: Langue = "fr") =>
-  langue === "en" ? ENTITE_LIBELLES_EN : ENTITE_LIBELLES;
+  traduireValeurs(langue, ENTITE_LIBELLES, ENTITE_LIBELLES_EN);
 export const actionLibelles = (langue: Langue = "fr") =>
-  langue === "en" ? ACTION_LIBELLES_EN : ACTION_LIBELLES;
+  traduireValeurs(langue, ACTION_LIBELLES, ACTION_LIBELLES_EN);
 
 export const libelleEntite = (e: string, langue: Langue = "fr") => entiteLibelles(langue)[e] ?? e;
 export const libelleAction = (a: string, langue: Langue = "fr") => actionLibelles(langue)[a] ?? a;
@@ -284,10 +286,14 @@ const estObjet = (v: unknown): v is Record<string, unknown> =>
  */
 export function lignesDetails(details: unknown, langue: Langue = "fr"): string[] {
   if (!estObjet(details)) return [];
+  // Clé sans libellé anglais : libellé français, comme avant (traduireValeurs ne garde que les clés anglaises).
+  const libelles = traduireValeurs(langue, CHAMP_LIBELLES, CHAMP_LIBELLES_EN);
   const libelle = (c: string) =>
-    (langue === "en" ? CHAMP_LIBELLES_EN[c] : undefined) ?? CHAMP_LIBELLES[c] ?? c;
+    (Object.hasOwn(libelles, c) ? libelles[c] : undefined) ??
+    (Object.hasOwn(CHAMP_LIBELLES, c) ? CHAMP_LIBELLES[c] : undefined) ??
+    c;
   const valeur = (v: unknown) => valeurLisible(v, langue);
-  const sep = langue === "en" ? ": " : " : ";
+  const sep = langue !== "fr" ? ": " : " : ";
   const avant = estObjet(details.avant) ? details.avant : null;
   const apres = estObjet(details.apres) ? details.apres : null;
   const lignes: string[] = [];
@@ -295,7 +301,9 @@ export function lignesDetails(details: unknown, langue: Langue = "fr"): string[]
     const champs = [...new Set([...Object.keys(avant ?? {}), ...Object.keys(apres ?? {})])];
     for (const c of champs) {
       if (avant && apres)
-        lignes.push(`${libelle(c)}${sep}${valeur(avant[c])} → ${valeur(apres[c])}`);
+        lignes.push(
+          `${libelle(c)}${sep}${valeur(avant[c])} ${flecheFin(langue)} ${valeur(apres[c])}`,
+        );
       else lignes.push(`${libelle(c)}${sep}${valeur((avant ?? apres)?.[c])}`);
     }
   }

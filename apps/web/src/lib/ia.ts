@@ -11,6 +11,7 @@
  */
 import type { Langue } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 export * from "./ia-parametres";
 export * from "./ia-plafond";
@@ -71,7 +72,7 @@ export const MESSAGES_ERREURS_IA: Readonly<Record<string, string>> = {
 /** Message affichable d'une erreur d'appel IA (toujours en français). */
 export function messageErreurIa(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e);
-  const fixe = (langue === "en" ? MESSAGES_ERREURS_IA_EN : MESSAGES_ERREURS_IA)[e.code];
+  const fixe = traduireValeurs(langue, MESSAGES_ERREURS_IA, MESSAGES_ERREURS_IA_EN)[e.code];
   if (fixe) return fixe;
   // Refus explicites de l'API (séparation des tâches, fournisseur, quota journalier
   // QUOTA_IA_UTILISATEUR dont le nombre vient de l'API) : son message précis.
@@ -94,18 +95,11 @@ export function erreurTestConnexion(
   langue: Langue = "fr",
 ): { titre: string; message: string } {
   const code = e instanceof ErreurApi ? e.code : null;
-  const en = langue === "en";
   const titre =
     code === "CLE_IA_ILLISIBLE"
-      ? en
-        ? "Firm API key unreadable"
-        : "Clé API du cabinet illisible"
+      ? creerTraduire(langue)("Clé API du cabinet illisible", "Firm API key unreadable")
       : code === "IA_DESACTIVEE"
-        ? en
-          ? "AI is not enabled"
-          : "L'IA n'est pas activée"
-        : en
-          ? "The connection failed"
-          : "La connexion a échoué";
+        ? creerTraduire(langue)("L'IA n'est pas activée", "AI is not enabled")
+        : creerTraduire(langue)("La connexion a échoué", "The connection failed");
   return { titre, message: messageErreurIa(e, langue) };
 }

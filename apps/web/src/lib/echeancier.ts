@@ -6,6 +6,7 @@
 import {
   aPermission,
   creerTraduire,
+  traduireValeurs,
   type Langue,
   PERIODICITES,
   STATUTS_ECHEANCE,
@@ -71,7 +72,7 @@ export const TYPE_ECHEANCE_LIBELLES_EN: Record<TypeEcheance, string> = {
 };
 
 export const libelleTypeEcheance = (t: TypeEcheance, langue: Langue = "fr") =>
-  (langue === "en" ? TYPE_ECHEANCE_LIBELLES_EN : TYPE_ECHEANCE_LIBELLES)[t];
+  creerTraduire(langue)(TYPE_ECHEANCE_LIBELLES[t], TYPE_ECHEANCE_LIBELLES_EN[t]);
 
 /** Types saisis à la main (la régie se calcule sur les temps validés). */
 export const OPTIONS_TYPES_SAISIS = TYPES_ECHEANCE.filter((t) => t !== "regie").map((t) => ({
@@ -88,14 +89,14 @@ export const STATUT_ECHEANCE: Record<
   facturee: { libelle: "Facturée", tonalite: "succes" },
 };
 
-export const STATUT_ECHEANCE_LIBELLES_EN: Record<StatutEcheance, string> = {
-  prevue: "Planned",
-  a_facturer: "To invoice",
-  facturee: "Invoiced",
+export const STATUT_ECHEANCE_LIBELLES_EN: Record<StatutEcheance, { libelle: string }> = {
+  prevue: { libelle: "Planned" },
+  a_facturer: { libelle: "To invoice" },
+  facturee: { libelle: "Invoiced" },
 };
 
 export const libelleStatutEcheance = (s: StatutEcheance, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_ECHEANCE_LIBELLES_EN[s] : STATUT_ECHEANCE[s].libelle;
+  traduireValeurs(langue, STATUT_ECHEANCE, STATUT_ECHEANCE_LIBELLES_EN)[s].libelle;
 
 /** Options des types saisis à la main, dans la langue demandée. */
 export const optionsTypesSaisis = (langue: Langue = "fr") =>
@@ -129,7 +130,7 @@ export const PERIODICITE_LIBELLES_EN: Record<(typeof PERIODICITES)[number], stri
 };
 
 export const libellePeriodicite = (p: (typeof PERIODICITES)[number], langue: Langue = "fr") =>
-  (langue === "en" ? PERIODICITE_LIBELLES_EN : PERIODICITE_LIBELLES)[p];
+  creerTraduire(langue)(PERIODICITE_LIBELLES[p], PERIODICITE_LIBELLES_EN[p]);
 
 /**
  * Gérer l'échéancier (miroir de `peutGererEcheancier`) : « facture.emettre », ou

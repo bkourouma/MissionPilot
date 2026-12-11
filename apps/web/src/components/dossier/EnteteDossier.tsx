@@ -10,6 +10,7 @@ import {
   type ClientDossier,
   type Fiabilite,
 } from "../../lib/dossier";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** En-tête commun des pages d'un dossier : client, classe de fiabilité, onglets. */
 export async function EnteteDossier({
@@ -22,7 +23,7 @@ export async function EnteteDossier({
   actions?: ReactNode;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   return (
     <>
       <EnteteDePage

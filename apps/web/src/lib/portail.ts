@@ -20,6 +20,7 @@ import {
   type Langue,
   type StatutMission,
   type StatutPaiement,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import {
   DEVISES,
@@ -49,13 +50,13 @@ export const STATUT_MISSION_PORTAIL: Record<StatutMission, Libelle> = {
   cloturee: { libelle: "Terminée", tonalite: "neutre" },
 };
 
-const STATUT_MISSION_PORTAIL_EN: Record<StatutMission, string> = {
-  opportunite: "Being prepared",
-  proposition: "Being prepared",
-  signee: "Signed, starting soon",
-  en_cours: "In progress",
-  a_cloturer: "Being finalized",
-  cloturee: "Completed",
+const STATUT_MISSION_PORTAIL_EN: Record<StatutMission, { libelle: string }> = {
+  opportunite: { libelle: "Being prepared" },
+  proposition: { libelle: "Being prepared" },
+  signee: { libelle: "Signed, starting soon" },
+  en_cours: { libelle: "In progress" },
+  a_cloturer: { libelle: "Being finalized" },
+  cloturee: { libelle: "Completed" },
 };
 
 export function statutMission(statut: string, langue: Langue = "fr"): Libelle {
@@ -63,9 +64,12 @@ export function statutMission(statut: string, langue: Langue = "fr"): Libelle {
     libelle: "—",
     tonalite: "neutre",
   };
-  return langue === "en"
-    ? { ...base, libelle: STATUT_MISSION_PORTAIL_EN[statut as StatutMission] ?? base.libelle }
-    : base;
+  return {
+    ...base,
+    ...traduireValeurs(langue, STATUT_MISSION_PORTAIL, STATUT_MISSION_PORTAIL_EN)[
+      statut as StatutMission
+    ],
+  };
 }
 
 /** Période d'une mission : « Du 12 janv. 2027 au 30 juin 2027 », ou ce qui est connu. */
@@ -111,12 +115,12 @@ export const STATUT_PAIEMENT_PORTAIL: Record<StatutPaiement, Libelle> = {
 };
 
 /** Badge de paiement : « Échéance dépassée de 12 jours » ; un avoir n'a pas de paiement. */
-const STATUT_PAIEMENT_PORTAIL_EN: Record<StatutPaiement, string> = {
-  non_payee: "To be paid",
-  partiellement_payee: "Partially paid",
-  soldee: "Paid",
-  en_retard: "Past due",
-  annulee: "Cancelled",
+const STATUT_PAIEMENT_PORTAIL_EN: Record<StatutPaiement, { libelle: string }> = {
+  non_payee: { libelle: "To be paid" },
+  partiellement_payee: { libelle: "Partially paid" },
+  soldee: { libelle: "Paid" },
+  en_retard: { libelle: "Past due" },
+  annulee: { libelle: "Cancelled" },
 };
 
 export function etatPaiement(
@@ -132,10 +136,12 @@ export function etatPaiement(
     libelle: "—",
     tonalite: "neutre",
   };
-  const s =
-    langue === "en"
-      ? { ...base, libelle: STATUT_PAIEMENT_PORTAIL_EN[f.paiement.statut_paiement] ?? base.libelle }
-      : base;
+  const s: Libelle = {
+    ...base,
+    ...traduireValeurs(langue, STATUT_PAIEMENT_PORTAIL, STATUT_PAIEMENT_PORTAIL_EN)[
+      f.paiement.statut_paiement
+    ],
+  };
   const retard = f.paiement.jours_retard;
   if (f.paiement.statut_paiement === "en_retard" && retard > 0) {
     return {
@@ -185,4 +191,4 @@ const TYPES_LIVRABLE_EN: Record<string, string> = {
 };
 
 export const libelleTypeLivrable = (type: string, langue: Langue = "fr") =>
-  (langue === "en" ? TYPES_LIVRABLE_EN : TYPES_LIVRABLE)[type] ?? "Document";
+  traduireValeurs(langue, TYPES_LIVRABLE, TYPES_LIVRABLE_EN)[type] ?? "Document";

@@ -5,6 +5,7 @@ import { champsRefuses, messageErreur } from "../../lib/api";
 import type { Resultat } from "../../lib/saisie";
 import { useLangue } from "../i18n/FournisseurLangue";
 import { useRafraichir } from "./useRafraichir";
+import { creerTraduire } from "@missionpilot/shared";
 
 export const MESSAGE_CHAMP_REFUSE = "Valeur refusée par le serveur : vérifiez ce champ.";
 export const MESSAGE_CHAMP_REFUSE_EN = "Value rejected by the server: check this field.";
@@ -73,7 +74,7 @@ export function useFormulaire<K extends string>() {
           Object.fromEntries(
             refuses.map((c) => [
               c,
-              langue === "en" ? MESSAGE_CHAMP_REFUSE_EN : MESSAGE_CHAMP_REFUSE,
+              creerTraduire(langue)(MESSAGE_CHAMP_REFUSE, MESSAGE_CHAMP_REFUSE_EN),
             ]),
           ) as Partial<Record<K, string>>,
         );

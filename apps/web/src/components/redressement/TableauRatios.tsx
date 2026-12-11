@@ -38,7 +38,7 @@ export async function TableauRatios({ ratios }: { ratios: RedRatiosVue }) {
   const colonnes: ColonneTableau<LigneRatio>[] = [
     {
       cle: "ratio",
-      entete: "Ratio",
+      entete: t("Ratio", "Ratio"),
       rendu: (l) => (
         <>
           <strong>{libelleRatioCloture(l.cle, langue)}</strong>
@@ -125,7 +125,7 @@ export async function TableauRatios({ ratios }: { ratios: RedRatiosVue }) {
                       <strong>{t("Accepté sous réserve", "Accepted with reservations")}</strong>
                       {e.date_cloture
                         ? t(
-                            ` (clôture du ${formaterDate(e.date_cloture)})`,
+                            ` (clôture du ${formaterDate(e.date_cloture, "UTC", langue)})`,
                             ` (closing on ${formaterDate(e.date_cloture, "UTC", langue)})`,
                           )
                         : ""}

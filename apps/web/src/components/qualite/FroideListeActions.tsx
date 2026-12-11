@@ -13,6 +13,7 @@ import {
 } from "../../lib/qualite-froide";
 import { BadgeStatut } from "../ui/BadgeStatut";
 import { FroideSuiviAction } from "./FroideSuiviAction";
+import { flecheFin } from "@missionpilot/shared";
 
 export interface FroideListeActionsProps {
   actions: ActionFroide[];
@@ -88,7 +89,7 @@ export async function FroideListeActions({
                     <li key={h.rang}>
                       {formaterDateHeure(h.le, undefined, langue)} : {h.auteur_nom ?? "—"},{" "}
                       {h.de_statut
-                        ? `${libelleStatutAction(h.de_statut, langue)} → `
+                        ? `${libelleStatutAction(h.de_statut, langue)} ${flecheFin(langue)} `
                         : t("création : ", "created: ")}
                       {libelleStatutAction(h.vers_statut, langue)}
                       {h.commentaire ? ` · ${h.commentaire}` : ""}

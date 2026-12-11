@@ -28,6 +28,7 @@ import {
 import { optionsTypesDocument } from "../../../../../lib/missions";
 import { televerser } from "../../../../../lib/televersement";
 import { useFocusInitial } from "../../../../../components/signatures/useFocusInitial";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export interface DepotDocumentProps {
   missionId: string;
@@ -151,7 +152,7 @@ export function DepotDocument({
         const m = messageDocument(e, langue);
         // Rappel court sous le champ ; le détail est dans l'alerte (focalisée).
         if (e instanceof ErreurApi && e.code in RAPPELS_FICHIER)
-          setErreurFichier((langue === "en" ? RAPPELS_FICHIER_EN : RAPPELS_FICHIER)[e.code]!);
+          setErreurFichier(traduireValeurs(langue, RAPPELS_FICHIER, RAPPELS_FICHIER_EN)[e.code]!);
         return m;
       },
       apres: (d) => {

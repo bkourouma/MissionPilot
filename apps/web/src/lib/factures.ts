@@ -8,6 +8,7 @@
 import {
   aPermission,
   creerTraduire,
+  traduireValeurs,
   NATURES_FACTURE,
   STATUTS_FACTURE,
   type Langue,
@@ -128,12 +129,12 @@ export const ROLE_APPROBATEUR_LIBELLES: Record<RoleApprobateur, string> = {
   associe: "un associé",
 };
 
-export const STATUT_FACTURE_LIBELLES_EN: Record<StatutFacture, string> = {
-  brouillon: "Draft",
-  a_approuver: "Pending approval",
-  approuvee: "Approved",
-  emise: "Issued",
-  annulee: "Cancelled by credit note",
+export const STATUT_FACTURE_LIBELLES_EN: Record<StatutFacture, { libelle: string }> = {
+  brouillon: { libelle: "Draft" },
+  a_approuver: { libelle: "Pending approval" },
+  approuvee: { libelle: "Approved" },
+  emise: { libelle: "Issued" },
+  annulee: { libelle: "Cancelled by credit note" },
 };
 
 export const NATURE_LIBELLES_EN: Record<NatureFacture, string> = {
@@ -148,10 +149,10 @@ export const ROLE_APPROBATEUR_LIBELLES_EN: Record<RoleApprobateur, string> = {
 };
 
 export const libelleStatutFacture = (s: StatutFacture, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_FACTURE_LIBELLES_EN[s] : STATUT_FACTURE[s].libelle;
+  traduireValeurs(langue, STATUT_FACTURE, STATUT_FACTURE_LIBELLES_EN)[s].libelle;
 
 export const libelleNature = (n: NatureFacture, langue: Langue = "fr") =>
-  (langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
+  creerTraduire(langue)(NATURE_LIBELLES[n], NATURE_LIBELLES_EN[n]);
 
 export const optionsStatutsFacture = (langue: Langue = "fr") =>
   STATUTS_FACTURE.map((s) => ({ valeur: s, libelle: libelleStatutFacture(s, langue) }));
@@ -293,9 +294,10 @@ function refusApprobation(f: Facture, c: ContexteFacture, langue: Langue): strin
   const t = creerTraduire(langue);
   const associe = c.roles.includes("associe");
   const requis = f.role_approbateur ?? "associe";
-  const approbateur = (langue === "en" ? ROLE_APPROBATEUR_LIBELLES_EN : ROLE_APPROBATEUR_LIBELLES)[
-    requis
-  ];
+  const approbateur = creerTraduire(langue)(
+    ROLE_APPROBATEUR_LIBELLES[requis],
+    ROLE_APPROBATEUR_LIBELLES_EN[requis],
+  );
   const refusRole = t(
     `Cette facture est approuvée par ${approbateur}.`,
     `This invoice is approved by ${approbateur}.`,
@@ -433,7 +435,7 @@ export const MESSAGE_REMISE =
 export const MESSAGE_REMISE_EN =
   "Invalid discount: a percentage from 0 to 100, or a positive amount in the invoice currency.";
 export const messageRemise = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_REMISE_EN : MESSAGE_REMISE;
+  creerTraduire(langue)(MESSAGE_REMISE, MESSAGE_REMISE_EN);
 
 export interface SaisieEnTete {
   objet: string;

@@ -29,6 +29,7 @@ import { chargerDossier } from "../../../../../../lib/due-diligence-serveur";
 import { formaterNombre } from "../../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../../lib/i18n/serveur";
 import { exigerPermission } from "../../../../../../lib/session";
+import { traduireValeurs } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -51,7 +52,11 @@ export default async function PageSyntheseDd({
   const langue = await obtenirLangue();
   const t = await obtenirT();
   const L = libellesDd(langue);
-  const methodesCourtes = langue === "en" ? METHODE_COURTE_LIBELLES_EN : METHODE_COURTE_LIBELLES;
+  const methodesCourtes = traduireValeurs(
+    langue,
+    METHODE_COURTE_LIBELLES,
+    METHODE_COURTE_LIBELLES_EN,
+  );
   await exigerPermission("dd.lire");
   const [dossier, r] = await Promise.all([
     chargerDossier(dossierId),
@@ -100,11 +105,11 @@ export default async function PageSyntheseDd({
               className="mp-dd-decompte"
               aria-label={t("Hypothèses par état", "Hypotheses by state")}
             >
-              <li>{`${t("Confirmées", "Confirmed")} : ${etatsHypotheses.confirmee}`}</li>
-              <li>{`${t("Infirmées", "Refuted")} : ${etatsHypotheses.infirmee}`}</li>
-              <li>{`${t("Non concluantes", "Inconclusive")} : ${etatsHypotheses.non_concluante}`}</li>
-              <li>{`${t("En attente de validation", "Pending approval")} : ${etatsHypotheses.en_attente}`}</li>
-              <li>{`${t("Ouvertes", "Open")} : ${etatsHypotheses.ouverte}`}</li>
+              <li>{`${t("Confirmées", "Confirmed")}${t(" :", ":")} ${etatsHypotheses.confirmee}`}</li>
+              <li>{`${t("Infirmées", "Refuted")}${t(" :", ":")} ${etatsHypotheses.infirmee}`}</li>
+              <li>{`${t("Non concluantes", "Inconclusive")}${t(" :", ":")} ${etatsHypotheses.non_concluante}`}</li>
+              <li>{`${t("En attente de validation", "Pending approval")}${t(" :", ":")} ${etatsHypotheses.en_attente}`}</li>
+              <li>{`${t("Ouvertes", "Open")}${t(" :", ":")} ${etatsHypotheses.ouverte}`}</li>
             </ul>
           )}
           {s.arbre.incoherences.length > 0 ? (
@@ -173,7 +178,7 @@ export default async function PageSyntheseDd({
                   <FourchetteMarche
                     fourchette={d.resultat}
                     devise={devise}
-                    titre={`${t("Fourchette", "Range")} : ${d.libelle}`}
+                    titre={`${t("Fourchette", "Range")}${t(" :", ":")} ${d.libelle}`}
                   />
                 </div>
               ))}
@@ -270,9 +275,9 @@ export default async function PageSyntheseDd({
             className="mp-dd-decompte"
             aria-label={t("Solidité des affirmations", "Strength of statements")}
           >
-            <li>{`${t("Solides", "Strong")} : ${s.sources.solides}`}</li>
-            <li>{`${t("Étayées", "Supported")} : ${s.sources.etayees}`}</li>
-            <li>{`${t("Fragiles", "Weak")} : ${s.sources.fragiles}`}</li>
+            <li>{`${t("Solides", "Strong")}${t(" :", ":")} ${s.sources.solides}`}</li>
+            <li>{`${t("Étayées", "Supported")}${t(" :", ":")} ${s.sources.etayees}`}</li>
+            <li>{`${t("Fragiles", "Weak")}${t(" :", ":")} ${s.sources.fragiles}`}</li>
           </ul>
           {s.sources.anomalies_prv03 > 0 ? (
             <Alerte tonalite="attention" annonce="aucune">
@@ -288,11 +293,11 @@ export default async function PageSyntheseDd({
 
         <Carte titre={t("Dossier", "File")} niveauTitre={3}>
           <ul className="mp-dd-decompte" aria-label={t("Contenu du dossier", "File content")}>
-            <li>{`${t("Points d'analyse", "Analysis items")} : ${formaterNombre(compte("points"), 0, langue)}`}</li>
-            <li>{`${t("Étapes de chaîne", "Chain steps")} : ${formaterNombre(compte("etapes"), 0, langue)}`}</li>
-            <li>{`${t("Risques", "Risks")} : ${formaterNombre(compte("risques"), 0, langue)}`}</li>
-            <li>{`${t("Hypothèses", "Hypotheses")} : ${formaterNombre(compte("hypotheses"), 0, langue)}`}</li>
-            <li>{`${t("Actions", "Actions")} : ${formaterNombre(compte("actions"), 0, langue)}`}</li>
+            <li>{`${t("Points d'analyse", "Analysis items")}${t(" :", ":")} ${formaterNombre(compte("points"), 0, langue)}`}</li>
+            <li>{`${t("Étapes de chaîne", "Chain steps")}${t(" :", ":")} ${formaterNombre(compte("etapes"), 0, langue)}`}</li>
+            <li>{`${t("Risques", "Risks")}${t(" :", ":")} ${formaterNombre(compte("risques"), 0, langue)}`}</li>
+            <li>{`${t("Hypothèses", "Hypotheses")}${t(" :", ":")} ${formaterNombre(compte("hypotheses"), 0, langue)}`}</li>
+            <li>{`${t("Actions", "Actions")}${t(" :", ":")} ${formaterNombre(compte("actions"), 0, langue)}`}</li>
           </ul>
           <p className="mp-texte-petit">
             {t(

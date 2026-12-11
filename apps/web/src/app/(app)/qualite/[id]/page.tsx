@@ -82,8 +82,8 @@ export default async function PageSuivi({ params }: { params: Promise<{ id: stri
       <EnteteDePage
         titre={suivi.libelle}
         soustitre={t(
-          `${libelleType(suivi.type_livrable)} · version ${suivi.version} · mission ${d.mission.intitule}`,
-          `${libelleType(suivi.type_livrable, "en")} · version ${suivi.version} · engagement ${d.mission.intitule}`,
+          `${libelleType(suivi.type_livrable, langue)} · version ${suivi.version} · mission ${d.mission.intitule}`,
+          `${libelleType(suivi.type_livrable, langue)} · version ${suivi.version} · engagement ${d.mission.intitule}`,
         )}
         retour={{ href: "/qualite", libelle: t("Qualité", "Quality") }}
         badges={

@@ -33,6 +33,7 @@ import {
 import { chargerMission } from "../../../../../../../lib/missions-serveur";
 import { aujourdhui } from "../../../../../../../lib/periode";
 import { exigerPermission } from "../../../../../../../lib/session";
+import { creerTraduire, flecheFin } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -159,7 +160,7 @@ export default async function PageActionKpi({
           </p>
         ) : null}
         <p className="mp-texte-doux">
-          {langue === "en" ? AVERTISSEMENT_EFFICACITE_EN : AVERTISSEMENT_EFFICACITE}
+          {creerTraduire(langue)(AVERTISSEMENT_EFFICACITE, AVERTISSEMENT_EFFICACITE_EN)}
         </p>
       </Carte>
 
@@ -199,7 +200,7 @@ export default async function PageActionKpi({
               entete: t("Statut", "Status"),
               rendu: (x) =>
                 x.statut_avant && x.statut_avant !== x.statut_apres
-                  ? `${libelleStatutAction(x.statut_avant as ActionKpi["statut"], langue)} → ${libelleStatutAction(x.statut_apres as ActionKpi["statut"], langue)}`
+                  ? `${libelleStatutAction(x.statut_avant as ActionKpi["statut"], langue)} ${flecheFin(langue)} ${libelleStatutAction(x.statut_apres as ActionKpi["statut"], langue)}`
                   : libelleStatutAction(x.statut_apres as ActionKpi["statut"], langue),
             },
             { cle: "commentaire", entete: t("Commentaire", "Comment") },

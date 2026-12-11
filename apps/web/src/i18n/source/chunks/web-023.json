@@ -1,0 +1,2154 @@
+{
+  "morceau": 23,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Relevable, jamais en dessous de la classe minimale.",
+      "en": "Can be raised, never below the minimum class.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Type de livrable",
+      "en": "Deliverable type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Commentaire du client (facultatif)",
+      "en": "Client comment (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Enregistrer la note",
+      "en": "Save score",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Moment",
+      "en": "Timing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Note de 0 à 10",
+      "en": "Score from 0 to 10",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Note enregistrée.",
+      "en": "Score saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Note refusée",
+      "en": "Score refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Quelle est la probabilité que le client recommande le cabinet ? 0 : pas du tout, 10 : certainement.",
+      "en": "How likely is the client to recommend the firm? 0: not at all, 10: certainly.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Répondant (facultatif)",
+      "en": "Respondent (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "À la clôture de la mission",
+      "en": "At engagement close-out",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "À un jalon",
+      "en": "At a milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireSatisfaction.tsx"]
+    },
+    {
+      "fr": "Affectation refusée",
+      "en": "Assignment refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Affectation…",
+      "en": "Assigning…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Choisir un relecteur",
+      "en": "Choose a reviewer",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Choisir un relecteur pour la mission {0}",
+      "en": "Choose a reviewer for the engagement {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Choisissez un relecteur éligible.",
+      "en": "Choose an eligible reviewer.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Les personnes grisées ne sont pas indépendantes de cette mission.",
+      "en": "People shown in gray are not independent of this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Relecteur affecté.",
+      "en": "Reviewer assigned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Relecteur indépendant pour la mission {0}",
+      "en": "Independent reviewer for the engagement {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "{0} (non éligible : {1})",
+      "en": "{0} (not eligible: {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideAffectation.tsx"]
+    },
+    {
+      "fr": "Campagne close.",
+      "en": "Campaign closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideClotureCampagne.tsx"]
+    },
+    {
+      "fr": "Clore cette campagne ? Le tirage et les revues terminées restent figés ; le plan d'amélioration continue.",
+      "en": "Close this campaign? The sample and completed reviews stay frozen; the improvement plan continues.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideClotureCampagne.tsx"]
+    },
+    {
+      "fr": "Clore la campagne",
+      "en": "Close the campaign",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideClotureCampagne.tsx"]
+    },
+    {
+      "fr": "Clôture refusée",
+      "en": "Close-out refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideClotureCampagne.tsx"]
+    },
+    {
+      "fr": "Oui, clore la campagne",
+      "en": "Yes, close the campaign",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideClotureCampagne.tsx"]
+    },
+    {
+      "fr": "Ajouter le constat",
+      "en": "Add finding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Ajouter un constat",
+      "en": "Add a finding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Aucun constat pour l'instant.",
+      "en": "No findings yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Choisir la gravité",
+      "en": "Choose the severity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Constat ajouté.",
+      "en": "Finding added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Constat non ajouté",
+      "en": "Finding not added",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Constat supprimé.",
+      "en": "Finding deleted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Critère concerné",
+      "en": "Related criterion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Description du constat",
+      "en": "Finding description",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Revue dans son ensemble",
+      "en": "Review as a whole",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Supprimer ce constat ?",
+      "en": "Delete this finding?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Supprimer le constat « {0} »",
+      "en": "Delete the finding \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": "Un constat critique impose une conclusion non conforme ; un constat majeur limite la conclusion aux réserves (calcul du moteur).",
+      "en": "A critical finding forces a non-compliant conclusion; a major finding limits the conclusion to reservations (engine computation).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideConstats.tsx"]
+    },
+    {
+      "fr": ", non signé",
+      "en": ", not signed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": ", signé par {0} le {1}",
+      "en": ", signed by {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Acceptation de la mission",
+      "en": "Engagement acceptance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Aucun livrable suivi pour cette mission.",
+      "en": "No tracked deliverable for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Aucune dérogation demandée.",
+      "en": "No waiver requested.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Aucune note de satisfaction saisie.",
+      "en": "No satisfaction score entered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Aucune évaluation d'acceptation enregistrée.",
+      "en": "No acceptance assessment recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Budget (version {0})",
+      "en": "Budget (version {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Conflits détectés",
+      "en": "Conflicts detected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Livrables suivis et signatures ({0})",
+      "en": "Tracked deliverables and signatures ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Méthode appliquée",
+      "en": "Method applied",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Niveau de risque",
+      "en": "Risk level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "{0} au {1}",
+      "en": "{0} to {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "{0} dérogation(s) : {1} approuvée(s), {2} refusée(s), {3} en attente.",
+      "en": "{0} waiver(s): {1} approved, {2} declined, {3} pending.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "{0} réponse(s) : {1} promoteur(s), {2} passif(s), {3} détracteur(s)",
+      "en": "{0} response(s): {1} promoter(s), {2} passive(s), {3} detractor(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Évaluée le",
+      "en": "Assessed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideDossier.tsx"]
+    },
+    {
+      "fr": "Aucune (tirage simple)",
+      "en": "None (simple draw)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Clôturées jusqu'au",
+      "en": "Closed until",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Clôturées à partir du",
+      "en": "Closed from",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Directeurs de mission",
+      "en": "Engagement directors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Exclure les missions déjà revues",
+      "en": "Exclude engagements already reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Graine du tirage (facultatif)",
+      "en": "Draw seed (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Intitulé de la campagne",
+      "en": "Campaign title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "La graine rend le tirage reproductible, elle est enregistrée. Laissée vide, le serveur en choisit une et l'enregistre.",
+      "en": "The seed makes the draw reproducible and is recorded. If left empty, the server picks one and records it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Nombre de missions à revoir (100 au plus).",
+      "en": "Number of engagements to review (100 at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Par exemple : « Revue à froid, missions clôturées au 2e semestre 2026 ».",
+      "en": "For example: \"Cold review, engagements closed in H2 2026\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Répartit l'échantillon de façon équilibrée entre les types ou les directeurs.",
+      "en": "Spreads the sample evenly across types or directors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Sans choix, tous les directeurs sont concernés.",
+      "en": "If none is selected, all directors are included.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Sans choix, tous les types de mission sont tirables.",
+      "en": "If none is selected, all engagement types can be drawn.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Taille de l'échantillon",
+      "en": "Sample size",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Tirage en cours…",
+      "en": "Drawing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Tirage impossible",
+      "en": "Draw failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Écarte les missions tirées dans une campagne précédente du cabinet.",
+      "en": "Leaves out engagements drawn in a previous campaign of the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Échantillon tiré : la campagne est ouverte.",
+      "en": "Sample drawn: the campaign is open.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideFormulaireTirage.tsx"]
+    },
+    {
+      "fr": "Commentaire sur « {0} »",
+      "en": "Comment on \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "Critère enregistré.",
+      "en": "Criterion saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "Critère non enregistré",
+      "en": "Criterion not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "Enregistrer ce critère",
+      "en": "Save this criterion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour un critère sans objet : expliquez pourquoi.",
+      "en": "Required for a criterion marked not applicable: explain why.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "Pas encore évalué",
+      "en": "Not yet assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": "{0} sur 5 ({1})",
+      "en": "{0} out of 5 ({1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideGrille.tsx"]
+    },
+    {
+      "fr": " · clôturée le {0}",
+      "en": " · closed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideListeActions.tsx"]
+    },
+    {
+      "fr": "Constat lié",
+      "en": "Linked finding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideListeActions.tsx"]
+    },
+    {
+      "fr": "création : ",
+      "en": "created: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideListeActions.tsx"]
+    },
+    {
+      "fr": "Action ajoutée au plan d'amélioration.",
+      "en": "Action added to the improvement plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Action non ajoutée",
+      "en": "Action not added",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Ajouter l'action",
+      "en": "Add action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucun constat enregistré pour l'instant.",
+      "en": "No findings recorded yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucun constat lié",
+      "en": "No linked finding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Choisir un responsable",
+      "en": "Choose an owner",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Constat à l'origine de l'action",
+      "en": "Finding behind the action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "La liste des personnes n'a pas pu être chargée.",
+      "en": "The list of people could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroidePlanFormulaire.tsx"]
+    },
+    {
+      "fr": "Couverture de la grille",
+      "en": "Grid coverage",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideResultat.tsx"]
+    },
+    {
+      "fr": "Critères restant à évaluer",
+      "en": "Criteria still to assess",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideResultat.tsx"]
+    },
+    {
+      "fr": "Résultat figé de la revue : calculé par le moteur de calcul, pas par l'IA.",
+      "en": "Frozen review result: computed by the calculation engine, not by AI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideResultat.tsx"]
+    },
+    {
+      "fr": "Résultat provisoire : calculé par le moteur de calcul, pas par l'IA.",
+      "en": "Provisional result: computed by the calculation engine, not by AI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideResultat.tsx"]
+    },
+    {
+      "fr": "Action mise à jour.",
+      "en": "Action updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Mettre à jour",
+      "en": "Update",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Mise à jour refusée",
+      "en": "Update refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Nouveau statut de l'action « {0} »",
+      "en": "New status of the action \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour clôturer l'action : résultat obtenu ou raison de l'abandon.",
+      "en": "Required to close the action: result achieved or reason for abandoning it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Statut inchangé",
+      "en": "Status unchanged",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideSuiviAction.tsx"]
+    },
+    {
+      "fr": "Après confirmation, les notes, les constats et la synthèse ne pourront plus être modifiés. Le score et la conclusion seront calculés par le moteur.",
+      "en": "After confirmation, the scores, findings and summary can no longer be edited. The score and conclusion will be computed by the engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Clôture de la revue…",
+      "en": "Closing the review…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "La revue n'a pas pu être terminée",
+      "en": "The review could not be completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Oui, terminer la revue",
+      "en": "Yes, complete the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Revue terminée et figée.",
+      "en": "Review completed and frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Synthèse de la revue",
+      "en": "Review summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Terminer et figer cette revue ?",
+      "en": "Complete and freeze this review?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Votre appréciation d'ensemble, à l'attention de l'associé. Elle sera figée avec la revue.",
+      "en": "Your overall assessment, for the partner. It will be frozen with the review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideTerminer.tsx"]
+    },
+    {
+      "fr": "Le tirage est reproductible : les mêmes critères et la même graine redonnent le même échantillon.",
+      "en": "The draw is reproducible: the same criteria and the same seed give the same sample.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideVerification.tsx"]
+    },
+    {
+      "fr": "Le tirage n'est pas reproductible : des écarts ont été constatés.",
+      "en": "The draw is not reproducible: discrepancies were found.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideVerification.tsx"]
+    },
+    {
+      "fr": "Vérifier la reproductibilité",
+      "en": "Check reproducibility",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FroideVerification.tsx"]
+    },
+    {
+      "fr": "population de {0} mission(s)",
+      "en": "population of {0} engagement(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideVerification.tsx"]
+    },
+    {
+      "fr": "échantillon de {0} mission(s).",
+      "en": "sample of {0} engagement(s).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FroideVerification.tsx"]
+    },
+    {
+      "fr": "Classe R0 : garde automatique, journalisée, sans étape humaine.",
+      "en": "Class R0: automatic, logged safeguard, no human step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Des éléments ont été déposés dans la revue après {0} étape(s) déjà franchie(s) : leurs auteurs les parcourent pour les reconfirmer avant la validation du livrable.",
+      "en": "Items were added to the review after {0} step(s) already completed: their authors go through them to reconfirm before the deliverable is approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Elle suivra la validation des étapes précédentes.",
+      "en": "It will follow the approval of the previous steps.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Empreinte SHA-256",
+      "en": "SHA-256 fingerprint",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "La garde enregistrée présente {0} anomalie(s) de séparation des tâches : consultez le directeur de mission.",
+      "en": "The recorded safeguard shows {0} segregation-of-duties anomaly(ies): consult the engagement director.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Lancez d'abord la vérification de la définition de terminé : la revue humaine s'ouvre ensuite.",
+      "en": "First run the definition-of-done verification: the human review opens afterwards.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Le signataire parcourt lui aussi tous les éléments obligatoires. La signature est définitive.",
+      "en": "The signer also goes through all mandatory items. The signature is final.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Livrable signé : l'empreinte du contenu est enregistrée.",
+      "en": "Deliverable signed: the content fingerprint is recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Prochaine étape",
+      "en": "Next step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Signature du livrable",
+      "en": "Deliverable signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Signer le livrable",
+      "en": "Sign the deliverable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Signé",
+      "en": "Signed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/lib/signatures.ts"
+      ]
+    },
+    {
+      "fr": "Vous devez avoir parcouru tous les éléments obligatoires de la revue, et la définition de terminé doit être satisfaite.",
+      "en": "You must have gone through all mandatory review items, and the definition of done must be satisfied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Vous n'êtes pas habilité à la franchir sur cette mission, ou elle revient à une autre personne.",
+      "en": "You are not authorized to complete it on this engagement, or it belongs to someone else.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "du contenu",
+      "en": "of the content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "du dossier de revue (contenu non lisible par le module)",
+      "en": "of the review file (content not readable by the module)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "À reconfirmer",
+      "en": "To reconfirm",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Étape suivante",
+      "en": "Next step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": "Étapes de la garde",
+      "en": "Safeguard steps",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/GardeEtSignature.tsx"]
+    },
+    {
+      "fr": " Session ouverte depuis {0}.",
+      "en": " Session open since {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Arrêt…",
+      "en": "Stopping…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Aucun élément à parcourir n'a été déposé pour ce livrable : les modules plans, rapports et preuves y déposent leurs assertions fragiles, leurs chiffres et leurs recommandations.",
+      "en": "No item to review has been added for this deliverable: the plans, reports and evidence modules add their weak assertions, figures and recommendations here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Aucune session de revue terminée.",
+      "en": "No review session completed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Démarrage…",
+      "en": "Starting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Démarrer une session de revue",
+      "en": "Start a review session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Facultatif",
+      "en": "Optional",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Marquer comme parcouru",
+      "en": "Mark as reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Marquer comme parcouru : {0}",
+      "en": "Mark as reviewed: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Non parcouru",
+      "en": "Not reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Obligatoire",
+      "en": "Mandatory",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Parcours impossible",
+      "en": "Review path unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Parcouru",
+      "en": "Reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Session de revue démarrée.",
+      "en": "Review session started.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Session de revue terminée : le temps passé est enregistré.",
+      "en": "Review session ended: the time spent is recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Source non indiquée",
+      "en": "Source not specified",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Terminer ma session de revue",
+      "en": "End my review session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "{0} session(s) terminée(s), {1} au total.",
+      "en": "{0} session(s) completed, {1} in total.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Éléments obligatoires que vous avez parcourus",
+      "en": "Mandatory items you have reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "— encore {0} à parcourir avant de valider.",
+      "en": "— {0} more to review before approving.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/ParcoursRevueGuidee.tsx"]
+    },
+    {
+      "fr": "Classe relevée : la garde correspondante s'applique désormais.",
+      "en": "Class raised: the corresponding safeguard now applies.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "La classe R3 est la plus élevée : elle ne peut plus être relevée.",
+      "en": "Class R3 is the highest: it can no longer be raised.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "La classe se relève ; elle ne s'abaisse jamais et reste au moins égale à la classe minimale du type de livrable.",
+      "en": "The class can only be raised, never lowered, and stays at least equal to the minimum class of the deliverable type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "Motif du relèvement",
+      "en": "Reason for raising",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "Nouvelle classe",
+      "en": "New class",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "Relever la classe",
+      "en": "Raise class",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "Relèvement…",
+      "en": "Raising…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/ReleverClasse.tsx"]
+    },
+    {
+      "fr": "Sans réponse",
+      "en": "No response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/AffichageReponses.tsx"]
+    },
+    {
+      "fr": "Sans réponse (question conditionnelle, peut-être non affichée)",
+      "en": "No response (conditional question, possibly not displayed)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/AffichageReponses.tsx"]
+    },
+    {
+      "fr": " Au moins {0} réponse{1}.",
+      "en": " At least {0} response{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": " Au plus {0} réponse{1}.",
+      "en": " At most {0} response{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": " De {0} à {1} réponses.",
+      "en": " From {0} to {1} responses.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "(question sans libellé)",
+      "en": "(question without label)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "(section sans titre)",
+      "en": "(untitled section)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Au moins {0}{1}.",
+      "en": "At least {0}{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Au plus {0}{1}.",
+      "en": "At most {0}{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Entre {0}{1} et {2}{3}.",
+      "en": "Between {0}{1} and {2}{3}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Plusieurs réponses possibles.{0}",
+      "en": "Several responses possible.{0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"]
+    },
+    {
+      "fr": "{0} caractères au plus.",
+      "en": "{0} characters at most.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/lib/clients.ts",
+        "apps/web/src/lib/cloture.ts",
+        "apps/web/src/lib/dossier-groupes.ts",
+        "apps/web/src/lib/due-diligence-modeles.ts",
+        "apps/web/src/lib/kpi-saisie.ts",
+        "apps/web/src/lib/parametres-facturation.ts",
+        "apps/web/src/lib/preuves-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Nombre attendu (ex. 12 ou 2,5).",
+      "en": "Number expected (e.g. 12 or 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ChampNombre.tsx"]
+    },
+    {
+      "fr": "Nombre entier attendu (ex. 12).",
+      "en": "Whole number expected (e.g. 12).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ChampNombre.tsx"]
+    },
+    {
+      "fr": "Une valeur est obligatoire.",
+      "en": "A value is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ChampNombre.tsx"]
+    },
+    {
+      "fr": "Cette question n'existe plus : choisissez-en une autre.",
+      "en": "This question no longer exists: choose another one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Choisissez une date.",
+      "en": "Choose a date.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/lib/cabinet.ts"
+      ]
+    },
+    {
+      "fr": "Cochez au moins une valeur.",
+      "en": "Select at least one value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Condition inversée",
+      "en": "Inverted condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Condition {0}",
+      "en": "Condition {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Forme de la condition",
+      "en": "Condition type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Opérateur",
+      "en": "Operator",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx"
+      ]
+    },
+    {
+      "fr": "Profondeur maximale atteinte ({0} niveaux) : seules des comparaisons sont possibles ici.",
+      "en": "Maximum depth reached ({0} levels): only comparisons are possible here.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Question citée",
+      "en": "Referenced question",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Question introuvable : « {0} »",
+      "en": "Question not found: \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Valeur (texte exact)",
+      "en": "Value (exact text)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Valeur ({0})",
+      "en": "Value ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Valeurs acceptées",
+      "en": "Accepted values",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurCondition.tsx"]
+    },
+    {
+      "fr": "Affichage de la définition",
+      "en": "Definition view",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Ajouter une section",
+      "en": "Add a section",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Aperçu",
+      "en": "Preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Aucune modification en attente",
+      "en": "No pending changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Brouillon enregistré : la définition a passé le contrôle de cohérence du moteur CabinetPilot.",
+      "en": "Draft saved: the definition passed the consistency check of the CabinetPilot engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Contrôle et enregistrement…",
+      "en": "Checking and saving…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Des nombres du questionnaire ne viennent pas d'un moteur de calcul : vérifiez-les, puis cochez la case d'acquittement avant de valider.",
+      "en": "Some numbers in the questionnaire do not come from a calculation engine: check them, then tick the acknowledgement box before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "J'ai vérifié les nombres cités dans ce questionnaire",
+      "en": "I have checked the numbers cited in this questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Modifications non enregistrées",
+      "en": "Unsaved changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Modifications non enregistrées (elles ne sont conservées que dans cette page)",
+      "en": "Unsaved changes (they are only kept in this page)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Sections du questionnaire",
+      "en": "Questionnaire sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Titre du questionnaire",
+      "en": "Questionnaire title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Tout est enregistré",
+      "en": "Everything is saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Valider la version",
+      "en": "Approve the version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Version {0} validée : elle est figée et peut être envoyée.",
+      "en": "Version {0} approved: it is locked and can be sent.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Vu par les répondants et repris dans les e-mails d'invitation et de relance.",
+      "en": "Seen by respondents and reused in invitation and reminder emails.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurDefinition.tsx"]
+    },
+    {
+      "fr": "Afficher cette question seulement sous condition",
+      "en": "Display this question only under a condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Aide pour le répondant",
+      "en": "Help for the respondent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Ajoutez d'abord une autre question à laquelle rattacher la condition.",
+      "en": "First add another question to attach the condition to.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Anomalies de la question {0}",
+      "en": "Issues in question {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Clé stable de la section : minuscules, chiffres, « _ », « . » ou « - ».",
+      "en": "Stable key of the section: lowercase letters, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Clé stable des réponses et des grilles de notation : minuscules, chiffres, « _ », « . » ou « - ». Les conditions qui citent la question sont mises à jour ; une grille de notation, elle, ne l'est pas.",
+      "en": "Stable key of responses and rating grids: lowercase letters, digits, \"_\", \".\" or \"-\". Conditions that cite the question are updated; a rating grid is not.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Code de l'option {0}",
+      "en": "Code of option {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Condition d'affichage",
+      "en": "Display condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Date au plus tard",
+      "en": "Latest date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Date au plus tôt",
+      "en": "Earliest date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "De {0} à {1} options. Le code est la valeur enregistrée : gardez-le stable après un envoi.",
+      "en": "From {0} to {1} options. The code is the stored value: keep it stable after sending.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Descendre l'option {0}",
+      "en": "Move down option {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Descendre la question {0}",
+      "en": "Move down question {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Facultatif : 1 par défaut.",
+      "en": "Optional: 1 by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Facultatif : toutes les options par défaut.",
+      "en": "Optional: all options by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Facultative : précision affichée sous le libellé.",
+      "en": "Optional: clarification displayed under the label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Facultative, ex. personnes, FCFA, %.",
+      "en": "Optional, e.g. people, FCFA, %.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Identifiant invalide : minuscules sans accent, chiffres, « _ », « . » ou « - ».",
+      "en": "Invalid identifier: lowercase letters without accents, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "L'identifiant est obligatoire.",
+      "en": "The identifier is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "La question n'apparaît au répondant que si la condition est vraie.",
+      "en": "The question only appears to the respondent if the condition is true.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Libellé de l'option {0}",
+      "en": "Label of option {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Libellé de la question",
+      "en": "Question label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Longueur maximale (caractères)",
+      "en": "Maximum length (characters)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Minuscules sans accent, chiffres, « _ », « . » ou « - ».",
+      "en": "Lowercase letters without accents, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Monter l'option {0}",
+      "en": "Move up option {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Monter la question {0}",
+      "en": "Move up question {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Nombre entier exigé",
+      "en": "Whole number required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Nombre maximal de réponses",
+      "en": "Maximum number of responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Nombre minimal de réponses",
+      "en": "Minimum number of responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Options ({0})",
+      "en": "Options ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Retirer l'option {0}",
+      "en": "Remove option {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Réponse de 0 à 100 %. Pour d'autres bornes, choisissez le type « Nombre ».",
+      "en": "Response from 0 to 100%. For other bounds, choose the \"Number\" type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Réponse obligatoire",
+      "en": "Required response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Réponses proposées : Oui, Non.",
+      "en": "Proposed responses: Yes, No.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Supprimer la question {0}",
+      "en": "Delete question {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Supprimer la question {0} « {1} » ?",
+      "en": "Delete question {0} \"{1}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Type de réponse",
+      "en": "Response type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Une question obligatoire masquée par sa condition n'est pas exigée.",
+      "en": "A required question hidden by its condition is not required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "question {0}",
+      "en": "question {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Échelle de réponse",
+      "en": "Response scale",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Afficher cette section seulement sous condition",
+      "en": "Display this section only under a condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Ajouter la question",
+      "en": "Add the question",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Ajouter une question à la section {0}",
+      "en": "Add a question to section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Anomalies de la section {0}",
+      "en": "Issues in section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Condition d'affichage de la section",
+      "en": "Section display condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Descendre la section {0}",
+      "en": "Move down section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Facultative : texte d'introduction affiché aux répondants.",
+      "en": "Optional: introduction text displayed to respondents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Monter la section {0}",
+      "en": "Move up section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Questions de la section {0}",
+      "en": "Questions of section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Supprimer la section {0}",
+      "en": "Delete section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Supprimer la section {0} « {1} » et ses {2} question(s) ?",
+      "en": "Delete section {0} \"{1}\" and its {2} question(s)?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Titre de la section",
+      "en": "Section title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Toutes les questions de la section sont masquées si la condition est fausse.",
+      "en": "All questions in the section are hidden if the condition is false.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Type de la nouvelle question",
+      "en": "Type of the new question",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "Une condition de section cite une question d'une autre section : ajoutez-en une d'abord.",
+      "en": "A section condition refers to a question from another section: add one first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": "section {0}",
+      "en": "section {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/EditeurSection.tsx"]
+    },
+    {
+      "fr": " · chemin ",
+      "en": " · path ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "(aller à l'élément)",
+      "en": "(go to the item)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "(racine)",
+      "en": "(root)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "Code ",
+      "en": "Code ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "Contrôle de cohérence du moteur CabinetPilot (conditions, références, échelles) : rien n'a été enregistré.",
+      "en": "Consistency check by the CabinetPilot engine (conditions, references, scales): nothing was saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "Contrôle de forme effectué avant l'envoi : rien n'a été enregistré.",
+      "en": "Format check performed before sending: nothing was saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "Une anomalie à corriger avant d'enregistrer",
+      "en": "One issue to fix before saving",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "{0} anomalies à corriger avant d'enregistrer",
+      "en": "{0} issues to fix before saving",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/questionnaires/ListeAnomalies.tsx"]
+    },
+    {
+      "fr": "Niveau non reconnu",
+      "en": "Unrecognized level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/BadgeNiveau.tsx"]
+    },
+    {
+      "fr": "Ce que contiendra le rapport",
+      "en": "What the report will contain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Il contiendra les coûts internes, taux et marges du cabinet : ne le transmettez pas au client tel quel. Seules les personnes qui ont accès aux finances du cabinet (associés, gestionnaires) pourront l'ouvrir.",
+      "en": "It will contain the firm's internal costs, rates and margins: do not send it to the client as is. Only people with access to the firm's financials (partners, managers) will be able to open it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Le rapport est produit au statut « Brouillon », indiqué sur chaque page du document : relisez-le avant toute diffusion.",
+      "en": "The report is produced with the “Draft” status, shown on every page of the document: review it before any distribution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Niveau du rapport :",
+      "en": "Report level:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Non inclus avec vos droits",
+      "en": "Not included with your rights",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Rapport confidentiel",
+      "en": "Confidential report",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ContenuRapport.tsx"]
+    },
+    {
+      "fr": "Aucun rapport généré pour le moment.",
+      "en": "No report generated yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "La génération est désactivée : une mission clôturée n'évolue plus. Les rapports déjà générés restent téléchargeables ci-dessous.",
+      "en": "Generation is disabled: a closed engagement no longer changes. Reports already generated remain downloadable below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "Rapport indisponible",
+      "en": "Report unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "Rapports déjà générés",
+      "en": "Reports already generated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "Temps écoulé :",
+      "en": "Elapsed time:",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Variante",
+      "en": "Variant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "du",
+      "en": "on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/ListeRapports.tsx"
+      ]
+    },
+    {
+      "fr": "{0} : rapports générés",
+      "en": "{0}: generated reports",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/rapports/GenerationLivrable.tsx"]
+    },
+    {
+      "fr": "Actualisation de la liste des rapports.",
+      "en": "Refreshing the list of reports.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationRapport.tsx"]
+    },
+    {
+      "fr": "Générer l'état d'avancement",
+      "en": "Generate the progress report",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationRapport.tsx"]
+    },
+    {
+      "fr": "La génération de rapports est désactivée : une mission clôturée n'évolue plus. Les rapports déjà générés restent téléchargeables ci-dessous.",
+      "en": "Report generation is disabled: a closed engagement no longer changes. Reports already generated remain downloadable below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/GenerationRapport.tsx"]
+    },
+    {
+      "fr": "Télécharger le PDF",
+      "en": "Download the PDF",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/LienFacturePdf.tsx"]
+    },
+    {
+      "fr": "Format",
+      "en": "Format",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ListeRapports.tsx"]
+    },
+    {
+      "fr": "Généré le",
+      "en": "Generated on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/ListeRapports.tsx"]
+    },
+    {
+      "fr": "Aucune version publiée : la notation doit être soumise en revue puis publiée par un expert métier avant de produire son rapport.",
+      "en": "No published version: the rating must be submitted for review and then published by a domain expert before its report can be produced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Aucune version validée de la note : une autre personne que l'auteur doit la valider avant de produire son rapport.",
+      "en": "No approved version of the note: someone other than the author must approve it before its report can be produced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Ce plan, ou la version du modèle demandée, est introuvable ou ne vous est plus accessible.",
+      "en": "This plan, or the requested model version, cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Cette notation, ou la version demandée, est introuvable ou ne vous est plus accessible.",
+      "en": "This rating, or the requested version, cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Cette note, ou la version demandée, est introuvable ou ne vous est plus accessible.",
+      "en": "This note, or the requested version, cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Le dossier bancaire se génère seulement depuis une version VALIDÉE du modèle financier : faites valider la version voulue dans l'onglet « Modèle financier ».",
+      "en": "The bank file can only be generated from an APPROVED version of the financial model: have the desired version approved in the “Financial model” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Seul un responsable habilité à valider le plan peut générer son dossier bancaire.",
+      "en": "Only a lead authorized to approve the plan can generate its bank file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de produire le rapport de ce plan.",
+      "en": "Your role does not allow you to produce the report of this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de produire le rapport de cette notation.",
+      "en": "Your role does not allow you to produce the report of this rating.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de produire le rapport de cette note au comité.",
+      "en": "Your role does not allow you to produce the report of this committee note.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "au statut « Brouillon » : des contenus restent à valider, relisez-le avant toute diffusion",
+      "en": "with the “Draft” status: some content remains to be approved, review it before any distribution",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "au statut « Validé »",
+      "en": "with the “Approved” status",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/rapports/livrables.ts"]
+    },
+    {
+      "fr": "Créer une action avec ce levier",
+      "en": "Create an action with this lever",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/BibliothequeLeviers.tsx"]
+    },
+    {
+      "fr": "Postes de la base :",
+      "en": "Base items:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/BibliothequeLeviers.tsx"]
+    },
+    {
+      "fr": "Actions par statut",
+      "en": "Actions by status",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Aucun score d'alerte précoce calculé.",
+      "en": "No early-warning score computed.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune action en retard.",
+      "en": "No overdue action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Aucune version du plan créée.",
+      "en": "No plan version created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Aucune évaluation d'urgence pour ce dossier.",
+      "en": "No urgency assessment for this file.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx"
+      ]
+    },
+    {
+      "fr": "Encours total",
+      "en": "Total outstanding",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx"
+      ]
+    },
+    {
+      "fr": "Plan et kanban",
+      "en": "Plan and kanban",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Registre des créanciers",
+      "en": "Creditor register",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+      ]
+    },
+    {
+      "fr": "Score d'alerte précoce",
+      "en": "Early-warning score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+      ]
+    },
+    {
+      "fr": "Urgence",
+      "en": "Urgency",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Version courante du plan :",
+      "en": "Current plan version:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Voyants par domaine",
+      "en": "Indicators by domain",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx",
+        "apps/web/src/components/redressement/ResultatUrgence.tsx"
+      ]
+    },
+    {
+      "fr": "calculé le",
+      "en": "computed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "créancier",
+      "en": "creditor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "semaine",
+      "en": "week",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Évaluation du",
+      "en": "Assessment of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
+    },
+    {
+      "fr": "Cartographie validée.",
+      "en": "Map approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Causes racines, version {0}",
+      "en": "Root causes, version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Des nombres de la proposition ne viennent pas d'un moteur de calcul : ils doivent être vérifiés avant la validation.",
+      "en": "Some numbers in the proposal do not come from a calculation engine: they must be verified before approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Enregistrement impossible",
+      "en": "Saving not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/components/redressement/ChecklistSaisie.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrez vos modifications avant de valider.",
+      "en": "Save your changes before approving.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/lib/avancement.ts"
+      ]
+    },
+    {
+      "fr": "Historique des rangs",
+      "en": "Rank history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Les nombres de la proposition ont été vérifiés et attestés.",
+      "en": "The numbers in the proposal have been verified and attested.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Modifier la cartographie, version {0}",
+      "en": "Edit the map, version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Nombres non vérifiés",
+      "en": "Unverified numbers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesCartographie.tsx"]
+    },
+    {
+      "fr": "Validation impossible",
+      "en": "Approval not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/ClotureValidation.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une cause",
+      "en": "Add a cause",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Causes racines à modifier",
+      "en": "Root causes to edit",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Domaine",
+      "en": "Area",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/CausesEditeur.tsx",
+        "apps/web/src/components/redressement/ChecklistCarte.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Libellé de la cause {0}",
+      "en": "Label of cause {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Niveau de confiance",
+      "en": "Confidence level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Non indiqué",
+      "en": "Not specified",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Retirer la cause {0}",
+      "en": "Remove cause {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "{0} causes au plus par cartographie.",
+      "en": "{0} causes at most per map.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesEditeur.tsx"]
+    },
+    {
+      "fr": "Contexte complémentaire (facultatif)",
+      "en": "Additional context (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Demander une proposition de causes racines",
+      "en": "Request a root-cause proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Demander une proposition à l'IA",
+      "en": "Request a proposal from the AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Proposition en cours…",
+      "en": "Generating proposal…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Proposition impossible",
+      "en": "Proposal not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Proposition reçue : relisez-la, corrigez-la puis faites-la valider.",
+      "en": "Proposal received: review it, correct it, then have it approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Éléments connus du consultant, {0} caractères au plus. Évitez les noms de personnes.",
+      "en": "Information known to the consultant, {0} characters at most. Avoid people's names.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CausesGeneration.tsx"]
+    },
+    {
+      "fr": "Activation impossible",
+      "en": "Activation not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistActivation.tsx"]
+    },
+    {
+      "fr": "Check-list activée.",
+      "en": "Checklist activated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistActivation.tsx"]
+    },
+    {
+      "fr": "Check-list à activer",
+      "en": "Checklist to activate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistActivation.tsx"]
+    }
+  ]
+}

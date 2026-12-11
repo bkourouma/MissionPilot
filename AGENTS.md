@@ -175,12 +175,18 @@ tests. Quand une règle est implémentée, y ajouter le fichier qui l'illustre.
   révision crée une nouvelle version validée par le directeur de mission. Une
   période de temps clôturée est verrouillée et toute correction est tracée
   (PRD, FIN-03 et TPS-09).
-- **Langue et monnaie.** Interface bilingue français / anglais depuis le
-  2026-11-13 (ADR-014) : tout texte affiché porte ses deux versions, `t(fr, en)`
-  (`useT` côté client, `obtenirT` côté serveur, `<T>` partout), le français reste
-  la langue de référence et par défaut ; messages d'erreur de l'API traduits par
-  `apps/api/src/i18n/messages-en.ts`. Devises FCFA (XOF, XAF), EUR, USD (PRD,
-  « Localisation »).
+- **Langue et monnaie.** Interface en quatre langues (fr, en, es, ar en RTL) depuis
+  le 2026-12-09 (ADR-015, qui étend ADR-014 : bilingue fr / en). `t(fr, en)` (`useT`, `obtenirT`, `<T>`)
+  est inchangé ; le français reste la langue de référence et par défaut. Un texte
+  nouveau s'écrit avec ses seules versions fr et en. Le catalogue es/ar est généré
+  (`scripts/i18n-extraire.cjs`, traduction, `scripts/i18n-construire-catalogues.cjs`) :
+  ne jamais l'éditer à la main. es et ar retombent sur l'anglais : comparer à
+  `!== "fr"`, jamais à `=== "en"`. Après avoir ajouté ou modifié des `t(fr, en)` (ou
+  `<T>`) : `pnpm i18n:extraire`, faire traduire les entrées manquantes en es et ar (agents,
+  glossaires `docs/i18n/`), puis `pnpm i18n:catalogues` ; le test de fraîcheur échoue sinon
+  (détail : `docs/workflows/RUNBOOK.md`, « Modifier ou ajouter un texte (traductions) »).
+  Messages d'erreur de l'API : table anglaise
+  (`apps/api/src/i18n/messages-en*.ts`) puis catalogues `apps/api/src/i18n/catalogues`. Devises FCFA (XOF, XAF), EUR, USD inchangées (PRD, « Localisation »).
 
 ## Pièges connus
 

@@ -44,6 +44,16 @@
   color: var(--mp-sur-nuit);
 }
 
+/* Menu de langue sur l'en-tête sombre : le bouton hérite de la couleur d'en-tête (le style par défaut
+   est un texte sombre sur fond transparent, illisible en nuit). */
+.mp-portail__entete .mp-langue__bouton {
+  border-color: var(--mp-sur-nuit-doux);
+  color: var(--mp-sur-nuit);
+}
+.mp-portail__entete .mp-langue__bouton:hover {
+  background: var(--mp-nuit-survol);
+}
+
 .mp-portail__marque {
   display: inline-flex;
   flex: 0 1 auto;
@@ -61,8 +71,8 @@
 .mp-portail__espace {
   max-width: 14rem;
   overflow: hidden;
-  padding-left: var(--mp-esp-3);
-  border-left: 1px solid var(--mp-nuit-actif);
+  padding-inline-start: var(--mp-esp-3);
+  border-inline-start: 1px solid var(--mp-nuit-actif);
   color: var(--mp-sur-nuit-doux);
   font-size: var(--mp-taille-s);
   font-weight: 500;
@@ -78,7 +88,8 @@
   }
 }
 
-/* Le bouton de déconnexion garde son libellé : c'est la marque qui se tronque. */
+/* Le bouton de déconnexion garde son libellé : c'est le nom de l'entreprise qui se tronque (sous
+   768 px, le compte passe aussi à la ligne plutôt que d'écraser le logo, voir plus bas). */
 .mp-portail__compte {
   display: flex;
   flex-shrink: 0;
@@ -101,6 +112,56 @@
   }
   .mp-portail__espace {
     max-width: 24rem;
+  }
+}
+
+/*
+ * Téléphone et petite tablette : le menu de langue s'est ajouté au bouton de déconnexion, et les
+ * deux ne laissent plus la place du logo (375 px : le lien était réduit à ~28 px, symbole écrasé et
+ * mot « CabinetPilot » débordant sous le menu de langue, quelle que soit la langue). Le logo n'est
+ * donc jamais réduit sous sa largeur (symbole et mot) ; quand il ne tient pas à côté des actions du
+ * compte, celles-ci passent sur une seconde ligne, calées en fin de ligne (à gauche en arabe). Le
+ * nom de l'entreprise (à partir de 480 px) ne compte dans cette largeur minimale que pour 6 rem :
+ * il occupe la place restante et se tronque, sans tomber à une simple ellipse. Propriétés logiques
+ * seulement : la même règle vaut de droite à gauche.
+ */
+@media (max-width: 767px) {
+  .mp-portail__entete {
+    flex-wrap: wrap;
+    row-gap: var(--mp-esp-1);
+  }
+  .mp-portail__marque {
+    flex: 1 1 0%;
+    min-width: min-content;
+  }
+  .mp-portail__marque .mp-marque {
+    flex: none;
+  }
+  .mp-portail__espace {
+    flex: 1 1 auto;
+    min-width: 6rem;
+    contain: inline-size;
+  }
+  .mp-portail__compte {
+    margin-inline-start: auto;
+  }
+  /* Le menu de langue est le premier élément du compte : ouvert vers la fin de la ligne, il ne
+     déborde jamais de l'écran (aligné sur sa fin, il sortait par le début à 360 px). */
+  .mp-portail__entete .mp-langue__menu {
+    inset-inline: 0 auto;
+  }
+}
+
+/* Très petit écran (320 px) : le menu de langue ne montre que le code (« FR »), le nom de la langue
+   reste lu par les lecteurs d'écran ; la liste ouverte garde les noms complets. */
+@media (max-width: 359px) {
+  .mp-portail__entete .mp-langue__bouton > span[lang] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 
@@ -154,8 +215,73 @@
   overflow-wrap: normal;
 }
 @media (max-width: 767px) {
+  /*
+   * Barre basse : chaque onglet est au moins aussi large que son libellé (« Documentos »,
+   * « المستندات », « Cuestionarios ») et jamais moins de 5,75 rem ; il n'est donc jamais rogné, et la
+   * barre défile quand les onglets ne tiennent pas. Avec peu d'entrées, elles se partagent la largeur.
+   */
   .mp-portail__nav .mp-portail__nav-liste {
-    grid-auto-columns: minmax(5.75rem, 1fr);
+    grid-auto-columns: minmax(max-content, 1fr);
+  }
+  .mp-portail__nav-liste > li {
+    min-width: 5.75rem;
+  }
+  .mp-portail__lien span {
+    white-space: nowrap;
+  }
+}
+
+/*
+ * Indice de défilement de la barre (recette n° 3, comme la grille de `/charge`) : les bords
+ * s'estompent tant qu'il reste des entrées hors de vue de ce côté, piloté par la position de
+ * défilement (`animation-timeline`). Sans débordement (chronologie inactive) ou sans cette
+ * fonctionnalité, aucun masque : les ombres de fond de `canaux.css` restent l'indice. Deux dégradés
+ * opposés croisés (`mask-composite: intersect`) : en RTL, seules les longueurs s'échangent, le début
+ * de la barre étant à droite.
+ */
+@property --mp-nav-fondu-debut {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --mp-nav-fondu-fin {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes mp-nav-fondu-defilement {
+  0% {
+    --mp-nav-fondu-debut: 0px;
+    --mp-nav-fondu-fin: 2.5rem;
+  }
+  15% {
+    --mp-nav-fondu-debut: 2.5rem;
+  }
+  85% {
+    --mp-nav-fondu-fin: 2.5rem;
+  }
+  100% {
+    --mp-nav-fondu-debut: 2.5rem;
+    --mp-nav-fondu-fin: 0px;
+  }
+}
+@supports (animation-timeline: scroll()) and (mask-composite: intersect) {
+  .mp-portail__nav-liste {
+    mask-image:
+      linear-gradient(to right, transparent, #000 var(--mp-nav-fondu-debut)),
+      linear-gradient(to left, transparent, #000 var(--mp-nav-fondu-fin));
+    mask-composite: intersect;
+    animation: mp-nav-fondu-defilement linear both;
+    animation-timeline: scroll(self inline);
+  }
+  [dir="rtl"] .mp-portail__nav-liste {
+    mask-image:
+      linear-gradient(to right, transparent, #000 var(--mp-nav-fondu-fin)),
+      linear-gradient(to left, transparent, #000 var(--mp-nav-fondu-debut));
+  }
+  /* Le masque rogne ce qui dépasse de la boîte : contour de focus à l'intérieur. */
+  .mp-portail__lien:focus-visible {
+    outline-offset: -2px;
   }
 }
 
@@ -325,7 +451,7 @@
   gap: 0;
   margin: 0;
   max-width: 34rem;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 100%;
 }
 .mp-portail-paiement > div {

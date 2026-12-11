@@ -29,6 +29,7 @@ import {
   type TranscriptionApi,
   type TranscriptionDetailApi,
   type VersionTranscriptionApi,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi, messageErreur } from "./api";
@@ -74,7 +75,7 @@ export const LIMITE_LISTE_TRANSCRIPTIONS = PLAFONDS_TRANSCRIPTION.listeLimiteMax
 export const AVERTISSEMENT_TRANSCRIPTION_EN =
   "Draft to review: a transcription that has not been approved is used nowhere else.";
 export const avertissementTranscription = (langue: Langue = "fr") =>
-  langue === "en" ? AVERTISSEMENT_TRANSCRIPTION_EN : AVERTISSEMENT_TRANSCRIPTION;
+  creerTraduire(langue)(AVERTISSEMENT_TRANSCRIPTION, AVERTISSEMENT_TRANSCRIPTION_EN);
 
 const LIBELLES_STATUT_TRANSCRIPTION_EN: Record<string, string> = {
   en_file: "Queued",
@@ -111,38 +112,47 @@ const LIBELLES_NIVEAU_CONFIANCE_EN: Record<string, string> = {
 export const libelleStatutTranscription = (s: string | null | undefined, langue: Langue = "fr") =>
   (s
     ? (
-        (langue === "en"
-          ? LIBELLES_STATUT_TRANSCRIPTION_EN
-          : LIBELLES_STATUT_TRANSCRIPTION) as Record<string, string>
+        traduireValeurs(
+          langue,
+          LIBELLES_STATUT_TRANSCRIPTION,
+          LIBELLES_STATUT_TRANSCRIPTION_EN,
+        ) as Record<string, string>
       )[s]
     : undefined) ?? "—";
 
 export const libelleLangue = (l: string | null | undefined, langue: Langue = "fr") =>
   (l
     ? (
-        (langue === "en"
-          ? LIBELLES_LANGUE_TRANSCRIPTION_EN
-          : LIBELLES_LANGUE_TRANSCRIPTION) as Record<string, string>
+        traduireValeurs(
+          langue,
+          LIBELLES_LANGUE_TRANSCRIPTION,
+          LIBELLES_LANGUE_TRANSCRIPTION_EN,
+        ) as Record<string, string>
       )[l]
     : undefined) ?? "—";
 
 export const libelleOrigineVersion = (o: string | null | undefined, langue: Langue = "fr") =>
   (o
     ? (
-        (langue === "en"
-          ? LIBELLES_ORIGINE_VERSION_TRANSCRIPTION_EN
-          : LIBELLES_ORIGINE_VERSION_TRANSCRIPTION) as Record<string, string>
+        traduireValeurs(
+          langue,
+          LIBELLES_ORIGINE_VERSION_TRANSCRIPTION,
+          LIBELLES_ORIGINE_VERSION_TRANSCRIPTION_EN,
+        ) as Record<string, string>
       )[o]
     : undefined) ?? "—";
 
 export const libelleErreurTranscription = (c: string | null | undefined, langue: Langue = "fr") =>
   (c
     ? (
-        (langue === "en"
-          ? LIBELLES_ERREUR_TRANSCRIPTION_EN
-          : LIBELLES_ERREUR_TRANSCRIPTION) as Record<string, string>
+        traduireValeurs(
+          langue,
+          LIBELLES_ERREUR_TRANSCRIPTION,
+          LIBELLES_ERREUR_TRANSCRIPTION_EN,
+        ) as Record<string, string>
       )[c]
-    : undefined) ?? (langue === "en" ? "The transcription failed." : "La transcription a échoué.");
+    : undefined) ??
+  creerTraduire(langue)("La transcription a échoué.", "The transcription failed.");
 
 export const OPTIONS_LANGUE_TRANSCRIPTION = LANGUES_DEMANDEES_TRANSCRIPTION.map((l) => ({
   valeur: l,
@@ -201,8 +211,8 @@ export function niveauConfiancePm(pm: number | null | undefined): NiveauConfianc
 }
 
 export function libelleNiveauConfiance(n: NiveauConfiance | null, langue: Langue = "fr"): string {
-  if (!n) return langue === "en" ? "Unknown confidence" : "Confiance inconnue";
-  return langue === "en" ? LIBELLES_NIVEAU_CONFIANCE_EN[n]! : LIBELLES_NIVEAU_CONFIANCE[n];
+  if (!n) return creerTraduire(langue)("Confiance inconnue", "Unknown confidence");
+  return creerTraduire(langue)(LIBELLES_NIVEAU_CONFIANCE[n], LIBELLES_NIVEAU_CONFIANCE_EN[n]!);
 }
 
 export function tonaliteConfiance(n: NiveauConfiance | null): TonaliteStatut {
@@ -218,7 +228,7 @@ export function formaterConfiance(pm: number | null | undefined, langue: Langue 
   const nombre = new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 1 }).format(
     pm / 10,
   );
-  return langue === "en" ? `${nombre}%` : `${nombre} %`;
+  return creerTraduire(langue)(`${nombre} %`, `${nombre}%`);
 }
 
 // --- Versions --------------------------------------------------------------------------------
@@ -305,7 +315,7 @@ export function acceptAudio(): string {
 /** « OGG, OGA, OPUS, MP3, M4A ou WAV ». */
 export function extensionsAudioLisibles(langue: Langue = "fr"): string {
   const ext = TYPES_AUDIO.flatMap((t) => EXTENSIONS_AUDIO[t]).map((e) => e.toUpperCase());
-  return `${ext.slice(0, -1).join(", ")} ${langue === "en" ? "or" : "ou"} ${ext[ext.length - 1]}`;
+  return `${ext.slice(0, -1).join(", ")} ${creerTraduire(langue)("ou", "or")} ${ext[ext.length - 1]}`;
 }
 
 const MO_MAX = Math.floor(PLAFONDS_TRANSCRIPTION.tailleAudioMaxOctets / (1024 * 1024));
@@ -333,7 +343,7 @@ export function controlerAudio(
     return {
       ok: false,
       message: t(
-        `Fichier trop volumineux (${formaterTaille(f.size)}) : ${MO_MAX} Mo au plus.`,
+        `Fichier trop volumineux (${formaterTaille(f.size, langue)}) : ${MO_MAX} Mo au plus.`,
         `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`,
       ),
     };
@@ -344,8 +354,8 @@ export function controlerAudio(
     return {
       ok: false,
       message: t(
-        `Type de fichier non accepté : choisissez un enregistrement ${extensionsAudioLisibles()}.`,
-        `File type not accepted: choose a ${extensionsAudioLisibles("en")} recording.`,
+        `Type de fichier non accepté : choisissez un enregistrement ${extensionsAudioLisibles(langue)}.`,
+        `File type not accepted: choose a ${extensionsAudioLisibles(langue)} recording.`,
       ),
     };
   }

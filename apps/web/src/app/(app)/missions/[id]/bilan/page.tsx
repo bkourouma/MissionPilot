@@ -105,8 +105,8 @@ export default async function PageBilan({ params }: { params: Promise<{ id: stri
     <div className="mp-pile mp-pile--large">
       <p className="mp-texte-doux">
         {t(
-          `Bilan figé à la clôture du ${formaterDate(b.date_cloture)} : il ne change plus, même si des temps ou des factures sont corrigés ensuite.`,
-          `Review locked at close-out on ${formaterDate(b.date_cloture, "UTC", "en")}: it no longer changes, even if time entries or invoices are corrected afterwards.`,
+          `Bilan figé à la clôture du ${formaterDate(b.date_cloture, "UTC", langue)} : il ne change plus, même si des temps ou des factures sont corrigés ensuite.`,
+          `Review locked at close-out on ${formaterDate(b.date_cloture, "UTC", langue)}: it no longer changes, even if time entries or invoices are corrected afterwards.`,
         )}
       </p>
       <Carte
@@ -173,19 +173,19 @@ export default async function PageBilan({ params }: { params: Promise<{ id: stri
           <p className="mp-texte-doux">
             {droit.modifiable
               ? t(
-                  `Modifiable jusqu'au ${formaterDateHeure(b.retour_modifiable_jusqu_au)} par le directeur de la mission ou un associé.`,
-                  `Editable until ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, "en")} by the engagement director or a partner.`,
+                  `Modifiable jusqu'au ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, langue)} par le directeur de la mission ou un associé.`,
+                  `Editable until ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, langue)} by the engagement director or a partner.`,
                 )
               : t(
-                  `Lecture seule. Date limite de rédaction : ${formaterDateHeure(b.retour_modifiable_jusqu_au)}.`,
-                  `Read-only. Writing deadline: ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, "en")}.`,
+                  `Lecture seule. Date limite de rédaction : ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, langue)}.`,
+                  `Read-only. Writing deadline: ${formaterDateHeure(b.retour_modifiable_jusqu_au, undefined, langue)}.`,
                 )}
           </p>
           {b.retour_modifie_le ? (
             <p className="mp-texte-doux mp-texte-petit">
               {t(
-                `Dernière modification le ${formaterDateHeure(b.retour_modifie_le)}.`,
-                `Last modified on ${formaterDateHeure(b.retour_modifie_le, undefined, "en")}.`,
+                `Dernière modification le ${formaterDateHeure(b.retour_modifie_le, undefined, langue)}.`,
+                `Last modified on ${formaterDateHeure(b.retour_modifie_le, undefined, langue)}.`,
               )}
             </p>
           ) : null}

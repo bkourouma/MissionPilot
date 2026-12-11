@@ -84,7 +84,7 @@ export function DemandeContrePassation({
         <p>{t(`Motif : ${d.motif}`, `Reason: ${d.motif}`)}</p>
         <p className="mp-texte-doux mp-texte-petit">
           {t(
-            `Demandée ${deMoi ? "par vous" : "par une autre personne"} le ${formaterDateHeure(d.demandee_le)}`,
+            `Demandée ${deMoi ? "par vous" : "par une autre personne"} le ${formaterDateHeure(d.demandee_le, undefined, langue)}`,
             `Requested ${deMoi ? "by you" : "by someone else"} on ${formaterDateHeure(d.demandee_le, undefined, langue)}`,
           )}
         </p>

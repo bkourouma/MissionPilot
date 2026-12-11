@@ -14,6 +14,8 @@ import {
   type Role,
   type StatutTacheCollaboration,
   type TypeEntiteCollaboration,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -51,15 +53,15 @@ export const STATUT_TACHE: Record<
   fait: { libelle: "Fait", tonalite: "succes" },
 };
 
-const STATUT_TACHE_EN: Record<StatutTacheCollaboration, string> = {
-  a_faire: "To do",
-  en_cours: "In progress",
-  fait: "Done",
+const STATUT_TACHE_EN: Record<StatutTacheCollaboration, { libelle: string }> = {
+  a_faire: { libelle: "To do" },
+  en_cours: { libelle: "In progress" },
+  fait: { libelle: "Done" },
 };
 
 /** Libellé d'un statut de tâche dans la langue de l'interface. */
 export const libelleStatutTache = (s: StatutTacheCollaboration, langue: Langue = "fr"): string =>
-  langue === "en" ? STATUT_TACHE_EN[s] : STATUT_TACHE[s].libelle;
+  traduireValeurs(langue, STATUT_TACHE, STATUT_TACHE_EN)[s].libelle;
 
 export const optionsStatutsTache = (langue: Langue = "fr") =>
   STATUTS_TACHE_COLLABORATION.map((s) => ({ valeur: s, libelle: libelleStatutTache(s, langue) }));
@@ -89,7 +91,7 @@ export const ENTITE_LIBELLES_EN: Record<TypeEntiteCollaboration, string> = {
 
 /** Libellé d'un type d'élément lié dans la langue de l'interface. */
 export const libelleEntite = (type: TypeEntiteCollaboration, langue: Langue = "fr"): string =>
-  langue === "en" ? ENTITE_LIBELLES_EN[type] : ENTITE_LIBELLES[type];
+  creerTraduire(langue)(ENTITE_LIBELLES[type], ENTITE_LIBELLES_EN[type]);
 
 export const ENTITE_ICONES: Record<TypeEntiteCollaboration, NomIcone> = {
   mission: "dossier",
@@ -168,35 +170,20 @@ export function transitionsStatut(
   s: StatutTacheCollaboration,
   langue: Langue = "fr",
 ): { cible: StatutTacheCollaboration; libelle: string }[] {
-  if (langue === "en") {
-    switch (s) {
-      case "a_faire":
-        return [
-          { cible: "en_cours", libelle: "Start" },
-          { cible: "fait", libelle: "Mark as done" },
-        ];
-      case "en_cours":
-        return [
-          { cible: "fait", libelle: "Mark as done" },
-          { cible: "a_faire", libelle: "Back to to do" },
-        ];
-      case "fait":
-        return [{ cible: "a_faire", libelle: "Reopen" }];
-    }
-  }
+  const t = creerTraduire(langue);
   switch (s) {
     case "a_faire":
       return [
-        { cible: "en_cours", libelle: "Commencer" },
-        { cible: "fait", libelle: "Marquer comme faite" },
+        { cible: "en_cours", libelle: t("Commencer", "Start") },
+        { cible: "fait", libelle: t("Marquer comme faite", "Mark as done") },
       ];
     case "en_cours":
       return [
-        { cible: "fait", libelle: "Marquer comme faite" },
-        { cible: "a_faire", libelle: "Remettre à faire" },
+        { cible: "fait", libelle: t("Marquer comme faite", "Mark as done") },
+        { cible: "a_faire", libelle: t("Remettre à faire", "Back to to do") },
       ];
     case "fait":
-      return [{ cible: "a_faire", libelle: "Rouvrir" }];
+      return [{ cible: "a_faire", libelle: t("Rouvrir", "Reopen") }];
   }
 }
 
@@ -298,7 +285,7 @@ export function validerTache(
   s: SaisieTache,
   langue: Langue = "fr",
 ): Resultat<ChargeTache, ChampTache> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const erreurs: Partial<Record<ChampTache, string>> = {};
   const titre = s.titre.trim();
   if (titre === "") erreurs.titre = t("Donnez un titre à la tâche.", "Give the task a title.");
@@ -367,10 +354,9 @@ export function pastilleTaches(ouvertes: number | null): string | null {
 
 export function libellePastilleTaches(ouvertes: number | null, langue: Langue = "fr"): string {
   if (ouvertes === null || ouvertes <= 0) return "";
-  if (langue === "en") {
-    if (ouvertes > 9) return "more than 9 open tasks";
-    return ouvertes === 1 ? "1 open task" : `${ouvertes} open tasks`;
-  }
-  if (ouvertes > 9) return "plus de 9 tâches ouvertes";
-  return ouvertes === 1 ? "1 tâche ouverte" : `${ouvertes} tâches ouvertes`;
+  const t = creerTraduire(langue);
+  if (ouvertes > 9) return t("plus de 9 tâches ouvertes", "more than 9 open tasks");
+  return ouvertes === 1
+    ? t("1 tâche ouverte", "1 open task")
+    : t(`${ouvertes} tâches ouvertes`, `${ouvertes} open tasks`);
 }

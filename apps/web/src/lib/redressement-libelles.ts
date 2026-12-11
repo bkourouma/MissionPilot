@@ -34,6 +34,8 @@ import {
   type RedStatutDossier,
   type RedVoyant,
   type Langue,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 
@@ -253,51 +255,44 @@ const CATEGORIE_FLUX_EN: Record<string, string> = {
 
 // --- Libellés ---------------------------------------------------------------------------------------
 
-const choix = <T extends string>(
-  fr: Record<T, string>,
-  en: Record<T, string>,
-  v: T,
-  langue: Langue,
-): string => (langue === "en" ? en[v] : fr[v]) ?? v;
-
 export const libelleSecteur = (s: RedSecteur, langue: Langue = "fr") =>
-  choix(RED_SECTEUR_LIBELLES, SECTEUR_EN, s, langue);
+  traduireValeurs(langue, RED_SECTEUR_LIBELLES, SECTEUR_EN)[s] ?? s;
 export const libelleStatutDossier = (s: RedStatutDossier, langue: Langue = "fr") =>
-  choix(RED_STATUT_DOSSIER_LIBELLES, STATUT_DOSSIER_EN, s, langue);
+  traduireValeurs(langue, RED_STATUT_DOSSIER_LIBELLES, STATUT_DOSSIER_EN)[s] ?? s;
 export const libelleVoyant = (v: RedVoyant, langue: Langue = "fr") =>
-  choix(RED_VOYANT_LIBELLES, VOYANT_EN, v, langue);
+  traduireValeurs(langue, RED_VOYANT_LIBELLES, VOYANT_EN)[v] ?? v;
 export const libelleNiveauAlerte = (n: RedNiveauAlerte, langue: Langue = "fr") =>
-  choix(RED_NIVEAU_ALERTE_LIBELLES, NIVEAU_ALERTE_EN, n, langue);
+  traduireValeurs(langue, RED_NIVEAU_ALERTE_LIBELLES, NIVEAU_ALERTE_EN)[n] ?? n;
 export const libelleDomaine = (d: keyof typeof RED_DOMAINE_LIBELLES, langue: Langue = "fr") =>
-  choix(RED_DOMAINE_LIBELLES, DOMAINE_EN, d, langue);
+  traduireValeurs(langue, RED_DOMAINE_LIBELLES, DOMAINE_EN)[d] ?? d;
 export const libelleReponse = (
   r: keyof typeof RED_REPONSE_URGENCE_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_REPONSE_URGENCE_LIBELLES, REPONSE_EN, r, langue);
+) => traduireValeurs(langue, RED_REPONSE_URGENCE_LIBELLES, REPONSE_EN)[r] ?? r;
 export const libelleStatutAction = (s: RedStatutAction, langue: Langue = "fr") =>
-  choix(RED_STATUT_ACTION_LIBELLES, STATUT_ACTION_EN, s, langue);
+  traduireValeurs(langue, RED_STATUT_ACTION_LIBELLES, STATUT_ACTION_EN)[s] ?? s;
 export const libelleVolet = (v: keyof typeof RED_VOLET_LIBELLES, langue: Langue = "fr") =>
-  choix(RED_VOLET_LIBELLES, VOLET_EN, v, langue);
+  traduireValeurs(langue, RED_VOLET_LIBELLES, VOLET_EN)[v] ?? v;
 export const libelleStatutAccord = (s: RedStatutAccord, langue: Langue = "fr") =>
-  choix(RED_STATUT_ACCORD_LIBELLES, STATUT_ACCORD_EN, s, langue);
+  traduireValeurs(langue, RED_STATUT_ACCORD_LIBELLES, STATUT_ACCORD_EN)[s] ?? s;
 export const libelleCategorieCreancier = (c: RedCategorieCreancier, langue: Langue = "fr") =>
-  choix(RED_CATEGORIE_CREANCIER_LIBELLES, CATEGORIE_CREANCIER_EN, c, langue);
+  traduireValeurs(langue, RED_CATEGORIE_CREANCIER_LIBELLES, CATEGORIE_CREANCIER_EN)[c] ?? c;
 export const libelleTypeEvenement = (
   t: keyof typeof RED_TYPE_EVENEMENT_NEGOCIATION_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_TYPE_EVENEMENT_NEGOCIATION_LIBELLES, TYPE_EVENEMENT_EN, t, langue);
+) => traduireValeurs(langue, RED_TYPE_EVENEMENT_NEGOCIATION_LIBELLES, TYPE_EVENEMENT_EN)[t] ?? t;
 export const libelleTypeEvenementAction = (
   t: keyof typeof RED_TYPE_EVENEMENT_ACTION_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_TYPE_EVENEMENT_ACTION_LIBELLES, TYPE_EVENEMENT_ACTION_EN, t, langue);
+) => traduireValeurs(langue, RED_TYPE_EVENEMENT_ACTION_LIBELLES, TYPE_EVENEMENT_ACTION_EN)[t] ?? t;
 export const libelleStatutVersionPlan = (
   s: keyof typeof RED_STATUT_VERSION_PLAN_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_STATUT_VERSION_PLAN_LIBELLES, STATUT_VERSION_PLAN_EN, s, langue);
+) => traduireValeurs(langue, RED_STATUT_VERSION_PLAN_LIBELLES, STATUT_VERSION_PLAN_EN)[s] ?? s;
 export const libelleStatutSeuils = (
   s: keyof typeof RED_STATUT_SEUILS_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_STATUT_SEUILS_LIBELLES, STATUT_SEUILS_EN, s, langue);
+) => traduireValeurs(langue, RED_STATUT_SEUILS_LIBELLES, STATUT_SEUILS_EN)[s] ?? s;
 
 /**
  * Statut affiché d'une version de seuils : « Brouillon », « En vigueur » (publiée la plus
@@ -311,8 +306,10 @@ export function libelleEtatVersionSeuils(
   langue: Langue = "fr",
 ): string {
   if (v.statut === "brouillon") return libelleStatutSeuils("brouillon", langue);
-  if (langue === "en") return v.remplacee === true ? "Superseded" : "In force";
-  return v.remplacee === true ? "Remplacée" : "En vigueur";
+  return creerTraduire(langue)(
+    v.remplacee === true ? "Remplacée" : "En vigueur",
+    v.remplacee === true ? "Superseded" : "In force",
+  );
 }
 
 export function tonaliteEtatVersionSeuils(v: {
@@ -323,21 +320,21 @@ export function tonaliteEtatVersionSeuils(v: {
   return v.remplacee === true ? "neutre" : "succes";
 }
 export const libelleSensFlux = (s: RedSensFlux, langue: Langue = "fr") =>
-  choix(RED_SENS_FLUX_LIBELLES, SENS_FLUX_EN, s, langue);
+  traduireValeurs(langue, RED_SENS_FLUX_LIBELLES, SENS_FLUX_EN)[s] ?? s;
 export const libellePoste = (p: string, langue: Langue = "fr") =>
-  (langue === "en" ? POSTE_EN : (RED_POSTE_LIBELLES as Record<string, string>))[p] ?? p;
+  traduireValeurs(langue, RED_POSTE_LIBELLES as Record<string, string>, POSTE_EN)[p] ?? p;
 export const libelleLevier = (c: keyof typeof RED_LEVIER_LIBELLES, langue: Langue = "fr") =>
-  choix(RED_LEVIER_LIBELLES, LEVIER_EN, c, langue);
+  traduireValeurs(langue, RED_LEVIER_LIBELLES, LEVIER_EN)[c] ?? c;
 export const libelleFamilleLevier = (
   f: keyof typeof RED_FAMILLE_LEVIER_LIBELLES,
   langue: Langue = "fr",
-) => choix(RED_FAMILLE_LEVIER_LIBELLES, FAMILLE_LEVIER_EN, f, langue);
+) => traduireValeurs(langue, RED_FAMILLE_LEVIER_LIBELLES, FAMILLE_LEVIER_EN)[f] ?? f;
 export const libelleCritere = (c: RedCritereAlerte, langue: Langue = "fr") =>
-  choix(RED_CRITERE_ALERTE_LIBELLES, CRITERE_EN, c, langue);
+  traduireValeurs(langue, RED_CRITERE_ALERTE_LIBELLES, CRITERE_EN)[c] ?? c;
 
 /** Libellé d'une catégorie de flux (le sens est porté par la ligne). */
 export const libelleCategorieFlux = (categorie: string, langue: Langue = "fr") =>
-  (langue === "en" ? CATEGORIE_FLUX_EN : (RED_CATEGORIE_FLUX_LIBELLES as Record<string, string>))[
+  traduireValeurs(langue, RED_CATEGORIE_FLUX_LIBELLES as Record<string, string>, CATEGORIE_FLUX_EN)[
     categorie
   ] ?? categorie;
 

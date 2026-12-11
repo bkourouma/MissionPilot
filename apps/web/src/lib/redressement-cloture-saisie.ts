@@ -3,7 +3,12 @@
  * validation. Contrôles de forme avec messages en français ; l'API revalide tout. Aucun calcul
  * métier. Logique pure, testée dans `redressement-cloture.test.ts`.
  */
-import { RED_CLOTURE_MOTIF_MAX, type Langue, type RedClotureResume } from "@missionpilot/shared";
+import {
+  RED_CLOTURE_MOTIF_MAX,
+  type Langue,
+  type RedClotureResume,
+  creerTraduire,
+} from "@missionpilot/shared";
 import { texteOuNull, type Resultat } from "./saisie";
 
 /**
@@ -34,10 +39,10 @@ export function corpsValidationCloture(
     return {
       ok: false,
       erreurs: {
-        motif:
-          langue === "en"
-            ? `Reason too long (${RED_CLOTURE_MOTIF_MAX} characters at most).`
-            : `Motif trop long (${RED_CLOTURE_MOTIF_MAX} caractères au plus).`,
+        motif: creerTraduire(langue)(
+          `Motif trop long (${RED_CLOTURE_MOTIF_MAX} caractères au plus).`,
+          `Reason too long (${RED_CLOTURE_MOTIF_MAX} characters at most).`,
+        ),
       },
     };
   }

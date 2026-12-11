@@ -126,7 +126,7 @@ async function Seuils({
         titre={
           enVigueur
             ? t(
-                `Secteur ${libelleSecteur(secteur)} : version ${enVigueur.version} en vigueur`,
+                `Secteur ${libelleSecteur(secteur, langue)} : version ${enVigueur.version} en vigueur`,
                 `Sector ${libelleSecteur(secteur, langue)}: version ${enVigueur.version} in force`,
               )
             : `${t("Secteur", "Sector")} ${libelleSecteur(secteur, langue)}`

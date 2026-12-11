@@ -13,6 +13,7 @@ import {
   type PartieParticipation,
 } from "../../lib/dossier-groupes";
 import "./groupe.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 function Partie({ p, langue }: { p: PartieParticipation; langue: Langue }) {
   return p.visible ? (
@@ -35,7 +36,7 @@ export async function HistoriqueParticipations({
   participations: readonly ParticipationApi[];
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   return (
     <Carte titre={t("Historique des participations", "Holdings history")} niveauTitre={2}>
       <Tableau<ParticipationApi>

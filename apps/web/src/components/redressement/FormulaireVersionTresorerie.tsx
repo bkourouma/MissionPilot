@@ -172,7 +172,7 @@ export function FormulaireVersionTresorerie({
           onChange={(e) => setS((x) => ({ ...x, solde_initial: e.target.value }))}
           erreur={f.erreurs.solde_initial}
           aide={t(
-            `${aideMontant(devise)} Un solde négatif s'écrit avec « - ».`,
+            `${aideMontant(devise, langue)} Un solde négatif s'écrit avec « - ».`,
             `${aideMontant(devise, langue)} A negative balance is written with "-".`,
           )}
         />
@@ -262,7 +262,7 @@ export function FormulaireVersionTresorerie({
                   <Bouton
                     variante="discret"
                     aria-label={t(
-                      `Retirer la ligne ${i + 1} (${libelleCategorieFlux(l.categorie)}, ${abregerSemaine(Number(l.semaine))})`,
+                      `Retirer la ligne ${i + 1} (${libelleCategorieFlux(l.categorie, langue)}, ${abregerSemaine(Number(l.semaine), langue)})`,
                       `Remove line ${i + 1} (${libelleCategorieFlux(l.categorie, langue)}, ${abregerSemaine(Number(l.semaine), langue)})`,
                     )}
                     onClick={() => {

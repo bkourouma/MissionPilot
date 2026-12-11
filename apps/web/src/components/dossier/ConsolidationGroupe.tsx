@@ -19,6 +19,7 @@ import {
 } from "../../lib/dossier-groupes";
 import "./groupe.css";
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 function TableauIndicateurs({
   legende,
@@ -46,12 +47,12 @@ function TableauIndicateurs({
       colonnes={[
         {
           cle: "libelle",
-          entete: langue === "en" ? "Indicator" : "Indicateur",
+          entete: creerTraduire(langue)("Indicateur", "Indicator"),
           rendu: (l) => l.libelle,
         },
         {
           cle: "valeur",
-          entete: langue === "en" ? "Value" : "Valeur",
+          entete: creerTraduire(langue)("Valeur", "Value"),
           alignement: "droite",
           rendu: (l) => l.valeur,
         },
@@ -68,7 +69,7 @@ function TableauIndicateurs({
  */
 export async function ConsolidationGroupe({ groupe }: { groupe: GroupeApi }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const c = groupe.consolidation;
   return (
     <section aria-labelledby="titre-consolidation" className="mp-groupe">
@@ -86,7 +87,7 @@ export async function ConsolidationGroupe({ groupe }: { groupe: GroupeApi }) {
       <Alerte
         tonalite="attention"
         annonce="aucune"
-        titre={langue === "en" ? AVERTISSEMENT_GROUPE_EN : AVERTISSEMENT_GROUPE}
+        titre={creerTraduire(langue)(AVERTISSEMENT_GROUPE, AVERTISSEMENT_GROUPE_EN)}
       >
         <ul className="mp-groupe-regles">
           {groupe.regles.textes.map((texte) => (

@@ -3,7 +3,7 @@
  * dans `notifications.test.ts`. Titre et corps sont du texte brut : ils sont rendus comme du
  * texte par React (jamais interprétés comme du HTML).
  */
-import { lienInterneSur, type Langue } from "@missionpilot/shared";
+import { lienInterneSur, type Langue, creerTraduire } from "@missionpilot/shared";
 
 export interface Notification {
   id: string;
@@ -44,12 +44,12 @@ export function lienNotification(lien: string | null | undefined): string | null
 
 /** Nom accessible de la cloche : « Notifications, 3 non lues ». */
 export function libelleCloche(nonLues: number | null, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    if (nonLues === null || nonLues <= 0) return "Notifications, none unread";
-    return `Notifications, ${nonLues} unread`;
-  }
-  if (nonLues === null || nonLues <= 0) return "Notifications, aucune non lue";
-  return nonLues === 1 ? "Notifications, 1 non lue" : `Notifications, ${nonLues} non lues`;
+  const t = creerTraduire(langue);
+  if (nonLues === null || nonLues <= 0)
+    return t("Notifications, aucune non lue", "Notifications, none unread");
+  return nonLues === 1
+    ? t("Notifications, 1 non lue", "Notifications, 1 unread")
+    : t(`Notifications, ${nonLues} non lues`, `Notifications, ${nonLues} unread`);
 }
 
 /** Pastille affichée : « 9+ » au-delà de 9, rien sans notification non lue. */

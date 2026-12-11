@@ -3,7 +3,7 @@
  * testés dans `rentabilite.test.ts`. Marges, taux et encours viennent de l'API (moteur) ;
  * les champs monétaires sont ABSENTS sans « finance.lire ».
  */
-import { INDICATEURS_MAX_JOURS, NIVEAUX_RENTABILITE } from "@missionpilot/shared";
+import { INDICATEURS_MAX_JOURS, NIVEAUX_RENTABILITE, creerTraduire } from "@missionpilot/shared";
 import type { Langue, StatutMission } from "@missionpilot/shared";
 import type { Devise } from "./format";
 import { aujourdhui, debutDAnnee, lirePeriode, type Periode } from "./periode";
@@ -54,7 +54,7 @@ export const NIVEAU_RENTABILITE_LIBELLES_EN: Record<NiveauRentabilite, string> =
 };
 
 export const libelleNiveauRentabilite = (n: NiveauRentabilite, langue: Langue = "fr") =>
-  (langue === "en" ? NIVEAU_RENTABILITE_LIBELLES_EN : NIVEAU_RENTABILITE_LIBELLES)[n];
+  creerTraduire(langue)(NIVEAU_RENTABILITE_LIBELLES[n], NIVEAU_RENTABILITE_LIBELLES_EN[n]);
 
 export const OPTIONS_NIVEAUX_RENTABILITE = NIVEAUX_RENTABILITE.map((n) => ({
   valeur: n,

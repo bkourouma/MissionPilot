@@ -388,7 +388,7 @@ export function GrilleTemps(props: GrilleTempsProps) {
           <table className="mp-feuille__table" ref={refTable}>
             <caption className="mp-visuellement-cache">
               {t(
-                `Temps de la semaine, en ${nomUnite(unite)}`,
+                `Temps de la semaine, en ${nomUnite(unite, langue)}`,
                 `Time for the week, in ${nomUnite(unite, langue)}`,
               )}
             </caption>
@@ -456,7 +456,7 @@ export function GrilleTemps(props: GrilleTempsProps) {
                                 data-ligne={ligne}
                                 data-col={col}
                                 aria-label={t(
-                                  `${r.libelle} (${libelleGroupe(r.groupe, langue)}), ${libelleJourLong(d, langue)}, en ${nomUnite(unite)}`,
+                                  `${r.libelle} (${libelleGroupe(r.groupe, langue)}), ${libelleJourLong(d, langue)}, en ${nomUnite(unite, langue)}`,
                                   `${r.libelle} (${libelleGroupe(r.groupe, langue)}), ${libelleJourLong(d, langue)}, in ${nomUnite(unite, langue)}`,
                                 )}
                                 aria-invalid={erreur ? true : undefined}

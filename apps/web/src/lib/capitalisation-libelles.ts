@@ -5,6 +5,8 @@ import {
   type OrigineRetour,
   type SectionRetour,
   type TypeResultatRecherche,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { NiveauEstimation, RetourDetail, StatutContenu } from "./capitalisation-types";
 
@@ -20,7 +22,7 @@ const TYPE_RESULTAT_LIBELLES_EN: Record<TypeResultatRecherche, string> = {
   connaissance: "Lessons learned",
 };
 export const libelleTypeResultat = (t: TypeResultatRecherche, langue: Langue = "fr") =>
-  (langue === "en" ? TYPE_RESULTAT_LIBELLES_EN : TYPE_RESULTAT_LIBELLES)[t];
+  creerTraduire(langue)(TYPE_RESULTAT_LIBELLES[t], TYPE_RESULTAT_LIBELLES_EN[t]);
 
 const ORIGINES: Record<OrigineRetour, string> = {
   gabarit: "Brouillon automatique",
@@ -33,7 +35,7 @@ const ORIGINES_EN: Record<OrigineRetour, string> = {
   humain: "Written by a person",
 };
 export const libelleOrigine = (o: OrigineRetour, langue: Langue = "fr") =>
-  (langue === "en" ? ORIGINES_EN : ORIGINES)[o];
+  creerTraduire(langue)(ORIGINES[o], ORIGINES_EN[o]);
 
 const STATUTS_CONTENU: Record<StatutContenu, string> = {
   brouillon_ia: "Brouillon à relire",
@@ -46,7 +48,7 @@ const STATUTS_CONTENU_EN: Record<StatutContenu, string> = {
   valide: "Approved",
 };
 export const libelleStatutContenu = (s: StatutContenu, langue: Langue = "fr") =>
-  (langue === "en" ? STATUTS_CONTENU_EN : STATUTS_CONTENU)[s];
+  creerTraduire(langue)(STATUTS_CONTENU[s], STATUTS_CONTENU_EN[s]);
 
 export function tonaliteStatutRetour(statut: RetourDetail["statut"]): "succes" | "attention" {
   return statut === "valide" ? "succes" : "attention";
@@ -65,7 +67,7 @@ const SECTIONS_EN: Record<SectionRetour, string> = {
   lecons: "Lessons",
 };
 export const libelleSection = (s: SectionRetour, langue: Langue = "fr") =>
-  (langue === "en" ? SECTIONS_EN : SECTIONS)[s];
+  creerTraduire(langue)(SECTIONS[s], SECTIONS_EN[s]);
 
 const NIVEAUX_ESTIMATION: Record<NiveauEstimation, string> = {
   contexte: "Missions du même contexte",
@@ -78,7 +80,7 @@ const NIVEAUX_ESTIMATION_EN: Record<NiveauEstimation, string> = {
   insuffisant: "Insufficient history",
 };
 export const libelleNiveauEstimation = (n: NiveauEstimation, langue: Langue = "fr") =>
-  (langue === "en" ? NIVEAUX_ESTIMATION_EN : NIVEAUX_ESTIMATION)[n];
+  creerTraduire(langue)(NIVEAUX_ESTIMATION[n], NIVEAUX_ESTIMATION_EN[n]);
 
 const NATURES: Record<string, string> = {
   retirer_brique: "Retrait",
@@ -91,7 +93,7 @@ const NATURES_EN: Record<string, string> = {
   adapter_brique: "Adaptation",
 };
 export const libelleNature = (n: string, langue: Langue = "fr") =>
-  (langue === "en" ? NATURES_EN : NATURES)[n] ?? n;
+  traduireValeurs(langue, NATURES, NATURES_EN)[n] ?? n;
 
 const NIVEAU_COMPETENCE_LIBELLES_EN: Record<number, string> = {
   1: "Awareness",
@@ -102,6 +104,6 @@ const NIVEAU_COMPETENCE_LIBELLES_EN: Record<number, string> = {
 
 export function libelleNiveauCompetence(n: number | null, langue: Langue = "fr"): string {
   if (n === null) return "—";
-  const table = langue === "en" ? NIVEAU_COMPETENCE_LIBELLES_EN : NIVEAU_COMPETENCE_LIBELLES;
+  const table = traduireValeurs(langue, NIVEAU_COMPETENCE_LIBELLES, NIVEAU_COMPETENCE_LIBELLES_EN);
   return `${n} · ${table[n] ?? "?"}`;
 }

@@ -11,6 +11,7 @@ import {
   type NatureLigneBudget,
   type Role,
   type StatutMission,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { Devise } from "./format";
@@ -123,7 +124,7 @@ export const NATURE_LIBELLES_EN: Record<NatureLigneBudget, string> = {
 };
 
 export const libelleNature = (n: NatureLigneBudget, langue: Langue = "fr") =>
-  (langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[n];
+  creerTraduire(langue)(NATURE_LIBELLES[n], NATURE_LIBELLES_EN[n]);
 
 export const STATUT_ECART: Record<StatutEcart, { libelle: string; tonalite: TonaliteStatut }> = {
   ajoutee: { libelle: "Ajoutée", tonalite: "attention" },
@@ -140,11 +141,11 @@ export const STATUT_ECART_EN: Record<StatutEcart, { libelle: string; tonalite: T
 };
 
 export const statutEcart = (s: StatutEcart, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ECART_EN : STATUT_ECART)[s];
+  traduireValeurs(langue, STATUT_ECART, STATUT_ECART_EN)[s];
 
 /** Libellé court d'une version : « V1 — Budget initial (signé) ». */
 export const libelleVersion = (v: Pick<VersionBudget, "numero" | "type">, langue: Langue = "fr") =>
-  `V${v.numero} — ${(langue === "en" ? TYPE_VERSION_LIBELLES_EN : TYPE_VERSION_LIBELLES)[v.type]}`;
+  `V${v.numero} — ${creerTraduire(langue)(TYPE_VERSION_LIBELLES[v.type], TYPE_VERSION_LIBELLES_EN[v.type])}`;
 
 export function etatVersion(
   v: Pick<VersionBudget, "figee" | "type">,

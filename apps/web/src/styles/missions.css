@@ -90,7 +90,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--mp-esp-1);
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
   margin: 0;
 }
 
@@ -136,7 +136,7 @@
   .mp-arbre__element .mp-barre-actions--compacte .mp-bouton {
     justify-content: flex-start;
     width: 100%;
-    text-align: left;
+    text-align: start;
   }
   .mp-arbre__element .mp-barre-actions--compacte .mp-confirmation {
     grid-column: 1 / -1;
@@ -192,6 +192,8 @@
 }
 
 .mp-gantt__piste {
+  /* Axe des temps : toujours de gauche à droite, les positions en ligne (`left: x%`) en dépendent. */
+  direction: ltr;
   position: relative;
   height: 0.875rem;
   background: var(--mp-surface-2);

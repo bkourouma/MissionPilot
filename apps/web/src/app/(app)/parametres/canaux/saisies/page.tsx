@@ -158,7 +158,7 @@ export default async function PageSaisiesCanaux({
             },
             {
               cle: "actions",
-              entete: "Actions",
+              entete: t("Actions", "Actions"),
               rendu: (s) => <ActionsSaisieKpi saisie={s} />,
             },
           ]}

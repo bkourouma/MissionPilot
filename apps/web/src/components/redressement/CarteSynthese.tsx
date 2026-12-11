@@ -11,7 +11,9 @@ import {
   hrefRedressement,
   LIBELLE_BESOIN_FINANCEMENT,
   LIBELLE_BESOIN_FINANCEMENT_EN,
+  libelleActionsEnRetard,
   libelleDomaine,
+  libelleNombreCreanciers,
   libellePremiereTension,
   libelleScore,
   libelleSourceSeuils,
@@ -142,8 +144,7 @@ export async function CartesSynthese({
       <Carte titre={t("Créanciers", "Creditors")}>
         <div className="mp-red-carte-corps">
           <p className="mp-red-chiffre">
-            {dossier.creanciers.nombre} {t("créancier", "creditor")}
-            {dossier.creanciers.nombre > 1 ? "s" : ""}
+            {libelleNombreCreanciers(dossier.creanciers.nombre, langue)}
           </p>
           <dl className="mp-liste-def">
             <div>
@@ -183,8 +184,7 @@ export async function CartesSynthese({
           <p>
             {dossier.plan.en_retard > 0 ? (
               <BadgeStatut tonalite="danger">
-                {dossier.plan.en_retard} action{dossier.plan.en_retard > 1 ? "s" : ""}{" "}
-                {t("en retard", "overdue")}
+                {libelleActionsEnRetard(dossier.plan.en_retard, langue)}
               </BadgeStatut>
             ) : (
               <span className="mp-texte-doux">

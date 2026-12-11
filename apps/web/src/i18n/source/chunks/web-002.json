@@ -1,0 +1,2696 @@
+{
+  "morceau": 2,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Mode de facturation",
+      "en": "Billing mode",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nombre de collaborateurs par grade. Laisser vide si le grade n'intervient pas.",
+      "en": "Number of staff per grade. Leave empty if the grade is not involved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Type actif",
+      "en": "Active type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Un type archivé n'est plus proposé à la création de missions.",
+      "en": "An archived type is no longer offered when creating engagements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Équipe type",
+      "en": "Typical team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": " et ",
+      "en": " and ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx",
+        "apps/web/src/lib/methodes.ts",
+        "apps/web/src/lib/portail.ts"
+      ]
+    },
+    {
+      "fr": ". Ces valeurs de départ sont à valider par le cabinet.",
+      "en": ". These starting values must be approved by the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Ajoute des grades (junior, senior, manager…) et des types de mission courants (plan stratégique, audit organisationnel…) avec leur découpage. Les éléments déjà présents ne sont pas modifiés.",
+      "en": "Adds grades (junior, senior, manager…) and common engagement types (strategic plan, organizational audit…) with their work breakdown. Existing items are not modified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Ajouté : ",
+      "en": "Added: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Installation impossible",
+      "en": "Installation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Installation…",
+      "en": "Installing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Installer le catalogue de conseil",
+      "en": "Install the consulting catalog",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Le catalogue de conseil était déjà installé : rien n'a été ajouté.",
+      "en": "The consulting catalog was already installed: nothing was added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/InstallationCatalogue.tsx"]
+    },
+    {
+      "fr": "Action impossible",
+      "en": "Action failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/parametres/cloture/Cloture.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Archivage…",
+      "en": "Archiving…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx"
+      ]
+    },
+    {
+      "fr": "Archiver",
+      "en": "Archive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx",
+        "apps/web/src/components/redressement/ChecklistCarte.tsx"
+      ]
+    },
+    {
+      "fr": "Archiver ce type ? Il ne sera plus proposé à la création de missions.",
+      "en": "Archive this type? It will no longer be offered when creating engagements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Code de la copie",
+      "en": "Copy code",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Créer la copie",
+      "en": "Create copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Duplication impossible",
+      "en": "Duplication failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Duplication…",
+      "en": "Duplicating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"
+      ]
+    },
+    {
+      "fr": "Dupliquer",
+      "en": "Duplicate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"
+      ]
+    },
+    {
+      "fr": "Dupliquer ce type",
+      "en": "Duplicate this type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "La copie reprend tout le découpage ; elle est créée active.",
+      "en": "The copy includes the whole work breakdown; it is created active.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Libellé de la copie",
+      "en": "Copy label",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Minuscules, chiffres et tiret bas.",
+      "en": "Lowercase letters, digits and underscores.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"
+      ]
+    },
+    {
+      "fr": "Modèle validé.",
+      "en": "Template approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Oui, archiver",
+      "en": "Yes, archive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx",
+        "apps/web/src/components/redressement/ChecklistCarte.tsx"
+      ]
+    },
+    {
+      "fr": "Réactivation…",
+      "en": "Reactivating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Réactiver",
+      "en": "Reactivate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Type archivé.",
+      "en": "Type archived.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Type réactivé.",
+      "en": "Type reactivated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Validation…",
+      "en": "Approving…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/notation-augmentee/ValiderItemBanque.tsx",
+        "apps/web/src/components/notation/ActionsGrille.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/plan/ValidationVersionModele.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/components/questionnaires/EditeurDefinition.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/ClotureValidation.tsx",
+        "apps/web/src/components/transcriptions/ActionsTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Valider ce modèle",
+      "en": "Approve this template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
+    },
+    {
+      "fr": "Ajouter",
+      "en": "Add",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/components/due-diligence/ChoixMultiple.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter la phase",
+      "en": "Add the phase",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une phase",
+      "en": "Add a phase",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"
+      ]
+    },
+    {
+      "fr": "Ajoutez une première phase, puis ses lots et ses tâches.",
+      "en": "Add a first phase, then its work packages and tasks.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"
+      ]
+    },
+    {
+      "fr": "Au pas de la demi-journée (ex. 2 ou 2,5). Laisser vide si le grade n'intervient pas.",
+      "en": "In half-day steps (e.g. 2 or 2.5). Leave empty if the grade is not involved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Ce type de mission n'a pas encore de découpage.",
+      "en": "This engagement type has no work breakdown yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Contenu de {0}",
+      "en": "Contents of {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Découpage type",
+      "en": "Typical work breakdown",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Enregistrer",
+      "en": "Save",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/mes-taches/FormulaireTache.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoExigence.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx",
+        "apps/web/src/components/avancement/ParametresAvancement.tsx",
+        "apps/web/src/components/collaboration/CommentairesSaisie.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Jalon",
+      "en": "Milestone",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/components/qualite/FormulaireSatisfaction.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/redressement/SuiviReleveForm.tsx"
+      ]
+    },
+    {
+      "fr": "Jours types par grade",
+      "en": "Typical days per grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Modifier",
+      "en": "Edit",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/clients/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/collaboration/CommentairesElement.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/questionnaires/EditeurDefinition.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle phase",
+      "en": "New phase",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"
+      ]
+    },
+    {
+      "fr": "Ordre",
+      "en": "Order",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Oui, supprimer",
+      "en": "Yes, delete",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/components/collaboration/CommentairesElement.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/methodes/SectionsMethode.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/questionnaires/EditeurSection.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Position parmi les éléments de même niveau (10, 20, 30…).",
+      "en": "Position among items of the same level (10, 20, 30…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Suppression impossible",
+      "en": "Deletion failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx"
+      ]
+    },
+    {
+      "fr": "Suppression…",
+      "en": "Deleting…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/components/collaboration/CommentairesElement.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/hors-ligne/DecisionSaisie.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Supprimer",
+      "en": "Delete",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/components/collaboration/CommentairesElement.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/plan/SaisiesListes.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/questionnaires/EditeurSection.tsx"
+      ]
+    },
+    {
+      "fr": "Supprimer « {0} » ?",
+      "en": "Delete \"{0}\"?",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx"
+      ]
+    },
+    {
+      "fr": "Supprimer « {0} » et tout ce qu'il contient ?",
+      "en": "Delete \"{0}\" and everything it contains?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "dans",
+      "en": "to",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+    },
+    {
+      "fr": "Le type de mission n'a pas pu être chargé.",
+      "en": "The engagement type could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier un type de mission",
+      "en": "Edit an engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Type de mission",
+      "en": "Engagement type",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/services-candidats/CarteService.tsx"
+      ]
+    },
+    {
+      "fr": "Création impossible",
+      "en": "Creation failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Création…",
+      "en": "Creating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx",
+        "apps/web/src/components/notation/ActionsGrille.tsx",
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx",
+        "apps/web/src/components/plan/FormulaireCreationPlan.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx",
+        "apps/web/src/components/redressement/SuiviCreation.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx",
+        "apps/web/src/components/signatures/NouvelleDemandeSignature.tsx",
+        "apps/web/src/components/transcriptions/NouvelleTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le grade",
+      "en": "Create grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Du plus junior (petit nombre) au plus senior.",
+      "en": "From the most junior (small number) to the most senior.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Enregistrer le taux",
+      "en": "Save rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Ex. Consultant senior.",
+      "en": "E.g. Senior consultant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Grade actif",
+      "en": "Active grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Grade « {0} » créé.",
+      "en": "Grade \"{0}\" created.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Identifiant stable : minuscules, chiffres, tiret bas (ex. senior). Non modifiable ensuite.",
+      "en": "Stable identifier: lowercase letters, digits, underscores (e.g. senior). Cannot be changed afterwards.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Inactif",
+      "en": "Inactive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx"
+      ]
+    },
+    {
+      "fr": "Laisser vide pour retirer le taux.",
+      "en": "Leave empty to remove the rate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Modifier le grade {0}",
+      "en": "Edit grade {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Modifier le taux",
+      "en": "Edit rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Modifier le taux du grade {0}",
+      "en": "Edit the rate of grade {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Non défini",
+      "en": "Not set",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Ordre d'affichage",
+      "en": "Display order",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Taux de vente du grade {0}",
+      "en": "Selling rate of grade {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Taux de vente standard (par jour)",
+      "en": "Standard selling rate (per day)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Taux de vente standard par jour",
+      "en": "Standard selling rate per day",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Un grade inactif n'est plus proposé pour les collaborateurs.",
+      "en": "An inactive grade is no longer offered for staff members.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Valeur de départ à valider",
+      "en": "Starting value pending approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Validation impossible",
+      "en": "Approval failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/components/notation-augmentee/ValiderItemBanque.tsx"
+      ]
+    },
+    {
+      "fr": "Valider",
+      "en": "Approve",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/due-diligence/ValidationDecision.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx"
+      ]
+    },
+    {
+      "fr": "Valider le grade {0}",
+      "en": "Approve grade {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/Grades.tsx"]
+    },
+    {
+      "fr": "Grades",
+      "en": "Grades",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/grades/page.tsx"]
+    },
+    {
+      "fr": "Sections du catalogue",
+      "en": "Catalog sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du catalogue…",
+      "en": "Loading the catalog…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/loading.tsx"]
+    },
+    {
+      "fr": "Catalogue",
+      "en": "Catalog",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/nouveau/page.tsx",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "Nouveau type de mission",
+      "en": "New engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Catalogue des types de mission",
+      "en": "Engagement type catalog",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/page.tsx"]
+    },
+    {
+      "fr": "Calcul du plan de charge…",
+      "en": "Calculating workload…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/loading.tsx"]
+    },
+    {
+      "fr": "Appliquer les filtres",
+      "en": "Apply filters",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur actif.",
+      "en": "No active team members.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur ne correspond à ces filtres.",
+      "en": "No team member matches these filters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Aucune surcharge pour les collaborateurs affichés.",
+      "en": "No overload for the team members shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Changer de période",
+      "en": "Change period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Durée",
+      "en": "Duration",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/charge/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Filtrer le plan de charge",
+      "en": "Filter the workload",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Grade",
+      "en": "Grade",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/charge/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx"
+      ]
+    },
+    {
+      "fr": "Jours affectés face à la capacité de chaque collaborateur (calendrier du cabinet, temps partiel, congés validés), semaine par semaine.",
+      "en": "Assigned days against each team member's capacity (firm calendar, part-time, approved leave), week by week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Le plan de charge n'a pas pu être calculé.",
+      "en": "The workload could not be calculated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Les surcharges n'ont pas pu être calculées.",
+      "en": "The overloads could not be calculated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Limite le plan aux membres de cette mission.",
+      "en": "Limits the workload to the members of this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Pages de collaborateurs",
+      "en": "Team member pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Plan de charge",
+      "en": "Workload",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Premier jour de la période affichée.",
+      "en": "First day of the period shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Période précédente",
+      "en": "Previous period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Période suivante",
+      "en": "Next period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Réinitialiser les filtres",
+      "en": "Reset filters",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/charge/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/components/referentiels/BarreRecherche.tsx",
+        "apps/web/src/components/ui/EtatListe.tsx"
+      ]
+    },
+    {
+      "fr": "Surcharges de la période",
+      "en": "Overloads for the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Tous les grades",
+      "en": "All grades",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Tous les types",
+      "en": "All types",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Tout le cabinet",
+      "en": "Whole firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Type",
+      "en": "Type",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/charge/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "{0} semaines",
+      "en": "{0} weeks",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "À partir de la semaine du",
+      "en": "Starting from the week of",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Équipe d'une mission en cours",
+      "en": "Team of an ongoing engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+    },
+    {
+      "fr": "Adresse",
+      "en": "Address",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Compte contribuable",
+      "en": "Taxpayer account",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le client",
+      "en": "Create client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Ex. Agro-industrie, Banque, Télécommunications.",
+      "en": "E.g. Agribusiness, Banking, Telecommunications.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Ex. SA, SARL, SAS, GIE.",
+      "en": "E.g. SA, SARL, SAS, GIE.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Forme juridique",
+      "en": "Legal form",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Identité légale",
+      "en": "Legal identity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Non renseignée",
+      "en": "Not specified",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Numéro RCCM",
+      "en": "RCCM number",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Numéro d'identification fiscale (NCC, NINEA, IFU…).",
+      "en": "Tax identification number (NCC, NINEA, IFU…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Profil",
+      "en": "Profile",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx"
+      ]
+    },
+    {
+      "fr": "Raison sociale",
+      "en": "Company name",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Registre du commerce et du crédit mobilier, ex. CI-ABJ-2015-B-12345.",
+      "en": "Trade and personal property credit register, e.g. CI-ABJ-2015-B-12345.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Secteur d'activité",
+      "en": "Industry",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/FormulaireClient.tsx"]
+    },
+    {
+      "fr": "Taille",
+      "en": "Size",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Archiver ce client ? Il n'apparaîtra plus dans la liste des clients actifs.",
+      "en": "Archive this client? It will no longer appear in the list of active clients.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx"]
+    },
+    {
+      "fr": "Client archivé.",
+      "en": "Client archived.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx"]
+    },
+    {
+      "fr": "Client réactivé.",
+      "en": "Client reactivated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/ArchivageClient.tsx"]
+    },
+    {
+      "fr": "Adresse e-mail",
+      "en": "Email address",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx",
+        "apps/web/src/app/portail/(espace)/page.tsx",
+        "apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter le contact",
+      "en": "Add the contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Ajouter un contact",
+      "en": "Add a contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Avec l'indicatif, ex. +225 07 00 00 00 00.",
+      "en": "With the country code, e.g. +225 07 00 00 00 00.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Contact ajouté.",
+      "en": "Contact added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Contact modifié.",
+      "en": "Contact updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Contact principal",
+      "en": "Primary contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "E-mail",
+      "en": "Email",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Ex. Directeur administratif et financier.",
+      "en": "E.g. Chief financial officer.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Fonction",
+      "en": "Job title",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Modifier le contact {0}",
+      "en": "Edit contact {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Nom",
+      "en": "Name",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/app/portail/(espace)/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouveau contact",
+      "en": "New contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Supprimer le contact {0}",
+      "en": "Delete contact {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Supprimer le contact {0} ?",
+      "en": "Delete contact {0}?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Téléphone",
+      "en": "Phone",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Un seul contact principal par client : cocher cette case retire ce statut aux autres.",
+      "en": "Only one primary contact per client: checking this box removes that status from the others.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+    },
+    {
+      "fr": "Fiche client",
+      "en": "Client record",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La fiche du client n'a pas pu être chargée.",
+      "en": "The client record could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier un client",
+      "en": "Edit a client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Actif",
+      "en": "Active",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx",
+        "apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx",
+        "apps/web/src/components/agents/FormulairesAgents.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Ajoutez au moins l'interlocuteur principal.",
+      "en": "Add at least the primary contact.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Archivé",
+      "en": "Archived",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun contact enregistré pour ce client.",
+      "en": "No contact recorded for this client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Clients",
+      "en": "Clients",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/page.tsx",
+        "apps/web/src/app/(app)/clients/nouveau/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx"
+      ]
+    },
+    {
+      "fr": "Contacts",
+      "en": "Contacts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Proposer un diagnostic flash",
+      "en": "Offer a flash diagnostic",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Secteur",
+      "en": "Industry",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Sections de la fiche client",
+      "en": "Client record sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Synthèse du dirigeant",
+      "en": "Executive summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement du portail client…",
+      "en": "Loading the client portal…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/loading.tsx"]
+    },
+    {
+      "fr": "Accès au portail",
+      "en": "Portal access",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Ce client a trop de missions pour les afficher toutes : certaines manquent ici.",
+      "en": "This client has too many engagements to display them all: some are missing here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Client archivé",
+      "en": "Archived client",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/components/dossier/EnteteDossier.tsx",
+        "apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"
+      ]
+    },
+    {
+      "fr": "Fiche client",
+      "en": "Client profile",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/page.tsx"
+      ]
+    },
+    {
+      "fr": "Invitations en attente",
+      "en": "Pending invitations",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "Inviter une personne",
+      "en": "Invite a person",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "La double authentification est exigée pour tous les utilisateurs du portail.",
+      "en": "Two-factor authentication is required for all portal users.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "La double authentification est facultative pour les utilisateurs du portail.",
+      "en": "Two-factor authentication is optional for portal users.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Le portail de ce client n'a pas pu être chargé.",
+      "en": "This client's portal could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Le portail est fermé à ce client : invitations et réactivations sont refusées tant que sa fiche est archivée.",
+      "en": "The portal is closed to this client: invitations and reactivations are refused while its profile is archived.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Les accès au portail n'ont pas pu être chargés.",
+      "en": "The portal access list could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Les partages de ce client n'ont pas pu être chargés.",
+      "en": "This client's sharing settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Liste des missions incomplète",
+      "en": "Incomplete list of engagements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Modifier la politique du portail",
+      "en": "Change the portal policy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Partages",
+      "en": "Sharing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Personnes ayant un accès",
+      "en": "People with access",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Portail client",
+      "en": "Client portal",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/parametres/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Qui accède au portail de ce client et ce qu'il y voit. Rien n'est partagé par défaut : chaque élément visible a été coché ici.",
+      "en": "Who accesses this client's portal and what they see there. Nothing is shared by default: every visible item has been checked here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Sections de la fiche client",
+      "en": "Client profile sections",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/portail/page.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/page.tsx"
+      ]
+    },
+    {
+      "fr": "Tout est décoché par défaut. Cochez ce que votre client peut voir, puis enregistrez : rien ne lui est montré avant l'enregistrement.",
+      "en": "Everything is unchecked by default. Check what your client can see, then save: nothing is shown to them before saving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Vous ne gérez pas le portail de ce client",
+      "en": "You do not manage this client's portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/portail/page.tsx"]
+    },
+    {
+      "fr": "Calcul de l'aperçu de la synthèse…",
+      "en": "Computing the summary preview…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/loading.tsx"]
+    },
+    {
+      "fr": "Aperçu de la synthèse du dirigeant",
+      "en": "Executive summary preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Ce client n'a aucun dirigeant destinataire.",
+      "en": "This client has no executive recipient.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Cet écran calcule la synthèse comme le lundi matin, sans rien envoyer ni enregistrer dans le journal des envois.",
+      "en": "This screen computes the summary as on Monday morning, without sending anything or recording it in the send log.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Choisir le dirigeant",
+      "en": "Choose the executive",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Choisir un dirigeant…",
+      "en": "Choose an executive…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Dirigeant destinataire",
+      "en": "Executive recipient",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Détail affiché dans l'espace du dirigeant",
+      "en": "Details shown in the executive's space",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Fiche du client",
+      "en": "Client record",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Il n'y a ni point d'attention ni décision attendue cette semaine.",
+      "en": "There is no point of attention or pending decision this week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "L'aperçu n'a pas pu être calculé.",
+      "en": "The preview could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "La synthèse est destinée aux dirigeants du portail du client. Invitez-en un depuis la fiche du client, onglet « Portail client ».",
+      "en": "The summary is intended for the executives of the client portal. Invite one from the client record, \"Client portal\" tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Les destinataires n'ont pas pu être chargés.",
+      "en": "The recipients could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/synthese/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Message WhatsApp tel qu'il partirait",
+      "en": "WhatsApp message as it would be sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Synthèse hebdomadaire du dirigeant",
+      "en": "Weekly executive summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "Voir l'aperçu",
+      "en": "View the preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/synthese/page.tsx"]
+    },
+    {
+      "fr": "/ jour",
+      "en": "/ day",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Ajouter un taux",
+      "en": "Add a rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Aucun grade actif : créez d'abord les grades du catalogue.",
+      "en": "No active grade: create the catalog grades first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Aucun taux négocié pour ce client.",
+      "en": "No negotiated rate for this client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Choisir un grade…",
+      "en": "Choose a grade…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Client archivé : aucun nouveau taux.",
+      "en": "Archived client: no new rates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Du {0} au {1}",
+      "en": "From {0} to {1}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/temps/discipline/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/lib/portail.ts"
+      ]
+    },
+    {
+      "fr": "Jusqu'au {0}",
+      "en": "Until {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/lib/portail.ts"
+      ]
+    },
+    {
+      "fr": "Modifier le taux {0}",
+      "en": "Edit rate {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Nouveau taux négocié",
+      "en": "New negotiated rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Sans limite de validité",
+      "en": "No validity limit",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Sans taux négocié, le taux standard du grade s'applique.",
+      "en": "Without a negotiated rate, the standard grade rate applies.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Taux journalier",
+      "en": "Daily rate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Taux par grade",
+      "en": "Rates by grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Valide jusqu'au",
+      "en": "Valid until",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Valide à partir du",
+      "en": "Valid from",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "À partir du {0}",
+      "en": "From {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx"]
+    },
+    {
+      "fr": "Donnée confidentielle",
+      "en": "Confidential data",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/page.tsx"]
+    },
+    {
+      "fr": "Les taux négociés n'ont pas pu être chargés.",
+      "en": "Negotiated rates could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/page.tsx"]
+    },
+    {
+      "fr": "Taux journaliers de vente négociés avec ce client. Ils priment sur le taux standard du grade dans les propositions et les budgets.",
+      "en": "Daily selling rates negotiated with this client. They take precedence over the standard grade rate in proposals and budgets.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/page.tsx"]
+    },
+    {
+      "fr": "Taux négociés",
+      "en": "Negotiated rates",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/taux/page.tsx",
+        "apps/web/src/lib/taux-clients.ts"
+      ]
+    },
+    {
+      "fr": "Visible des seuls associés et gestionnaires (grille de taux du cabinet).",
+      "en": "Visible to partners and managers only (the firm's rate grid).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/[id]/taux/page.tsx"]
+    },
+    {
+      "fr": "Chargement des clients…",
+      "en": "Loading clients…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/loading.tsx"]
+    },
+    {
+      "fr": "Nouveau client",
+      "en": "New client",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/nouveau/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun client ne correspond à votre recherche.",
+      "en": "No client matches your search.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Aucun client pour l'instant.",
+      "en": "No client yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Créer le premier client",
+      "en": "Create the first client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Effacer la recherche",
+      "en": "Clear the search",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/connaissances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx"
+      ]
+    },
+    {
+      "fr": "Fiches des entreprises accompagnées par le cabinet et leurs contacts.",
+      "en": "Records of the companies supported by the firm, and their contacts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "La liste des clients n'a pas pu être chargée.",
+      "en": "The list of clients could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Liste des clients",
+      "en": "List of clients",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Pagination des clients",
+      "en": "Client pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Raison sociale, RCCM, compte contribuable ou secteur.",
+      "en": "Company name, RCCM, taxpayer account or industry.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Rechercher un client",
+      "en": "Search for a client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Vérifiez l'orthographe ou changez le statut affiché.",
+      "en": "Check the spelling or change the status shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/clients/page.tsx"]
+    },
+    {
+      "fr": "Capacité (%)",
+      "en": "Capacity (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Compétences",
+      "en": "Skills",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le collaborateur",
+      "en": "Create team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Grade actuel",
+      "en": "Current grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "La liste des grades n'a pas pu être chargée : le grade actuel est conservé.",
+      "en": "The list of grades could not be loaded: the current grade is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Langues",
+      "en": "Languages",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx"
+      ]
+    },
+    {
+      "fr": "Nom complet",
+      "en": "Full name",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Part du temps disponible pour les missions : 100 à temps plein, 50 à mi-temps.",
+      "en": "Share of time available for engagements: 100 for full time, 50 for half time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Sans grade",
+      "en": "No grade",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Séparées par des virgules, ex. français, anglais, wolof.",
+      "en": "Separated by commas, e.g. French, English, Wolof.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Séparées par des virgules, ex. stratégie, finance d'entreprise, SYSCOHADA.",
+      "en": "Separated by commas, e.g. strategy, corporate finance, SYSCOHADA.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules, ex. banque, agro-industrie.",
+      "en": "Separated by commas, e.g. banking, agribusiness.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+    },
+    {
+      "fr": "Action impossible",
+      "en": "Action not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/app/(app)/notifications/Notifications.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurRetour.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/kpi/BoutonActionKpi.tsx",
+        "apps/web/src/components/methodes/BoutonAction.tsx",
+        "apps/web/src/components/plateforme/ConfirmationAction.tsx",
+        "apps/web/src/components/questionnaires/EditeurDefinition.tsx",
+        "apps/web/src/components/redressement/BoutonActionRed.tsx"
+      ]
+    },
+    {
+      "fr": "Archiver ce collaborateur ? Il ne sera plus proposé pour les affectations.",
+      "en": "Archive this team member? They will no longer be offered for assignments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx"]
+    },
+    {
+      "fr": "Collaborateur archivé.",
+      "en": "Team member archived.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx"]
+    },
+    {
+      "fr": "Collaborateur réactivé.",
+      "en": "Team member reactivated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/ArchivageCollaborateur.tsx"]
+    },
+    {
+      "fr": "Coût d'achat journalier",
+      "en": "Daily purchase cost",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"
+      ]
+    },
+    {
+      "fr": "Coût journalier chargé",
+      "en": "Fully loaded daily cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Date d'effet",
+      "en": "Effective date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/dossier/FormulaireParticipation.tsx",
+        "apps/web/src/components/dossier/HistoriqueParticipations.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer de nouveaux coûts",
+      "en": "Record new costs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Enregistrer les coûts",
+      "en": "Save costs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Laisser vide pour appliquer le taux du grade.",
+      "en": "Leave empty to apply the grade rate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Les lignes passées ne sont jamais modifiées : une révision crée une nouvelle ligne à sa date d'effet.",
+      "en": "Past lines are never edited: a revision creates a new line on its effective date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Montant manquant",
+      "en": "Missing amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Nouvelle ligne de coûts enregistrée.",
+      "en": "New cost line saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Prix payé par jour à l'expert externe ou au sous-traitant.",
+      "en": "Price paid per day to the external expert or subcontractor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx"]
+    },
+    {
+      "fr": "Taux de vente spécifique",
+      "en": "Specific selling rate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun coût enregistré pour ce collaborateur.",
+      "en": "No cost recorded for this team member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Aucune ligne n'est encore en vigueur (dates d'effet à venir).",
+      "en": "No line is in effect yet (effective dates are in the future).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Confidentiel : associés et gestionnaires",
+      "en": "Confidential: partners and managers",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Coût d'achat",
+      "en": "Purchase cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Coût journalier",
+      "en": "Daily cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Coût journalier chargé en vigueur",
+      "en": "Current fully loaded daily cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Coûts et taux",
+      "en": "Costs and rates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "En vigueur depuis le",
+      "en": "In effect since",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Historique des coûts",
+      "en": "Cost history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Les coûts n'ont pas pu être chargés.",
+      "en": "The costs could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Saisissez la première ligne avec le formulaire ci-dessous.",
+      "en": "Enter the first line using the form below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Taux du grade",
+      "en": "Grade rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Taux spécifique",
+      "en": "Specific rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/SectionCouts.tsx"]
+    },
+    {
+      "fr": "Fiche collaborateur",
+      "en": "Team member profile",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La fiche du collaborateur n'a pas pu être chargée.",
+      "en": "The team member profile could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier un collaborateur",
+      "en": "Edit a team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier {0}",
+      "en": "Edit {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Aucun compte rattaché",
+      "en": "No linked account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"]
+    },
+    {
+      "fr": "Capacité",
+      "en": "Capacity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Collaborateurs",
+      "en": "Team members",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/nouveau/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "Compte utilisateur",
+      "en": "User account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"]
+    },
+    {
+      "fr": "Rattaché à un compte CabinetPilot",
+      "en": "Linked to a CabinetPilot account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des collaborateurs…",
+      "en": "Loading team members…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/loading.tsx"]
+    },
+    {
+      "fr": "Nouveau collaborateur",
+      "en": "New team member",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/nouveau/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter le premier collaborateur",
+      "en": "Add the first team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur ne correspond à votre recherche.",
+      "en": "No team member matches your search.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur pour l'instant.",
+      "en": "No team members yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Effacer la recherche",
+      "en": "Clear search",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Grade, compétences, langues et capacité de chaque membre de l'équipe.",
+      "en": "Grade, skills, languages and capacity of each team member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "La liste des collaborateurs n'a pas pu être chargée.",
+      "en": "The list of team members could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Liste des collaborateurs",
+      "en": "List of team members",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Nom, compétence ou secteur.",
+      "en": "Name, skill or sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Pagination des collaborateurs",
+      "en": "Team member pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Rechercher un collaborateur",
+      "en": "Search for a team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/collaborateurs/page.tsx"]
+    },
+    {
+      "fr": "Tous",
+      "en": "All",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/app/(app)/qualite/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/components/facturation/SegmentsStatut.tsx",
+        "apps/web/src/components/referentiels/BarreRecherche.tsx"
+      ]
+    },
+    {
+      "fr": "Activation…",
+      "en": "Turning on…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Activer",
+      "en": "Turn on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Activer la double authentification",
+      "en": "Turn on two-factor authentication",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Activée",
+      "en": "Enabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "Activée le",
+      "en": "Enabled on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Code de secours",
+      "en": "Backup code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/components/securite/ChampsReconfirmation.tsx"
+      ]
+    },
+    {
+      "fr": "Code refusé",
+      "en": "Code rejected",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Code à 6 chiffres affiché par l'application",
+      "en": "6-digit code shown by the app",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Code à 6 chiffres de l'application",
+      "en": "6-digit code from the app",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Codes de secours restants",
+      "en": "Backup codes remaining",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Continuer",
+      "en": "Continue",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Double authentification",
+      "en": "Two-factor authentication",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"
+      ]
+    },
+    {
+      "fr": "Double authentification désactivée.",
+      "en": "Two-factor authentication turned off.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Désactiver la double authentification",
+      "en": "Turn off two-factor authentication",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Désactivée",
+      "en": "Disabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Désactivée – exigée par le cabinet",
+      "en": "Disabled – required by the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Format : abcde-12345 (tirets et majuscules acceptés).",
+      "en": "Format: abcde-12345 (hyphens and capital letters accepted).",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Générer de nouveaux codes",
+      "en": "Generate new codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Il vous faut une application d'authentification sur votre téléphone (Google Authenticator, Microsoft Authenticator, FreeOTP…).",
+      "en": "You need an authenticator app on your phone (Google Authenticator, Microsoft Authenticator, FreeOTP…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Impossible de scanner ? Saisissez cette clé :",
+      "en": "Can't scan? Enter this key:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Le code change toutes les 30 secondes.",
+      "en": "The code changes every 30 seconds.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Mot de passe",
+      "en": "Password",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx",
+        "apps/web/src/components/securite/ChampsReconfirmation.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, désactiver",
+      "en": "Yes, turn off",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Peu de codes de secours restants",
+      "en": "Few backup codes left",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Recommandée : même si votre mot de passe fuit, personne ne peut se connecter sans votre téléphone.",
+      "en": "Recommended: even if your password leaks, no one can sign in without your phone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Refusé",
+      "en": "Refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Régénérer les codes de secours",
+      "en": "Regenerate backup codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Régénérez vos codes pour ne pas risquer de perdre l'accès à votre compte.",
+      "en": "Regenerate your codes so you do not risk losing access to your account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Scannez ce QR code avec votre application d'authentification.",
+      "en": "Scan this QR code with your authenticator app.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Type : basé sur le temps · 6 chiffres · 30 secondes. Cette clé n'est affichée qu'une fois.",
+      "en": "Type: time-based · 6 digits · 30 seconds. This key is shown only once.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Utiliser le code de l'application",
+      "en": "Use the app code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/components/securite/ChampsReconfirmation.tsx"
+      ]
+    },
+    {
+      "fr": "Utiliser un code de secours",
+      "en": "Use a backup code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/components/securite/ChampsReconfirmation.tsx"
+      ]
+    },
+    {
+      "fr": "Vos anciens codes de secours cesseront de fonctionner.",
+      "en": "Your old backup codes will stop working.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Votre cabinet exige la double authentification pour votre rôle : vous serez invité à la réactiver.",
+      "en": "Your firm requires two-factor authentication for your role: you will be asked to turn it back on.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Votre cabinet exige la double authentification pour votre rôle. Activez-la maintenant : cela prend deux minutes.",
+      "en": "Your firm requires two-factor authentication for your role. Turn it on now: it takes two minutes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Votre compte ne sera plus protégé que par votre mot de passe.",
+      "en": "Your account will only be protected by your password.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Vérification…",
+      "en": "Verifying…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/qualite/DefinitionTermine.tsx",
+        "apps/web/src/components/qualite/FroideVerification.tsx"
+      ]
+    },
+    {
+      "fr": "{0} sur 10",
+      "en": "{0} of 10",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Étape 1 sur 3 : confirmez votre identité",
+      "en": "Step 1 of 3: confirm your identity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Étape 2 sur 3 : ajoutez CabinetPilot à votre application",
+      "en": "Step 2 of 3: add CabinetPilot to your app",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx"]
+    },
+    {
+      "fr": "Compte {0}. La double authentification demande, après le mot de passe, un code à 6 chiffres affiché par une application de votre téléphone.",
+      "en": "Account {0}. Two-factor authentication asks, after the password, for a 6-digit code shown by an app on your phone.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/page.tsx",
+        "apps/web/src/app/portail/(espace)/securite/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'état de la double authentification n'a pas pu être chargé.",
+      "en": "The two-factor authentication status could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/page.tsx",
+        "apps/web/src/app/portail/(espace)/securite/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sécurité du compte",
+      "en": "Account security",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/compte/securite/page.tsx",
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/components/shell/Navigation.tsx"
+      ]
+    },
+    {
+      "fr": " ({0} preuves)",
+      "en": " ({0} pieces of evidence)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": " · briques : {0}",
+      "en": " · building blocks: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": " · à revoir",
+      "en": " · to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Active",
+      "en": "Active",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx",
+        "apps/web/src/lib/kpi.ts"
+      ]
+    },
+    {
+      "fr": "Ajoutez une première compétence avec le formulaire ci-dessous.",
+      "en": "Add a first skill with the form below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur actif.",
+      "en": "No active staff member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/connaissances/competences/page.tsx"]
+    }
+  ]
+}

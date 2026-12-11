@@ -11,6 +11,7 @@ import {
 import { controlerFichierImport, TYPE_XLSX, type FormatImport } from "./import-temps-fichier";
 import { televerser } from "./televersement";
 import { validerCsv, type RapportImport } from "./temps-admin";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Contenu figé au moment de la simulation : l'exécution renvoie exactement celui-ci. */
 export type SourceImport = { format: "xlsx"; contenu: Blob } | { format: "csv"; csv: string };
@@ -38,10 +39,10 @@ export async function preparerSource(
       return {
         ok: false,
         champ: "fichier",
-        message:
-          langue === "en"
-            ? "Choose an .xlsx or .csv file, or paste the content of a CSV."
-            : "Choisissez un fichier .xlsx ou .csv, ou collez le contenu d'un CSV.",
+        message: creerTraduire(langue)(
+          "Choisissez un fichier .xlsx ou .csv, ou collez le contenu d'un CSV.",
+          "Choose an .xlsx or .csv file, or paste the content of a CSV.",
+        ),
       };
     }
     const v = validerCsv(csvColle, langue);
@@ -64,7 +65,7 @@ export async function preparerSource(
     return {
       ok: false,
       champ: "fichier",
-      message: langue === "en" ? LECTURE_IMPOSSIBLE_EN : LECTURE_IMPOSSIBLE,
+      message: creerTraduire(langue)(LECTURE_IMPOSSIBLE, LECTURE_IMPOSSIBLE_EN),
     };
   }
 }

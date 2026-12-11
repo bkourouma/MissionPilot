@@ -7,6 +7,7 @@ import {
 } from "./portail-questionnaires-contrats";
 import { texteSoumission } from "./portail-questionnaires-libelles";
 import { messageRefus, type IssueRefus } from "./portail-questionnaires-refus";
+import { creerTraduire } from "@missionpilot/shared";
 
 // --- Fin de la saisie ----------------------------------------------------------------------
 
@@ -23,10 +24,19 @@ const pluriel = (n: number, un: string, plusieurs: string) => (n > 1 ? plusieurs
 
 function phrasePerdues(perdues: number, langue: Langue = "fr"): string {
   if (perdues <= 0) return "";
-  if (langue === "en") {
-    return ` Your latest changes (${perdues} ${pluriel(perdues, "question", "questions")}) could not be saved.`;
-  }
-  return ` Vos dernières modifications (${perdues} ${pluriel(perdues, "question", "questions")}) n'ont pas pu être enregistrées.`;
+  return creerTraduire(langue)(
+    ` Vos dernières modifications (${perdues} ${pluriel(perdues, "question", "questions")}) n'ont pas pu être enregistrées.`,
+    ` Your latest changes (${perdues} ${pluriel(perdues, "question", "questions")}) could not be saved.`,
+  );
+}
+
+/** Phrase ajoutée quand les réponses affichées n'étaient qu'un brouillon. */
+function phraseBrouillon(q: Pick<QuestionnairePortail, "reponse">, langue: Langue): string {
+  if (q.reponse.statut !== "brouillon") return "";
+  return creerTraduire(langue)(
+    " Les réponses ci-dessous avaient été enregistrées en brouillon, sans être envoyées.",
+    " The responses below had been saved as a draft, without being sent.",
+  );
 }
 
 /**
@@ -38,28 +48,18 @@ export function finEcheance(
   perdues = 0,
   langue: Langue = "fr",
 ): FinSaisie {
-  if (langue === "en") {
-    return {
-      type: "lecture",
-      tonalite: "attention",
-      titre: "Due date passed",
-      message: `The due date of this questionnaire has passed: it no longer accepts responses. Contact your point of contact at the firm to request an extension.${
-        q.reponse.statut === "brouillon"
-          ? " The responses below had been saved as a draft, without being sent."
-          : ""
-      }${phrasePerdues(perdues, langue)}`,
-      lien: null,
-    };
-  }
+  const t = creerTraduire(langue);
   return {
     type: "lecture",
     tonalite: "attention",
-    titre: "Date limite dépassée",
-    message: `La date limite de ce questionnaire est dépassée : il n'accepte plus de réponse. Contactez votre interlocuteur au cabinet pour demander une prolongation.${
-      q.reponse.statut === "brouillon"
-        ? " Les réponses ci-dessous avaient été enregistrées en brouillon, sans être envoyées."
-        : ""
-    }${phrasePerdues(perdues)}`,
+    titre: t("Date limite dépassée", "Due date passed"),
+    message:
+      t(
+        "La date limite de ce questionnaire est dépassée : il n'accepte plus de réponse. Contactez votre interlocuteur au cabinet pour demander une prolongation.",
+        "The due date of this questionnaire has passed: it no longer accepts responses. Contact your point of contact at the firm to request an extension.",
+      ) +
+      phraseBrouillon(q, langue) +
+      phrasePerdues(perdues, langue),
     lien: null,
   };
 }
@@ -75,23 +75,21 @@ export function finLectureSeule(
   aujourdhui?: string,
   langue: Langue = "fr",
 ): FinSaisie {
+  const t = creerTraduire(langue);
   const soumission = texteSoumission(q, undefined, langue);
   if (soumission) {
     const collectif = q.mode === "collectif";
-    if (langue === "en") {
-      return {
-        type: "lecture",
-        tonalite: perdues > 0 ? "attention" : "succes",
-        titre: collectif ? "Company response sent" : "Responses sent",
-        message: `${soumission} ${collectif ? "It can no longer be edited." : "They can no longer be edited."}${phrasePerdues(perdues, langue)}`,
-        lien: null,
-      };
-    }
     return {
       type: "lecture",
       tonalite: perdues > 0 ? "attention" : "succes",
-      titre: collectif ? "Réponse de l'entreprise envoyée" : "Réponses envoyées",
-      message: `${soumission} ${collectif ? "Elle n'est plus modifiable." : "Elles ne sont plus modifiables."}${phrasePerdues(perdues)}`,
+      titre: collectif
+        ? t("Réponse de l'entreprise envoyée", "Company response sent")
+        : t("Réponses envoyées", "Responses sent"),
+      message: `${soumission} ${
+        collectif
+          ? t("Elle n'est plus modifiable.", "It can no longer be edited.")
+          : t("Elles ne sont plus modifiables.", "They can no longer be edited.")
+      }${phrasePerdues(perdues, langue)}`,
       lien: null,
     };
   }
@@ -103,28 +101,17 @@ export function finLectureSeule(
   ) {
     return finEcheance(q, perdues, langue);
   }
-  if (langue === "en") {
-    return {
-      type: "lecture",
-      tonalite: "attention",
-      titre: "Questionnaire closed",
-      message: `The firm has closed this questionnaire: it no longer accepts responses.${
-        q.reponse.statut === "brouillon"
-          ? " The responses below had been saved as a draft, without being sent."
-          : ""
-      }${phrasePerdues(perdues, langue)}`,
-      lien: null,
-    };
-  }
   return {
     type: "lecture",
     tonalite: "attention",
-    titre: "Questionnaire clos",
-    message: `Le cabinet a clos ce questionnaire : il n'accepte plus de réponse.${
-      q.reponse.statut === "brouillon"
-        ? " Les réponses ci-dessous avaient été enregistrées en brouillon, sans être envoyées."
-        : ""
-    }${phrasePerdues(perdues)}`,
+    titre: t("Questionnaire clos", "Questionnaire closed"),
+    message:
+      t(
+        "Le cabinet a clos ce questionnaire : il n'accepte plus de réponse.",
+        "The firm has closed this questionnaire: it no longer accepts responses.",
+      ) +
+      phraseBrouillon(q, langue) +
+      phrasePerdues(perdues, langue),
     lien: null,
   };
 }
@@ -135,17 +122,11 @@ export function finApresEnvoi(
   langue: Langue = "fr",
 ) {
   const fin = finLectureSeule(q, 0, undefined, langue);
-  if (langue === "en") {
-    return {
-      ...fin,
-      titre: "Thank you, your responses have been sent",
-      message: `${fin.message} The firm has been notified.`,
-    } satisfies FinSaisie;
-  }
+  const t = creerTraduire(langue);
   return {
     ...fin,
-    titre: "Merci, vos réponses sont envoyées",
-    message: `${fin.message} Le cabinet en est informé.`,
+    titre: t("Merci, vos réponses sont envoyées", "Thank you, your responses have been sent"),
+    message: `${fin.message} ${t("Le cabinet en est informé.", "The firm has been notified.")}`,
   } satisfies FinSaisie;
 }
 
@@ -173,27 +154,22 @@ export function finInaccessible(
   perdues = 0,
   langue: Langue = "fr",
 ): FinSaisie {
-  if (langue === "en") {
-    return {
-      type: "inaccessible",
-      tonalite: "danger",
-      titre: TITRES_INACCESSIBLE_EN[issue] ?? "Questionnaire inaccessible",
-      message: `${messageRefus(issue, mode, "brouillon", undefined, langue)}${phrasePerdues(perdues, langue)}`,
-      lien:
-        issue === "securite"
-          ? { href: CHEMIN_SECURITE_PORTAIL, libelle: 'Go to "Security"' }
-          : { href: CHEMIN_QUESTIONNAIRES_PORTAIL, libelle: "Back to your questionnaires" },
-    };
-  }
+  const t = creerTraduire(langue);
   return {
     type: "inaccessible",
     tonalite: "danger",
-    titre: TITRES_INACCESSIBLE[issue] ?? "Questionnaire inaccessible",
-    message: `${messageRefus(issue, mode, "brouillon")}${phrasePerdues(perdues)}`,
+    titre: t(
+      TITRES_INACCESSIBLE[issue] ?? "Questionnaire inaccessible",
+      TITRES_INACCESSIBLE_EN[issue] ?? "Questionnaire inaccessible",
+    ),
+    message: `${messageRefus(issue, mode, "brouillon", undefined, langue)}${phrasePerdues(perdues, langue)}`,
     lien:
       issue === "securite"
-        ? { href: CHEMIN_SECURITE_PORTAIL, libelle: "Aller à « Sécurité »" }
-        : { href: CHEMIN_QUESTIONNAIRES_PORTAIL, libelle: "Retour à vos questionnaires" },
+        ? { href: CHEMIN_SECURITE_PORTAIL, libelle: t("Aller à « Sécurité »", 'Go to "Security"') }
+        : {
+            href: CHEMIN_QUESTIONNAIRES_PORTAIL,
+            libelle: t("Retour à vos questionnaires", "Back to your questionnaires"),
+          },
   };
 }
 
@@ -203,19 +179,20 @@ export function messageActualisation(
   e?: unknown,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (issue === "session")
-      return messageRefus("session", "collectif", "brouillon", undefined, langue);
-    if (issue === "reseau" || issue === "indisponible") {
-      return "Your colleagues' latest responses could not be loaded: check your network, then try again.";
-    }
-    return `Your colleagues' latest responses could not be loaded. ${messageRefus("autre", "collectif", "brouillon", e, langue)}`;
+  const t = creerTraduire(langue);
+  if (issue === "session") {
+    return messageRefus("session", "collectif", "brouillon", undefined, langue);
   }
-  if (issue === "session") return messageRefus("session", "collectif", "brouillon");
   if (issue === "reseau" || issue === "indisponible") {
-    return "Les dernières réponses de vos collègues n'ont pas pu être chargées : vérifiez votre réseau puis réessayez.";
+    return t(
+      "Les dernières réponses de vos collègues n'ont pas pu être chargées : vérifiez votre réseau puis réessayez.",
+      "Your colleagues' latest responses could not be loaded: check your network, then try again.",
+    );
   }
-  return `Les dernières réponses de vos collègues n'ont pas pu être chargées. ${messageRefus("autre", "collectif", "brouillon", e)}`;
+  return `${t(
+    "Les dernières réponses de vos collègues n'ont pas pu être chargées.",
+    "Your colleagues' latest responses could not be loaded.",
+  )} ${messageRefus("autre", "collectif", "brouillon", e, langue)}`;
 }
 
 /** Annonce après l'intégration des réponses de collègues (mode collectif). */
@@ -224,33 +201,32 @@ export function annonceCollegues(
   conflits: number,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    const partiesEn: string[] = [];
-    if (misesAJour > 0) {
-      partiesEn.push(
-        `${misesAJour} ${pluriel(misesAJour, "response", "responses")} updated by your colleagues.`,
-      );
-    }
-    if (conflits > 0) {
-      partiesEn.push(
-        conflits === 1
-          ? "A colleague edited a question you were filling in: choose the response to keep."
-          : `Colleagues edited ${conflits} questions you were filling in: choose the responses to keep.`,
-      );
-    }
-    return partiesEn.join(" ");
-  }
+  const t = creerTraduire(langue);
   const parties: string[] = [];
   if (misesAJour > 0) {
     parties.push(
-      `${misesAJour} ${pluriel(misesAJour, "réponse mise à jour", "réponses mises à jour")} par vos collègues.`,
+      misesAJour > 1
+        ? t(
+            `${misesAJour} réponses mises à jour par vos collègues.`,
+            `${misesAJour} responses updated by your colleagues.`,
+          )
+        : t(
+            `${misesAJour} réponse mise à jour par vos collègues.`,
+            `${misesAJour} response updated by your colleagues.`,
+          ),
     );
   }
   if (conflits > 0) {
     parties.push(
       conflits === 1
-        ? "Un collègue a modifié une question que vous étiez en train de remplir : choisissez la réponse à garder."
-        : `Des collègues ont modifié ${conflits} questions que vous étiez en train de remplir : choisissez les réponses à garder.`,
+        ? t(
+            "Un collègue a modifié une question que vous étiez en train de remplir : choisissez la réponse à garder.",
+            "A colleague edited a question you were filling in: choose the response to keep.",
+          )
+        : t(
+            `Des collègues ont modifié ${conflits} questions que vous étiez en train de remplir : choisissez les réponses à garder.`,
+            `Colleagues edited ${conflits} questions you were filling in: choose the responses to keep.`,
+          ),
     );
   }
   return parties.join(" ");

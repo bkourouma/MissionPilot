@@ -15,6 +15,7 @@ import { Bouton } from "../ui/Bouton";
 import { Carte } from "../ui/Carte";
 import { ChampsContexte, focaliserPremiereErreur } from "./ChampsContexte";
 import { VueApercu } from "./VueApercu";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Aperçu de la mission que générerait cette version pour un contexte donné (STD-11) : mêmes
@@ -31,7 +32,7 @@ export function ApercuMission({
 }) {
   const t = useT();
   const langue = useLangue();
-  const mention = langue === "en" ? MENTION_APERCU_EN : MENTION_APERCU;
+  const mention = creerTraduire(langue)(MENTION_APERCU, MENTION_APERCU_EN);
   const [contexte, setContexte] = useState<SaisieContexte>({});
   const [erreursChamps, setErreursChamps] = useState<Partial<Record<string, string>>>({});
   const [apercu, setApercu] = useState<Apercu | null>(null);

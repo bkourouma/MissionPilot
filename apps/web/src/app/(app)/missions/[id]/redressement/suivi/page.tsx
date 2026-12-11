@@ -96,7 +96,7 @@ export default async function PageSuivi({ params }: { params: Promise<{ id: stri
             <p className="mp-texte-doux">
               {suivi.plan
                 ? t(
-                    `Dossier clos le ${formaterDate(suivi.plan.date_cloture)} ; situation au ${formaterDate(suivi.date_reference)}.`,
+                    `Dossier clos le ${formaterDate(suivi.plan.date_cloture, "UTC", langue)} ; situation au ${formaterDate(suivi.date_reference, "UTC", langue)}.`,
                     `File closed on ${formaterDate(suivi.plan.date_cloture, "UTC", langue)}; position as of ${formaterDate(suivi.date_reference, "UTC", langue)}.`,
                   )
                 : null}

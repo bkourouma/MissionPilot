@@ -106,7 +106,7 @@ export default async function PageListesExclusionDd() {
               </span>
               {l.reference_cadre ? (
                 <p className="mp-texte-doux mp-texte-petit">
-                  {`${t("Cadre public de référence", "Public reference framework")} : ${l.reference_cadre}`}
+                  {`${t("Cadre public de référence", "Public reference framework")}${t(" :", ":")} ${l.reference_cadre}`}
                 </p>
               ) : null}
               <details className="mp-dd-details">

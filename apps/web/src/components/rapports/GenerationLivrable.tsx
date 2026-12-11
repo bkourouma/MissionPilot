@@ -285,8 +285,8 @@ export function GenerationLivrable({
                   variante="secondaire"
                   onClick={() => void generer(echec.format)}
                   aria-label={t(
-                    `Réessayer la génération au format ${formatLivrable(echec.format).libelle}`,
-                    `Retry generating in ${formatLivrable(echec.format, "en").libelle} format`,
+                    `Réessayer la génération au format ${formatLivrable(echec.format, langue).libelle}`,
+                    `Retry generating in ${formatLivrable(echec.format, langue).libelle} format`,
                   )}
                 >
                   {t("Réessayer", "Try again")}

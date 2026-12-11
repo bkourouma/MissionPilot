@@ -7,7 +7,7 @@
  * rapport et aucun nom du cabinet n'est affiché. Le droit testé ici ne sert qu'à n'afficher que
  * ce qui sera accepté : l'API reste seule juge.
  */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import type {
   DdPortailPiece,
   DdPortailPublicationDetail,
@@ -64,11 +64,11 @@ const RECOMMANDATIONS: Record<
 };
 
 /** Recommandation de la note ; une valeur inconnue reste neutre (jamais d'identifiant brut). */
-const RECOMMANDATIONS_EN: Record<RecommandationPubliee, string> = {
-  favorable: "Favorable",
-  favorable_sous_conditions: "Favorable subject to conditions",
-  reservee: "Reserved",
-  defavorable: "Unfavorable",
+const RECOMMANDATIONS_EN: Record<RecommandationPubliee, { libelle: string }> = {
+  favorable: { libelle: "Favorable" },
+  favorable_sous_conditions: { libelle: "Favorable subject to conditions" },
+  reservee: { libelle: "Reserved" },
+  defavorable: { libelle: "Unfavorable" },
 };
 
 export function etatRecommandationPortail(
@@ -84,9 +84,12 @@ export function etatRecommandationPortail(
       libelle: creerTraduire(langue)("Recommandation à préciser", "Recommendation to be confirmed"),
       tonalite: "neutre",
     };
-  return langue === "en"
-    ? { ...base, libelle: RECOMMANDATIONS_EN[recommandation as RecommandationPubliee] }
-    : base;
+  return {
+    ...base,
+    ...traduireValeurs(langue, RECOMMANDATIONS, RECOMMANDATIONS_EN)[
+      recommandation as RecommandationPubliee
+    ],
+  };
 }
 
 const VARIANTES: Record<VarianteRapportDd, string> = {
@@ -105,21 +108,22 @@ export function libellePieceDdPortail(
   p: Pick<DdPortailPiece, "variante" | "format">,
   langue: Langue = "fr",
 ): string {
-  const variante = (langue === "en" ? VARIANTES_EN : VARIANTES)[p.variante] ?? "Document";
+  const variante =
+    creerTraduire(langue)(VARIANTES[p.variante], VARIANTES_EN[p.variante]) ?? "Document";
   const format = FORMATS[p.format] ?? String(p.format).toUpperCase();
   return `${variante} (${format})`;
 }
 
 export function mentionValidation(valideLe: string, langue: Langue = "fr"): string {
   return creerTraduire(langue)(
-    `Document validé par le cabinet le ${formaterDate(valideLe)}`,
+    `Document validé par le cabinet le ${formaterDate(valideLe, "UTC", langue)}`,
     `Document approved by the firm on ${formaterDate(valideLe, "UTC", langue)}`,
   );
 }
 
 export function mentionPublication(publieLe: string, langue: Langue = "fr"): string {
   return creerTraduire(langue)(
-    `Communiqué le ${formaterDate(publieLe)}`,
+    `Communiqué le ${formaterDate(publieLe, "UTC", langue)}`,
     `Shared on ${formaterDate(publieLe, "UTC", langue)}`,
   );
 }

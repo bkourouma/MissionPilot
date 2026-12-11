@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { obtenirLangue } from "../lib/i18n/serveur";
+import { creerTraduire, directionDe } from "@missionpilot/shared";
 
 /**
  * Servi à /manifest.webmanifest. Le service worker (`public/sw.js`, enregistré par
@@ -7,15 +8,17 @@ import { obtenirLangue } from "../lib/i18n/serveur";
  * « hors ligne » ; aucune page ni réponse d'API n'est mise en cache.
  */
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  const en = (await obtenirLangue()) === "en";
+  const langue = await obtenirLangue();
+  const t = creerTraduire(langue);
   return {
     name: "CabinetPilot",
     short_name: "CabinetPilot",
-    description: en
-      ? "Engagement, time and invoicing management for consulting firms."
-      : "Gestion des missions, du temps et de la facturation des cabinets de conseil.",
-    lang: en ? "en" : "fr",
-    dir: "ltr",
+    description: t(
+      "Gestion des missions, du temps et de la facturation des cabinets de conseil.",
+      "Engagement, time and invoicing management for consulting firms.",
+    ),
+    lang: langue,
+    dir: directionDe(langue),
     start_url: "/",
     scope: "/",
     display: "standalone",

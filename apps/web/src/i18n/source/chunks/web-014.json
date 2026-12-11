@@ -1,0 +1,2241 @@
+{
+  "morceau": 14,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Reste à faire",
+      "en": "Remaining work",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Soumise le {0}. Elle n'est plus modifiable : votre chef de mission la valide ou la rejette avec un motif.",
+      "en": "Submitted on {0}. It can no longer be edited: your engagement manager approves it or rejects it with a reason.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Temps de la semaine",
+      "en": "Time for the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Validation par mission",
+      "en": "Approval by engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Vos affectations proposent {0} ligne(s). Vous pourrez les ajuster avant de soumettre.",
+      "en": "Your assignments suggest {0} row(s). You can adjust them before submitting.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Votre feuille de la semaine",
+      "en": "Your timesheet for the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Votre feuille de temps n'a pas pu être chargée.",
+      "en": "Your timesheet could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "demande de correction",
+      "en": "correction request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "{0} : période clôturée, saisie verrouillée.",
+      "en": "{0}: closed period, entry locked.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "1 feuille à traiter.",
+      "en": "1 timesheet to review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Aucune feuille en attente de votre validation.",
+      "en": "No timesheet awaiting your approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Examiner",
+      "en": "Review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Examiner la feuille de {0}",
+      "en": "Review {0}'s timesheet",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Feuilles de temps soumises à valider",
+      "en": "Submitted timesheets to approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Feuilles soumises dont vous décidez au moins une partie (vos missions). Ouvrez une feuille pour valider ou rejeter avec un motif.",
+      "en": "Submitted timesheets of which you decide at least one part (your engagements). Open a timesheet to approve or reject it with a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Les feuilles à valider n'ont pas pu être chargées.",
+      "en": "The timesheets to approve could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Pages des feuilles à valider",
+      "en": "Pages of timesheets to approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Resoumise ({0}e envoi)",
+      "en": "Resubmitted (submission {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Soumise le",
+      "en": "Submitted on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Vous serez notifié dès qu'un membre de vos missions soumettra sa semaine.",
+      "en": "You will be notified as soon as a member of your engagements submits their week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "{0} feuilles affichées, d'autres suivent.",
+      "en": "{0} timesheets shown, more to come.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "{0} feuilles à traiter.",
+      "en": "{0} timesheets to review.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/validation/page.tsx"]
+    },
+    {
+      "fr": "Connexion au compte de {0} en cours…",
+      "en": "Signing in to {0}'s account…",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Connexion de {0} en cours…",
+      "en": "Signing in {0}…",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Connexion impossible",
+      "en": "Unable to sign in",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/ConnexionDemo.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"
+      ]
+    },
+    {
+      "fr": "Mode démonstration",
+      "en": "Demo mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Session ouverte pour {0}. Ouverture de votre espace…",
+      "en": "Signed in as {0}. Opening your workspace…",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Session ouverte. Ouverture de l'espace plateforme…",
+      "en": "Signed in. Opening the platform space…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Un clic ouvre la session du compte choisi, sans mot de passe.",
+      "en": "One click opens the chosen account's session, no password needed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/ConnexionDemo.tsx"]
+    },
+    {
+      "fr": "Ce cabinet n'a aucun compte de démonstration.",
+      "en": "This firm has no demo accounts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapeComptesDemo.tsx"]
+    },
+    {
+      "fr": "Cliquez sur un utilisateur pour ouvrir sa session.",
+      "en": "Click a user to open their session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapeComptesDemo.tsx"]
+    },
+    {
+      "fr": "Connexion en cours…",
+      "en": "Signing in…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/EtapeComptesDemo.tsx",
+        "apps/web/src/app/connexion/EtapesDemo.tsx",
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"
+      ]
+    },
+    {
+      "fr": "Démonstration",
+      "en": "Demo",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/EtapeComptesDemo.tsx",
+        "apps/web/src/app/connexion/EtapesDemo.tsx"
+      ]
+    },
+    {
+      "fr": "Espace",
+      "en": "Space",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapeComptesDemo.tsx"]
+    },
+    {
+      "fr": "Aucun cabinet de démonstration pour le moment. Utilisez une adresse e-mail et un mot de passe ci-dessous.",
+      "en": "No demo firm for now. Use an email address and password below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Cabinets de démonstration",
+      "en": "Demo firms",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Choisissez un espace",
+      "en": "Choose a space",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Créer des cabinets et gérer leurs comptes",
+      "en": "Create firms and manage their accounts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Plateforme",
+      "en": "Platform",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Super administrateur",
+      "en": "Super administrator",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/EtapesDemo.tsx"]
+    },
+    {
+      "fr": "Afficher le mot de passe",
+      "en": "Show password",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"
+      ]
+    },
+    {
+      "fr": "Code à 6 chiffres",
+      "en": "6-digit code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/components/securite/ChampsReconfirmation.tsx"
+      ]
+    },
+    {
+      "fr": "Ouverture de votre espace…",
+      "en": "Opening your workspace…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Ouvrez votre application d'authentification et saisissez le code à 6 chiffres affiché pour CabinetPilot.",
+      "en": "Open your authenticator app and enter the 6-digit code shown for CabinetPilot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Revenir à la connexion",
+      "en": "Back to sign in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Saisissez l'un des codes de secours remis lors de l'activation. Chaque code ne sert qu'une fois.",
+      "en": "Enter one of the backup codes given to you at activation. Each code can only be used once.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Se connecter",
+      "en": "Sign in",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/FormulaireConnexion.tsx",
+        "apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"
+      ]
+    },
+    {
+      "fr": "Se connecter avec une adresse e-mail et un mot de passe",
+      "en": "Sign in with an email address and password",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Valider",
+      "en": "Verify",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Vérification en deux étapes",
+      "en": "Two-step verification",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/FormulaireConnexion.tsx"]
+    },
+    {
+      "fr": "Accès administrateur de la plateforme",
+      "en": "Platform administrator access",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/LienAdministrateur.tsx"]
+    },
+    {
+      "fr": "Accédez à l'espace de votre cabinet.",
+      "en": "Access your firm's workspace.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx"]
+    },
+    {
+      "fr": "Accédez à votre espace client : missions, documents et factures partagés par votre cabinet.",
+      "en": "Access your client space: engagements, documents and invoices shared by your firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx"]
+    },
+    {
+      "fr": "Connexion",
+      "en": "Sign in",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/connexion/page.tsx",
+        "apps/web/src/app/plateforme/connexion/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'espace que votre cabinet partage avec vous, au même endroit.",
+      "en": "The space your firm shares with you, all in one place.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx"]
+    },
+    {
+      "fr": "Pilotez chaque mission, de la proposition à la clôture.",
+      "en": "Steer every engagement, from proposal to close.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx"]
+    },
+    {
+      "fr": "Suivez vos missions, vos documents et vos factures.",
+      "en": "Follow your engagements, documents and invoices.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx"]
+    },
+    {
+      "fr": "Temps, budget, facturation et conseil augmenté par l'IA, dans un seul outil pour votre cabinet.",
+      "en": "Time, budget, billing and AI-augmented consulting, in a single tool for your firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/connexion/page.tsx", "apps/web/src/app/invitation/page.tsx"]
+    },
+    {
+      "fr": "Afficher les mots de passe",
+      "en": "Show passwords",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Au moins {0} caractères. Une phrase facile à retenir convient, ex. « Mon cabinet ouvre à 8 h ».",
+      "en": "At least {0} characters. An easy-to-remember phrase works, e.g. \"My firm opens at 8 am\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Confirmez le mot de passe",
+      "en": "Confirm the password",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Création du compte impossible",
+      "en": "Unable to create the account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Création du compte…",
+      "en": "Creating the account…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Créer mon compte",
+      "en": "Create my account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "J'ai déjà un compte : me connecter",
+      "en": "I already have an account: sign in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Lecture de l'invitation…",
+      "en": "Reading the invitation…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Les mots de passe correspondent.",
+      "en": "The passwords match.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Lien d'invitation incomplet",
+      "en": "Incomplete invitation link",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/invitation/FormulaireInvitation.tsx",
+        "apps/web/src/components/portail/FormulaireInvitationPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Longueur suffisante ({0} caractères).",
+      "en": "Length is sufficient ({0} characters).",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Ouvrez le lien complet reçu par e-mail, sans le modifier. S'il ne fonctionne toujours pas, demandez à un associé de votre cabinet de vous renvoyer une invitation.",
+      "en": "Open the full link you received by email, without changing it. If it still does not work, ask a partner of your firm to send you a new invitation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Tel qu'il apparaîtra à vos collègues, ex. Awa Koné.",
+      "en": "As it will appear to your colleagues, e.g. Awa Koné.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "{0} caractères saisis sur {1} requis.",
+      "en": "{0} of {1} required characters entered.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Rejoignez votre cabinet sur CabinetPilot.",
+      "en": "Join your firm on CabinetPilot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/page.tsx"]
+    },
+    {
+      "fr": "Rejoindre votre cabinet",
+      "en": "Join your firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/page.tsx"]
+    },
+    {
+      "fr": "Vous avez été invité à utiliser CabinetPilot. Indiquez votre nom et choisissez un mot de passe pour créer votre compte.",
+      "en": "You have been invited to use CabinetPilot. Enter your name and choose a password to create your account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/invitation/page.tsx"]
+    },
+    {
+      "fr": "Gestion des missions, du temps et de la facturation des cabinets de conseil.",
+      "en": "Engagement, time and billing management for consulting firms.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/layout.tsx"]
+    },
+    {
+      "fr": "Erreur 404",
+      "en": "Error 404",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/not-found.tsx"]
+    },
+    {
+      "fr": "L'adresse saisie ne correspond à aucune page : elle est peut-être erronée, ou la page a été déplacée. Vérifiez-la, ou repartez du tableau de bord.",
+      "en": "The address you entered does not match any page: it may be mistyped, or the page may have moved. Check it, or start again from the dashboard.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/not-found.tsx"]
+    },
+    {
+      "fr": "Page introuvable",
+      "en": "Page not found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/not-found.tsx"]
+    },
+    {
+      "fr": "Déconnexion impossible : ",
+      "en": "Unable to sign out: ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/BoutonDeconnexionPlateforme.tsx",
+        "apps/web/src/components/shell/BoutonDeconnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Déconnexion…",
+      "en": "Signing out…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/BoutonDeconnexionPlateforme.tsx",
+        "apps/web/src/components/shell/BoutonDeconnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Se déconnecter",
+      "en": "Sign out",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/BoutonDeconnexionPlateforme.tsx",
+        "apps/web/src/components/shell/BoutonDeconnexion.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun cabinet ne correspond.",
+      "en": "No firm matches.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Aucun cabinet pour le moment.",
+      "en": "No firms yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Cabinets",
+      "en": "Firms",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le premier cabinet",
+      "en": "Create the first firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Créer un cabinet",
+      "en": "Create a firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Créez des cabinets et gérez leurs comptes. Cette console n'accède à aucune donnée de mission ou de facturation.",
+      "en": "Create firms and manage their accounts. This console has no access to any engagement or billing data.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Créez un cabinet et son premier associé pour qu'il puisse se connecter.",
+      "en": "Create a firm and its first partner so they can sign in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Démo",
+      "en": "Demo",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx",
+        "apps/web/src/app/plateforme/(console)/layout.tsx"
+      ]
+    },
+    {
+      "fr": "Désactivés",
+      "en": "Deactivated",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Gérer les comptes",
+      "en": "Manage accounts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Gérer les comptes du cabinet {0}",
+      "en": "Manage the accounts of the firm {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Le cabinet {0} a été créé. Son premier associé, {1} ({2}), se connecte avec le mot de passe que vous avez saisi.",
+      "en": "The firm {0} has been created. Its first partner, {1} ({2}), signs in with the password you entered.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Liste des cabinets",
+      "en": "List of firms",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Modifiez la recherche ou l'état choisi.",
+      "en": "Change the search or the status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Rechercher un cabinet",
+      "en": "Search for a firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "{0} cabinet(s) sur {1}",
+      "en": "{0} of {1} firm(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"]
+    },
+    {
+      "fr": "Adresse e-mail de l'associé",
+      "en": "Partner email address",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Création en cours…",
+      "en": "Creating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Création impossible",
+      "en": "Unable to create",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Créer le cabinet",
+      "en": "Create the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Laissez vide pour générer un mot de passe provisoire. Sinon, au moins 12 caractères.",
+      "en": "Leave empty to generate a temporary password. Otherwise, at least 12 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Mot de passe (facultatif)",
+      "en": "Password (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Nom de l'associé",
+      "en": "Partner name",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Nouveau cabinet",
+      "en": "New firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Premier associé",
+      "en": "First partner",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"]
+    },
+    {
+      "fr": "Ajout en cours…",
+      "en": "Adding…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Ajouter l'utilisateur",
+      "en": "Add the user",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Ajouter un utilisateur",
+      "en": "Add a user",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Ce cabinet est désactivé : ses utilisateurs ne peuvent pas se connecter. Réactivez-le depuis la liste des cabinets.",
+      "en": "This firm is deactivated: its users cannot sign in. Reactivate it from the list of firms.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Ce cabinet n'a encore aucun utilisateur. Ajoutez-en un ci-dessous.",
+      "en": "This firm has no users yet. Add one below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Enregistrement impossible",
+      "en": "Unable to save",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Mot de passe provisoire (facultatif)",
+      "en": "Temporary password (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Notez d'abord le mot de passe affiché ci-dessus.",
+      "en": "First note the password shown above.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Nouvel utilisateur",
+      "en": "New user",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Utilisateurs du cabinet {0}",
+      "en": "Users of the firm {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"]
+    },
+    {
+      "fr": "Cette personne ne pourra plus se connecter. Ses données sont conservées et vous pourrez réactiver le compte à tout moment.",
+      "en": "This person will no longer be able to sign in. Their data is kept and you can reactivate the account at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Cette personne pourra de nouveau se connecter avec son mot de passe actuel.",
+      "en": "This person will be able to sign in again with their current password.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Désactiver le compte",
+      "en": "Deactivate the account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Désactiver le compte de {0} ?",
+      "en": "Deactivate the account of {0}?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Réactiver le compte",
+      "en": "Reactivate the account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Réactiver le compte de {0} ?",
+      "en": "Reactivate the account of {0}?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/gestion-utilisateurs.ts"]
+    },
+    {
+      "fr": "Chargement du cabinet…",
+      "en": "Loading firm…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Cabinet introuvable",
+      "en": "Firm not found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/not-found.tsx"]
+    },
+    {
+      "fr": "Ce cabinet n'existe pas ou le lien est incorrect.",
+      "en": "This firm does not exist or the link is incorrect.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/not-found.tsx"]
+    },
+    {
+      "fr": "Tous les cabinets",
+      "en": "All firms",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/not-found.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le cabinet n'a pas pu être chargé.",
+      "en": "The firm could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les utilisateurs n'ont pas pu être chargés.",
+      "en": "Users could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx"]
+    },
+    {
+      "fr": "Utilisateurs du cabinet",
+      "en": "Firm users",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx"]
+    },
+    {
+      "fr": "1 actif",
+      "en": "1 active",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Activer",
+      "en": "Activate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Activer le cabinet",
+      "en": "Activate the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Activer le cabinet {0}",
+      "en": "Activate the firm {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Désactiver le cabinet",
+      "en": "Deactivate the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Désactiver le cabinet {0}",
+      "en": "Deactivate the firm {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Désactiver le cabinet {0} ?",
+      "en": "Deactivate the firm {0}?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Le cabinet {0} est désactivé.",
+      "en": "The firm {0} is deactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Le cabinet {0} est réactivé.",
+      "en": "The firm {0} is reactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Les utilisateurs actifs de ce cabinet pourront de nouveau se connecter.",
+      "en": "Active users of this firm will be able to sign in again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Les utilisateurs de ce cabinet ne pourront plus se connecter. Leurs données sont conservées et vous pourrez réactiver le cabinet à tout moment.",
+      "en": "Users of this firm will no longer be able to sign in. Their data is kept and you can reactivate the firm at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Réactiver le cabinet {0} ?",
+      "en": "Reactivate the firm {0}?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "aucun actif",
+      "en": "none active",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "{0} actifs",
+      "en": "{0} active",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
+    },
+    {
+      "fr": "Aller au contenu",
+      "en": "Skip to content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/layout.tsx"]
+    },
+    {
+      "fr": "Console plateforme",
+      "en": "Platform console",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/(console)/layout.tsx",
+        "apps/web/src/app/plateforme/layout.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des cabinets…",
+      "en": "Loading firms…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/loading.tsx"]
+    },
+    {
+      "fr": "La liste des cabinets n'a pas pu être chargée.",
+      "en": "The list of firms could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/(console)/page.tsx"]
+    },
+    {
+      "fr": "Connexion à un cabinet",
+      "en": "Sign in to a firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"]
+    },
+    {
+      "fr": "Ouverture de la console…",
+      "en": "Opening the console…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/FormulaireConnexionPlateforme.tsx"]
+    },
+    {
+      "fr": "Adresse e-mail invalide. Exemple : prenom.nom@exemple.com",
+      "en": "Invalid email address. Example: first.last@example.com",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/connexion-logique.ts"]
+    },
+    {
+      "fr": "Maximum {0} caractères.",
+      "en": "Maximum {0} characters.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/plateforme/connexion/connexion-logique.ts",
+        "apps/web/src/lib/plateforme.ts"
+      ]
+    },
+    {
+      "fr": "Saisissez votre adresse e-mail.",
+      "en": "Enter your email address.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/connexion/connexion-logique.ts",
+        "apps/web/src/lib/connexion.ts"
+      ]
+    },
+    {
+      "fr": "Saisissez votre mot de passe.",
+      "en": "Enter your password.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/plateforme/connexion/connexion-logique.ts",
+        "apps/web/src/lib/connexion.ts",
+        "apps/web/src/lib/double-authentification.ts"
+      ]
+    },
+    {
+      "fr": "Console de la plateforme",
+      "en": "Platform console",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/page.tsx"]
+    },
+    {
+      "fr": "Console de la plateforme.",
+      "en": "Platform console.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/page.tsx"]
+    },
+    {
+      "fr": "Les cabinets abonnés et leurs comptes, réservés aux administrateurs de la plateforme CabinetPilot.",
+      "en": "Subscribed firms and their accounts, reserved for CabinetPilot platform administrators.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/page.tsx"]
+    },
+    {
+      "fr": "Réservé aux administrateurs de la plateforme CabinetPilot.",
+      "en": "Reserved for CabinetPilot platform administrators.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/connexion/page.tsx"]
+    },
+    {
+      "fr": "%s — Console plateforme CabinetPilot",
+      "en": "%s — CabinetPilot platform console",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/plateforme/layout.tsx"]
+    },
+    {
+      "fr": "Consigne",
+      "en": "Instructions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les autres participants ne voient pas vos réponses, et vous ne voyez pas les leurs. Vous pouvez modifier votre contribution tant que l'atelier est ouvert.",
+      "en": "Other participants cannot see your answers, and you cannot see theirs. You can change your contribution as long as the workshop is open.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Votre contribution est confidentielle",
+      "en": "Your contribution is confidential",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun atelier ouvert pour le moment.",
+      "en": "No open workshop at the moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Contribution déposée",
+      "en": "Contribution submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "La liste des ateliers n'a pas pu être chargée.",
+      "en": "The list of workshops could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Les ateliers de réflexion stratégique auxquels votre cabinet vous invite. Votre contribution est confidentielle : seuls les résultats d'ensemble sont partagés, à la clôture.",
+      "en": "The strategic thinking workshops your firm invites you to. Your contribution is confidential: only overall results are shared, once the workshop is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Pages des ateliers",
+      "en": "Workshop pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Quand votre cabinet vous invitera à un atelier, il apparaîtra ici.",
+      "en": "When your firm invites you to a workshop, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Commentaire du chef de mission",
+      "en": "Engagement manager's comment",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Introduction",
+      "en": "Introduction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Lecture seule",
+      "en": "Read-only",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/page.tsx"
+      ]
+    },
+    {
+      "fr": "Avancement de vos missions",
+      "en": "Progress of your engagements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/avancement/page.tsx"]
+    },
+    {
+      "fr": "La liste des rapports n'a pas pu être chargée.",
+      "en": "The list of reports could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/avancement/page.tsx"]
+    },
+    {
+      "fr": "Le point hebdomadaire que votre cabinet a relu et validé : avancement, jalons, indicateurs et documents partagés.",
+      "en": "The weekly update your firm has reviewed and approved: progress, milestones, KPIs and shared documents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/avancement/page.tsx"]
+    },
+    {
+      "fr": "Aucun document n'accompagne cette note.",
+      "en": "No document accompanies this note.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx"]
+    },
+    {
+      "fr": "La note n'a pas pu être chargée.",
+      "en": "The note could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx"]
+    },
+    {
+      "fr": "Note de due diligence",
+      "en": "Due diligence note",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx"]
+    },
+    {
+      "fr": "La liste des notes n'a pas pu être chargée.",
+      "en": "The list of notes could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Les notes validées que le cabinet vous a communiquées. Vous les consultez et téléchargez leurs documents ; vous ne pouvez rien modifier.",
+      "en": "The approved notes the firm has shared with you. You can view them and download their documents; you cannot change anything.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "Pages des notes de due diligence",
+      "en": "Due diligence note pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/due-diligence/page.tsx"]
+    },
+    {
+      "fr": "(nouvel onglet)",
+      "en": "(new tab)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/components/portail/ListeLivrables.tsx"
+      ]
+    },
+    {
+      "fr": "Afficher la facture",
+      "en": "View the invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette facture n'a pas pu être chargée.",
+      "en": "This invoice could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Date d'échéance",
+      "en": "Due date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Date d'émission",
+      "en": "Issue date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Déjà réglé",
+      "en": "Already paid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Facture concernée",
+      "en": "Related invoice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le document de la facture s'ouvre dans un nouvel onglet : vous pouvez l'imprimer ou l'enregistrer en PDF depuis votre navigateur.",
+      "en": "The invoice document opens in a new tab: you can print it or save it as a PDF from your browser.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le suivi des règlements est tenu par votre cabinet. Un paiement récent peut mettre quelques jours à apparaître.",
+      "en": "Payments are tracked by your firm. A recent payment may take a few days to appear.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Montant de l'avoir",
+      "en": "Credit note amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Montants",
+      "en": "Amounts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Reste à payer",
+      "en": "Remaining to pay",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/components/redressement/EcheancierAccord.tsx"
+      ]
+    },
+    {
+      "fr": "Retenues déduites",
+      "en": "Withholdings deducted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Total hors taxes",
+      "en": "Total excluding tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Total toutes taxes comprises",
+      "en": "Total including tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Voir la facture annulée par cet avoir",
+      "en": "View the invoice cancelled by this credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Vos factures",
+      "en": "Your invoices",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune facture n'a encore été partagée avec vous.",
+      "en": "No invoice has been shared with you yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/page.tsx"]
+    },
+    {
+      "fr": "Factures",
+      "en": "Invoices",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/factures/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La liste des factures n'a pas pu être chargée.",
+      "en": "The list of invoices could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/page.tsx"]
+    },
+    {
+      "fr": "Les factures émises par votre cabinet apparaîtront ici lorsqu'il les partagera.",
+      "en": "Invoices issued by your firm will appear here when it shares them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/page.tsx"]
+    },
+    {
+      "fr": "Les factures émises par votre cabinet pour les missions partagées, des plus récentes aux plus anciennes. Ouvrez une facture pour voir son détail et son document.",
+      "en": "The invoices issued by your firm for the shared engagements, from most recent to oldest. Open an invoice to see its details and its document.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/factures/page.tsx"]
+    },
+    {
+      "fr": "Aucune mesure n'a encore été saisie.",
+      "en": "No measurement has been entered yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ce que l'on vous demande",
+      "en": "What is asked of you",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cet indicateur n'a pas pu être chargé.",
+      "en": "This indicator could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cible en vigueur",
+      "en": "Target in effect",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Depuis le {0}",
+      "en": "Since {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/lib/portail.ts"
+      ]
+    },
+    {
+      "fr": "Les valeurs que vous enregistrerez apparaîtront ici, de la plus récente à la plus ancienne.",
+      "en": "The values you save will appear here, from the most recent to the oldest.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "Pages de l'historique",
+      "en": "History pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "Pas de cible définie",
+      "en": "No target defined",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Période en cours",
+      "en": "Current period",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/kpi/CarteKpi.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie fermée",
+      "en": "Entry closed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Vos indicateurs",
+      "en": "Your indicators",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx"]
+    },
+    {
+      "fr": "À renseigner",
+      "en": "To be filled in",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/portail/kpi/ElementKpiPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun indicateur ne vous a encore été confié.",
+      "en": "No indicator has been assigned to you yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Dès que votre cabinet vous désignera pour renseigner un indicateur, il apparaîtra ici.",
+      "en": "As soon as your firm designates you to fill in an indicator, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Indicateurs",
+      "en": "Indicators",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/kpi/page.tsx",
+        "apps/web/src/components/redressement/TableauPortefeuille.tsx"
+      ]
+    },
+    {
+      "fr": "Indicateurs à renseigner",
+      "en": "Indicators to fill in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "La liste des indicateurs n'a pas pu être chargée.",
+      "en": "The list of indicators could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Les indicateurs que votre cabinet vous a confié de renseigner. Ouvrez-en un pour saisir la valeur d'une période et consulter vos saisies.",
+      "en": "The indicators your firm has asked you to fill in. Open one to enter the value of a period and view your entries.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Pages des indicateurs",
+      "en": "Indicator pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Vos indicateurs (KPI)",
+      "en": "Your indicators (KPIs)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/kpi/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la page…",
+      "en": "Loading the page…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/loading.tsx"]
+    },
+    {
+      "fr": ".",
+      "en": " section.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun document n'a encore été partagé pour cette mission.",
+      "en": "No document has been shared for this engagement yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun jalon n'est encore défini pour cette mission.",
+      "en": "No milestone has been defined for this engagement yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette mission n'a pas pu être chargée.",
+      "en": "This engagement could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les factures émises pour cette mission sont consultables dans la rubrique",
+      "en": "The invoices issued for this engagement can be viewed in the",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les jalons n'ont pas pu être chargés.",
+      "en": "The milestones could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les livrables apparaîtront ici dès que le cabinet les mettra à votre disposition.",
+      "en": "Deliverables will appear here as soon as the firm makes them available to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les étapes clés de la mission et leur avancement.",
+      "en": "The key steps of the engagement and their progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les étapes clés de la mission. Quand le cabinet marque un jalon comme atteint, vous pouvez le valider pour confirmer qu'il vous convient.",
+      "en": "The key steps of the engagement. When the firm marks a milestone as reached, you can approve it to confirm it suits you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Vos missions",
+      "en": "Your engagements",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune mission n'a encore été partagée avec vous.",
+      "en": "No engagement has been shared with you yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/page.tsx"]
+    },
+    {
+      "fr": "Dès que votre cabinet partagera une mission, elle apparaîtra ici.",
+      "en": "As soon as your firm shares an engagement, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/page.tsx"]
+    },
+    {
+      "fr": "Les missions que votre cabinet a choisi de partager avec vous. Ouvrez-en une pour suivre ses étapes et retrouver ses documents.",
+      "en": "The engagements your firm has chosen to share with you. Open one to follow its steps and find its documents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/missions/page.tsx"]
+    },
+    {
+      "fr": "Cet élément n'existe pas ou n'est plus partagé avec vous. Si vous pensez qu'il devrait être visible, contactez votre interlocuteur au cabinet.",
+      "en": "This item does not exist or is no longer shared with you. If you think it should be visible, contact your contact person at the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/not-found.tsx"]
+    },
+    {
+      "fr": "Retour à l'accueil",
+      "en": "Back to home",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/not-found.tsx",
+        "apps/web/src/components/portail/NonDisponible.tsx"
+      ]
+    },
+    {
+      "fr": "Élément introuvable",
+      "en": "Item not found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/not-found.tsx"]
+    },
+    {
+      "fr": "Accueil",
+      "en": "Home",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Bienvenue dans l'espace client de {0}, mis à votre disposition par {1}.",
+      "en": "Welcome to the client space of {0}, provided to you by {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Bonjour",
+      "en": "Hello",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Ce que votre cabinet partage avec vous",
+      "en": "What your firm shares with you",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Dès que {0} partagera une mission, un document ou une facture, vous le retrouverez ici.",
+      "en": "As soon as {0} shares an engagement, a document or an invoice, you will find it here.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Rien n'a encore été partagé avec vous.",
+      "en": "Nothing has been shared with you yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Votre espace client n'a pas pu être chargé.",
+      "en": "Your client space could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Votre interlocuteur",
+      "en": "Your contact person",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Vous ne voyez ici que les informations que {0} a choisi de partager avec {1}. Elles sont mises à jour par le cabinet au fil de la mission.",
+      "en": "You only see here the information that {0} has chosen to share with {1}. It is updated by the firm throughout the engagement.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "{0} n'a pas encore désigné d'interlocuteur pour cet espace. Vous pouvez continuer à joindre l'équipe de la mission comme d'habitude.",
+      "en": "{0} has not yet appointed a contact person for this space. You can keep reaching the engagement team as usual.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/portail/(espace)/page.tsx"]
+    },
+    {
+      "fr": "Aucun canal de messagerie n'est proposé.",
+      "en": "No messaging channel is offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Choisissez si votre cabinet peut vous écrire par WhatsApp ou par SMS. Vous donnez votre accord vous-même, et vous pouvez le retirer à tout moment.",
+      "en": "Choose whether your firm may write to you by WhatsApp or SMS. You give your consent yourself, and you can withdraw it at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Messages",
+      "en": "Messages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Messages et consentement",
+      "en": "Messages and consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Pour l'instant, aucun message réel n'est envoyé : seuls des numéros de test sont acceptés.",
+      "en": "For now, no real message is sent: only test numbers are accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Vos messages",
+      "en": "Your messages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Vos préférences n'ont pas pu être chargées.",
+      "en": "Your preferences could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Votre cabinet n'a pas encore ouvert de canal de messagerie.",
+      "en": "Your firm has not opened a messaging channel yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/preferences/page.tsx"]
+    },
+    {
+      "fr": "Ce questionnaire n'a pas pu être chargé.",
+      "en": "This questionnaire could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le contenu du questionnaire est incomplet. Réessayez dans un instant.",
+      "en": "The questionnaire content is incomplete. Try again in a moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Questionnaire",
+      "en": "Questionnaire",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx"
+      ]
+    },
+    {
+      "fr": "Vos questionnaires",
+      "en": "Your questionnaires",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/questionnaires/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/questionnaires/page.tsx",
+        "apps/web/src/components/portail/questionnaires/ReponseQuestionnaire.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun questionnaire ne vous a encore été adressé.",
+      "en": "No questionnaire has been sent to you yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Dès que votre cabinet vous enverra un questionnaire, il apparaîtra ici.",
+      "en": "As soon as your firm sends you a questionnaire, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "La liste des questionnaires n'a pas pu être chargée.",
+      "en": "The list of questionnaires could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Les questionnaires que votre cabinet vous a adressés. Vos réponses sont enregistrées au fil de la saisie : vous pouvez vous interrompre et reprendre plus tard, jusqu'à l'envoi.",
+      "en": "The questionnaires your firm has sent you. Your responses are saved as you type: you can stop and resume later, until you send them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Pages des questionnaires",
+      "en": "Questionnaire pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Cette demande n'a pas pu être chargée.",
+      "en": "This request could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/[id]/page.tsx"]
+    },
+    {
+      "fr": "Documents demandés",
+      "en": "Documents requested",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/[id]/page.tsx"]
+    },
+    {
+      "fr": "Documents à fournir",
+      "en": "Documents to provide",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/salle/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/salle/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des documents à fournir…",
+      "en": "Loading the documents to provide…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/loading.tsx"]
+    },
+    {
+      "fr": "Aucun document ne vous est demandé.",
+      "en": "No documents are requested from you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/page.tsx"]
+    },
+    {
+      "fr": "Dès que votre cabinet vous demandera des pièces, elles apparaîtront ici.",
+      "en": "As soon as your firm asks you for documents, they will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/page.tsx"]
+    },
+    {
+      "fr": "Les pièces que votre cabinet vous demande pour la mission. Déposez-les ici, depuis un ordinateur ou en photo depuis votre téléphone : vous recevez un accusé de réception pour chaque dépôt.",
+      "en": "The documents your firm asks you for the engagement. Upload them here, from a computer or as a photo from your phone: you receive an acknowledgment of receipt for each upload.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/page.tsx"]
+    },
+    {
+      "fr": "Pages des demandes de documents",
+      "en": "Document request pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/salle/page.tsx"]
+    },
+    {
+      "fr": "Sécurité de votre accès",
+      "en": "Security of your access",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/securite/page.tsx"]
+    },
+    {
+      "fr": "Cette signature est un exercice : elle ne remplace ni une signature électronique qualifiée ni une signature manuscrite.",
+      "en": "This signature is an exercise: it replaces neither a qualified electronic signature nor a handwritten signature.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Signature",
+      "en": "Signature",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Signatures",
+      "en": "Signatures",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/signatures/page.tsx"
+      ]
+    },
+    {
+      "fr": "Statut de la demande",
+      "en": "Request status",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun document à signer pour le moment.",
+      "en": "No document to sign for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "La liste des signatures n'a pas pu être chargée.",
+      "en": "The list of signatures could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "La signature se fait ici, après confirmation de votre identité. Aucun envoi réel n'a lieu.",
+      "en": "Signing is done here, after confirming your identity. No real sending takes place.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "Les documents que votre cabinet vous demande de signer, et ceux que vous avez déjà signés.",
+      "en": "The documents your firm asks you to sign, and those you have already signed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "Pages des signatures",
+      "en": "Signature pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "Quand votre cabinet vous enverra un document à signer, il apparaîtra ici.",
+      "en": "When your firm sends you a document to sign, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/signatures/page.tsx"]
+    },
+    {
+      "fr": "Aucun point d'attention ni décision attendue.",
+      "en": "No points of attention or decisions needed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Ce qui demande votre attention aujourd'hui, avec un lien vers chaque sujet.",
+      "en": "What needs your attention today, with a link to each topic.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Rien à signaler cette semaine.",
+      "en": "Nothing to report this week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Synthèse de la semaine",
+      "en": "Weekly summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Votre semaine",
+      "en": "Your week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/(espace)/synthese/page.tsx"]
+    },
+    {
+      "fr": "Activer votre espace client",
+      "en": "Activate your client space",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/invitation/page.tsx"]
+    },
+    {
+      "fr": "Avancement, documents et factures partagés par votre cabinet de conseil, dans un espace sécurisé.",
+      "en": "Progress, documents and invoices shared by your consulting firm, in a secure space.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/invitation/page.tsx"]
+    },
+    {
+      "fr": "Suivez vos missions en ligne.",
+      "en": "Follow your engagements online.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/invitation/page.tsx"]
+    },
+    {
+      "fr": "Votre cabinet de conseil vous invite à suivre vos missions en ligne : avancement, documents et factures. Indiquez votre nom et choisissez un mot de passe pour créer votre accès.",
+      "en": "Your consulting firm invites you to follow your engagements online: progress, documents and invoices. Enter your name and choose a password to create your access.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/invitation/page.tsx"]
+    },
+    {
+      "fr": "%s — Espace client CabinetPilot",
+      "en": "%s — CabinetPilot client space",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/portail/layout.tsx"]
+    },
+    {
+      "fr": "Espace client",
+      "en": "Client space",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/portail/layout.tsx",
+        "apps/web/src/components/portail/CadrePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Actualisation toutes les 5 secondes.",
+      "en": "Refreshes every 5 seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Actualiser maintenant",
+      "en": "Refresh now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Afficher plus de rejeux",
+      "en": "Show more replays",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Aucun rejeu réel pour cette version.",
+      "en": "No real replay for this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Aucune version de prompt à évaluer.",
+      "en": "No prompt version to evaluate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Ce cas n'a pas été rejoué : l'évaluation s'est arrêtée avant.",
+      "en": "This case was not replayed: the evaluation stopped before it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Chargement de l'état des rejeux de cette version…",
+      "en": "Loading the replay status of this version…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Chargement des rejeux de cette version…",
+      "en": "Loading the replays of this version…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Coût réel",
+      "en": "Actual cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Créez d'abord un jeu d'essai pour un prompt (section « Jeux d'essai » ci-dessous), puis revenez lancer le rejeu réel.",
+      "en": "First create a test set for a prompt (\"Test sets\" section below), then come back to run the real replay.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Dernier rejeu",
+      "en": "Latest replay",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "En attente d'exécution par le traitement en arrière-plan. ",
+      "en": "Waiting to be run by background processing. ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Historique des rejeux",
+      "en": "Replay history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Lancement impossible",
+      "en": "Launch not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Lancer l'évaluation sur OpenRouter",
+      "en": "Run the evaluation on OpenRouter",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Le statut n'a pas pu être rafraîchi (ou la demande dure anormalement longtemps).",
+      "en": "The status could not be refreshed (or the request is taking unusually long).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Le suivi automatique s'est arrêté.",
+      "en": "Automatic tracking has stopped.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/agents/EvaluationOpenRouter.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx"
+      ]
+    },
+    {
+      "fr": "Les rejeux n'ont pas pu être chargés ou mis à jour.",
+      "en": "The replays could not be loaded or updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Mise en file du rejeu…",
+      "en": "Queuing the replay…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Mise en file…",
+      "en": "Queuing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Modèle candidat (facultatif)",
+      "en": "Candidate model (optional)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/agents/EvaluationOpenRouter.tsx",
+        "apps/web/src/components/agents/FormulairesAgents.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, lancer le rejeu facturé",
+      "en": "Yes, run the billed replay",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Par défaut, le modèle de la tâche du prompt.",
+      "en": "By default, the model of the prompt's task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Raisons :",
+      "en": "Reasons:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Rejeu en cours. ",
+      "en": "Replay in progress. ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Rejeu mis en file : le résultat s'affiche ci-dessous dès qu'il est connu.",
+      "en": "Replay queued: the result appears below as soon as it is known.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Règle en production",
+      "en": "Production rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Résultat par cas",
+      "en": "Result per case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Résultat par cas du jeu d'essai",
+      "en": "Result per test set case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Tant qu'aucun rejeu n'a réussi, cette version ne peut pas être activée en production.",
+      "en": "Until a replay has succeeded, this version cannot be activated in production.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Version du prompt",
+      "en": "Prompt version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Aucun prompt doté d'un jeu d'essai à évaluer.",
+      "en": "No prompt with a test set to evaluate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Cas d'essai (JSON)",
+      "en": "Test cases (JSON)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Celui du standard ({0})",
+      "en": "The standard's ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Chaque cas : un code, les variables du prompt, les chiffres qu'un moteur fournirait, et des critères (contient, ne_contient_pas, champs).",
+      "en": "Each case: a code, the prompt variables, the figures an engine would provide, and criteria (contient, ne_contient_pas, champs).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Choisissez une version.",
+      "en": "Choose a version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Désactivé (niveau N0)",
+      "en": "Disabled (level N0)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Enregistrer la restriction",
+      "en": "Save the restriction",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Enregistrer le jeu d'essai",
+      "en": "Save the test set",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Format attendu : « fournisseur/modèle ».",
+      "en": "Expected format: \"provider/model\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Jeu d'essai enregistré : il s'applique à toute nouvelle version du prompt.",
+      "en": "Test set saved: it applies to every new version of the prompt.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Lancer l'évaluation",
+      "en": "Run the evaluation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Niveau maximal du cabinet",
+      "en": "Firm's maximum level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Nom du prompt",
+      "en": "Prompt name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Par défaut, le modèle de la tâche.",
+      "en": "By default, the task's model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Restriction enregistrée.",
+      "en": "Restriction saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Version du prompt à évaluer",
+      "en": "Prompt version to evaluate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "État pour le cabinet",
+      "en": "Status for the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Évaluation terminée : voir son résultat ci-dessous.",
+      "en": "Evaluation completed: see its result below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Évaluation…",
+      "en": "Evaluating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAgents.tsx"]
+    },
+    {
+      "fr": "Agent",
+      "en": "Agent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    }
+  ]
+}

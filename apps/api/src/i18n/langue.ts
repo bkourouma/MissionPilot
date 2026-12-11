@@ -1,5 +1,12 @@
 import type { FastifyRequest } from "fastify";
-import { COOKIE_LANGUE, ENTETE_LANGUE, resoudreLangue, type Langue } from "@missionpilot/shared";
+import {
+  COOKIE_LANGUE,
+  ENTETE_LANGUE,
+  estLangueACatalogue,
+  resoudreLangue,
+  type Langue,
+} from "@missionpilot/shared";
+import { cataloguesApi, type CataloguesApi } from "./chargeur-catalogue.js";
 import { MESSAGES_EN, MOTIFS_EN } from "./messages-en.js";
 
 /**
@@ -15,11 +22,25 @@ export function langueDeRequete(request: FastifyRequest): Langue {
 
 /**
  * Message d'erreur dans la langue demandée. Les messages sont écrits en français dans le code
- * (langue de référence) ; leur version anglaise vient de la table exacte, puis des motifs (messages
- * à partie variable). Sans traduction connue, le message français est rendu tel quel.
+ * (langue de référence). fr : tel quel. en : table exacte, puis motifs (messages à partie variable).
+ * es et ar : catalogue de la langue (texte exact, puis motifs), sinon repli sur l'anglais, sinon le
+ * français. `catalogues` est injectable pour les tests (défaut : fichiers `catalogues/<langue>.json`).
  */
-export function traduireMessage(message: string, langue: Langue): string {
+export function traduireMessage(
+  message: string,
+  langue: Langue,
+  catalogues: CataloguesApi = cataloguesApi,
+): string {
   if (langue === "fr") return message;
+  if (estLangueACatalogue(langue)) {
+    const traduit = catalogues(langue)?.(message);
+    if (traduit !== undefined) return traduit;
+  }
+  return traduireEnAnglais(message);
+}
+
+/** Anglais : table exacte puis motifs ; sans traduction connue, le message français est rendu tel quel. */
+function traduireEnAnglais(message: string): string {
   const exact = MESSAGES_EN[message];
   if (exact !== undefined) return exact;
   for (const [motif, rendu] of MOTIFS_EN) {

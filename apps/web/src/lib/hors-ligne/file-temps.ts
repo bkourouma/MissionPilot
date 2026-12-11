@@ -19,6 +19,7 @@
 import type { Langue } from "@missionpilot/shared";
 import { ErreurApi, langueNavigateur, messageErreur, messageInattendu } from "../api";
 import type { LigneCharge, UniteSaisie } from "../temps";
+import { traduireValeurs } from "@missionpilot/shared";
 
 /** `en_attente` : à envoyer ; `a_corriger` : saisie illisible, jamais envoyée en l'état. */
 export type EtatEntree = "en_attente" | "a_corriger" | "conflit" | "refuse";
@@ -233,7 +234,7 @@ export function motifDepuisErreur(e: unknown, langue?: Langue): { code: string; 
   const code = e.statut === 404 ? "INTROUVABLE" : e.statut === 403 ? "INTERDIT" : e.code;
   return {
     code,
-    message: (l === "en" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[code] ?? messageErreur(e, l),
+    message: traduireValeurs(l, LIBELLES_CONFLIT, LIBELLES_CONFLIT_EN)[code] ?? messageErreur(e, l),
   };
 }
 
@@ -242,7 +243,9 @@ export function libelleMotif(
   langue: Langue = "fr",
 ): string {
   if (!motif) return "";
-  return (langue === "en" ? LIBELLES_CONFLIT_EN : LIBELLES_CONFLIT)[motif.code] ?? motif.message;
+  return (
+    traduireValeurs(langue, LIBELLES_CONFLIT, LIBELLES_CONFLIT_EN)[motif.code] ?? motif.message
+  );
 }
 
 /** Demande de correction utile : temps validés ou période clôturée. */

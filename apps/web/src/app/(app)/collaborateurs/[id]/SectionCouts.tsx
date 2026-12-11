@@ -6,6 +6,7 @@ import { obtenirLangue } from "../../../../lib/i18n/serveur";
 import type { Collaborateur, CoutsCollaborateur, LigneCouts } from "../../../../lib/collaborateurs";
 import { formaterDate, formaterMontantMineur } from "../../../../lib/format";
 import { FormulaireCouts } from "./FormulaireCouts";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Coûts et taux d'un collaborateur (FIN-02). Server Component : à n'afficher que pour un
@@ -19,7 +20,7 @@ export async function SectionCouts({
   peutSaisir: boolean;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const r = await chargerServeur<CoutsCollaborateur>(
     `/api/collaborateurs/${collaborateur.id}/couts`,
   );

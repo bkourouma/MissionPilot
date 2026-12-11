@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { GenerationLivrable } from "../../../../../../../components/rapports/GenerationLivrable";
 import { Alerte } from "../../../../../../../components/ui/Alerte";
 import { BadgeStatut } from "../../../../../../../components/ui/BadgeStatut";
@@ -107,7 +107,7 @@ export default async function PageBancabilitePlan({
     ),
   }));
   const lignesFinancement: LigneFinancement[] = LIGNES_PLAN_FINANCEMENT.map((l) => ({
-    libelle: langue === "en" ? l.libelleEn : l.libelle,
+    libelle: creerTraduire(langue)(l.libelle, l.libelleEn),
     ...Object.fromEntries(
       d.plan_financement.map((p) => [
         String(p.exercice),
@@ -127,7 +127,7 @@ export default async function PageBancabilitePlan({
             </BadgeStatut>
             <span className="mp-texte-doux mp-texte-petit">
               {t(
-                `Modèle financier version ${d.modele.version}, validé le ${formaterDate(d.modele.validation?.valide_le)} · montants en ${libelleDevise(d.devise)}`,
+                `Modèle financier version ${d.modele.version}, validé le ${formaterDate(d.modele.validation?.valide_le, "UTC", langue)} · montants en ${libelleDevise(d.devise)}`,
                 `Financial model version ${d.modele.version}, approved on ${formaterDate(d.modele.validation?.valide_le, "UTC", langue)} · amounts in ${libelleDevise(d.devise)}`,
               )}
             </span>

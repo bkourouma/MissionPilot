@@ -36,7 +36,7 @@ import type { Resultat } from "./saisie";
 export const MESSAGE_CODE = "Code : minuscules, chiffres, « _ », « . » ou « - ».";
 export const MESSAGE_CODE_EN = 'Code: lowercase letters, digits, "_", "." or "-".';
 export const messageCode = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_CODE_EN : MESSAGE_CODE;
+  creerTraduire(langue)(MESSAGE_CODE, MESSAGE_CODE_EN);
 export const vide = (v: string) => (v.trim() === "" ? null : v.trim());
 export const aDesErreurs = (e: object) => Object.keys(e).length > 0;
 

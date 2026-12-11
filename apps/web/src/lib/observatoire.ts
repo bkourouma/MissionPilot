@@ -11,6 +11,7 @@ import {
   type Langue,
   type ObservatoireTailleCode,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { Resultat } from "./saisie";
@@ -51,7 +52,7 @@ export const PRINCIPES_OBSERVATOIRE_EN: readonly string[] = [
 
 /** Principes de l'observatoire dans la langue demandée. */
 export const principesObservatoire = (langue: Langue = "fr"): readonly string[] =>
-  langue === "en" ? PRINCIPES_OBSERVATOIRE_EN : PRINCIPES_OBSERVATOIRE;
+  traduireValeurs(langue, PRINCIPES_OBSERVATOIRE, PRINCIPES_OBSERVATOIRE_EN);
 
 /* ----- Droits et états ----- */
 
@@ -95,16 +96,29 @@ const TAILLE_LIBELLES_EN: Record<ObservatoireTailleCode, string> = {
 };
 
 export function libelleSecteur(code: ObservatoireSecteurCode, langue: Langue = "fr"): string {
-  return (langue === "en" ? SECTEUR_LIBELLES_EN : OBSERVATOIRE_SECTEUR_LIBELLES)[code] ?? code;
+  return (
+    creerTraduire(langue)(OBSERVATOIRE_SECTEUR_LIBELLES[code], SECTEUR_LIBELLES_EN[code]) ?? code
+  );
 }
 
 export function libelleTaille(code: ObservatoireTailleCode, langue: Langue = "fr"): string {
-  return (langue === "en" ? TAILLE_LIBELLES_EN : OBSERVATOIRE_TAILLE_LIBELLES)[code] ?? code;
+  return (
+    creerTraduire(langue)(OBSERVATOIRE_TAILLE_LIBELLES[code], TAILLE_LIBELLES_EN[code]) ?? code
+  );
 }
 
+const moisDe = (langue: Langue) =>
+  new Intl.DateTimeFormat(LOCALES_INTL[langue], {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+// Chaque langue a ses noms de mois (ar : chiffres latins, `LOCALES_INTL`), ADR-015.
 const MOIS: Record<Langue, Intl.DateTimeFormat> = {
-  fr: new Intl.DateTimeFormat(LOCALES_INTL.fr, { month: "long", year: "numeric", timeZone: "UTC" }),
-  en: new Intl.DateTimeFormat(LOCALES_INTL.en, { month: "long", year: "numeric", timeZone: "UTC" }),
+  fr: moisDe("fr"),
+  en: moisDe("en"),
+  es: moisDe("es"),
+  ar: moisDe("ar"),
 };
 
 /** « 2026-10-01 » → « octobre 2026 » ; chaîne illisible rendue telle quelle. */
@@ -250,7 +264,7 @@ const MESSAGES_EN: Record<string, string> = {
 };
 
 export function messageObservatoire(e: unknown, langue: Langue = "fr"): string {
-  const table = langue === "en" ? MESSAGES_EN : MESSAGES;
+  const table = traduireValeurs(langue, MESSAGES, MESSAGES_EN);
   if (e instanceof ErreurApi && table[e.code]) return table[e.code] as string;
   return messageErreur(e, langue);
 }

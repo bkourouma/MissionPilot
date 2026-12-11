@@ -5,6 +5,7 @@
  * coûteuse pour le navigateur d'un téléphone). Logique pure, testée dans `ia-diff.test.ts`.
  */
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 export type NatureSegment = "egal" | "ajout" | "retrait";
 
@@ -117,29 +118,32 @@ export function resumeDiff(segments: readonly SegmentDiff[]): { ajouts: number; 
   return { ajouts, retraits };
 }
 
-const pluriel = (n: number, mot: string) => `${n} ${mot}${n > 1 ? "s" : ""}`;
-
 /** « 3 mots ajoutés, 1 mot retiré » ; « Texte identique » sans changement. */
 export function libelleResumeDiff(segments: readonly SegmentDiff[], langue: Langue = "fr"): string {
-  const en = langue === "en";
   const { ajouts, retraits } = resumeDiff(segments);
   const changementEspaces = segments.some((s) => s.nature !== "egal");
   if (ajouts === 0 && retraits === 0) {
     if (changementEspaces) {
-      return en
-        ? "Only spaces or line breaks change."
-        : "Seuls des espaces ou des retours à la ligne changent.";
+      return creerTraduire(langue)(
+        "Seuls des espaces ou des retours à la ligne changent.",
+        "Only spaces or line breaks change.",
+      );
     }
-    return en ? "Identical text." : "Texte identique.";
+    return creerTraduire(langue)("Texte identique.", "Identical text.");
   }
+  const t = creerTraduire(langue);
   const parties: string[] = [];
-  if (en) {
-    if (ajouts > 0) parties.push(`${pluriel(ajouts, "word")} added`);
-    if (retraits > 0) parties.push(`${pluriel(retraits, "word")} removed`);
-  } else {
-    if (ajouts > 0) parties.push(`${pluriel(ajouts, "mot")} ${ajouts > 1 ? "ajoutés" : "ajouté"}`);
-    if (retraits > 0)
-      parties.push(`${pluriel(retraits, "mot")} ${retraits > 1 ? "retirés" : "retiré"}`);
-  }
+  if (ajouts > 0)
+    parties.push(
+      ajouts > 1
+        ? t(`${ajouts} mots ajoutés`, `${ajouts} words added`)
+        : t(`${ajouts} mot ajouté`, `${ajouts} word added`),
+    );
+  if (retraits > 0)
+    parties.push(
+      retraits > 1
+        ? t(`${retraits} mots retirés`, `${retraits} words removed`)
+        : t(`${retraits} mot retiré`, `${retraits} word removed`),
+    );
   return `${parties.join(", ")}.`;
 }

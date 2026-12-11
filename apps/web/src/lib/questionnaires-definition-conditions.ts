@@ -1,5 +1,5 @@
 /** Sous-module de `questionnaires-definition.ts` : conditions d'affichage. */
-import { type Langue, type ValeurConditionAffichage } from "@missionpilot/shared";
+import { type Langue, type ValeurConditionAffichage, creerTraduire } from "@missionpilot/shared";
 import { formaterDate, formaterNombre } from "./format";
 import { tronquer } from "./questionnaires-definition-utilitaires";
 import {
@@ -105,28 +105,17 @@ export function libelleOperateur(
   q?: Question,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (q?.type === "choix_multiple") {
-      if (op === "egal") return "contains";
-      if (op === "different") return "does not contain";
-      if (op === "dans") return "contains one of the values";
-    }
-    if (q?.type === "date") {
-      if (op === "superieur") return "is after";
-      if (op === "inferieur") return "is before";
-    }
-    return LIBELLES_OPERATEUR_EN[op];
-  }
+  const t = creerTraduire(langue);
   if (q?.type === "choix_multiple") {
-    if (op === "egal") return "contient";
-    if (op === "different") return "ne contient pas";
-    if (op === "dans") return "contient l'une des valeurs";
+    if (op === "egal") return t("contient", "contains");
+    if (op === "different") return t("ne contient pas", "does not contain");
+    if (op === "dans") return t("contient l'une des valeurs", "contains one of the values");
   }
   if (q?.type === "date") {
-    if (op === "superieur") return "est postérieure au";
-    if (op === "inferieur") return "est antérieure au";
+    if (op === "superieur") return t("est postérieure au", "is after");
+    if (op === "inferieur") return t("est antérieure au", "is before");
   }
-  return LIBELLES_OPERATEUR[op];
+  return t(LIBELLES_OPERATEUR[op], LIBELLES_OPERATEUR_EN[op]);
 }
 
 /** Valeur de départ d'une comparaison sur `q` (à ajuster par l'utilisateur). */
@@ -248,23 +237,7 @@ export function decrireValeur(
   v: ValeurConditionAffichage,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (q?.type === "likert" && typeof v === "number") {
-      const l = q.libelles[v - 1];
-      return l ? `${l} (${v})` : String(v);
-    }
-    if ((q?.type === "choix_unique" || q?.type === "choix_multiple") && typeof v === "string") {
-      return q.options.find((o) => o.code === v)?.libelle ?? v;
-    }
-    if (typeof v === "boolean") return v ? "Yes" : "No";
-    if (q?.type === "date" && typeof v === "string") {
-      return v === "" ? "(date to choose)" : formaterDate(v, undefined, langue);
-    }
-    if (typeof v === "number") {
-      return `${formaterNombre(v, 4, langue)}${q?.type === "numerique" && q.unite ? `${ESPACE_INSECABLE}${q.unite}` : ""}`;
-    }
-    return v === "" ? "(value to enter)" : v;
-  }
+  const t = creerTraduire(langue);
   if (q?.type === "likert" && typeof v === "number") {
     const l = q.libelles[v - 1];
     return l ? `${l} (${v})` : String(v);
@@ -272,12 +245,14 @@ export function decrireValeur(
   if ((q?.type === "choix_unique" || q?.type === "choix_multiple") && typeof v === "string") {
     return q.options.find((o) => o.code === v)?.libelle ?? v;
   }
-  if (typeof v === "boolean") return v ? "Oui" : "Non";
+  if (typeof v === "boolean") return v ? t("Oui", "Yes") : t("Non", "No");
   if (q?.type === "date" && typeof v === "string")
-    return v === "" ? "(date à choisir)" : formaterDate(v);
+    return v === ""
+      ? t("(date à choisir)", "(date to choose)")
+      : formaterDate(v, undefined, langue);
   if (typeof v === "number")
-    return `${formaterNombre(v, 4)}${q?.type === "numerique" && q.unite ? `${ESPACE_INSECABLE}${q.unite}` : ""}`;
-  return v === "" ? "(valeur à saisir)" : v;
+    return `${formaterNombre(v, 4, langue)}${q?.type === "numerique" && q.unite ? `${ESPACE_INSECABLE}${q.unite}` : ""}`;
+  return v === "" ? t("(valeur à saisir)", "(value to enter)") : v;
 }
 
 /** Condition en clair : « « Effectif » est supérieure à 50 et « Secteur » est l'une des… ». */
@@ -286,7 +261,6 @@ export function decrireCondition(
   questions: ReadonlyMap<string, Question>,
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
   switch (c.op) {
     case "et":
     case "ou": {
@@ -294,15 +268,19 @@ export function decrireCondition(
         const t = decrireCondition(s, questions, langue);
         return estComparaison(s) ? t : `(${t})`;
       });
-      return parties.join(c.op === "et" ? (en ? " and " : " et ") : en ? " or " : " ou ");
+      return parties.join(
+        c.op === "et"
+          ? creerTraduire(langue)(" et ", " and ")
+          : creerTraduire(langue)(" ou ", " or "),
+      );
     }
     case "non":
-      return `${en ? "not" : "non"} (${decrireCondition(c.condition, questions, langue)})`;
+      return `${creerTraduire(langue)("non", "not")} (${decrireCondition(c.condition, questions, langue)})`;
     default: {
       const q = questions.get(c.question);
       const nom = q
         ? `« ${tronquer(q.libelle.trim() || q.id)} »`
-        : `« ${c.question} » ${en ? "(unknown question)" : "(question inconnue)"}`;
+        : `« ${c.question} » ${creerTraduire(langue)("(question inconnue)", "(unknown question)")}`;
       const op = libelleOperateur(c.op, q, langue);
       if (c.op === "vide") return `${nom} ${op}`;
       if (c.op === "dans")

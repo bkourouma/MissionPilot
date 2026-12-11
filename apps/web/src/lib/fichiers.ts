@@ -13,6 +13,7 @@ import {
   TYPES_FICHIER_EN_LIGNE,
   type Langue,
   type TypeFichier,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import { LOCALES_INTL } from "@missionpilot/shared";
@@ -94,12 +95,16 @@ const LIBELLES_TYPES_EN: Record<TypeFichier, string> = {
 
 /** Libellé d'un type MIME (français par défaut) ; repli sur l'extension du nom. */
 export function libelleType(typeMime: string, nom = "", langue: Langue = "fr"): string {
-  const en = langue === "en";
-  const connu = (en ? LIBELLES_TYPES_EN : LIBELLES_TYPES)[typeMime as TypeFichier];
+  const connu = creerTraduire(langue)(
+    LIBELLES_TYPES[typeMime as TypeFichier],
+    LIBELLES_TYPES_EN[typeMime as TypeFichier],
+  );
   if (connu) return connu;
   const ext = extensionDe(nom);
-  if (en) return ext ? `${ext.toUpperCase()} file` : "File";
-  return ext ? `Fichier ${ext.toUpperCase()}` : "Fichier";
+  return creerTraduire(langue)(
+    ext ? `Fichier ${ext.toUpperCase()}` : "Fichier",
+    ext ? `${ext.toUpperCase()} file` : "File",
+  );
 }
 
 const nombreFr = (n: number, decimales: number, langue: Langue = "fr") =>
@@ -107,17 +112,17 @@ const nombreFr = (n: number, decimales: number, langue: Langue = "fr") =>
 
 /** Taille lisible : « 820 octets », « 12 Ko », « 1,4 Mo » (« 820 bytes », « 12 KB », « 1.4 MB »). */
 export function formaterTaille(octets: number, langue: Langue = "fr"): string {
-  const en = langue === "en";
   if (!Number.isFinite(octets) || octets < 0) return "—";
   if (octets < 1024) {
-    return en
-      ? `${octets} byte${octets > 1 ? "s" : ""}`
-      : `${octets} octet${octets > 1 ? "s" : ""}`;
+    return creerTraduire(langue)(
+      `${octets} octet${octets > 1 ? "s" : ""}`,
+      `${octets} byte${octets > 1 ? "s" : ""}`,
+    );
   }
   if (octets < 1024 * 1024) {
-    return `${nombreFr(Math.max(1, Math.round(octets / 1024)), 0, langue)} ${en ? "KB" : "Ko"}`;
+    return `${nombreFr(Math.max(1, Math.round(octets / 1024)), 0, langue)} ${creerTraduire(langue)("Ko", "KB")}`;
   }
-  return `${nombreFr(octets / (1024 * 1024), 1, langue)} ${en ? "MB" : "Mo"}`;
+  return `${nombreFr(octets / (1024 * 1024), 1, langue)} ${creerTraduire(langue)("Mo", "MB")}`;
 }
 
 const MO_MAX = Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024));
@@ -131,7 +136,7 @@ export function extensionsLisibles(
     .flatMap((t) => EXTENSIONS_FICHIER[t])
     .map((e) => (e === "webp" ? "WebP" : e.toUpperCase()));
   if (ext.length <= 1) return ext.join("");
-  return `${ext.slice(0, -1).join(", ")} ${langue === "en" ? "or" : "ou"} ${ext[ext.length - 1]}`;
+  return `${ext.slice(0, -1).join(", ")} ${creerTraduire(langue)("ou", "or")} ${ext[ext.length - 1]}`;
 }
 
 export type ControleFichier = { ok: true } | { ok: false; message: string };
@@ -146,21 +151,22 @@ export function controlerFichier(
   tailleMax: number = TAILLE_MAX_OCTETS,
   langue: Langue = "fr",
 ): ControleFichier {
-  const en = langue === "en";
   if (f.size <= 0) {
     return {
       ok: false,
-      message: en
-        ? "This file is empty: choose another one."
-        : "Ce fichier est vide : choisissez-en un autre.",
+      message: creerTraduire(langue)(
+        "Ce fichier est vide : choisissez-en un autre.",
+        "This file is empty: choose another one.",
+      ),
     };
   }
   if (f.size > tailleMax) {
     return {
       ok: false,
-      message: en
-        ? `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`
-        : `Fichier trop volumineux (${formaterTaille(f.size)}) : ${MO_MAX} Mo au plus.`,
+      message: creerTraduire(langue)(
+        `Fichier trop volumineux (${formaterTaille(f.size, langue)}) : ${MO_MAX} Mo au plus.`,
+        `File too large (${formaterTaille(f.size, langue)}): ${MO_MAX} MB at most.`,
+      ),
     };
   }
   const ext = extensionDe(f.name);
@@ -168,9 +174,10 @@ export function controlerFichier(
   if (!ext || !admises.includes(ext)) {
     return {
       ok: false,
-      message: en
-        ? `File type not accepted: choose a ${extensionsLisibles(types, langue)} file.`
-        : `Type de fichier non accepté : choisissez un fichier ${extensionsLisibles(types)}.`,
+      message: creerTraduire(langue)(
+        `Type de fichier non accepté : choisissez un fichier ${extensionsLisibles(types, langue)}.`,
+        `File type not accepted: choose a ${extensionsLisibles(types, langue)} file.`,
+      ),
     };
   }
   return { ok: true };
@@ -194,56 +201,63 @@ export function erreurReprenable(e: unknown): boolean {
   );
 }
 
-/** Message français pour une erreur de téléversement, selon le code de l'API. */
+/** Message pour une erreur de téléversement, selon le code de l'API (français par défaut). */
 export function messageTeleversement(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e, langue);
-  if (langue === "en") {
-    switch (e.code) {
-      case "TYPE_FICHIER_REFUSE":
-        return `The server refused this file: its content does not match an accepted type (${extensionsLisibles(TYPES_FICHIER, langue)}), or it contains active elements. ${e.message}`;
-      case "MULTIPART_ATTENDU":
-        return "Malformed file upload. Reload the page, then choose the file again.";
-      case "FICHIER_TROP_VOLUMINEUX":
-        return `File too large: ${MO_MAX} MB at most. Reduce it (lighter photo, compressed PDF) and try again.`;
-      case "QUOTA_STOCKAGE_ATTEINT":
-        return "The firm's storage space is full: contact a partner to free up space.";
-      case "TELEVERSEMENTS_EN_ATTENTE":
-        return "You have too many uploaded files that are not yet attached. Finish or cancel your pending uploads, then try again.";
-      case "CONTENU_IDENTIQUE":
-        return "This file is identical to the current version of the document: no new version was created.";
-      case "JUSTIFICATIF_PAR_TELEVERSEMENT":
-        return "The supporting document must be uploaded as a file (photo or PDF).";
-      case "RESEAU_INDISPONIBLE":
-      case "DELAI_DEPASSE":
-        return "The upload was interrupted (connection lost or too slow). Your entries are kept: try again when the network is back.";
-      default:
-        if (e.statut === 413) return `File too large: ${MO_MAX} MB at most.`;
-        return messageErreur(e, langue);
-    }
-  }
+  const t = creerTraduire(langue);
   switch (e.code) {
-    case "TYPE_FICHIER_REFUSE":
-      return `Le serveur a refusé ce fichier : son contenu ne correspond pas à un type accepté (${extensionsLisibles()}), ou il contient des éléments actifs. ${e.message}`;
+    case "TYPE_FICHIER_REFUSE": {
+      const extensions = extensionsLisibles(TYPES_FICHIER, langue);
+      return t(
+        `Le serveur a refusé ce fichier : son contenu ne correspond pas à un type accepté (${extensions}), ou il contient des éléments actifs. ${e.message}`,
+        `The server refused this file: its content does not match an accepted type (${extensions}), or it contains active elements. ${e.message}`,
+      );
+    }
     case "MULTIPART_ATTENDU":
-      return "Envoi du fichier mal formé. Rechargez la page puis choisissez à nouveau le fichier.";
+      return t(
+        "Envoi du fichier mal formé. Rechargez la page puis choisissez à nouveau le fichier.",
+        "Malformed file upload. Reload the page, then choose the file again.",
+      );
     case "FICHIER_TROP_VOLUMINEUX":
-      return `Fichier trop volumineux : ${MO_MAX} Mo au plus. Réduisez-le (photo moins lourde, PDF compressé) puis réessayez.`;
+      return t(
+        `Fichier trop volumineux : ${MO_MAX} Mo au plus. Réduisez-le (photo moins lourde, PDF compressé) puis réessayez.`,
+        `File too large: ${MO_MAX} MB at most. Reduce it (lighter photo, compressed PDF) and try again.`,
+      );
     case "QUOTA_STOCKAGE_ATTEINT":
-      return "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.";
+      return t(
+        "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.",
+        "The firm's storage space is full: contact a partner to free up space.",
+      );
     case "TELEVERSEMENTS_EN_ATTENTE":
-      return "Vous avez trop de fichiers envoyés mais pas encore rattachés. Terminez ou annulez vos dépôts en cours, puis réessayez.";
+      return t(
+        "Vous avez trop de fichiers envoyés mais pas encore rattachés. Terminez ou annulez vos dépôts en cours, puis réessayez.",
+        "You have too many uploaded files that are not yet attached. Finish or cancel your pending uploads, then try again.",
+      );
     case "CONTENU_IDENTIQUE":
-      return "Ce fichier est identique à la version courante du document : aucune nouvelle version n'a été créée.";
+      return t(
+        "Ce fichier est identique à la version courante du document : aucune nouvelle version n'a été créée.",
+        "This file is identical to the current version of the document: no new version was created.",
+      );
     case "JUSTIFICATIF_PAR_TELEVERSEMENT":
-      return "Le justificatif doit être téléversé comme un fichier (photo ou PDF).";
+      return t(
+        "Le justificatif doit être téléversé comme un fichier (photo ou PDF).",
+        "The supporting document must be uploaded as a file (photo or PDF).",
+      );
     case "RESEAU_INDISPONIBLE":
     case "DELAI_DEPASSE":
-      return "L'envoi a été interrompu (connexion perdue ou trop lente). Vos saisies sont conservées : réessayez quand le réseau revient.";
+      return t(
+        "L'envoi a été interrompu (connexion perdue ou trop lente). Vos saisies sont conservées : réessayez quand le réseau revient.",
+        "The upload was interrupted (connection lost or too slow). Your entries are kept: try again when the network is back.",
+      );
     default:
       if (e.statut === 413) {
-        return `Fichier trop volumineux : ${MO_MAX} Mo au plus.`;
+        return t(
+          `Fichier trop volumineux : ${MO_MAX} Mo au plus.`,
+          `File too large: ${MO_MAX} MB at most.`,
+        );
       }
-      return messageErreur(e);
+      // Français : langue par défaut de `messageErreur` (celle du navigateur), comme avant.
+      return langue === "fr" ? messageErreur(e) : messageErreur(e, langue);
   }
 }
 

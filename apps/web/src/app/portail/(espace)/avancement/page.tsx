@@ -24,6 +24,7 @@ import {
   type PagePortail,
 } from "../../../../lib/portail";
 import { chargerPortail, obtenirSessionPortail } from "../../../../lib/portail-serveur";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -72,7 +73,7 @@ export default async function AvancementPortail({
         />
       ) : r.donnees.elements.length === 0 ? (
         <EtatVide
-          titre={langue === "en" ? "No progress report yet." : aucunRapportPortail.titre}
+          titre={creerTraduire(langue)(aucunRapportPortail.titre, "No progress report yet.")}
           icone="calendrier"
         >
           <p>
@@ -97,7 +98,7 @@ export default async function AvancementPortail({
                 actions={
                   <BadgeStatut tonalite="neutre" sansIcone>
                     {t(
-                      `Avancement : ${formaterAvancement(l.avancement_pourcentage)}`,
+                      `Avancement : ${formaterAvancement(l.avancement_pourcentage, langue)}`,
                       `Progress: ${formaterAvancement(l.avancement_pourcentage, langue)}`,
                     )}
                   </BadgeStatut>
@@ -105,7 +106,7 @@ export default async function AvancementPortail({
               >
                 <p className="mp-texte-doux">
                   {t(
-                    `${l.mission_intitule} · publié le ${formaterDate(l.valide_le, "Africa/Abidjan")}`,
+                    `${l.mission_intitule} · publié le ${formaterDate(l.valide_le, "Africa/Abidjan", langue)}`,
                     `${l.mission_intitule} · published on ${formaterDate(l.valide_le, "Africa/Abidjan", langue)}`,
                   )}
                 </p>

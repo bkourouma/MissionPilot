@@ -155,7 +155,11 @@ export default async function PagePortefeuilleRedressement({
                   <Link href={hrefRedressement(d.mission.id)}>{d.intitule}</Link>
                 ),
               },
-              { cle: "client", entete: "Client", rendu: (d) => d.client.raison_sociale },
+              {
+                cle: "client",
+                entete: t("Client", "Client"),
+                rendu: (d) => d.client.raison_sociale,
+              },
               {
                 cle: "secteur",
                 entete: t("Secteur", "Sector"),

@@ -14,11 +14,13 @@ import {
   type RedRatioVue,
   type RedSecteur,
   type RedSourceSeuils,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { formaterDate, formaterNombre, VALEUR_ABSENTE } from "./format";
 import { libelleSecteur, libellePoste } from "./redressement-libelles";
 
-const traducteur = (langue: Langue) => (fr: string, en: string) => (langue === "en" ? en : fr);
+const traducteur = (langue: Langue) => creerTraduire(langue);
 
 // --- Ratios -----------------------------------------------------------------------------------------
 
@@ -83,7 +85,7 @@ export const FORMULES_RATIO_EN: Record<RedCleRatio, string> = {
 
 /** Formule d'un ratio dans la langue demandée. */
 export const formuleRatio = (cle: RedCleRatio, langue: Langue = "fr"): string =>
-  (langue === "en" ? FORMULES_RATIO_EN : FORMULES_RATIO)[cle];
+  creerTraduire(langue)(FORMULES_RATIO[cle], FORMULES_RATIO_EN[cle]);
 
 const formatDeuxDecimales = (langue: Langue) =>
   new Intl.NumberFormat(LOCALES_INTL[langue], {
@@ -188,7 +190,7 @@ export function libelleRaisonRatio(
 ): string {
   if (raison === null) return "";
   const libelle =
-    (langue === "en" ? RAISON_RATIO_EN[raison] : RED_RAISON_RATIO_LIBELLES[raison]) ?? raison;
+    creerTraduire(langue)(RED_RAISON_RATIO_LIBELLES[raison], RAISON_RATIO_EN[raison]) ?? raison;
   if (raison === "postes_manquants" && manquants.length > 0) {
     return `${libelle} : ${manquants.map((p) => libellePoste(p, langue)).join(", ")}`;
   }
@@ -208,8 +210,11 @@ export function libelleStatutRatio(
   const t = traducteur(langue);
   if (ratio.statut === "calcule") return formaterValeurRatio(cle, ratio.valeur, langue);
   const statut =
-    (langue === "en" ? STATUT_RATIO_EN[ratio.statut] : RED_STATUT_RATIO_LIBELLES[ratio.statut]) ??
-    ratio.statut;
+    traduireValeurs(
+      langue,
+      RED_STATUT_RATIO_LIBELLES[ratio.statut],
+      STATUT_RATIO_EN[ratio.statut],
+    ) ?? ratio.statut;
   if (ratio.statut === "non_significatif" && ratio.raison === "denominateur_non_positif") {
     return `${statut} : ${t("capitaux propres négatifs ou nuls", "negative or zero equity")}`;
   }
@@ -252,9 +257,13 @@ export function formaterVariationPoints(
 ): string {
   if (typeof pb !== "number" || !Number.isFinite(pb)) return VALEUR_ABSENTE;
   const points = pb / 100;
-  const texte = formaterNombre(points, 2, langue);
-  const unite = Math.abs(points) >= 2 ? "points" : "point";
-  return `${points > 0 ? "+" : ""}${texte} ${unite}`;
+  const v = `${points > 0 ? "+" : ""}${formaterNombre(points, 2, langue)}`;
+  const t = traducteur(langue);
+  // Valeur et unité dans une même phrase, traduite (« puntos ») : singulier français sous 2 points ;
+  // l'anglais garde le singulier pour exactement 1 point.
+  if (Math.abs(points) >= 2) return t(`${v} points`, `${v} points`);
+  if (Math.abs(points) === 1) return t(`${v} point`, `${v} point`);
+  return t(`${v} point`, `${v} points`);
 }
 
 // --- Alerte précoce -------------------------------------------------------------------------------
@@ -273,10 +282,24 @@ export function libelleSourceSeuils(
       "Engine default thresholds (provisional)",
     );
   }
-  const base = (langue === "en" ? SOURCE_SEUILS_EN : RED_SOURCE_SEUILS_LIBELLES)[source];
+  const base = creerTraduire(langue)(RED_SOURCE_SEUILS_LIBELLES[source], SOURCE_SEUILS_EN[source]);
   const sect = secteur ? `, ${t("secteur", "sector")} ${libelleSecteur(secteur, langue)}` : "";
-  const v = version !== null ? `, version ${version}` : "";
+  const v = version !== null ? `, ${t(`version ${version}`, `version ${version}`)}` : "";
   return `${base}${sect}${v}`;
+}
+
+/** « 3 créanciers » / « 1 créancier » (synthèse du dossier) : une phrase par nombre, traduite. */
+export function libelleNombreCreanciers(n: number, langue: Langue = "fr"): string {
+  const t = traducteur(langue);
+  return n > 1 ? t(`${n} créanciers`, `${n} creditors`) : t(`${n} créancier`, `${n} creditor`);
+}
+
+/** « 2 actions en retard » / « 1 action en retard » (synthèse du dossier). */
+export function libelleActionsEnRetard(n: number, langue: Langue = "fr"): string {
+  const t = traducteur(langue);
+  return n > 1
+    ? t(`${n} actions en retard`, `${n} actions overdue`)
+    : t(`${n} action en retard`, `${n} action overdue`);
 }
 
 /** Score sur 100 ou « Données insuffisantes ». */
@@ -353,19 +376,19 @@ export function largeurBarre(pb: number | null | undefined): number {
 
 /** « Écart avec la version validée : 1 ajoutée(s), 0 retirée(s), 2 modifiée(s) ». */
 export function libelleEcartPlan(e: RedEcartPlanVue, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    return `Difference from the approved version: ${e.ajoutees.length} added, ${e.retirees.length} removed, ${e.modifiees.length} edited`;
-  }
-  return `Écart avec la version validée : ${e.ajoutees.length} ajoutée(s), ${e.retirees.length} retirée(s), ${e.modifiees.length} modifiée(s)`;
+  return creerTraduire(langue)(
+    `Écart avec la version validée : ${e.ajoutees.length} ajoutée(s), ${e.retirees.length} retirée(s), ${e.modifiees.length} modifiée(s)`,
+    `Difference from the approved version: ${e.ajoutees.length} added, ${e.retirees.length} removed, ${e.modifiees.length} edited`,
+  );
 }
 
 // --- Trésorerie -----------------------------------------------------------------------------------
 
 /** « 2 nov. 2026 au 8 nov. 2026 » (dates de début et de fin d'une semaine de la fenêtre). */
 export function formaterSemaine(debut: string, fin: string, langue: Langue = "fr"): string {
-  return `${formaterDate(debut, "UTC", langue)} ${langue === "en" ? "to" : "au"} ${formaterDate(fin, "UTC", langue)}`;
+  return `${formaterDate(debut, "UTC", langue)} ${creerTraduire(langue)("au", "to")} ${formaterDate(fin, "UTC", langue)}`;
 }
 
 /** Abréviation d'une semaine : « S4 » (« W4 » en anglais). */
 export const abregerSemaine = (n: number, langue: Langue = "fr") =>
-  `${langue === "en" ? "W" : "S"}${n}`;
+  `${creerTraduire(langue)("S", "W")}${n}`;

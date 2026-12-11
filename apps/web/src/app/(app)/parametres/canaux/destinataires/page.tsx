@@ -222,7 +222,7 @@ export default async function PageDestinatairesCanaux({
                 },
                 {
                   cle: "actions",
-                  entete: "Actions",
+                  entete: t("Actions", "Actions"),
                   rendu: (d) => (
                     <ActionsDestinataireCanal destinataire={d} peutGerer={droits.gerer} />
                   ),

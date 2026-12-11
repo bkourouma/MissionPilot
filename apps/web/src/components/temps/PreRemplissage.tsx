@@ -22,6 +22,7 @@ import {
 } from "../../lib/preremplissage";
 import { libelleJourLong } from "../../lib/semaine";
 import { formaterValeur, type UniteSaisie } from "../../lib/temps";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 const TONALITE: Record<ConfianceProposition, TonaliteStatut> = {
   haute: "succes",
@@ -46,7 +47,6 @@ export interface PreRemplissageProps {
 export function PreRemplissage({ semaine, unite, onAppliquer }: PreRemplissageProps) {
   const t = useT();
   const langue = useLangue();
-  const en = langue === "en";
   const [etat, setEtat] = useState<
     | { phase: "repos" }
     | { phase: "chargement" }
@@ -157,10 +157,16 @@ export function PreRemplissage({ semaine, unite, onAppliquer }: PreRemplissagePr
                         aide={
                           <>
                             <BadgeStatut tonalite={TONALITE[p.confiance]} sansIcone>
-                              {(en ? LIBELLE_CONFIANCE_EN : LIBELLE_CONFIANCE)[p.confiance]}
+                              {creerTraduire(langue)(
+                                LIBELLE_CONFIANCE[p.confiance],
+                                LIBELLE_CONFIANCE_EN[p.confiance],
+                              )}
                             </BadgeStatut>{" "}
-                            {(en ? LIBELLE_SOURCE_EN : LIBELLE_SOURCE)[p.source]}.{" "}
-                            {p.raisons.join(" ")}
+                            {creerTraduire(langue)(
+                              LIBELLE_SOURCE[p.source],
+                              LIBELLE_SOURCE_EN[p.source],
+                            )}
+                            . {p.raisons.join(" ")}
                           </>
                         }
                         checked={retenues.has(cle)}
@@ -176,7 +182,7 @@ export function PreRemplissage({ semaine, unite, onAppliquer }: PreRemplissagePr
                 {`${t("Non proposé : ", "Not suggested: ")}${etat.reponse.ecartees
                   .map(
                     (e) =>
-                      `${libelleJourLong(e.date, langue)} (${(en ? LIBELLE_MOTIF_ECARTE_EN : LIBELLE_MOTIF_ECARTE)[e.motif] ?? e.motif})`,
+                      `${libelleJourLong(e.date, langue)} (${traduireValeurs(langue, LIBELLE_MOTIF_ECARTE, LIBELLE_MOTIF_ECARTE_EN)[e.motif] ?? e.motif})`,
                   )
                   .join(", ")}.`}
               </p>

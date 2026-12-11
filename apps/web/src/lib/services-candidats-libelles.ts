@@ -14,6 +14,7 @@ import {
   type ObjetFinancement,
   type PrixFixe,
   type TypeGuichet,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { DEVISES, VALEUR_ABSENTE, formaterNombre, type Devise } from "./format";
@@ -35,7 +36,7 @@ export const LIBELLES_RUBRIQUES_SERVICES_EN: Readonly<Record<string, string>> = 
 export const libelleMessageCoherence = (message: string, langue: Langue = "fr"): string =>
   remplacerCodesTechniques(
     message,
-    langue === "en" ? LIBELLES_RUBRIQUES_SERVICES_EN : LIBELLES_RUBRIQUES_SERVICES,
+    traduireValeurs(langue, LIBELLES_RUBRIQUES_SERVICES, LIBELLES_RUBRIQUES_SERVICES_EN),
   );
 
 export const MENTION_A_VALIDER = "Contenu à valider par un expert";
@@ -75,9 +76,7 @@ export const optionsDevisesService = (langue: Langue = "fr") =>
     valeur: d,
     libelle:
       d === "XOF"
-        ? langue === "en"
-          ? "XOF (FCFA WAEMU)"
-          : "XOF (FCFA UEMOA)"
+        ? creerTraduire(langue)("XOF (FCFA UEMOA)", "XOF (FCFA WAEMU)")
         : d === "XAF"
           ? "XAF (FCFA CEMAC)"
           : d,
@@ -98,7 +97,7 @@ export const TYPE_GUICHET_LIBELLES_EN: Record<TypeGuichet, string> = {
   autre: "Other",
 };
 export const libelleTypeGuichet = (t: TypeGuichet, langue: Langue = "fr"): string =>
-  (langue === "en" ? TYPE_GUICHET_LIBELLES_EN : TYPE_GUICHET_LIBELLES)[t];
+  creerTraduire(langue)(TYPE_GUICHET_LIBELLES[t], TYPE_GUICHET_LIBELLES_EN[t]);
 export const OPTIONS_TYPES_GUICHET = TYPES_GUICHET.map((t) => ({
   valeur: t,
   libelle: TYPE_GUICHET_LIBELLES[t],
@@ -123,7 +122,7 @@ export const OBJET_LIBELLES_EN: Record<ObjetFinancement, string> = {
   export: "Export",
 };
 export const libelleObjet = (o: ObjetFinancement, langue: Langue = "fr"): string =>
-  (langue === "en" ? OBJET_LIBELLES_EN : OBJET_LIBELLES)[o];
+  creerTraduire(langue)(OBJET_LIBELLES[o], OBJET_LIBELLES_EN[o]);
 export const OPTIONS_OBJETS = OBJETS_FINANCEMENT.map((o) => ({
   valeur: o,
   libelle: OBJET_LIBELLES[o],
@@ -149,7 +148,7 @@ export const STATUT_RAPPROCHEMENT_EN: Record<
   exclu: { libelle: "Excluded", tonalite: "danger" },
 };
 export const statutRapprochement = (s: StatutRapprochement, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_RAPPROCHEMENT_EN : STATUT_RAPPROCHEMENT)[s];
+  traduireValeurs(langue, STATUT_RAPPROCHEMENT, STATUT_RAPPROCHEMENT_EN)[s];
 
 export const VERDICT_LIBELLES: Record<VerdictCritere, string> = {
   ok: "Satisfait",
@@ -164,7 +163,7 @@ export const VERDICT_LIBELLES_EN: Record<VerdictCritere, string> = {
   non_restreint: "No restriction",
 };
 export const libelleVerdict = (v: VerdictCritere, langue: Langue = "fr"): string =>
-  (langue === "en" ? VERDICT_LIBELLES_EN : VERDICT_LIBELLES)[v];
+  creerTraduire(langue)(VERDICT_LIBELLES[v], VERDICT_LIBELLES_EN[v]);
 
 export const CRITERE_LIBELLES: Record<string, string> = {
   actif: "Guichet actif",
@@ -191,7 +190,7 @@ export const CRITERE_LIBELLES_EN: Record<string, string> = {
 };
 
 export const libelleCritere = (c: string, langue: Langue = "fr"): string =>
-  (langue === "en" ? CRITERE_LIBELLES_EN : CRITERE_LIBELLES)[c] ?? c;
+  traduireValeurs(langue, CRITERE_LIBELLES, CRITERE_LIBELLES_EN)[c] ?? c;
 export const libelleStatut = (s: StatutRapprochement, langue: Langue = "fr"): string =>
   statutRapprochement(s, langue).libelle;
 

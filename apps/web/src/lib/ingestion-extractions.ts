@@ -17,6 +17,7 @@ import {
   type StatutExtraction,
   type TypeElementLecture,
   type TypeElementMethode,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { DecisionExtraction } from "./ingestion-api";
@@ -51,7 +52,7 @@ const LIBELLES_ELEMENT_LECTURE_EN: Record<string, string> = {
 };
 
 export function libelleTypeElementLecture(t: string, langue: Langue = "fr"): string {
-  const table = langue === "en" ? LIBELLES_ELEMENT_LECTURE_EN : LIBELLES_ELEMENT_LECTURE;
+  const table = traduireValeurs(langue, LIBELLES_ELEMENT_LECTURE, LIBELLES_ELEMENT_LECTURE_EN);
   return (table as Record<string, string>)[t as TypeElementLecture] ?? t;
 }
 
@@ -123,7 +124,7 @@ export const LIBELLES_FAMILLE_PROPOSITION_EN: Record<FamilleProposition, string>
   rubriques: "Rating criteria",
 };
 export const libelleFamilleProposition = (f: FamilleProposition, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_FAMILLE_PROPOSITION_EN : LIBELLES_FAMILLE_PROPOSITION)[f];
+  creerTraduire(langue)(LIBELLES_FAMILLE_PROPOSITION[f], LIBELLES_FAMILLE_PROPOSITION_EN[f]);
 
 const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
   livrable: "Deliverable",
@@ -136,7 +137,7 @@ const TYPE_ELEMENT_LIBELLES_EN: Record<string, string> = {
 };
 
 export function libelleTypeElementMethode(t: string, langue: Langue = "fr"): string {
-  const table = langue === "en" ? TYPE_ELEMENT_LIBELLES_EN : TYPE_ELEMENT_LIBELLES;
+  const table = traduireValeurs(langue, TYPE_ELEMENT_LIBELLES, TYPE_ELEMENT_LIBELLES_EN);
   return (table as Record<string, string>)[t as TypeElementMethode] ?? t;
 }
 
@@ -332,9 +333,9 @@ const LIBELLES_MOTIF_IGNORE_EN: Record<string, string> = {
 };
 
 export const libelleFamilleApplication = (f: string, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_FAMILLE_APPLICATION_EN : LIBELLES_FAMILLE_APPLICATION)[f] ?? f;
+  traduireValeurs(langue, LIBELLES_FAMILLE_APPLICATION, LIBELLES_FAMILLE_APPLICATION_EN)[f] ?? f;
 export const libelleMotifIgnore = (m: string, langue: Langue = "fr"): string =>
-  (langue === "en" ? LIBELLES_MOTIF_IGNORE_EN : LIBELLES_MOTIF_IGNORE)[m] ??
+  traduireValeurs(langue, LIBELLES_MOTIF_IGNORE, LIBELLES_MOTIF_IGNORE_EN)[m] ??
   creerTraduire(langue)("non appliqué", "not applied");
 
 /** Total d'éléments créés, pour l'annonce du résultat. */

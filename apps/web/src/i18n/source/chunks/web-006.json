@@ -1,0 +1,2563 @@
+{
+  "morceau": 6,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Prix journalier",
+      "en": "Daily rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Version comparée",
+      "en": "Version compared",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Version de départ",
+      "en": "Starting version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Versions de budget",
+      "en": "Budget versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Écart d'honoraires",
+      "en": "Fee variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Écart de jours",
+      "en": "Days variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Écart de jours vendus",
+      "en": "Days sold variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Écart de montant",
+      "en": "Amount variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Écarts ligne à ligne : V{0} → V{1}",
+      "en": "Line-by-line variances: V{0} → V{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Évolution",
+      "en": "Change",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Attestation retirée pour « {0} ».",
+      "en": "Attestation withdrawn for \"{0}\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Attester : {0}",
+      "en": "Attest: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Attester…",
+      "en": "Attest…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Au moins 10 caractères. Le motif est conservé dans l'historique de la mission.",
+      "en": "At least 10 characters. The reason is kept in the engagement history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Check-list vérifiée et enregistrée.",
+      "en": "Checklist verified and saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Clôture impossible",
+      "en": "Close-out failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"
+      ]
+    },
+    {
+      "fr": "Déclaré par vous, daté et conservé dans l'historique de la mission.",
+      "en": "Declared by you, dated and kept in the engagement history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Dérogation accordée pour « {0} ».",
+      "en": "Waiver granted for \"{0}\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Dérogation retirée pour « {0} ».",
+      "en": "Waiver withdrawn for \"{0}\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Déroger : {0}",
+      "en": "Waive: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Déroger…",
+      "en": "Waive…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Motif de la dérogation",
+      "en": "Reason for the waiver",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Motif du retrait",
+      "en": "Reason for the withdrawal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Note d'attestation (facultative)",
+      "en": "Attestation note (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Paramétrer le modèle",
+      "en": "Configure the template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Retirer l'attestation",
+      "en": "Withdraw the attestation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Retirer l'attestation : {0}",
+      "en": "Withdraw the attestation: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Retirer la dérogation : {0}",
+      "en": "Withdraw the waiver: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Retirer la dérogation…",
+      "en": "Withdraw the waiver…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "Retrait…",
+      "en": "Withdrawing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx",
+        "apps/web/src/components/plan/PartagePlan.tsx"
+      ]
+    },
+    {
+      "fr": "Revérifier et enregistrer",
+      "en": "Re-verify and save",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": "« {0} » attestée.",
+      "en": "\"{0}\" attested.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"]
+    },
+    {
+      "fr": " {0} dérogation(s) en vigueur.",
+      "en": " {0} waiver(s) in effect.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": " · vérifié le {0}",
+      "en": " · verified on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Attestée par",
+      "en": "Attested by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Aucun item actif dans le modèle du cabinet : la clôture n'est soumise à aucune vérification.",
+      "en": "No active item in the firm's template: close-out is not subject to any verification.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Aucun item bloquant",
+      "en": "No blocking item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Bloquant",
+      "en": "Blocking",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx",
+        "apps/web/src/components/due-diligence/ControleNote.tsx",
+        "apps/web/src/components/redressement/ClotureControles.tsx"
+      ]
+    },
+    {
+      "fr": "Check-list de clôture",
+      "en": "Close-out checklist",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/app/(app)/parametres/cloture-mission/page.tsx"
+      ]
+    },
+    {
+      "fr": "Clôture bloquée",
+      "en": "Close-out blocked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Clôture de la mission",
+      "en": "Engagement close-out",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dérogation de",
+      "en": "Waiver by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Items de la check-list",
+      "en": "Checklist items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "La check-list de clôture n'a pas pu être chargée.",
+      "en": "The close-out checklist could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "La check-list est conservée à titre de trace ; elle ne peut plus changer.",
+      "en": "The checklist is kept as a record; it can no longer change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Mission clôturée",
+      "en": "Engagement closed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/cloture/page.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Non bloquant",
+      "en": "Non-blocking",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir l'écran concerné",
+      "en": "Open the related screen",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Tous les items actifs sont conformes.",
+      "en": "All active items are compliant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "un membre de l'équipe",
+      "en": "a team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "un responsable",
+      "en": "a manager",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "{0} item(s) bloquant(s) à traiter ou à déroger avant de clôturer.",
+      "en": "{0} blocking item(s) to resolve or waive before closing.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "{0} item(s) non bloquant(s) restent à traiter.",
+      "en": "{0} non-blocking item(s) remain to be addressed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/cloture/page.tsx"]
+    },
+    {
+      "fr": "Débours de la mission",
+      "en": "Engagement expenses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/debours/DeboursMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/debours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Déclarer un débours",
+      "en": "Declare an expense",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/DeboursMission.tsx"]
+    },
+    {
+      "fr": "Mission clôturée : plus de nouveau débours.",
+      "en": "Engagement closed: no new expenses.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/DeboursMission.tsx"]
+    },
+    {
+      "fr": "Nouveau débours",
+      "en": "New expense",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/DeboursMission.tsx"]
+    },
+    {
+      "fr": "Aucun débours en attente de validation.",
+      "en": "No expenses pending approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/page.tsx"]
+    },
+    {
+      "fr": "Aucun débours.",
+      "en": "No expenses.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/page.tsx"]
+    },
+    {
+      "fr": "Les débours n'ont pas pu être chargés.",
+      "en": "Expenses could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/page.tsx"]
+    },
+    {
+      "fr": "Pages des débours",
+      "en": "Expense pages",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/debours/page.tsx",
+        "apps/web/src/app/(app)/temps/debours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Statut des débours affichés",
+      "en": "Status of the expenses shown",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/debours/page.tsx",
+        "apps/web/src/app/(app)/temps/debours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vos débours sur cette mission. Le chef ou le directeur de la mission les valide après soumission.",
+      "en": "Your expenses on this engagement. The engagement manager or director approves them after submission.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/page.tsx"]
+    },
+    {
+      "fr": "Vous validez les débours de cette mission : ouvrez le justificatif joint avant de valider, ou rejetez avec un motif.",
+      "en": "You approve the expenses of this engagement: open the attached receipt before approving, or reject with a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/debours/page.tsx"]
+    },
+    {
+      "fr": "Découpage de la mission",
+      "en": "Engagement work breakdown",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le chef de mission n'a pas encore découpé cette mission.",
+      "en": "The engagement manager has not yet broken down this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"]
+    },
+    {
+      "fr": "Le découpage est vide.",
+      "en": "The work breakdown is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupage.tsx"]
+    },
+    {
+      "fr": "Ajouter la tâche",
+      "en": "Add the task",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une tâche",
+      "en": "Add a task",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une tâche dans {0}",
+      "en": "Add a task in {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"
+      ]
+    },
+    {
+      "fr": "Déplacer",
+      "en": "Move",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Déplacer vers…",
+      "en": "Move to…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Déplacer {0} vers une autre phase",
+      "en": "Move {0} to another phase",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx"]
+    },
+    {
+      "fr": "Lot",
+      "en": "Work package",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx"]
+    },
+    {
+      "fr": "Lot « {0} » déplacé.",
+      "en": "Work package \"{0}\" moved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx"]
+    },
+    {
+      "fr": "Nouvelle tâche dans {0}",
+      "en": "New task in {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"
+      ]
+    },
+    {
+      "fr": "Phase : ",
+      "en": "Phase: ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/lib/decoupage.ts"
+      ]
+    },
+    {
+      "fr": "Supprimer « {0} », ses tâches et leurs budgets ?",
+      "en": "Delete \"{0}\", its tasks and their budgets?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx"]
+    },
+    {
+      "fr": "le lot {0}",
+      "en": "work package {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx"]
+    },
+    {
+      "fr": "Budget : ",
+      "en": "Budget: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx"]
+    },
+    {
+      "fr": "Descendre",
+      "en": "Move down",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/questionnaires/EditeurSection.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Monter",
+      "en": "Move up",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/questionnaires/EditeurSection.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Suppression impossible",
+      "en": "Deletion not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageOutils.tsx"]
+    },
+    {
+      "fr": "Ajouter le lot",
+      "en": "Add the work package",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "Ajouter un lot",
+      "en": "Add a work package",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "Ajouter un lot dans {0}",
+      "en": "Add a work package in {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "Nouveau lot dans {0}",
+      "en": "New work package in {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "Supprimer « {0} », ses lots, ses tâches et leurs budgets ?",
+      "en": "Delete \"{0}\", its work packages, tasks and their budgets?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "la phase {0}",
+      "en": "phase {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx"]
+    },
+    {
+      "fr": "Budget en jours",
+      "en": "Budget in days",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "Budgéter {0} en jours",
+      "en": "Budget {0} in days",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "Déplacer {0} vers une autre phase ou un autre lot",
+      "en": "Move {0} to another phase or work package",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "Supprimer « {0} », son budget et ses dépendances ?",
+      "en": "Delete \"{0}\", its budget and its dependencies?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "Tâche « {0} » déplacée.",
+      "en": "Task \"{0}\" moved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "au plus tôt",
+      "en": "as early as possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "début souhaité le",
+      "en": "preferred start on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "jour(s) ouvré(s)",
+      "en": "working day(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "la tâche {0}",
+      "en": "task {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx"]
+    },
+    {
+      "fr": "Au centième de jour (ex. 2,5). Vide : grade absent.",
+      "en": "To the hundredth of a day (e.g. 2.5). Empty: grade not used.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Aucun grade actif dans le cabinet.",
+      "en": "No active grade in the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Budget en jours de la tâche {0}",
+      "en": "Budget in days for task {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Ce lot correspond à un livrable remis au client.",
+      "en": "This work package corresponds to a deliverable handed to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Choisissez un autre emplacement.",
+      "en": "Choose another location.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Durée (jours ouvrés)",
+      "en": "Duration (working days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Début souhaité",
+      "en": "Preferred start",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Enregistrer le budget",
+      "en": "Save the budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Jours par grade",
+      "en": "Days by grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "L'élément est placé en dernière position de sa nouvelle phase ou de son nouveau lot.",
+      "en": "The item is placed last in its new phase or work package.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Lignes nominatives conservées :",
+      "en": "Named lines kept:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Nouvel emplacement",
+      "en": "New location",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Vide : au plus tôt (début de mission ou après les tâches précédentes).",
+      "en": "Empty: as early as possible (engagement start or after preceding tasks).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "collaborateur",
+      "en": "team member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx"]
+    },
+    {
+      "fr": "Ajouter un jalon",
+      "en": "Add a milestone",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx",
+        "apps/web/src/components/redressement/SuiviCreation.tsx"
+      ]
+    },
+    {
+      "fr": "Atteint",
+      "en": "Reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Aucun jalon défini.",
+      "en": "No milestone defined.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Date prévue",
+      "en": "Planned date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"
+      ]
+    },
+    {
+      "fr": "Date à fixer",
+      "en": "Date to be set",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Marquer atteint",
+      "en": "Mark as reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Marquer le jalon {0} atteint",
+      "en": "Mark milestone {0} as reached",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Marquer le jalon {0} non atteint",
+      "en": "Mark milestone {0} as not reached",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Marquer non atteint",
+      "en": "Mark as not reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Mission entière",
+      "en": "Whole engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Modifier le jalon {0}",
+      "en": "Edit milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Nouveau jalon",
+      "en": "New milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Prévu le",
+      "en": "Planned for",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Supprimer le jalon {0}",
+      "en": "Delete milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "Supprimer le jalon « {0} » ?",
+      "en": "Delete milestone \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"]
+    },
+    {
+      "fr": "À venir",
+      "en": "Upcoming",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/lib/portail-jalons.ts"
+      ]
+    },
+    {
+      "fr": "Jalons",
+      "en": "Milestones",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/components/portail-gestion/Partages.tsx"
+      ]
+    },
+    {
+      "fr": "La synthèse du budget en jours n'a pas pu être chargée.",
+      "en": "The budget-in-days summary could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx"]
+    },
+    {
+      "fr": "Le découpage n'a pas pu être chargé.",
+      "en": "The work breakdown could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx"]
+    },
+    {
+      "fr": "Phases, lots et tâches",
+      "en": "Phases, work packages and tasks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx"]
+    },
+    {
+      "fr": "Réorganisez avec « Monter », « Descendre » et « Déplacer vers… » ; le budget en jours se saisit par tâche et remonte automatiquement aux lots et aux phases.",
+      "en": "Reorder with “Move up”, “Move down” and “Move to…”; the budget in days is entered per task and rolls up automatically to work packages and phases.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/decoupage/page.tsx"]
+    },
+    {
+      "fr": "Choisissez le fichier à déposer.",
+      "en": "Choose the file to upload.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Contenu généré par l'IA, à relire",
+      "en": "AI-generated content, to be reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Document « {0} » déposé.",
+      "en": "Document \"{0}\" uploaded.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Déposer",
+      "en": "Upload",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Déposer la version",
+      "en": "Upload the version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Déposer un document",
+      "en": "Upload a document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"
+      ]
+    },
+    {
+      "fr": "Dépôt impossible",
+      "en": "Upload not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Envoi du fichier…",
+      "en": "Uploading file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Fichier",
+      "en": "File",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx"
+      ]
+    },
+    {
+      "fr": "Le document portera le statut « Brouillon IA » : il devra être relu puis validé par un responsable de la mission avant tout envoi au client.",
+      "en": "The document will carry the “AI draft” status: it must be reviewed and then approved by an engagement lead before anything is sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Le fichier deviendra la version {0} ; les versions précédentes restent consultables.",
+      "en": "The file will become version {0}; previous versions remain viewable.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Même type et même nom qu'un document existant : nouvelle version de celui-ci.",
+      "en": "Same type and name as an existing document: new version of it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Nom du document",
+      "en": "Document name",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de « {0} »",
+      "en": "New version of \"{0}\"",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/app/(app)/notation/banque/nouveau/page.tsx",
+        "apps/web/src/components/portail/salle/DepotPiece.tsx"
+      ]
+    },
+    {
+      "fr": "Réessayer le dépôt",
+      "en": "Retry the upload",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Un document de ce type porte déjà ce nom : le dépôt créera sa version {0}.",
+      "en": "A document of this type already has this name: the upload will create its version {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": "Version {0} de « {1} » déposée.",
+      "en": "Version {0} of \"{1}\" uploaded.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+    },
+    {
+      "fr": " de {0}",
+      "en": " of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "(version {0} de {1})",
+      "en": "(version {0} of {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Aucun document.",
+      "en": "No documents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Aucun fichier rattaché.",
+      "en": "No file attached.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Chargement de l'historique…",
+      "en": "Loading history…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/collaboration/CommentairesElement.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx"
+      ]
+    },
+    {
+      "fr": "Courante",
+      "en": "Current",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Déposer une nouvelle version de {0}",
+      "en": "Upload a new version of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "En cours…",
+      "en": "In progress…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/notifications/Notifications.tsx",
+        "apps/web/src/components/formulaires/BoutonConfirmation.tsx",
+        "apps/web/src/components/kpi/BoutonActionKpi.tsx",
+        "apps/web/src/components/methodes/BoutonAction.tsx",
+        "apps/web/src/components/redressement/BoutonActionRed.tsx",
+        "apps/web/src/components/ui/Bouton.tsx"
+      ]
+    },
+    {
+      "fr": "La lettre de mission est enregistrée automatiquement à la signature.",
+      "en": "The engagement letter is saved automatically when signed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Marquer comme modifié",
+      "en": "Mark as edited",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Marquer {0} comme relu et modifié",
+      "en": "Mark {0} as reviewed and edited",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Mission clôturée : les documents restent consultables, plus aucun dépôt n'est possible.",
+      "en": "Engagement closed: documents remain viewable, no further uploads are possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Propositions, lettre de mission, livrables : chaque nouveau dépôt de même type et de même nom crée une version, sans effacer les précédentes.",
+      "en": "Proposals, engagement letter, deliverables: each new upload of the same type and name creates a version, without erasing the previous ones.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Référence (sans fichier) :",
+      "en": "Reference (no file):",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Statut du contenu (version courante)",
+      "en": "Content status (current version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Valider le contenu de {0}",
+      "en": "Approve the content of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "« {0} » marqué comme modifié.",
+      "en": "\"{0}\" marked as edited.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "« {0} » validé.",
+      "en": "\"{0}\" approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx"]
+    },
+    {
+      "fr": "Documents de la mission",
+      "en": "Engagement documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/page.tsx"]
+    },
+    {
+      "fr": "Ajustements",
+      "en": "Adjustments",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Ajustements de l'expert, du plus récent au plus ancien",
+      "en": "Expert adjustments, from newest to oldest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ajustements tracés",
+      "en": "Traced adjustments",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Après",
+      "en": "After",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/components/kpi/ContributionsArbre.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun ajustement : l'expert n'a encore écarté aucune proposition du moteur ni de la bibliothèque.",
+      "en": "No adjustment: the expert has not yet departed from any engine or library proposal.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun ajustement de ce type.",
+      "en": "No adjustment of this type.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Avant",
+      "en": "Before",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/components/kpi/ContributionsArbre.tsx"
+      ]
+    },
+    {
+      "fr": "Champ",
+      "en": "Field",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Cible",
+      "en": "Target",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/kpi/CarteKpi.tsx",
+        "apps/web/src/components/kpi/FormulaireCible.tsx",
+        "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+        "apps/web/src/components/kpi/HistoriqueCibles.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Filtrer par type de cible",
+      "en": "Filter by target type",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les ajustements n'ont pas pu être chargés.",
+      "en": "The adjustments could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/ajustements/page.tsx"
+      ]
+    },
+    {
+      "fr": ". Retour à la ",
+      "en": ". Back to the ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter un point : {0}",
+      "en": "Add an item: {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une source",
+      "en": "Add a source",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Analyses du dossier",
+      "en": "File analyses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun point dans cette catégorie.",
+      "en": "No item in this category.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Choix de l'analyse",
+      "en": "Choose the analysis",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Comment lire la solidité",
+      "en": "How to read strength",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger ou retirer ce point",
+      "en": "Edit or remove this item",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Couverture du dossier : {0} point(s), dont {1} solide(s), {2} étayé(s) et {3} fragile(s).",
+      "en": "File coverage: {0} item(s), of which {1} strong, {2} supported and {3} weak.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "La solidité d'un point (solide, étayé, fragile) est calculée par le moteur du registre des preuves à partir des sources reliées à l'affirmation ; elle ne se saisit pas. Une source se relie depuis la fiche de l'assertion dans le ",
+      "en": "The strength of an item (strong, supported, weak) is computed by the evidence register engine from the sources linked to the statement; it is not entered. A source is linked from the statement page in the ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les analyses n'ont pas pu être chargées.",
+      "en": "The analyses could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "checklist des risques",
+      "en": "risk checklist",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "registre des preuves",
+      "en": "evidence register",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} contradiction(s) à arbitrer",
+      "en": "{0} contradiction(s) to arbitrate",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} source(s) en faveur, {1} contraire(s)",
+      "en": "{0} source(s) in favor, {1} against",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/analyses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune version enregistrée.",
+      "en": "No version saved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Cadrage courant",
+      "en": "Current scoping",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Cadrage du dossier",
+      "en": "File scoping",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger le cadrage",
+      "en": "Edit the scoping",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx"
+      ]
+    },
+    {
+      "fr": "Date d'opération prévue",
+      "en": "Planned transaction date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx"
+      ]
+    },
+    {
+      "fr": "L'historique n'a pas pu être chargé.",
+      "en": "The history could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx"
+      ]
+    },
+    {
+      "fr": "Listes de choix incomplètes",
+      "en": "Incomplete choice lists",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx"
+      ]
+    },
+    {
+      "fr": "Non précisé",
+      "en": "Not specified",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Non précisée",
+      "en": "Not specified",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Non précisés",
+      "en": "Not specified",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Opération",
+      "en": "Transaction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Périmètre",
+      "en": "Scope",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/dossier/ConsolidationGroupe.tsx"
+      ]
+    },
+    {
+      "fr": "Question d'investissement",
+      "en": "Investment question",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx"
+      ]
+    },
+    {
+      "fr": "Secteur, filière et pays",
+      "en": "Sector, subsector and country",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Une correction crée une nouvelle version, avec son motif ; les versions précédentes restent consultables.",
+      "en": "A correction creates a new version, with its reason; previous versions remain viewable.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "Versions du cadrage, de la plus récente à la plus ancienne",
+      "en": "Scoping versions, from newest to oldest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx"
+      ]
+    },
+    {
+      "fr": "cible",
+      "en": "target",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter une étape",
+      "en": "Add a step",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx",
+        "apps/web/src/components/methodes/AjoutsVersion.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune étape de chaîne de valeur.",
+      "en": "No value chain step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Chaîne de valeur",
+      "en": "Value chain",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Corriger l'étape {0} : {1}",
+      "en": "Edit step {0}: {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Décrivez les étapes de la chaîne, de l'approvisionnement au client final, avec leurs acteurs et leurs parts de coût et de marge.",
+      "en": "Describe the steps of the chain, from supply to the end client, with their actors and their cost and margin shares.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "La chaîne de valeur n'a pas pu être chargée.",
+      "en": "The value chain could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Les étapes apparaîtront ici dès qu'un consultant les aura saisies.",
+      "en": "Steps will appear here as soon as a consultant has entered them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Parts à vérifier",
+      "en": "Shares to check",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Étapes de la chaîne",
+      "en": "Chain steps",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/chaine/page.tsx"]
+    },
+    {
+      "fr": "Document du dossier",
+      "en": "File document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'IA n'a relevé aucun élément exploitable dans ce document.",
+      "en": "The AI found no usable item in this document.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'IA n'est pas disponible",
+      "en": "The AI is not available",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La lecture peut être relancée par un membre autorisé à écrire dans la due diligence et à utiliser l'IA.",
+      "en": "The reading can be restarted by a member allowed to write in due diligence and to use the AI.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le texte du document est lu, mais l'IA n'a pas pu en proposer de lecture. Rien n'a été inventé : relancez la lecture quand l'IA est de nouveau disponible.",
+      "en": "The document text has been read, but the AI could not propose a reading. Nothing was invented: restart the reading when the AI is available again.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Lecture IA (brouillon)",
+      "en": "AI reading (draft)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Relancer la lecture",
+      "en": "Restart the reading",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Tous les documents du dossier",
+      "en": "All file documents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des documents du dossier…",
+      "en": "Loading the file documents…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/loading.tsx"
+      ]
+    },
+    {
+      "fr": "Documents du dossier",
+      "en": "File documents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx"
+      ]
+    },
+    {
+      "fr": "Importer un document",
+      "en": "Import a document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les documents du dossier n'ont pas pu être chargés.",
+      "en": "The file documents could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vous pouvez consulter les documents du dossier ; l'import est réservé aux membres autorisés à écrire dans la due diligence (et impossible une fois la mission clôturée).",
+      "en": "You can view the file documents; import is reserved for members allowed to write in due diligence (and not possible once the engagement is closed).",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune exclusion bloquante",
+      "en": "No blocking exclusion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune revue n'a encore été réalisée pour ce dossier.",
+      "en": "No review has yet been carried out for this file.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune règle n'est touchée ({0} règle(s) vérifiée(s)).",
+      "en": "No rule is hit ({0} rule(s) checked).",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Bloquant : exclusion non levée",
+      "en": "Blocking: exclusion not cleared",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Confirmée lors d'une revue antérieure",
+      "en": "Confirmed in an earlier review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Critères touchés",
+      "en": "Criteria hit",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Environnement et social",
+      "en": "Environmental and social",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Exclusion toujours bloquante",
+      "en": "Exclusion still blocking",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Exclusions antérieures non levées",
+      "en": "Earlier exclusions not cleared",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "La revue environnementale et sociale n'a pas pu être chargée.",
+      "en": "The environmental and social review could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Niveau par thème",
+      "en": "Level by theme",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle revue",
+      "en": "New review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Première revue",
+      "en": "First review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Revue incomplète",
+      "en": "Incomplete review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Règles d'exclusion touchées",
+      "en": "Exclusion rules hit",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Règles touchées",
+      "en": "Rules hit",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Référence : normes de performance de la SFI (cadre public) ; les libellés sont ceux de CabinetPilot et restent à valider par un expert E&S.",
+      "en": "Reference: IFC performance standards (public framework); the labels are CabinetPilot's and remain to be validated by an E&S expert.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sans décision : bloquant",
+      "en": "No decision: blocking",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Synthèse de la dernière revue",
+      "en": "Summary of the latest review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Thèmes à documenter (niveau élevé ou critique, source absente ou fragile) : {0}.",
+      "en": "Themes to document (high or critical level, source missing or weak): {0}.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Un mot-clé correspond aussi à ses dérivés : un faux positif est possible, à trancher par un valideur.",
+      "en": "A keyword also matches its derived forms: a false positive is possible, to be settled by an approver.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Une nouvelle revue dont les activités ne touchent plus la règle ne la lève pas : un valideur autre que l'auteur de la dernière revue doit écarter la règle.",
+      "en": "A new review whose activities no longer hit the rule does not clear it: an approver other than the author of the latest review must dismiss the rule.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vous avez lancé cette revue : une autre personne doit décider.",
+      "en": "You started this review: someone else must decide.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vous avez lancé la dernière revue : une autre personne doit décider.",
+      "en": "You started the latest review: someone else must decide.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "mots trouvés",
+      "en": "words found",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/environnement-social/page.tsx"
+      ]
+    },
+    {
+      "fr": "Assertions liées",
+      "en": "Linked statements",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun verdict n'a encore été proposé.",
+      "en": "No verdict has been proposed yet.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Conflit entre assertions solides",
+      "en": "Conflict between strong statements",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Contre",
+      "en": "Against",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger ou retirer l'hypothèse",
+      "en": "Edit or remove the hypothesis",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Critère de décision",
+      "en": "Decision criterion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx"
+      ]
+    },
+    {
+      "fr": "Des assertions solides soutiennent et contredisent l'hypothèse : l'expert arbitre.",
+      "en": "Strong statements both support and contradict the hypothesis: the expert arbitrates.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Décompte des assertions liées par lecture",
+      "en": "Count of linked statements by reading",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "En attente de validation",
+      "en": "Pending approval",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Historique des verdicts",
+      "en": "Verdict history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Hypothèse",
+      "en": "Hypothesis",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx"
+      ]
+    },
+    {
+      "fr": "Indication du moteur",
+      "en": "Engine indication",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/ArbreHypotheses.tsx",
+        "apps/web/src/components/due-diligence/FormulaireVerdict.tsx"
+      ]
+    },
+    {
+      "fr": "L'historique des verdicts n'a pas pu être chargé.",
+      "en": "The verdict history could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "L'hypothèse n'a pas pu être chargée.",
+      "en": "The hypothesis could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Proposer un verdict",
+      "en": "Propose a verdict",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireVerdict.tsx"
+      ]
+    },
+    {
+      "fr": "Soutiens",
+      "en": "Support",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Toutes les hypothèses",
+      "en": "All hypotheses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Verdict proposé",
+      "en": "Proposed verdict",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireVerdict.tsx"
+      ]
+    },
+    {
+      "fr": "Verdict rejeté : l'état antérieur de l'hypothèse est conservé.",
+      "en": "Verdict rejected: the previous state of the hypothesis is kept.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Verdict validé.",
+      "en": "Verdict approved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Verdicts, du plus récent au plus ancien",
+      "en": "Verdicts, from newest to oldest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "ce verdict",
+      "en": "this verdict",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} assertion(s) citée(s)",
+      "en": "{0} statement(s) cited",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} solide(s), {1} étayé(s), {2} fragile(s)",
+      "en": "{0} strong, {1} supported, {2} weak",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/[hypotheseId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Arbre des hypothèses",
+      "en": "Hypothesis tree",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx",
+        "apps/web/src/components/due-diligence/ArbreHypotheses.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune hypothèse.",
+      "en": "No hypothesis.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Hypothèses du dossier",
+      "en": "File hypotheses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Incohérences dans l'arbre",
+      "en": "Inconsistencies in the tree",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les hypothèses apparaîtront ici dès qu'un consultant les aura posées.",
+      "en": "Hypotheses will appear here as soon as a consultant has set them.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les hypothèses n'ont pas pu être chargées.",
+      "en": "The hypotheses could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle hypothèse",
+      "en": "New hypothesis",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx"
+      ]
+    },
+    {
+      "fr": "Posez les hypothèses à confirmer ou à infirmer : chacune se jugera sur des assertions sourcées.",
+      "en": "Set the hypotheses to confirm or refute: each will be judged on sourced statements.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} hypothèse(s) ont un verdict contradictoire avec leurs sous-hypothèses (parent confirmé avec un enfant infirmé, ou parent infirmé dont tous les enfants sont confirmés). Revoyez-les avant de soumettre la note.",
+      "en": "{0} hypothesis(es) have a verdict that contradicts their sub-hypotheses (confirmed parent with a refuted child, or refuted parent whose children are all confirmed). Review them before submitting the memo.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/hypotheses/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le dossier de due diligence n'a pas pu être chargé.",
+      "en": "The due diligence file could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx"]
+    },
+    {
+      "fr": "Pays non précisé",
+      "en": "Country not specified",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx"]
+    },
+    {
+      "fr": "Secteur non précisé",
+      "en": "Sector not specified",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx"]
+    },
+    {
+      "fr": "Sections du dossier de due diligence",
+      "en": "Due diligence file sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx"]
+    },
+    {
+      "fr": "Tous les dossiers de due diligence",
+      "en": "All due diligence files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du dossier de due diligence…",
+      "en": "Loading the due diligence file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/loading.tsx"]
+    },
+    {
+      "fr": "Aucun dimensionnement par cette méthode.",
+      "en": "No sizing by this method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": "Le dimensionnement n'a pas pu être chargé.",
+      "en": "The sizing could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": "Les montants sont exprimés en {0}. Chaque paramètre cite une preuve de la mission ou un avis d'expert motivé ; le moteur calcule la fourchette, la sensibilité et la couverture des sources.",
+      "en": "Amounts are expressed in {0}. Each parameter cites evidence from the engagement or a reasoned expert opinion; the engine computes the range, the sensitivity and the source coverage.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": "Marché",
+      "en": "Market",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Nouveau dimensionnement",
+      "en": "New sizing",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version de ce dimensionnement",
+      "en": "New version of this sizing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": "Recoupement des deux méthodes",
+      "en": "Cross-check of the two methods",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": "{0} (version {1})",
+      "en": "{0} (version {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/marche/page.tsx"]
+    },
+    {
+      "fr": " (brouillon)",
+      "en": " (draft)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": " (soumise)",
+      "en": " (submitted)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Base figée à la soumission",
+      "en": "Base frozen at submission",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Calculée par les moteurs le {0}; elle ne change plus.",
+      "en": "Computed by the engines on {0}; it no longer changes.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Conditions",
+      "en": "Conditions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx"
+      ]
+    },
+    {
+      "fr": "Contrôle du brouillon",
+      "en": "Draft check",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Contrôle figé à la soumission",
+      "en": "Check frozen at submission",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La note n'a pas pu être chargée.",
+      "en": "The memo could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La version soumise attend la validation d'une autre personne.",
+      "en": "The submitted version is awaiting approval by another person.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le rapport n'est généré qu'à partir d'une version validée par une autre personne que l'auteur. Soumettez la note, puis faites-la valider.",
+      "en": "The report is generated only from a version approved by someone other than the author. Submit the memo, then have it approved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Note au comité",
+      "en": "Committee memo",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Note rejetée : rédigez un nouveau brouillon.",
+      "en": "Memo rejected: write a new draft.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Note validée : le rapport peut être généré.",
+      "en": "Memo approved: the report can be generated.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version (brouillon)",
+      "en": "New version (draft)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rapport",
+      "en": "Report",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx"
+      ]
+    },
+    {
+      "fr": "Recommandation",
+      "en": "Recommendation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/components/connaissances/EfficaciteFormulaires.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx"
+      ]
+    },
+    {
+      "fr": "Sans verdict",
+      "en": "No verdict",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Soumettre pour validation",
+      "en": "Submit for approval",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx"
+      ]
+    },
+    {
+      "fr": "Soumise",
+      "en": "Submitted",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Toutes les notes",
+      "en": "All memos",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Validation",
+      "en": "Approval",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/components/plan/VersionsModele.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Verdicts validés",
+      "en": "Approved verdicts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Version {0} validée",
+      "en": "Version {0} approved",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Versions de la note, de la plus récente à la plus ancienne",
+      "en": "Memo versions, from newest to oldest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vous avez contribué à cette note : une autre personne doit la valider (un associé peut le faire).",
+      "en": "You contributed to this memo: someone else must approve it (a partner can do it).",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "cette version de la note",
+      "en": "this version of the memo",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "rejetée",
+      "en": "rejected",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "validée",
+      "en": "approved",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} risque(s), {1} action(s) du plan, {2} ajustement(s) tracé(s).",
+      "en": "{0} risk(s), {1} plan action(s), {2} adjustment(s) traced.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune note au comité.",
+      "en": "No committee memo.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Les notes apparaîtront ici dès qu'un consultant en aura rédigé une.",
+      "en": "Memos will appear here as soon as a consultant has written one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Les notes n'ont pas pu être chargées.",
+      "en": "The memos could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Notes au comité",
+      "en": "Committee memos",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle note",
+      "en": "New memo",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Rédigez la recommandation et la synthèse : la note est contrôlée par le moteur, soumise, puis validée par une autre personne.",
+      "en": "Write the recommendation and the summary: the memo is checked by the engine, submitted, then approved by another person.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Validée : version {0}",
+      "en": "Approved: version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/page.tsx"]
+    },
+    {
+      "fr": "Aucun dimensionnement de marché n'est enregistré.",
+      "en": "No market sizing is recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Aucun risque n'est enregistré.",
+      "en": "No risk is recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune action n'est planifiée.",
+      "en": "No action is planned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune hypothèse n'est posée.",
+      "en": "No hypothesis has been set.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune note n'est rédigée.",
+      "en": "No memo has been written.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune revue environnementale et sociale n'est réalisée.",
+      "en": "No environmental and social review has been carried out.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/page.tsx"]
+    }
+  ]
+}

@@ -5,6 +5,7 @@
  */
 
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Collaborateur réduit au strict nécessaire pour un choix de personne (aucune donnée financière). */
 export interface Personne {
@@ -52,6 +53,6 @@ export function nomPersonne(
   if (!id) return "—";
   return (
     personnes.find((p) => p.utilisateur_id === id)?.nom ??
-    (langue === "en" ? "Firm user" : "Utilisateur du cabinet")
+    creerTraduire(langue)("Utilisateur du cabinet", "Firm user")
   );
 }

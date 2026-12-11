@@ -17,6 +17,7 @@ import {
   type GrilleNotationDonnees,
   type Langue,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { ErreurApi } from "./api";
 import { formaterNombre } from "./format";
@@ -93,8 +94,8 @@ export const ORIGINES_EN: Record<OrigineGrille, string> = {
 };
 
 export const libelleOrigine = (o: string, langue: Langue = "fr") =>
-  ((langue === "en" ? ORIGINES_EN : ORIGINES) as Record<string, string>)[o] ??
-  (langue === "en" ? "Unknown origin" : "Origine inconnue");
+  (traduireValeurs(langue, ORIGINES, ORIGINES_EN) as Record<string, string>)[o] ??
+  creerTraduire(langue)("Origine inconnue", "Unknown origin");
 
 export const STATUTS_GRILLE: Record<
   StatutVersionGrille,
@@ -113,8 +114,12 @@ export const STATUTS_GRILLE_EN: Record<
 };
 
 export const libelleStatutGrille = (s: string, langue: Langue = "fr") =>
-  ((langue === "en" ? STATUTS_GRILLE_EN : STATUTS_GRILLE) as Record<string, { libelle: string }>)[s]
-    ?.libelle ?? (langue === "en" ? "Unknown status" : "Statut inconnu");
+  (
+    traduireValeurs(langue, STATUTS_GRILLE, STATUTS_GRILLE_EN) as Record<
+      string,
+      { libelle: string }
+    >
+  )[s]?.libelle ?? creerTraduire(langue)("Statut inconnu", "Unknown status");
 
 /** Auteur d'une version : « vous », le nom connu, sinon un libellé neutre. */
 export function nomAuteurGrille(
@@ -249,7 +254,7 @@ export function validerCreationGrille(
   if (code === "") {
     erreurs.code = t("Le code de la grille est obligatoire.", "The framework code is required.");
   } else if (!identifiantGrilleSchema.safeParse(code).success) {
-    erreurs.code = langue === "en" ? MESSAGE_CODE_GRILLE_EN : MESSAGE_CODE_GRILLE;
+    erreurs.code = creerTraduire(langue)(MESSAGE_CODE_GRILLE, MESSAGE_CODE_GRILLE_EN);
   }
   const titre = s.titre.trim();
   if (titre.length > 200) {
@@ -436,7 +441,7 @@ export function messageSousTotal(
     );
   }
   return t(
-    `Sous-total « ${famille} » : ${formaterNombre(total, 2)}.`,
+    `Sous-total « ${famille} » : ${formaterNombre(total, 2, langue)}.`,
     `Subtotal "${famille}": ${formaterNombre(total, 2, langue)}.`,
   );
 }
@@ -455,7 +460,7 @@ export function contenuDepuisEdition(
   langue: Langue = "fr",
 ): Resultat<GrilleNotationDonnees, CleErreurGrille> {
   const t = creerTraduire(langue);
-  const messagePoids = langue === "en" ? MESSAGE_POIDS_EN : MESSAGE_POIDS;
+  const messagePoids = creerTraduire(langue)(MESSAGE_POIDS, MESSAGE_POIDS_EN);
   const erreurs: Record<string, string> = {};
   const titre = e.titre.trim();
   const titreTrop = t(
@@ -488,8 +493,10 @@ export function contenuDepuisEdition(
   const secteurs = e.secteurs.map((s, i) => {
     const code = s.secteur.trim();
     if (!identifiantGrilleSchema.safeParse(code).success) {
-      erreurs[`secteur.${i}.code`] =
-        langue === "en" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR;
+      erreurs[`secteur.${i}.code`] = creerTraduire(langue)(
+        MESSAGE_CODE_SECTEUR,
+        MESSAGE_CODE_SECTEUR_EN,
+      );
     } else if (codes.has(code)) {
       erreurs[`secteur.${i}.code`] = t(
         "Ce code de secteur est déjà utilisé.",
@@ -562,7 +569,7 @@ export function ajouterSecteur(
   if (!identifiantGrilleSchema.safeParse(c).success) {
     return {
       ok: false,
-      erreurs: { code: langue === "en" ? MESSAGE_CODE_SECTEUR_EN : MESSAGE_CODE_SECTEUR },
+      erreurs: { code: creerTraduire(langue)(MESSAGE_CODE_SECTEUR, MESSAGE_CODE_SECTEUR_EN) },
     };
   }
   if (e.secteurs.some((s) => s.secteur === c)) {

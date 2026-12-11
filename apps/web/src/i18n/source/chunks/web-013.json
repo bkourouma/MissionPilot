@@ -1,0 +1,2235 @@
+{
+  "morceau": 13,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Revue à froid",
+      "en": "Cold review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx"
+      ]
+    },
+    {
+      "fr": "Réessayez pour pouvoir ouvrir un suivi.",
+      "en": "Try again to be able to open a follow-up.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Satisfaction des clients",
+      "en": "Client satisfaction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} validation(s)",
+      "en": "{0} approval(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la campagne…",
+      "en": "Loading the campaign…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Ajoutez une action à partir d'un constat ou librement.",
+      "en": "Add an action from a finding or freely.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune action au plan d'amélioration.",
+      "en": "No action in the improvement plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune mission n'a été tirée : la population ne contenait aucune mission clôturée correspondant aux critères.",
+      "en": "No engagement was drawn: the population contained no closed engagement matching the criteria.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Campagne close le {0}.",
+      "en": "Campaign closed on {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Campagne de revue à froid",
+      "en": "Cold review campaign",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Clôture de la campagne",
+      "en": "Campaign close-out",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Directeurs",
+      "en": "Directors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Empreinte de la population",
+      "en": "Population fingerprint",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Exclues du tirage",
+      "en": "Excluded from the draw",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Graine",
+      "en": "Seed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/qualite/FroideVerification.tsx"
+      ]
+    },
+    {
+      "fr": "Incluses dans le tirage",
+      "en": "Included in the draw",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Indicateurs du plan, calculés par le moteur",
+      "en": "Plan indicators, computed by the engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "La campagne n'a pas pu être chargée.",
+      "en": "The campaign could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "La campagne peut être close lorsque toutes les revues sont terminées",
+      "en": "The campaign can be closed once all reviews are completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Missions déjà revues",
+      "en": "Engagements already reviewed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Non listé",
+      "en": "Not listed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Plan d'amélioration",
+      "en": "Improvement plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Population tirable",
+      "en": "Eligible population",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Période de clôture",
+      "en": "Close-out period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Relecteur",
+      "en": "Reviewer",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Score et conclusion",
+      "en": "Score and conclusion",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Stratification",
+      "en": "Stratification",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/qualite/FroideFormulaireTirage.tsx"
+      ]
+    },
+    {
+      "fr": "Tirage de l'échantillon",
+      "en": "Sample draw",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Types de mission",
+      "en": "Engagement types",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/qualite/FroideFormulaireTirage.tsx"
+      ]
+    },
+    {
+      "fr": "du {0} au {1}",
+      "en": "from {0} to {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "en cours ({0} à faire)",
+      "en": "in progress ({0} to do)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "prochaine échéance",
+      "en": "next due date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "revues terminées",
+      "en": "reviews completed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx"
+      ]
+    },
+    {
+      "fr": "réalisation ({0} faite(s) sur {1})",
+      "en": "completion ({0} done out of {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "terminées",
+      "en": "completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "{0} mission(s) clôturée(s)",
+      "en": "{0} closed engagement(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "{0} mission(s) tirée(s) sur {1} demandée(s)",
+      "en": "{0} engagement(s) drawn out of {1} requested",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Échantillon",
+      "en": "Sample",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Échantillon de la campagne",
+      "en": "Campaign sample",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des actions d'amélioration…",
+      "en": "Loading improvement actions…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/loading.tsx"]
+    },
+    {
+      "fr": "Actions d'amélioration",
+      "en": "Improvement actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Aucune action d'amélioration.",
+      "en": "No improvement action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Aucune action ne correspond à ce filtre.",
+      "en": "No action matches this filter.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Aucune autre action.",
+      "en": "No more actions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les actions",
+      "en": "Filter actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Les actions dont vous êtes responsable, issues des constats des revues à froid.",
+      "en": "The actions you are responsible for, arising from cold review findings.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Les actions qui vous seront confiées après une revue à froid apparaîtront ici.",
+      "en": "Actions assigned to you after a cold review will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Mes actions d'amélioration",
+      "en": "My improvement actions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx"
+      ]
+    },
+    {
+      "fr": "Toutes les actions des plans d'amélioration issus des revues à froid.",
+      "en": "All actions of the improvement plans arising from cold reviews.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/actions/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la revue…",
+      "en": "Loading the review…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Campagne",
+      "en": "Campaign",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Constats",
+      "en": "Findings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Dossier de la mission",
+      "en": "Engagement file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Grille de revue (version {0})",
+      "en": "Review grid (version {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le dossier de la mission n'a pas pu être chargé.",
+      "en": "The engagement file could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule",
+      "en": "Read only",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Notez chaque critère de 1 (insuffisant) à 5 (exemplaire), ou déclarez-le sans objet en justifiant. Chaque critère s'enregistre séparément.",
+      "en": "Score each criterion from 1 (insufficient) to 5 (exemplary), or mark it not applicable with a justification. Each criterion is saved separately.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Revue terminée et figée",
+      "en": "Review completed and frozen",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Revue à froid d'une mission",
+      "en": "Cold review of an engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Résultat de la revue",
+      "en": "Review result",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Résultat provisoire",
+      "en": "Provisional result",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Seul le relecteur indépendant affecté à cette revue peut la remplir.",
+      "en": "Only the independent reviewer assigned to this review can fill it in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Synthèse du relecteur",
+      "en": "Reviewer summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Terminer la revue",
+      "en": "Complete the review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx",
+        "apps/web/src/components/qualite/FroideTerminer.tsx"
+      ]
+    },
+    {
+      "fr": "Terminée le {0}. Les notes, les constats et la synthèse ne se modifient plus.",
+      "en": "Completed on {0}. Scores, findings and summary can no longer be edited.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la revue à froid…",
+      "en": "Loading the cold review…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/loading.tsx"]
+    },
+    {
+      "fr": " · terminée le {0}",
+      "en": " · completed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": " · {0} mission(s) tirée(s) sur {1} demandée(s)",
+      "en": " · {0} engagement(s) drawn out of {1} requested",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Aucune autre campagne.",
+      "en": "No more campaigns.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Aucune campagne de revue.",
+      "en": "No review campaign.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Aucune revue ne vous est affectée.",
+      "en": "No review is assigned to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Campagnes de revue",
+      "en": "Review campaigns",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "La liste est partielle : seules les revues les plus récentes sont affichées.",
+      "en": "The list is partial: only the most recent reviews are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Les campagnes n'ont pas pu être chargées.",
+      "en": "The campaigns could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Lorsqu'un associé vous désignera relecteur indépendant d'une mission clôturée, elle apparaîtra ici.",
+      "en": "When a partner appoints you as independent reviewer of a closed engagement, it will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Mes revues",
+      "en": "My reviews",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Réponse indisponible.",
+      "en": "Response unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Tirer un échantillon",
+      "en": "Draw a sample",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx",
+        "apps/web/src/components/qualite/FroideFormulaireTirage.tsx"
+      ]
+    },
+    {
+      "fr": "Tirez un premier échantillon ci-dessus pour ouvrir une campagne.",
+      "en": "Draw a first sample above to open a campaign.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Un échantillon de missions clôturées est relu a posteriori par un relecteur indépendant, qui note huit critères et consigne ses constats ; l'associé en tire un plan d'amélioration.",
+      "en": "A sample of closed engagements is reviewed after the fact by an independent reviewer, who scores eight criteria and records findings; the partner derives an improvement plan from them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Vos revues n'ont pas pu être chargées.",
+      "en": "Your reviews could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "campagne",
+      "en": "campaign",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx",
+        "apps/web/src/components/qualite/FroideListeActions.tsx"
+      ]
+    },
+    {
+      "fr": "critères évalués",
+      "en": "criteria assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": " · note corrigée (saisie n° {0})",
+      "en": " · score corrected (entry no. {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune note recueillie.",
+      "en": "No score collected.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les notes n'ont pas pu être chargées.",
+      "en": "The scores could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "NPS de la mission : {0}",
+      "en": "Engagement NPS: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Notes en vigueur",
+      "en": "Current scores",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Saisir une note",
+      "en": "Enter a score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "Saisissez la note du client à un jalon atteint ou à la clôture.",
+      "en": "Enter the client's score at a milestone reached or at close-out.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Satisfaction du client",
+      "en": "Client satisfaction",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "sur 10",
+      "en": "out of 10",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "{0} détracteur(s)",
+      "en": "{0} detractor(s)",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} note(s)",
+      "en": "{0} score(s)",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} promoteur(s)",
+      "en": "{0} promoter(s)",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement de la satisfaction des clients…",
+      "en": "Loading client satisfaction…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/loading.tsx"]
+    },
+    {
+      "fr": "La synthèse n'a pas pu être chargée.",
+      "en": "The summary could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx",
+        "apps/web/src/app/portail/(espace)/synthese/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le NPS apparaîtra dès la première note saisie sur une mission.",
+      "en": "The NPS will appear as soon as the first score is entered on an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "NPS du cabinet",
+      "en": "Firm NPS",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "Seules les premières missions sont listées.",
+      "en": "Only the first engagements are listed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "Une note de recommandation de 0 à 10 à chaque jalon et à la clôture de la mission.",
+      "en": "A recommendation score from 0 to 10 at each milestone and at engagement close-out.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "{0} passif(s)",
+      "en": "{0} passive(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/satisfaction/page.tsx"]
+    },
+    {
+      "fr": "Aucun modèle du cabinet à copier pour l'instant.",
+      "en": "No firm template to copy for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Choisir un gabarit…",
+      "en": "Choose a template…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Choisir un modèle…",
+      "en": "Choose a template…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Code du modèle",
+      "en": "Template code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Création impossible",
+      "en": "Creation impossible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Créer le modèle",
+      "en": "Create the template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Facultatif : laissé vide, le titre de la source est repris.",
+      "en": "Optional: if left empty, the title of the source is reused.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Gabarit",
+      "en": "Template",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/lib/methodes-apercu.ts"
+      ]
+    },
+    {
+      "fr": "Identifiant stable, unique dans le cabinet : minuscules sans accent, chiffres, « _ », « . » ou « - ».",
+      "en": "Stable identifier, unique within the firm: lowercase letters without accents, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"
+      ]
+    },
+    {
+      "fr": "La version 1 est créée en brouillon et s'ouvre dans l'éditeur : vous la relisez, puis la validez pour pouvoir l'envoyer.",
+      "en": "Version 1 is created as a draft and opens in the editor: you review it, then approve it to be able to send it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Modèle à copier",
+      "en": "Template to copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Point de départ",
+      "en": "Starting point",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Vu par les répondants, ex. « Diagnostic express des achats ».",
+      "en": "Seen by respondents, e.g. \"Quick procurement diagnostic\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "{0} ({1} questions)",
+      "en": "{0} ({1} questions)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx"]
+    },
+    {
+      "fr": "Création de la version impossible",
+      "en": "Version creation impossible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/ActionsModele.tsx"]
+    },
+    {
+      "fr": "Création de la version…",
+      "en": "Creating the version…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/ActionsModele.tsx"]
+    },
+    {
+      "fr": "Créer la version {0}",
+      "en": "Create version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/ActionsModele.tsx"]
+    },
+    {
+      "fr": "Chargement du modèle de questionnaire…",
+      "en": "Loading the questionnaire template…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/loading.tsx"]
+    },
+    {
+      "fr": " la version {0}",
+      "en": " version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun brouillon en cours.",
+      "en": "No draft in progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune version.",
+      "en": "No version.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx"
+      ]
+    },
+    {
+      "fr": "Ce modèle n'a pas encore de version.",
+      "en": "This template has no version yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Consulter",
+      "en": "View",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Consulter la version {0}",
+      "en": "View version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Copier ce modèle",
+      "en": "Copy this template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les versions validées sont figées. Pour faire évoluer le questionnaire, créez la version {0} : elle reprend la dernière version et s'ouvre en brouillon.",
+      "en": "Approved versions are locked. To evolve the questionnaire, create version {0}: it takes over the latest version and opens as a draft.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Modifier la version {0}",
+      "en": "Edit version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Modèle de questionnaire",
+      "en": "Questionnaire template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Tant qu'aucune version n'est validée, ce modèle ne peut pas être envoyé aux répondants d'une mission.",
+      "en": "Until a version is approved, this template cannot be sent to the respondents of an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version de travail",
+      "en": "Working version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version {0} validée, envoyable",
+      "en": "Version {0} approved, can be sent",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Versions du modèle {0}",
+      "en": "Versions of the template {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ce que le questionnaire doit explorer, ex. « Pilotage de la production ».",
+      "en": "What the questionnaire should explore, e.g. \"Production management\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Entre {0} et {1} : l'IA peut en proposer moins.",
+      "en": "Between {0} and {1}: the AI may propose fewer.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Ex. « Diagnostic de compétitivité ».",
+      "en": "E.g. \"Competitiveness diagnostic\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Ex. « Dirigeants de PME agroalimentaires ».",
+      "en": "E.g. \"Executives of agri-food SMEs\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Génération en cours, cela peut prendre un moment…",
+      "en": "Generating, this may take a moment…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Génération impossible",
+      "en": "Generation impossible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "La version 1 est créée en brouillon IA et s'ouvre dans l'éditeur. Les questions sont des propositions : aucun chiffre n'est produit par l'IA.",
+      "en": "Version 1 is created as an AI draft and opens in the editor. The questions are proposals: no figure is produced by the AI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Nombre de questions (au plus)",
+      "en": "Number of questions (at most)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Noms de personnes, d'entreprises ou sigles à ne pas transmettre au fournisseur d'IA : un par ligne. Les e-mails et numéros de téléphone sont masqués automatiquement.",
+      "en": "Names of people, companies or acronyms not to send to the AI provider: one per line. Emails and phone numbers are masked automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Population interrogée",
+      "en": "Surveyed population",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx",
+        "apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"
+      ]
+    },
+    {
+      "fr": "Service du cabinet",
+      "en": "Firm service",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Termes à masquer (facultatif)",
+      "en": "Terms to mask (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"]
+    },
+    {
+      "fr": "Thème",
+      "en": "Topic",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx",
+        "apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"
+      ]
+    },
+    {
+      "fr": "Décrivez le besoin : l'IA propose un brouillon à relire, modifier puis valider avant tout envoi à un client.",
+      "en": "Describe the need: the AI proposes a draft to review, edit and approve before anything is sent to a client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/page.tsx"]
+    },
+    {
+      "fr": "Générer un questionnaire avec l'IA",
+      "en": "Generate a questionnaire with AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/page.tsx"]
+    },
+    {
+      "fr": "L'IA propose, l'expert dispose",
+      "en": "AI proposes, the expert decides",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/generation-ia/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsTeleversement.tsx",
+        "apps/web/src/components/methodes/AmorcageDocuments.tsx"
+      ]
+    },
+    {
+      "fr": "Le brouillon n'est jamais envoyé tel quel : un consultant autre que son auteur doit le relire et le valider. Sans clé ou si l'IA est désactivée par le cabinet, un questionnaire générique construit sur votre thème est proposé à la place.",
+      "en": "The draft is never sent as is: a consultant other than its author must review and approve it. Without a key, or if the AI is disabled by the firm, a generic questionnaire built on your topic is proposed instead.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/generation-ia/page.tsx"]
+    },
+    {
+      "fr": "Chargement des questionnaires…",
+      "en": "Loading questionnaires…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/loading.tsx"]
+    },
+    {
+      "fr": "Choix incomplets",
+      "en": "Incomplete choices",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Les gabarits n'ont pas pu être chargés : {0}",
+      "en": "The templates could not be loaded: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Les modèles du cabinet n'ont pas pu être chargés : {0}",
+      "en": "The firm templates could not be loaded: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Nouveau modèle de questionnaire",
+      "en": "New questionnaire template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Rechargez la page pour réessayer.",
+      "en": "Reload the page to try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Seuls les {0} premiers modèles (par titre) sont proposés à la copie.",
+      "en": "Only the first {0} templates (by title) are offered for copying.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Aucun gabarit disponible.",
+      "en": "No template available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Aucun modèle de questionnaire.",
+      "en": "No questionnaire template.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Copiez un gabarit CabinetPilot ci-dessous, ou créez un modèle vierge.",
+      "en": "Copy a CabinetPilot template below, or create a blank template.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Créer une copie modifiable",
+      "en": "Create an editable copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Créer une copie modifiable de « {0} »",
+      "en": "Create an editable copy of \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Gabarits CabinetPilot",
+      "en": "CabinetPilot templates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Générer avec l'IA",
+      "en": "Generate with AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Les gabarits n'ont pas pu être chargés.",
+      "en": "The templates could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Les modèles de questionnaire n'ont pas pu être chargés.",
+      "en": "The questionnaire templates could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Modèles de questionnaire",
+      "en": "Questionnaire templates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Modèles du cabinet",
+      "en": "Firm templates",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/questionnaires/page.tsx",
+        "apps/web/src/app/(app)/redressement/checklists/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modèles du cabinet, versionnés : une version validée est figée et s'envoie aux répondants du client depuis l'onglet « Questionnaires » d'une mission.",
+      "en": "Firm templates, versioned: an approved version is locked and is sent to the client's respondents from the \"Questionnaires\" tab of an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Pages des modèles de questionnaire",
+      "en": "Questionnaire template pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Points de départ génériques, fondés sur des principes publics : copiés dans le cabinet, ils deviennent des modèles modifiables (version 1 en brouillon), à adapter et à faire valider par vos experts.",
+      "en": "Generic starting points, based on public principles: once copied into the firm, they become editable templates (version 1 as a draft), to adapt and have approved by your experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Un consultant, un chef de mission ou un associé doit d'abord en créer un.",
+      "en": "A consultant, an engagement manager or a partner must create one first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Version validée, envoyable",
+      "en": "Approved version, can be sent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Contenu proposé par l'IA",
+      "en": "Content proposed by the AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"]
+    },
+    {
+      "fr": "Des nombres du questionnaire ne viennent pas d'un moteur de calcul : ils sont à vérifier et à acquitter explicitement avant la validation.",
+      "en": "Some numbers in the questionnaire do not come from a calculation engine: they must be checked and explicitly acknowledged before approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"]
+    },
+    {
+      "fr": "Historique du contenu",
+      "en": "Content history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"]
+    },
+    {
+      "fr": "Service",
+      "en": "Service",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/PanneauIa.tsx"]
+    },
+    {
+      "fr": "Chargement de la version du questionnaire…",
+      "en": "Loading the questionnaire version…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Aller au modèle pour créer une nouvelle version",
+      "en": "Go to the template to create a new version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Brouillon en cours de rédaction : votre rôle permet de le consulter, pas de le modifier.",
+      "en": "Draft being written: your role lets you view it, not edit it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Modèle et versions",
+      "en": "Template and versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version de questionnaire",
+      "en": "Questionnaire version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version validée : elle est figée et peut être envoyée depuis l'onglet « Questionnaires » d'une mission. Pour la faire évoluer, créez une nouvelle version depuis le modèle.",
+      "en": "Approved version: it is locked and can be sent from the \"Questionnaires\" tab of an engagement. To evolve it, create a new version from the template.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des check-lists…",
+      "en": "Loading checklists…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/loading.tsx"]
+    },
+    {
+      "fr": "Aucun modèle de check-list.",
+      "en": "No checklist template.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Check-lists de départ",
+      "en": "Starter checklists",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Check-lists métier",
+      "en": "Business checklists",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Créer un modèle",
+      "en": "Create a template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Le modèle naît en brouillon : il doit être publié, par un autre membre habilité ou un associé, avant d'être activé dans un dossier.",
+      "en": "The template starts as a draft: it must be published, by another authorized member or a partner, before being activated in a file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Les check-lists de départ n'ont pas pu être chargées.",
+      "en": "The starter checklists could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Les check-lists de départ restent disponibles dans les dossiers.",
+      "en": "The starter checklists remain available in the files.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Modèles de check-lists du cabinet pour le diagnostic des dossiers de redressement.",
+      "en": "Firm checklist templates for diagnosing turnaround files.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Secteur {0} · code {1} · à valider par un expert",
+      "en": "Sector {0} · code {1} · pending expert approval",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "{0} item(s)",
+      "en": "{0} item(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/redressement/checklists/page.tsx"]
+    },
+    {
+      "fr": "Chargement des dossiers de redressement…",
+      "en": "Loading turnaround files…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/loading.tsx"]
+    },
+    {
+      "fr": "Aucun dossier de redressement.",
+      "en": "No turnaround file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Aucun dossier ne correspond.",
+      "en": "No file matches.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Dernier niveau d'alerte",
+      "en": "Latest alert level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Dernier voyant d'urgence",
+      "en": "Latest urgency indicator",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Dossiers de redressement",
+      "en": "Turnaround files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les dossiers de redressement",
+      "en": "Filter turnaround files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Indicatif",
+      "en": "Indicative",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+      ]
+    },
+    {
+      "fr": "Modifiez la recherche, le statut ou le secteur pour élargir la liste.",
+      "en": "Change the search, status or sector to widen the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Ouvrez-en un depuis l'onglet « Redressement » d'une mission.",
+      "en": "Open one from the \"Turnaround\" tab of an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Redressement : score d'alerte précoce indicatif, trésorerie à 13 semaines, créanciers et plan d'actions.",
+      "en": "Turnaround: indicative early-warning score, 13-week cash forecast, creditors and action plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Tous les secteurs",
+      "en": "All sectors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx"
+      ]
+    },
+    {
+      "fr": "Voir les missions",
+      "en": "View engagements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/page.tsx"]
+    },
+    {
+      "fr": "Chargement des seuils d'alerte…",
+      "en": "Loading alert thresholds…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/loading.tsx"]
+    },
+    {
+      "fr": "Choisir un secteur",
+      "en": "Choose a sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Critère",
+      "en": "Criterion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/ScoreAlerte.tsx"
+      ]
+    },
+    {
+      "fr": "Le formulaire part de la version en vigueur, ou des valeurs par défaut du moteur.",
+      "en": "The form starts from the version in force, or from the engine default values.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule : la rédaction et la publication des seuils reviennent aux experts du cabinet.",
+      "en": "Read-only: drafting and publishing thresholds is up to the firm's experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Les seuils d'alerte n'ont pas pu être chargés.",
+      "en": "The alert thresholds could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Rédiger un brouillon",
+      "en": "Write a draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Seuil orange",
+      "en": "Orange threshold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Seuil rouge",
+      "en": "Red threshold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Seuils en vigueur par critère",
+      "en": "Thresholds in force by criterion",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Seuils et pondérations du score d'alerte précoce, par secteur d'activité.",
+      "en": "Thresholds and weightings of the early-warning score, by business sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/seuils/page.tsx"]
+    },
+    {
+      "fr": "Aucun dossier.",
+      "en": "No file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Dossiers par page",
+      "en": "Files per page",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les dossiers du tableau de bord",
+      "en": "Filter the dashboard files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Le tableau de bord n'a pas pu être chargé.",
+      "en": "The dashboard could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Synthèse de la page",
+      "en": "Page summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Voir les dossiers",
+      "en": "View files",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Voyants de pilotage des dossiers de redressement que vous pouvez consulter.",
+      "en": "Steering lights of the turnaround files you can view.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"]
+    },
+    {
+      "fr": "Guichets de financement",
+      "en": "Funding sources",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/guichets/page.tsx"]
+    },
+    {
+      "fr": "Les guichets n'ont pas pu être chargés.",
+      "en": "The funding sources could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/guichets/page.tsx"]
+    },
+    {
+      "fr": "Liste gérée par le cabinet, sans source externe : banques, bailleurs, fonds et programmes à rapprocher d'un client.",
+      "en": "List managed by the firm, with no external source: banks, donors, funds and programs to match with a client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/guichets/page.tsx"]
+    },
+    {
+      "fr": "Sections des services candidats",
+      "en": "Candidate services sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des services candidats…",
+      "en": "Loading candidate services…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/loading.tsx"]
+    },
+    {
+      "fr": "Diagnostic flash et business plan bancable : méthodes du standard, prix fixe et création de mission.",
+      "en": "Flash diagnostic and bankable business plan: standard methods, fixed price and engagement creation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/page.tsx"]
+    },
+    {
+      "fr": "Les méthodes, les types de mission et les prix de départ sont à valider par un expert avant tout usage auprès d'un client.",
+      "en": "The methods, engagement types and starting prices must be approved by an expert before any use with a client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/page.tsx"]
+    },
+    {
+      "fr": "Les services candidats n'ont pas pu être chargés.",
+      "en": "The candidate services could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/page.tsx"]
+    },
+    {
+      "fr": "Services candidats",
+      "en": "Candidate services",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/services-candidats/page.tsx"]
+    },
+    {
+      "fr": " · dernière déclaration : {0} (semaine du {1})",
+      "en": " · last declaration: {0} (week of {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": " · jamais déclaré (estimé : budget moins réalisé)",
+      "en": " · never declared (estimated: budget minus actuals)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Aucune valeur modifiée : rien à déclarer.",
+      "en": "No value changed: nothing to declare.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Commencer ma feuille",
+      "en": "Start my timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Commencer ma feuille pré-remplie",
+      "en": "Start my pre-filled timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Création impossible",
+      "en": "Could not create",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/ActionsFeuille.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Déclaration impossible",
+      "en": "Could not declare",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Déclaration…",
+      "en": "Declaring…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Déclarer le reste à faire",
+      "en": "Declare remaining work",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "Reste à faire déclaré : l'atterrissage des missions est mis à jour.",
+      "en": "Remaining work declared: the engagement forecasts are updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/ActionsFeuille.tsx"]
+    },
+    {
+      "fr": "(absence)",
+      "en": "(absence)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Afficher le samedi et le dimanche",
+      "en": "Show Saturday and Sunday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Aucune tâche affectée cette semaine. Ajoutez une activité interne ci-dessous si besoin.",
+      "en": "No task assigned this week. Add an internal activity below if needed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Brouillon non enregistré",
+      "en": "Draft not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Capacité dépassée",
+      "en": "Capacity exceeded",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Choisir une activité…",
+      "en": "Choose an activity…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Des modifications faites hors connexion ont été retrouvées sur cet appareil : elles sont en cours d'envoi.",
+      "en": "Changes made offline were found on this device: they are being sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Des temps sont saisis le week-end.",
+      "en": "Time is entered on the weekend.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Flèches ou Entrée pour passer d'une case à l'autre ; vos modifications s'enregistrent toutes seules.",
+      "en": "Use the arrow keys or Enter to move between cells; your changes save automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Garder la version enregistrée",
+      "en": "Keep the saved version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Garder ma saisie",
+      "en": "Keep my entry",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/components/hors-ligne/DecisionSaisie.tsx"
+      ]
+    },
+    {
+      "fr": "Le brouillon n'a pas pu être enregistré : corrigez la saisie ou attendez le retour du réseau, puis soumettez.",
+      "en": "The draft could not be saved: correct the entry or wait for the network to return, then submit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Les jours avec un cadenas sont clôturés : leur saisie est verrouillée.",
+      "en": "Days with a padlock are closed: entry is locked.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Période clôturée",
+      "en": "Closed period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Réessayer l'envoi",
+      "en": "Retry sending",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie restaurée",
+      "en": "Entry restored",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Saisissez au moins un temps pour pouvoir soumettre la feuille.",
+      "en": "Enter at least one time to be able to submit the timesheet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Semaine :",
+      "en": "Week:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Soumission impossible",
+      "en": "Submission not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Total",
+      "en": "Total",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/components/temps/TableauLignes.tsx"
+      ]
+    },
+    {
+      "fr": "Total du jour",
+      "en": "Daily total",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "Tâche ou activité",
+      "en": "Task or activity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/components/temps/TableauLignes.tsx"
+      ]
+    },
+    {
+      "fr": "période clôturée",
+      "en": "closed period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/GrilleTemps.tsx"]
+    },
+    {
+      "fr": "(activité interne)",
+      "en": "(internal activity)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Chargement des tâches…",
+      "en": "Loading tasks…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Confirmer la validation : {0}",
+      "en": "Confirm the approval: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Correction rejetée.",
+      "en": "Correction rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Correction validée : le réalisé est mis à jour.",
+      "en": "Correction approved: actuals are updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Demande de correction envoyée : un gestionnaire la validera.",
+      "en": "Correction request sent: a manager will approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Demander la correction",
+      "en": "Request the correction",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Demander une correction",
+      "en": "Request a correction",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Expliquez pourquoi ce temps doit changer : le motif est conservé dans l'historique.",
+      "en": "Explain why this time must change: the reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Jour à corriger",
+      "en": "Day to correct",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Les tâches proposées sont celles qui vous étaient affectées cette semaine-là.",
+      "en": "The tasks offered are those assigned to you that week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Rejeter la correction",
+      "en": "Reject the correction",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Rejeter la correction : {0}",
+      "en": "Reject the correction: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Rejeter…",
+      "en": "Reject…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Un jour passé dont le temps est validé ou clôturé.",
+      "en": "A past day whose time is approved or closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Valeur totale du jour pour cette ligne ; 0 pour retirer le temps.",
+      "en": "Total value for the day on this row; 0 to remove the time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Valider cette correction ? Le réalisé du collaborateur sera mis à jour et la décision restera tracée.",
+      "en": "Approve this correction? The employee's actuals will be updated and the decision stays tracked.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Valider la correction : {0}",
+      "en": "Approve the correction: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/Corrections.tsx"]
+    },
+    {
+      "fr": "Aucune demande de correction.",
+      "en": "No correction requests.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Corrections de temps",
+      "en": "Time corrections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Demander une correction de mes temps",
+      "en": "Request a correction of my time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Demandes de correction du cabinet",
+      "en": "Firm correction requests",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Des temps validés ou d'un mois clôturé ne se modifient plus : chaque correction est demandée avec un motif, puis validée par un gestionnaire, et reste tracée.",
+      "en": "Approved time or time in a closed month can no longer be edited: each correction is requested with a reason, then approved by a manager, and stays tracked.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Les corrections n'ont pas pu être chargées.",
+      "en": "Corrections could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Mes demandes de correction",
+      "en": "My correction requests",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Pages des corrections",
+      "en": "Correction pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/corrections/page.tsx"]
+    },
+    {
+      "fr": "Aucune mission ouverte ne vous est accessible : un débours se déclare sur une mission dont vous faites partie.",
+      "en": "No open engagement is available to you: an expense is declared on an engagement you are part of.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/MesDebours.tsx"]
+    },
+    {
+      "fr": "Déclaration impossible pour l'instant",
+      "en": "Declaration not possible for now",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/MesDebours.tsx"]
+    },
+    {
+      "fr": "Mes débours",
+      "en": "My expenses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/debours/MesDebours.tsx",
+        "apps/web/src/app/(app)/temps/debours/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle dépense",
+      "en": "New expense",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/MesDebours.tsx"]
+    },
+    {
+      "fr": "Aucun débours avec ce statut.",
+      "en": "No expenses with this status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Aucun débours déclaré.",
+      "en": "No expenses declared.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Déclarer une dépense",
+      "en": "Declare an expense",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Déclarez vos dépenses de mission, puis soumettez-les : le chef ou le directeur de la mission les valide.",
+      "en": "Declare your engagement expenses, then submit them: the engagement manager or director approves them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Mes débours et notes de frais",
+      "en": "My expenses and expense reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Mes déclarations",
+      "en": "My declarations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Vos débours n'ont pas pu être chargés.",
+      "en": "Your expenses could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Vos dépenses déclarées apparaîtront ici, avec leur statut de validation.",
+      "en": "Your declared expenses will appear here, with their approval status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/debours/page.tsx"]
+    },
+    {
+      "fr": "Aucune feuille attendue sur la période.",
+      "en": "No timesheet expected in the period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Collaborateur",
+      "en": "Employee",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/discipline/page.tsx",
+        "apps/web/src/app/(app)/temps/validation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dans les délais",
+      "en": "On time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Discipline de saisie",
+      "en": "Time entry discipline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/discipline/page.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx"
+      ]
+    },
+    {
+      "fr": "Discipline de saisie par collaborateur",
+      "en": "Time entry discipline by employee",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Ensemble de la période",
+      "en": "Whole period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Feuilles soumises dans les délais (au plus tard le dimanche de la semaine) sur les feuilles attendues, quatre dernières semaines. Votre équipe si vous validez des temps, tout le cabinet pour la direction.",
+      "en": "Timesheets submitted on time (by Sunday of the week at the latest) out of the timesheets expected, last four weeks. Your team if you approve time, the whole firm for management.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "L'indicateur n'a pas pu être calculé.",
+      "en": "The indicator could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Pages de collaborateurs",
+      "en": "Employee pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Rien d'attendu",
+      "en": "Nothing expected",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Semaines",
+      "en": "Weeks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "sur",
+      "en": "of",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/discipline/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx"
+      ]
+    },
+    {
+      "fr": "À soumettre d'ici dimanche",
+      "en": "To submit by Sunday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/discipline/page.tsx"]
+    },
+    {
+      "fr": "Confirmer la validation : {0}",
+      "en": "Confirm approval: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Partie rejetée : le collaborateur est prévenu et peut corriger sa feuille.",
+      "en": "Part rejected: the employee is notified and can correct the timesheet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Partie validée.",
+      "en": "Part approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Précisez quoi corriger : le motif est envoyé au collaborateur.",
+      "en": "Say what to correct: the reason is sent to the employee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Rejeter : {0}",
+      "en": "Reject: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Rejeter cette partie",
+      "en": "Reject this part",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Valider : {0}",
+      "en": "Approve: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "Valider les temps de « {0} » ? Le collaborateur en sera informé.",
+      "en": "Approve the time for \"{0}\"? The employee will be notified.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx"]
+    },
+    {
+      "fr": "C'est votre feuille",
+      "en": "This is your timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Feuille de temps",
+      "en": "Timesheet",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx",
+        "apps/web/src/app/(app)/temps/page.tsx"
+      ]
+    },
+    {
+      "fr": "Feuille de temps à examiner",
+      "en": "Timesheet to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Feuilles à valider",
+      "en": "Timesheets to approve",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx",
+        "apps/web/src/app/(app)/temps/validation/page.tsx"
+      ]
+    },
+    {
+      "fr": "La feuille n'a pas pu être chargée.",
+      "en": "The timesheet could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Sa validation revient à vos chefs de mission : vous ne pouvez pas la valider vous-même.",
+      "en": "Its approval belongs to your engagement managers: you cannot approve it yourself.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Seules les parties que vous pouvez examiner (vos missions) sont affichées.",
+      "en": "Only the parts you can review (your engagements) are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Temps : {0}",
+      "en": "Time: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/feuilles/[id]/page.tsx"]
+    },
+    {
+      "fr": "Sections des temps",
+      "en": "Time sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des temps…",
+      "en": "Loading time entries…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/loading.tsx"]
+    },
+    {
+      "fr": "Aucune affectation à reporter cette semaine : vous partirez d'une feuille vide (activités internes, congés…).",
+      "en": "No assignment to carry over this week: you will start from an empty timesheet (internal activities, leave…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Aucune fiche collaborateur n'est rattachée à votre compte.",
+      "en": "No employee record is linked to your account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Changer de semaine de la feuille",
+      "en": "Change the timesheet week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Combien de jours vous reste-t-il sur chaque tâche ? L'atterrissage de la mission (réalisé + reste à faire) en dépend.",
+      "en": "How many days do you have left on each task? The engagement forecast (actuals + remaining work) depends on it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Décidée le {0}",
+      "en": "Decided on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Feuille rejetée : à corriger puis resoumettre",
+      "en": "Timesheet rejected: correct it, then resubmit",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Feuille soumise",
+      "en": "Timesheet submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Jours clôturés",
+      "en": "Closed days",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "La saisie des temps sera possible quand votre compte sera lié à votre fiche dans le référentiel des collaborateurs.",
+      "en": "Time entry will be possible once your account is linked to your record in the employee directory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    },
+    {
+      "fr": "Pour modifier des temps validés, faites une ",
+      "en": "To change approved time, make a ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/temps/page.tsx"]
+    }
+  ]
+}

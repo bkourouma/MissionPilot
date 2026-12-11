@@ -1,4 +1,9 @@
-import { STATUTS_APPEL_OFFRES, type Langue, type StatutAppelOffres } from "@missionpilot/shared";
+import {
+  STATUTS_APPEL_OFFRES,
+  type Langue,
+  type StatutAppelOffres,
+  creerTraduire,
+} from "@missionpilot/shared";
 import { ErreurApi, messageErreur } from "./api";
 import type { FicheAo } from "./appels-offres-types";
 
@@ -90,9 +95,10 @@ export function messageAo(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en"
-        ? "This tender does not exist or no longer exists."
-        : "Cet appel d'offres n'existe pas ou plus.";
+      return creerTraduire(langue)(
+        "Cet appel d'offres n'existe pas ou plus.",
+        "This tender does not exist or no longer exists.",
+      );
     }
     if (e.statut === 409) return e.message;
   }

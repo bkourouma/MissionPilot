@@ -87,7 +87,7 @@ export function ChoixFichier({
   const aideTexte =
     aide ??
     t(
-      `${extensionsLisibles(types)}, ${Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024))} Mo au plus.`,
+      `${extensionsLisibles(types, langue)}, ${Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024))} Mo au plus.`,
       `${extensionsLisibles(types, langue)}, ${Math.floor(TAILLE_MAX_OCTETS / (1024 * 1024))} MB at most.`,
     );
 

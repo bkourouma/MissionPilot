@@ -3,6 +3,7 @@ import type { Langue } from "@missionpilot/shared";
 import { formaterMontantMineur, type Devise } from "./format";
 import { formaterPoints } from "./plan-modele-format";
 import type { RoiPlan, SerieComparee } from "./plan-modele-types";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 // --- Comparaison ------------------------------------------------------------------------------
 
@@ -136,20 +137,26 @@ function rang(index: string | undefined): number | null {
 
 /** Chemin d'hypothèse du moteur → libellé français (« effectifs[0].tauxChargesSociales »). */
 export function libelleChemin(chemin: string, langue: Langue = "fr"): string {
-  const en = langue === "en";
-  const LIB_HYP = en ? LIBELLES_HYPOTHESES_EN : LIBELLES_HYPOTHESES;
-  const LIB_SOUS = en ? LIBELLES_SOUS_CHAMPS_EN : LIBELLES_SOUS_CHAMPS;
-  const ELEM = en ? ELEMENTS_LISTE_EN : ELEMENTS_LISTE;
-  const motAnnee = en ? "year" : "année";
+  const en = langue !== "fr";
+  const LIB_HYP = traduireValeurs(langue, LIBELLES_HYPOTHESES, LIBELLES_HYPOTHESES_EN);
+  const LIB_SOUS = traduireValeurs(langue, LIBELLES_SOUS_CHAMPS, LIBELLES_SOUS_CHAMPS_EN);
+  const ELEM = traduireValeurs(langue, ELEMENTS_LISTE, ELEMENTS_LISTE_EN);
+  const motAnnee = creerTraduire(langue)("année", "year");
   const segments = chemin.split(".").filter((s) => s !== "");
   if (segments[0] === "ecarts") segments.shift();
   const scenario = segments[0];
   if (scenario === "optimiste" || scenario === "pessimiste") {
     const champ = segments[1] ? (LIB_SOUS[segments[1]] ?? segments[1]) : null;
-    if (en) {
-      return `${scenario === "optimiste" ? "Optimistic" : "Pessimistic"} scenario${champ ? `: ${champ} deviation` : ""}`;
+    // Une phrase entière par cas : un gabarit à ternaire imbriqué n'entre pas au catalogue es / ar.
+    const t = creerTraduire(langue);
+    if (scenario === "optimiste") {
+      return champ
+        ? t(`Scénario optimiste : écart de ${champ}`, `Optimistic scenario: ${champ} deviation`)
+        : t("Scénario optimiste", "Optimistic scenario");
     }
-    return `Scénario ${scenario}${champ ? ` : écart de ${champ}` : ""}`;
+    return champ
+      ? t(`Scénario pessimiste : écart de ${champ}`, `Pessimistic scenario: ${champ} deviation`)
+      : t("Scénario pessimiste", "Pessimistic scenario");
   }
   const premier = SEGMENT.exec(segments[0] ?? "");
   if (!premier || !premier[1] || !LIB_HYP[premier[1]]) return chemin;
@@ -177,7 +184,7 @@ export function traduireMessageMoteur(message: string, langue: Langue = "fr"): s
     const technique = /[A-Z[.]/.test(jeton);
     const libelle = libelleChemin(jeton, langue);
     if (!technique || libelle === jeton) return jeton;
-    return langue === "en" ? `“${libelle}”` : `« ${libelle} »`;
+    return creerTraduire(langue)(`« ${libelle} »`, `“${libelle}”`);
   });
 }
 
@@ -230,18 +237,18 @@ export function lireComparaison(
   const y = lire(a);
   if (x === null || y === null) {
     return {
-      erreur:
-        langue === "en"
-          ? "Enter two version numbers (whole numbers starting at 1)."
-          : "Indiquez deux numéros de version (nombres entiers à partir de 1).",
+      erreur: creerTraduire(langue)(
+        "Indiquez deux numéros de version (nombres entiers à partir de 1).",
+        "Enter two version numbers (whole numbers starting at 1).",
+      ),
     };
   }
   if (x === y) {
     return {
-      erreur:
-        langue === "en"
-          ? "Choose two different versions to compare."
-          : "Choisissez deux versions différentes à comparer.",
+      erreur: creerTraduire(langue)(
+        "Choisissez deux versions différentes à comparer.",
+        "Choose two different versions to compare.",
+      ),
     };
   }
   return { de: x, a: y };
@@ -255,12 +262,12 @@ export function noteTauxRoi(
   langue: Langue = "fr",
 ) {
   const taux = formaterPoints(r.taux_actualisation, langue);
-  if (langue === "en") {
-    return r.source_taux === "modele" && r.modele_version !== null
+  return creerTraduire(langue)(
+    r.source_taux === "modele" && r.modele_version !== null
+      ? `VAN au taux d'actualisation de la version ${r.modele_version} du modèle financier (${taux}) ; flux de l'année 0 (budget) non actualisé.`
+      : `Aucun modèle financier : VAN au taux d'actualisation de départ du moteur (${taux}), à confirmer par un expert ; flux de l'année 0 (budget) non actualisé.`,
+    r.source_taux === "modele" && r.modele_version !== null
       ? `NPV at the discount rate of financial model version ${r.modele_version} (${taux}); year-0 cash flow (budget) is not discounted.`
-      : `No financial model: NPV at the engine's starting discount rate (${taux}), to be confirmed by an expert; year-0 cash flow (budget) is not discounted.`;
-  }
-  return r.source_taux === "modele" && r.modele_version !== null
-    ? `VAN au taux d'actualisation de la version ${r.modele_version} du modèle financier (${taux}) ; flux de l'année 0 (budget) non actualisé.`
-    : `Aucun modèle financier : VAN au taux d'actualisation de départ du moteur (${taux}), à confirmer par un expert ; flux de l'année 0 (budget) non actualisé.`;
+      : `No financial model: NPV at the engine's starting discount rate (${taux}), to be confirmed by an expert; year-0 cash flow (budget) is not discounted.`,
+  );
 }

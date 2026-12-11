@@ -51,7 +51,7 @@ export async function RoiInitiatives({ roi, devise }: { roi: RoiPlan; devise: De
                 <ol className="mp-liste-simple">
                   {i.gains_annuels.map((g, n) => (
                     <li key={n}>
-                      {`${t("Année", "Year")} ${n + 1}${langue === "en" ? ":" : " :"} ${formaterMontantMineur(g, devise, langue)}`}
+                      {`${t("Année", "Year")} ${n + 1}${langue !== "fr" ? ":" : " :"} ${formaterMontantMineur(g, devise, langue)}`}
                     </li>
                   ))}
                 </ol>

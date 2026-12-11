@@ -1,0 +1,2095 @@
+{
+  "morceau": 29,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Saisie par vous",
+      "en": "Entered by you",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Valeur retenue",
+      "en": "Retained value",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Factures émises consultables",
+      "en": "Issued invoices available to view",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-liens.ts"]
+    },
+    {
+      "fr": "Annulée par un avoir",
+      "en": "Cancelled by a credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "Avoir",
+      "en": "Credit note",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "Dates à préciser",
+      "en": "Dates to be confirmed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "factures",
+      "en": "invoices",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "{0} de {1} jour{2}",
+      "en": "{0} by {1} day{2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "À consulter : {0}.",
+      "en": "To review: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "Auteur invalide.",
+      "en": "Invalid author.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez la classe de risque du livrable cible.",
+      "en": "Choose the risk class of the target deliverable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez la fiabilité (A à D).",
+      "en": "Choose the reliability (A to D).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez la preuve à lier.",
+      "en": "Choose the evidence to link.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez le type de rattachement.",
+      "en": "Choose the link target type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez le type de source.",
+      "en": "Choose the source type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez votre décision.",
+      "en": "Choose your decision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Code : minuscules, chiffres, « _ », « . » et « - », 120 caractères au plus.",
+      "en": "Code: lowercase letters, digits, \"_\", \".\" and \"-\", 120 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Expliquez pourquoi vous corrigez cette assertion.",
+      "en": "Explain why you are correcting this assertion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Expliquez pourquoi vous corrigez cette preuve.",
+      "en": "Explain why you are correcting this evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Formulez l'assertion (la conclusion à écrire dans le livrable).",
+      "en": "Write the assertion (the conclusion to put in the deliverable).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Identifiant invalide.",
+      "en": "Invalid ID.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez l'identifiant de l'élément lié, ou choisissez « Aucun ».",
+      "en": "Enter the ID of the linked item, or choose \"None\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez la dimension, l'hypothèse ou le risque concerné.",
+      "en": "Enter the dimension, hypothesis or risk concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez si la preuve va dans le sens de l'assertion ou contre.",
+      "en": "Indicate whether the evidence supports the assertion or goes against it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "L'accord ne s'applique qu'à un extrait nominatif.",
+      "en": "Consent only applies to a named excerpt.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "La date est obligatoire.",
+      "en": "The date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Motivez votre décision : elle est conservée avec votre nom.",
+      "en": "Justify your decision: it is kept with your name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Nommez la dimension (axe d'analyse).",
+      "en": "Name the dimension (analysis axis).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Précisez la source (qui, quoi, où).",
+      "en": "Specify the source (who, what, where).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Rattachement inconnu.",
+      "en": "Unknown link target.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "Un avis d'expert se justifie.",
+      "en": "An expert opinion must be justified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "{0} dimensions au plus.",
+      "en": "{0} dimensions at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/preuves-saisie.ts"]
+    },
+    {
+      "fr": "20 grades au plus.",
+      "en": "20 grades at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Aucun taux à enregistrer.",
+      "en": "No rate to save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Choisissez le type de mission du catalogue.",
+      "en": "Choose the engagement type from the catalog.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Entre 0 et 1000 jours, au centième au plus (ex. 2,25).",
+      "en": "Between 0 and 1000 days, two decimals at most (e.g. 2.25).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Montant entier positif (ex. 350 000).",
+      "en": "Positive whole amount (e.g. 350,000).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Montant positif, deux décimales au plus.",
+      "en": "Positive amount, two decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Choisissez la gravité du constat.",
+      "en": "Choose the severity of the finding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez le responsable de l'action.",
+      "en": "Choose the person responsible for the action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez un axe de stratification connu.",
+      "en": "Choose a known stratification axis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez une note de 1 à 5, ou « sans objet ».",
+      "en": "Choose a score from 1 to 5, or \"not applicable\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Commentez l'abandon : indiquez la raison.",
+      "en": "Comment on the abandonment: give the reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Commentez la clôture : résultat obtenu.",
+      "en": "Comment on the close-out: result achieved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Constat inconnu.",
+      "en": "Unknown finding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Critère inconnu.",
+      "en": "Unknown criterion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Donnez un intitulé à la campagne.",
+      "en": "Give the campaign a title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Donnez un titre à l'action.",
+      "en": "Give the action a title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Décrivez le constat.",
+      "en": "Describe the finding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Graine : lettres, chiffres, « _ » et « - », 64 caractères au plus.",
+      "en": "Seed: letters, digits, \"_\" and \"-\", 64 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez l'échéance de l'action.",
+      "en": "Enter the action's due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez la fin de la période de clôture.",
+      "en": "Enter the end of the close-out period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez le début de la période de clôture.",
+      "en": "Enter the start of the close-out period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Justifiez un critère sans objet.",
+      "en": "Justify a criterion marked not applicable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "L'intitulé ne doit pas dépasser 200 caractères.",
+      "en": "The title must not exceed 200 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "La description ne doit pas dépasser 2000 caractères.",
+      "en": "The description must not exceed 2000 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "La fin de période précède son début.",
+      "en": "The period end is before its start.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "La recommandation ne doit pas dépasser 2000 caractères.",
+      "en": "The recommendation must not exceed 2000 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "La taille est un entier de 1 à {0}.",
+      "en": "The size is an integer from 1 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Le commentaire ne doit pas dépasser 2000 caractères.",
+      "en": "The comment must not exceed 2000 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Responsable inconnu.",
+      "en": "Unknown owner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Rien à modifier : choisissez un nouveau statut, un responsable ou une échéance.",
+      "en": "Nothing to change: choose a new status, an owner or a due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Échéance invalide.",
+      "en": "Invalid due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide-saisie.ts"]
+    },
+    {
+      "fr": "Débours non refacturables",
+      "en": "Non-billable expenses",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide.ts"]
+    },
+    {
+      "fr": "Débours refacturables",
+      "en": "Billable expenses",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide.ts"]
+    },
+    {
+      "fr": "Taux de marge",
+      "en": "Margin rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-froide.ts"]
+    },
+    {
+      "fr": "Aucun élément obligatoire à parcourir",
+      "en": "No mandatory item to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-libelles.ts"]
+    },
+    {
+      "fr": "{0} sur {1} parcourus",
+      "en": "{0} of {1} reviewed",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/qualite-libelles.ts"]
+    },
+    {
+      "fr": "Choisissez la mission du livrable.",
+      "en": "Choose the deliverable's engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Choisissez la nouvelle classe.",
+      "en": "Choose the new class.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Choisissez le jalon.",
+      "en": "Choose the milestone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Choisissez le moment.",
+      "en": "Choose the timing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Choisissez le type de livrable.",
+      "en": "Choose the deliverable type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Choisissez une décision.",
+      "en": "Choose a decision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Classe inconnue.",
+      "en": "Unknown class.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Donnez un nom au livrable.",
+      "en": "Give the deliverable a name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Indiquez pourquoi la classe est relevée.",
+      "en": "Explain why the class is being raised.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "La classe se relève : choisissez une classe supérieure à l'actuelle.",
+      "en": "The class can only be raised: choose a class above the current one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "La note est un entier de 0 à 10.",
+      "en": "The score is an integer from 0 to 10.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Le commentaire ne doit pas dépasser {0} caractères.",
+      "en": "The comment must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Le nom ne doit pas dépasser {0} caractères.",
+      "en": "The name must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Niveau inconnu.",
+      "en": "Unknown level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Saisissez l'identifiant du livrable (UUID affiché par son module).",
+      "en": "Enter the deliverable ID (UUID shown by its module).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Un conflit d'intérêts est détecté : motivez l'acceptation.",
+      "en": "A conflict of interest was detected: give a reason for accepting.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Un motif est obligatoire pour refuser ou accepter sous conditions.",
+      "en": "A reason is required to decline or accept with conditions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Ce dossier ou cette mission est introuvable ou ne vous est plus accessible.",
+      "en": "This file or engagement cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapport-etat-financier.ts"]
+    },
+    {
+      "fr": "Choisissez la mission à laquelle rattacher le rapport.",
+      "en": "Choose the engagement to attach the report to.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapport-etat-financier.ts"]
+    },
+    {
+      "fr": "Demande refusée : la mission choisie n'appartient pas à ce client, ou un paramètre est invalide. Rechargez la page puis réessayez.",
+      "en": "Request refused: the chosen engagement does not belong to this client, or a parameter is invalid. Reload the page and try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapport-etat-financier.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : plus aucun rapport ne peut être généré.",
+      "en": "The engagement is closed: no more reports can be generated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapport-etat-financier.ts", "apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de générer ce rapport pour ce dossier et cette mission.",
+      "en": "Your role does not allow you to generate this report for this file and engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapport-etat-financier.ts"]
+    },
+    {
+      "fr": "Cette mission est introuvable ou ne vous est plus accessible.",
+      "en": "This engagement cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Connexion au serveur interrompue. Vérifiez votre réseau. {0}",
+      "en": "Connection to the server was interrupted. Check your network. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Demande refusée par le serveur (format ou paramètre invalide). Rechargez la page puis réessayez.",
+      "en": "Request refused by the server (invalid format or parameter). Reload the page and try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Délai dépassé : le rendu du rapport a pris trop de temps. Réessayez, ou choisissez Word ou PowerPoint, plus rapides à produire.",
+      "en": "Timed out: rendering the report took too long. Try again, or choose Word or PowerPoint, which are faster to produce.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Génération du rapport PDF en cours. Le rendu peut prendre jusqu'à 30 secondes : ne fermez pas la page.",
+      "en": "Generating the PDF report. Rendering can take up to 30 seconds: do not close the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Génération du rapport {0} en cours : ne fermez pas la page.",
+      "en": "Generating the {0} report: do not close the page.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Génération interrompue avant la réponse du serveur.",
+      "en": "Generation interrupted before the server responded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Génération toujours en cours, merci de patienter.",
+      "en": "Still generating, please wait.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.",
+      "en": "The firm's storage space is full: contact a partner to free up space.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "La génération prend plus de temps que d'habitude : encore quelques instants.",
+      "en": "Generation is taking longer than usual: a few more moments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Le rapport produit dépasse la taille de fichier autorisée. Essayez un autre format, ou contactez un associé.",
+      "en": "The generated report exceeds the allowed file size. Try another format, or contact a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Le rendu PDF est indisponible pour le moment. Choisissez Word ou PowerPoint, ou réessayez plus tard.",
+      "en": "PDF rendering is currently unavailable. Choose Word or PowerPoint, or try again later.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Le serveur met trop de temps à répondre. {0}",
+      "en": "The server is taking too long to respond. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Le serveur n'a pas répondu à temps ou est momentanément indisponible. {0}",
+      "en": "The server did not respond in time or is temporarily unavailable. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Le service de rendu des rapports est momentanément indisponible. Réessayez dans quelques instants.",
+      "en": "The report rendering service is temporarily unavailable. Try again in a few moments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Trop de rapports sont en cours de rendu en ce moment. Réessayez dans quelques instants.",
+      "en": "Too many reports are being rendered right now. Try again in a few moments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de générer de rapport pour cette mission.",
+      "en": "Your role does not allow you to generate a report for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Votre session a expiré. Reconnectez-vous.",
+      "en": "Your session has expired. Sign in again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "synthèse exécutive",
+      "en": "executive summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "version détaillée",
+      "en": "detailed version",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/rapports.ts"]
+    },
+    {
+      "fr": "Leviers",
+      "en": "Levers",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-chemins.ts"]
+    },
+    {
+      "fr": "Ajoutez au moins un item.",
+      "en": "Add at least one item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Ajoutez au moins une cause.",
+      "en": "Add at least one cause.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez une check-list à activer.",
+      "en": "Choose a checklist to activate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Code de 2 à 40 caractères : minuscules, chiffres, tiret ou tiret bas (ex. commerce-2026).",
+      "en": "Code of 2 to 40 characters: lowercase letters, digits, hyphen or underscore (e.g. trade-2026).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Domaine inconnu.",
+      "en": "Unknown domain.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Intitulé trop long (200 caractères au plus).",
+      "en": "Title too long (200 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "L'intitulé est obligatoire.",
+      "en": "The title is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "La description est obligatoire.",
+      "en": "The description is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Motif trop long (500 caractères au plus).",
+      "en": "Reason too long (500 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Niveau de confiance inconnu.",
+      "en": "Unknown confidence level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Réponse inconnue.",
+      "en": "Unknown answer.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Secteur inconnu.",
+      "en": "Unknown sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Un modèle compte {0} items au plus.",
+      "en": "A template has {0} items at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Une cartographie compte {0} causes au plus.",
+      "en": "A mapping has {0} causes at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : le dossier de redressement est en lecture seule.",
+      "en": "The engagement is closed: the turnaround file is read-only.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-droits.ts"]
+    },
+    {
+      "fr": "La saisie est réservée au directeur, au chef de mission et aux membres de l'équipe.",
+      "en": "Data entry is reserved for the engagement director, the engagement manager and team members.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-droits.ts"]
+    },
+    {
+      "fr": "Le dossier est clos : il est en lecture seule.",
+      "en": "The file is closed: it is read-only.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-droits.ts"]
+    },
+    {
+      "fr": "Votre rôle permet de consulter le dossier de redressement, pas de le modifier.",
+      "en": "Your role allows you to view the turnaround file, not to edit it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-droits.ts"]
+    },
+    {
+      "fr": "Choisissez des années ou des semestres.",
+      "en": "Choose years or half-years.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : choisissez plancher ou plafond.",
+      "en": "Covenant {0}: choose floor or ceiling.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : choisissez un ratio de la liste.",
+      "en": "Covenant {0}: choose a ratio from the list.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : choisissez une fréquence de la liste.",
+      "en": "Covenant {0}: choose a frequency from the list.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : le plancher d'un ratio ne dépasse pas son plafond.",
+      "en": "Covenant {0}: a ratio's floor cannot exceed its ceiling.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : le prêteur compte 120 caractères au plus.",
+      "en": "Covenant {0}: the lender is limited to 120 characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Covenant {0} : un même ratio ne porte pas deux fois le même opérateur.",
+      "en": "Covenant {0}: a ratio cannot carry the same operator twice.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Date illisible : saisissez une date entre 2000 et 2100.",
+      "en": "Unreadable date: enter a date between 2000 and 2100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Le besoin de financement de la trésorerie tombe hors de la période du plan.",
+      "en": "The cash financing need falls outside the plan period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : choisissez une nature de ce sens.",
+      "en": "Line {0}: choose a nature for this direction.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : choisissez une période.",
+      "en": "Line {0}: choose a period.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : la période dépasse le nombre de périodes du plan.",
+      "en": "Line {0}: the period exceeds the number of periods in the plan.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : le libellé compte 200 caractères au plus.",
+      "en": "Line {0}: the label is limited to 200 characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : le montant doit être supérieur à zéro (laissez vide pour ne rien prévoir).",
+      "en": "Line {0}: the amount must be greater than zero (leave empty to plan nothing).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : saisissez un montant positif lisible.",
+      "en": "Line {0}: enter a readable positive amount.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre de périodes de 1 à {0}.",
+      "en": "Enter a number of periods from 1 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "Un premier jour de mois est attendu.",
+      "en": "A first day of the month is expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "{0} covenants au plus par version.",
+      "en": "{0} covenants at most per version.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "{0} ligne(s) proposée(s), non enregistrée(s) : relisez-les avant d'enregistrer.",
+      "en": "{0} line(s) proposed, not saved: review them before saving.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "{0} lignes au plus par version.",
+      "en": "{0} lines at most per version.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "{0} échéance(s) antérieure(s) et {1} postérieure(s) au plan ne sont pas reprises.",
+      "en": "{0} due date(s) before and {1} after the plan are not carried over.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
+    },
+    {
+      "fr": "0 : un arriéré déclaré suffit (valeur technique)",
+      "en": "0: a single declared arrear is enough (technical value)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Aucune prévision",
+      "en": "No forecast",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Aucune semaine de tension sur 13 semaines",
+      "en": "No tight week over the 13-week window",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Données insuffisantes",
+      "en": "Insufficient data",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Plus la valeur est basse, plus c'est préoccupant",
+      "en": "The lower the value, the more concerning",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Plus la valeur est haute, plus c'est préoccupant",
+      "en": "The higher the value, the more concerning",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Première semaine de tension : semaine",
+      "en": "First tight week: week",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Seuils par défaut du moteur (provisoires)",
+      "en": "Engine default thresholds (provisional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Signal critique",
+      "en": "Critical signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "capitaux propres négatifs ou nuls",
+      "en": "negative or zero equity",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "jour",
+      "en": "day",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "jours",
+      "en": "days",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "nombre d'incidents",
+      "en": "number of incidents",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "points de pourcentage",
+      "en": "percentage points",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "postes à renseigner",
+      "en": "items to fill in",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "pourcentage",
+      "en": "percentage",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "rapport (1,00 = 100 %)",
+      "en": "ratio (1.00 = 100%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "secteur",
+      "en": "sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "Cinquante codes au plus par poste ({0} saisis).",
+      "en": "Fifty codes at most per item ({0} entered).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Le commentaire compte 2 000 caractères au plus.",
+      "en": "The comment is 2,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Le motif compte 500 caractères au plus.",
+      "en": "The reason is 500 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/redressement-saisie-correspondance.ts",
+        "apps/web/src/lib/redressement-saisie-seuils.ts",
+        "apps/web/src/lib/redressement-saisie-tresorerie.ts"
+      ]
+    },
+    {
+      "fr": "Renseignez au moins un poste : des codes de lignes, ou « Sans objet ».",
+      "en": "Fill in at least one item: line codes, or \"Not applicable\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Répondez à au moins une question pour lancer l'évaluation.",
+      "en": "Answer at least one question to run the assessment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Un code ne contient que des lettres, des chiffres, « . », « _ » ou « - » (40 caractères au plus).",
+      "en": "A code contains only letters, digits, \".\", \"_\" or \"-\" (40 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Un poste sans objet ne porte aucun code.",
+      "en": "A not-applicable item carries no code.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
+      "fr": "Ajoutez au moins une échéance.",
+      "en": "Add at least one installment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Aucun accord en vigueur : enregistrez d'abord un accord.",
+      "en": "No agreement in force: record an agreement first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Aucun accord en vigueur à rompre.",
+      "en": "No agreement in force to break.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Choisissez une échéance de la liste.",
+      "en": "Choose an installment from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "La nature compte 200 caractères au plus.",
+      "en": "The nature is 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "La référence compte 120 caractères au plus.",
+      "en": "The reference is 120 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Le montant doit être supérieur à zéro.",
+      "en": "The amount must be greater than zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Le nom compte 200 caractères au plus.",
+      "en": "The name is 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Les conditions comptent 2 000 caractères au plus.",
+      "en": "The terms are 2,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Nombre d'échéances : entier de 1 à {0}.",
+      "en": "Number of installments: whole number from 1 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Périodicité : entier de 1 à 12 mois.",
+      "en": "Frequency: whole number from 1 to 12 months.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Saisissez le montant principal.",
+      "en": "Enter the principal amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Saisissez le montant.",
+      "en": "Enter the amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du créancier.",
+      "en": "Enter the creditor's name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "{0} échéances au plus.",
+      "en": "{0} installments at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "Échéance {0} : saisissez un montant supérieur à zéro.",
+      "en": "Installment {0}: enter an amount greater than zero.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-creanciers.ts"]
+    },
+    {
+      "fr": "La description compte 2 000 caractères au plus.",
+      "en": "The description is 2,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "Le titre compte 200 caractères au plus.",
+      "en": "The title is 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "Levier inconnu : rechargez la page.",
+      "en": "Unknown lever: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "Renseignez « {0} ».",
+      "en": "Fill in \"{0}\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "Saisissez le titre de l'action.",
+      "en": "Enter the action title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "« {0} » : saisissez un entier entre {1} et {2}.",
+      "en": "\"{0}\": enter a whole number between {1} and {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-plan.ts"]
+    },
+    {
+      "fr": "La somme des poids doit être égale à 100 (actuellement {0}).",
+      "en": "The weights must add up to 100 (currently {0}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-seuils.ts"]
+    },
+    {
+      "fr": "Les trois niveaux sont des entiers de 0 à 100.",
+      "en": "The three levels are whole numbers from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-seuils.ts"]
+    },
+    {
+      "fr": "Part minimale : entier de 0 à 100.",
+      "en": "Minimum share: whole number from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-seuils.ts"]
+    },
+    {
+      "fr": "Poids : entier de 0 à 1 000.",
+      "en": "Weight: whole number from 0 to 1,000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-seuils.ts"]
+    },
+    {
+      "fr": "Valeur illisible.",
+      "en": "Unreadable value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-seuils.ts"]
+    },
+    {
+      "fr": "600 lignes au plus par version.",
+      "en": "600 lines at most per version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "La période est un nombre entier de jours, de 1 à 366.",
+      "en": "The period is a whole number of days, from 1 to 366.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Le commentaire compte 1 000 caractères au plus.",
+      "en": "The comment is 1,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : choisissez une catégorie de ce sens.",
+      "en": "Line {0}: choose a category for this direction.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : choisissez une semaine de 1 à 13.",
+      "en": "Line {0}: choose a week from 1 to 13.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : le libellé compte 200 caractères au plus.",
+      "en": "Line {0}: the label is 200 characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Ligne {0} : le montant doit être supérieur à zéro (laissez vide pour ne rien prévoir).",
+      "en": "Line {0}: the amount must be greater than zero (leave empty to forecast nothing).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Saisissez le solde bancaire initial.",
+      "en": "Enter the opening bank balance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Saisissez un montant.",
+      "en": "Enter an amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "Un lundi est attendu.",
+      "en": "A Monday is expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-tresorerie.ts"]
+    },
+    {
+      "fr": "L'intitulé compte 200 caractères au plus.",
+      "en": "The title is 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie.ts"]
+    },
+    {
+      "fr": "Le motif compte 1 000 caractères au plus.",
+      "en": "The reason is 1,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie.ts"]
+    },
+    {
+      "fr": "Saisissez l'intitulé du dossier.",
+      "en": "Enter the file title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie.ts"]
+    },
+    {
+      "fr": "Un motif d'au moins 10 caractères est exigé pour clore le dossier.",
+      "en": "A reason of at least 10 characters is required to close the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-saisie.ts"]
+    },
+    {
+      "fr": "Au moins un jalon est attendu.",
+      "en": "At least one milestone is expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez le jalon concerné.",
+      "en": "Choose the relevant milestone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Commentaire trop long ({0} caractères au plus).",
+      "en": "Comment too long ({0} characters at most).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez un nombre entier de mois entre 1 et {0}.",
+      "en": "Enter a whole number of months between 1 and {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez une date valide, entre 2000 et 2100.",
+      "en": "Enter a valid date between 2000 and 2100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Les échéances sont strictement croissantes.",
+      "en": "Due dates must be strictly increasing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Libellé trop long ({0} caractères au plus).",
+      "en": "Label too long ({0} characters at most).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Motif trop long ({0} caractères au plus).",
+      "en": "Reason too long ({0} characters at most).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Saisissez au moins un ratio.",
+      "en": "Enter at least one ratio.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Un report s'accompagne d'un motif.",
+      "en": "A postponement requires a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Valeur illisible, trop précise ou hors limites.",
+      "en": "Unreadable value, too precise or out of range.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "{0} jalons au plus.",
+      "en": "{0} milestones at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi-saisie.ts"]
+    },
+    {
+      "fr": "Dans {0}",
+      "en": "In {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi.ts"]
+    },
+    {
+      "fr": "Jalon réalisé",
+      "en": "Milestone completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi.ts"]
+    },
+    {
+      "fr": "{0} de retard",
+      "en": "{0} overdue",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-suivi.ts"]
+    },
+    {
+      "fr": "Échéance atteinte",
+      "en": "Due date reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-suivi.ts"]
+    },
+    {
+      "fr": "Avant le {0}",
+      "en": "Before {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Ce fichier est identique à celui déjà examiné : déposez une version corrigée.",
+      "en": "This file is identical to the one already reviewed: upload a corrected version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Cette pièce n'est plus disponible : rechargez la page.",
+      "en": "This item is no longer available: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Demande close",
+      "en": "Request closed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "L'envoi a été interrompu. Le fichier est gardé sur cette page : réessayez dans un instant.",
+      "en": "The upload was interrupted. The file is kept on this page: try again in a moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Le service reçoit beaucoup de fichiers en ce moment : réessayez dans quelques instants.",
+      "en": "The service is receiving a lot of files right now: try again in a few moments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Tout est fourni",
+      "en": "Everything provided",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Tout est fourni, en cours d'examen",
+      "en": "Everything provided, under review",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "{0} Rechargez la page pour voir l'état à jour.",
+      "en": "{0} Reload the page to see the current status.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "{0} pièce{1} à fournir",
+      "en": "{0} file{1} to provide",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Échéance passée ({0})",
+      "en": "Past due ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
+    },
+    {
+      "fr": "Aucun dirigeant ni contributeur du client n'est actif sur le portail : invitez-en un depuis la fiche du client, puis envoyez.",
+      "en": "No executive or contributor of the client is active on the portal: invite one from the client record, then send.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Ce fichier est identique à la version déjà présente : aucune nouvelle version n'a été créée.",
+      "en": "This file is identical to the existing version: no new version was created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Cette demande a changé d'état (envoyée ou close) : rechargez la page.",
+      "en": "This request changed state (sent or closed): reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Cette pièce a changé d'état entre-temps : rechargez la page.",
+      "en": "This document changed state in the meantime: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Choisissez un modèle ou ajoutez au moins une pièce.",
+      "en": "Choose a template or add at least one document.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "Donnez un titre à la demande.",
+      "en": "Give the request a title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "L'échéance doit être aujourd'hui ou plus tard.",
+      "en": "The due date must be today or later.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "{0} pièces au plus.",
+      "en": "{0} documents at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/salle-mission.ts"]
+    },
+    {
+      "fr": "10 objets de financement valides au plus.",
+      "en": "10 valid financing purposes at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "4 devises valides au plus.",
+      "en": "4 valid currencies at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Adresse http ou https attendue, sans espace (500 caractères au plus).",
+      "en": "An http or https address is expected, without spaces (500 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Choisissez un type de guichet.",
+      "en": "Choose a funding source type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Jusqu'à ",
+      "en": "Up to ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "La devise du montant est obligatoire quand une borne est donnée.",
+      "en": "The amount currency is required when a bound is given.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Le montant minimum ne peut pas dépasser le maximum.",
+      "en": "The minimum amount cannot exceed the maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Le nom ne doit pas contenir de caractère de contrôle.",
+      "en": "The name must not contain control characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Montant entier positif attendu.",
+      "en": "Positive whole amount expected.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/services-candidats-guichets.ts",
+        "apps/web/src/lib/services-candidats-rapprochement.ts"
+      ]
+    },
+    {
+      "fr": "Non borné",
+      "en": "Unbounded",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du guichet.",
+      "en": "Enter the funding source name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "{0} caractères au plus en tout.",
+      "en": "{0} characters at most in total.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "{0} éléments de 80 caractères au plus.",
+      "en": "{0} items of 80 characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "À partir de ",
+      "en": "From ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-guichets.ts"]
+    },
+    {
+      "fr": "Montant trop élevé.",
+      "en": "Amount too high.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-libelles.ts"]
+    },
+    {
+      "fr": "Saisissez un montant entier, sans décimale (ex. 1 500 000), ou laissez vide.",
+      "en": "Enter a whole amount, no decimals (e.g. 1,500,000), or leave empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-libelles.ts"]
+    },
+    {
+      "fr": "Aucune méthode publiée dans le standard pour ce service.",
+      "en": "No method published in the standard for this service.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-mission.ts"]
+    },
+    {
+      "fr": "La méthode du standard est incohérente : corrigez-la avant de créer une mission.",
+      "en": "The standard's method is inconsistent: fix it before creating an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-mission.ts"]
+    },
+    {
+      "fr": "Le type de mission n'est pas activé : activez-le d'abord.",
+      "en": "The engagement type is not enabled: enable it first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-mission.ts"]
+    },
+    {
+      "fr": "50 éléments de 80 caractères au plus.",
+      "en": "50 items of 80 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-rapprochement.ts"]
+    },
+    {
+      "fr": "Choisissez un client ou renseignez au moins un critère.",
+      "en": "Choose a client or fill in at least one criterion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-rapprochement.ts"]
+    },
+    {
+      "fr": "Choisissez un objet dans la liste.",
+      "en": "Choose a purpose from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-rapprochement.ts"]
+    },
+    {
+      "fr": "Précisez la devise du montant.",
+      "en": "Specify the amount currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/services-candidats-rapprochement.ts"]
+    },
+    {
+      "fr": "Associé",
+      "en": "Partner",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Ce document ne peut pas être signé : il doit s'agir d'un PDF de la mission, d'une mission non clôturée.",
+      "en": "This document cannot be signed: it must be a PDF of the engagement, and the engagement must not be closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Chaîne de preuves invalide à la preuve n° {0} : {1}.",
+      "en": "Invalid evidence chain at evidence no. {0}: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Chaîne de preuves vérifiée : aucune preuve n'a été modifiée.",
+      "en": "Evidence chain verified: no evidence has been modified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Chaîne incohérente",
+      "en": "Inconsistent chain",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Choisissez au moins un signataire.",
+      "en": "Choose at least one signatory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Choisissez ce que vous faites signer.",
+      "en": "Choose what you are sending for signature.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Choisissez l'ordre des signatures.",
+      "en": "Choose the signing order.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Choisissez le document PDF à signer.",
+      "en": "Choose the PDF document to sign.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Directeur de la mission",
+      "en": "Engagement director",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de l'annulation.",
+      "en": "Enter the reason for the cancellation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de votre refus.",
+      "en": "Enter the reason for your refusal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "La mission n'est pas partagée avec le client : partagez-la depuis la fiche du client (onglet « Portail client »), puis envoyez la demande.",
+      "en": "The engagement is not shared with the client: share it from the client record (\"Client portal\" tab), then send the request.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Saisissez une durée de validité de {0} à {1} jours.",
+      "en": "Enter a validity period of {0} to {1} days.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Signer exige une double authentification active : activez-la depuis « Sécurité du compte », puis réessayez.",
+      "en": "Signing requires active two-factor authentication: enable it from \"Account security\", then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Une demande compte {0} signataires au plus.",
+      "en": "A request has {0} signatories at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Une demande de signature est déjà ouverte pour ce document. Annulez-la avant d'en créer une autre.",
+      "en": "A signature request is already open for this document. Cancel it before creating another.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "identité reconfirmée",
+      "en": "identity reconfirmed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/signatures.ts"]
+    },
+    {
+      "fr": "Alerte de suivi",
+      "en": "Tracking alert",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Atterrissage supérieur au budget",
+      "en": "Landing above budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Avance au moins au rythme consommé",
+      "en": "Progressing at least at the pace consumed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Avance moins vite que la consommation",
+      "en": "Progressing slower than consumption",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Consommation au-delà du seuil",
+      "en": "Consumption above the threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Élément du découpage",
+      "en": "Work breakdown item",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/suivi.ts"]
+    },
+    {
+      "fr": "Caractère non autorisé.",
+      "en": "Character not allowed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Choisissez la personne assignée.",
+      "en": "Choose the assignee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Donnez un titre à la tâche.",
+      "en": "Give the task a title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Échéance entre les années 2000 et 2100.",
+      "en": "Due date between the years 2000 and 2100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Élément lié invalide.",
+      "en": "Invalid linked item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Choisissez la devise.",
+      "en": "Choose the currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taux-clients.ts"]
+    },
+    {
+      "fr": "Fiche",
+      "en": "Profile",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taux-clients.ts"]
+    },
+    {
+      "fr": "La fin de validité précède son début.",
+      "en": "The validity end date is before its start date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taux-clients.ts"]
+    },
+    {
+      "fr": "Taux journalier positif ou nul.",
+      "en": "Daily rate must be zero or positive.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/taux-clients.ts"]
+    },
+    {
+      "fr": "120 caractères au plus.",
+      "en": "120 characters maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "500 caractères au plus.",
+      "en": "500 characters maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts", "apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Choisissez la tâche ou l'activité.",
+      "en": "Choose the task or activity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Choisissez le contrôle de capacité.",
+      "en": "Choose the capacity check.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Collez le contenu du fichier CSV ou choisissez un fichier.",
+      "en": "Paste the CSV file content or choose a file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "En-tête incomplet : colonne(s) {0} manquante(s).",
+      "en": "Incomplete header: missing column(s) {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux : 500 000 caractères au plus. Découpez-le.",
+      "en": "File too large: 500,000 characters maximum. Split it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Heures en minutes entières, 24 au plus.",
+      "en": "Hours in whole minutes, 24 maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Indiquez le jour à corriger.",
+      "en": "Enter the day to correct.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de la correction.",
+      "en": "Enter the reason for the correction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Jours par pas de 0,5, 3 au plus.",
+      "en": "Days in steps of 0.5, 3 maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Minuscules, chiffres et tiret bas, 40 caractères au plus (ex. formation).",
+      "en": "Lowercase letters, digits and underscores, 40 characters maximum (e.g. training).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Nombre entier entre 1 et 100 (ex. 80).",
+      "en": "Whole number between 1 and 100 (e.g. 80).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé de l'activité.",
+      "en": "Enter the activity label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "Valeur positive ou nulle (0 pour retirer).",
+      "en": "Zero or positive value (0 to remove).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps-admin.ts"]
+    },
+    {
+      "fr": "24 heures au plus par case.",
+      "en": "24 hours maximum per cell.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "3 jours au plus par case.",
+      "en": "3 days maximum per cell.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Activité interne",
+      "en": "Internal activity",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Deux décimales au plus.",
+      "en": "Two decimals maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Heures en minutes entières (ex. 1,5 ou 7,25).",
+      "en": "Hours in whole minutes (e.g. 1.5 or 7.25).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Indiquez le motif.",
+      "en": "Enter the reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Nombre de jours positif (ex. 2,5).",
+      "en": "Positive number of days (e.g. 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Nombre invalide (ex. 0,5).",
+      "en": "Invalid number (e.g. 0.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Par pas de 0,5 jour (0,5 ; 1 ; 1,5…).",
+      "en": "In steps of 0.5 day (0.5, 1, 1.5…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Par pas de 0,5 jour.",
+      "en": "In steps of 0.5 day.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Resoumettre la feuille",
+      "en": "Resubmit the timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Soumettre la feuille",
+      "en": "Submit the timesheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Valeur positive attendue.",
+      "en": "Positive value expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/temps.ts"]
+    },
+    {
+      "fr": "Choisissez la langue de l'enregistrement.",
+      "en": "Choose the recording language.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Cochez la case : la transcription exige le consentement de la personne enregistrée.",
+      "en": "Tick the box: transcription requires the consent of the person recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Fichier audio refusé par le serveur : en mode simulé, seul un enregistrement de test est accepté.",
+      "en": "Audio file rejected by the server: in simulated mode, only a test recording is accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux : {0} Mo au plus.",
+      "en": "File too large: {0} MB at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Indiquez comment le consentement a été recueilli, en 10 caractères au moins (ex. accord oral enregistré le 12/03/2027).",
+      "en": "State how consent was obtained, in at least 10 characters (e.g. oral agreement recorded on 12/03/2027).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Indiquez le motif du rejet.",
+      "en": "Enter the reason for the rejection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "La durée annoncée est de 1 à {0} minutes.",
+      "en": "The stated duration is 1 to {0} minutes.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Le plafond de transcription est atteint (durée, minutes du mois ou transcriptions en attente). Réessayez plus tard.",
+      "en": "The transcription limit has been reached (duration, minutes for the month or pending transcriptions). Try again later.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Le texte a été modifié depuis votre lecture. Rechargez la page pour repartir de la dernière version.",
+      "en": "The text was modified since you read it. Reload the page to start from the latest version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Le texte ne doit pas dépasser {0} caractères.",
+      "en": "The text must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Le texte ne peut pas être vide.",
+      "en": "The text cannot be empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Vous avez corrigé ce texte : une autre personne doit le valider (séparation des tâches).",
+      "en": "You corrected this text: someone else must approve it (separation of duties).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+    }
+  ]
+}

@@ -25,10 +25,11 @@ import {
 } from "../../../lib/collaborateurs";
 import { formaterPourcentage } from "../../../lib/format";
 import { exigerPermission } from "../../../lib/session";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Team members" : "Collaborateurs" };
+  return { title: creerTraduire(langue)("Collaborateurs", "Team members") };
 }
 
 export default async function PageCollaborateurs({
@@ -38,7 +39,7 @@ export default async function PageCollaborateurs({
 }) {
   const { utilisateur } = await exigerPermission("collaborateurs.lire");
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const droits = droitsReferentiel(utilisateur.roles);
   const brut = await searchParams;
   const params = lireParametresListe(brut);

@@ -107,10 +107,10 @@ export default async function PageDetailAssertion({
             {a.rattachement
               ? `${libelleRattachement(a.rattachement.type, langue)} : ${a.rattachement.code} · `
               : ""}
-            {a.livrable ? `${t("Livrable", "Deliverable")} : ${a.livrable} · ` : ""}
+            {a.livrable ? `${t("Livrable", "Deliverable")}${t(" :", ":")} ${a.livrable} · ` : ""}
             {t(
-              `formulée par ${libelleAuteur(a.auteur)}`,
-              `written by ${libelleAuteur(a.auteur, "en")}`,
+              `formulée par ${libelleAuteur(a.auteur, langue)}`,
+              `written by ${libelleAuteur(a.auteur, langue)}`,
             )}
           </p>
           {a.avis_expert ? (
@@ -124,8 +124,8 @@ export default async function PageDetailAssertion({
               {a.avis_expert.signe && a.avis_expert.signe_par ? (
                 <p className="mp-texte-doux mp-texte-petit">
                   {t(
-                    `Signé par ${libelleAuteur(a.avis_expert.signe_par)} le ${formaterDateHeure(a.avis_expert.signe_le)}`,
-                    `Signed by ${libelleAuteur(a.avis_expert.signe_par, "en")} on ${formaterDateHeure(a.avis_expert.signe_le, undefined, "en")}`,
+                    `Signé par ${libelleAuteur(a.avis_expert.signe_par, langue)} le ${formaterDateHeure(a.avis_expert.signe_le, undefined, langue)}`,
+                    `Signed by ${libelleAuteur(a.avis_expert.signe_par, langue)} on ${formaterDateHeure(a.avis_expert.signe_le, undefined, langue)}`,
                   )}
                 </p>
               ) : (

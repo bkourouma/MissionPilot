@@ -22,6 +22,7 @@ import type {
 import { formaterDate, formaterNombre } from "./format";
 import type { Reponses, ValeurReponse } from "./portail-questionnaires";
 import { lireNombre } from "./saisie";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Valeur d'un champ tel qu'il est saisi : niveau ou code choisi (ou `null`), cases cochées,
@@ -124,20 +125,24 @@ function bornesNombre(
   unite?: string,
   langue: Langue = "fr",
 ): string {
+  const t = creerTraduire(langue);
   const u = unite ? `${NBSP}${unite}` : "";
-  if (langue === "en") {
-    if (min !== undefined && max !== undefined) {
-      return `The value must be between ${formaterNombre(min, 4, langue)} and ${formaterNombre(max, 4, langue)}${u}.`;
-    }
-    if (min !== undefined)
-      return `The value must be at least ${formaterNombre(min, 4, langue)}${u}.`;
-    return `The value must be at most ${formaterNombre(max, 4, langue)}${u}.`;
-  }
   if (min !== undefined && max !== undefined) {
-    return `La valeur doit être comprise entre ${formaterNombre(min, 4)} et ${formaterNombre(max, 4)}${u}.`;
+    return t(
+      `La valeur doit être comprise entre ${formaterNombre(min, 4, langue)} et ${formaterNombre(max, 4, langue)}${u}.`,
+      `The value must be between ${formaterNombre(min, 4, langue)} and ${formaterNombre(max, 4, langue)}${u}.`,
+    );
   }
-  if (min !== undefined) return `La valeur doit être d'au moins ${formaterNombre(min, 4)}${u}.`;
-  return `La valeur doit être d'au plus ${formaterNombre(max, 4)}${u}.`;
+  if (min !== undefined) {
+    return t(
+      `La valeur doit être d'au moins ${formaterNombre(min, 4, langue)}${u}.`,
+      `The value must be at least ${formaterNombre(min, 4, langue)}${u}.`,
+    );
+  }
+  return t(
+    `La valeur doit être d'au plus ${formaterNombre(max, 4, langue)}${u}.`,
+    `The value must be at most ${formaterNombre(max, 4, langue)}${u}.`,
+  );
 }
 
 function bornesDate(
@@ -145,18 +150,23 @@ function bornesDate(
   max: string | undefined,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (min && max) {
-      return `The date must be between ${formaterDate(min, undefined, langue)} and ${formaterDate(max, undefined, langue)}.`;
-    }
-    if (min) return `The date must be ${formaterDate(min, undefined, langue)} or later.`;
-    return `The date must be ${formaterDate(max, undefined, langue)} or earlier.`;
-  }
+  const t = creerTraduire(langue);
   if (min && max) {
-    return `La date doit être comprise entre le ${formaterDate(min)} et le ${formaterDate(max)}.`;
+    return t(
+      `La date doit être comprise entre le ${formaterDate(min, undefined, langue)} et le ${formaterDate(max, undefined, langue)}.`,
+      `The date must be between ${formaterDate(min, undefined, langue)} and ${formaterDate(max, undefined, langue)}.`,
+    );
   }
-  if (min) return `La date doit être le ${formaterDate(min)} ou après.`;
-  return `La date doit être le ${formaterDate(max)} ou avant.`;
+  if (min) {
+    return t(
+      `La date doit être le ${formaterDate(min, undefined, langue)} ou après.`,
+      `The date must be ${formaterDate(min, undefined, langue)} or later.`,
+    );
+  }
+  return t(
+    `La date doit être le ${formaterDate(max, undefined, langue)} ou avant.`,
+    `The date must be ${formaterDate(max, undefined, langue)} or earlier.`,
+  );
 }
 
 function lireChoixMultiple(
@@ -164,27 +174,31 @@ function lireChoixMultiple(
   s: ValeurSaisie,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
   if (!Array.isArray(s)) {
     return s === null || s === undefined
       ? vide
-      : refus(en ? "Select your choices." : "Cochez vos choix.");
+      : refus(creerTraduire(langue)("Cochez vos choix.", "Select your choices."));
   }
   const codes = new Set(s);
   if (codes.size === 0) return vide;
   if ([...codes].some((c) => !q.options.some((o) => o.code === c))) {
     return refus(
-      en
-        ? "A choice is no longer offered: uncheck it."
-        : "Un choix n'est plus proposé : décochez-le.",
+      creerTraduire(langue)(
+        "Un choix n'est plus proposé : décochez-le.",
+        "A choice is no longer offered: uncheck it.",
+      ),
     );
   }
   const min = q.minSelections ?? 1;
   const max = q.maxSelections ?? q.options.length;
   if (codes.size < min)
-    return refus(en ? `Select at least ${min} choices.` : `Cochez au moins ${min} choix.`);
+    return refus(
+      creerTraduire(langue)(`Cochez au moins ${min} choix.`, `Select at least ${min} choices.`),
+    );
   if (codes.size > max)
-    return refus(en ? `Select at most ${max} choices.` : `Cochez au plus ${max} choix.`);
+    return refus(
+      creerTraduire(langue)(`Cochez au plus ${max} choix.`, `Select at most ${max} choices.`),
+    );
   return { ok: true, valeur: q.options.filter((o) => codes.has(o.code)).map((o) => o.code) };
 }
 
@@ -193,23 +207,26 @@ function lireNumerique(
   s: ValeurSaisie,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
   const n = typeof s === "number" ? s : typeof s === "string" ? lireNombre(s) : null;
   if (n === null) return vide;
   if (!Number.isFinite(n)) {
     return refus(
-      en
-        ? q.entier
-          ? "Enter a whole number, for example 12."
-          : "Enter a number, for example 12 or 12.5."
-        : q.entier
+      creerTraduire(langue)(
+        q.entier
           ? "Saisissez un nombre entier, par exemple 12."
           : "Saisissez un nombre, par exemple 12 ou 12,5.",
+        q.entier
+          ? "Enter a whole number, for example 12."
+          : "Enter a number, for example 12 or 12.5.",
+      ),
     );
   }
   if (q.entier && !Number.isInteger(n)) {
     return refus(
-      en ? "Enter a whole number, without decimals." : "Saisissez un nombre entier, sans décimale.",
+      creerTraduire(langue)(
+        "Saisissez un nombre entier, sans décimale.",
+        "Enter a whole number, without decimals.",
+      ),
     );
   }
   if ((q.min !== undefined && n < q.min) || (q.max !== undefined && n > q.max)) {
@@ -227,15 +244,15 @@ export function lireSaisie(
   s: ValeurSaisie | undefined,
   langue: Langue = "fr",
 ): LectureSaisie {
-  const en = langue === "en";
   if (s === undefined || s === null) return vide;
   switch (q.type) {
     case "likert":
       if (typeof s !== "number" || !Number.isInteger(s) || s < 1 || s > q.points) {
         return refus(
-          en
-            ? "Choose a level from the proposed scale."
-            : "Choisissez un niveau de l'échelle proposée.",
+          creerTraduire(langue)(
+            "Choisissez un niveau de l'échelle proposée.",
+            "Choose a level from the proposed scale.",
+          ),
         );
       }
       return { ok: true, valeur: s };
@@ -243,9 +260,10 @@ export function lireSaisie(
       if (s === "") return vide;
       if (typeof s !== "string" || !q.options.some((o) => o.code === s)) {
         return refus(
-          en
-            ? "This choice is no longer offered: choose among the displayed options."
-            : "Ce choix n'est plus proposé : choisissez parmi les options affichées.",
+          creerTraduire(langue)(
+            "Ce choix n'est plus proposé : choisissez parmi les options affichées.",
+            "This choice is no longer offered: choose among the displayed options.",
+          ),
         );
       }
       return { ok: true, valeur: s };
@@ -262,9 +280,10 @@ export function lireSaisie(
       const max = q.longueurMax ?? LONGUEUR_TEXTE_DEFAUT;
       if (t.length > max) {
         return refus(
-          en
-            ? `${max} characters at most (currently ${t.length}).`
-            : `${max} caractères au plus (actuellement ${t.length}).`,
+          creerTraduire(langue)(
+            `${max} caractères au plus (actuellement ${t.length}).`,
+            `${max} characters at most (currently ${t.length}).`,
+          ),
         );
       }
       return { ok: true, valeur: t };
@@ -273,9 +292,10 @@ export function lireSaisie(
       if (typeof s !== "string" || s.trim() === "") return vide;
       if (!dateValide(s)) {
         return refus(
-          en
-            ? "Enter a valid date, for example 15/03/2027."
-            : "Saisissez une date valide, par exemple 15/03/2027.",
+          creerTraduire(langue)(
+            "Saisissez une date valide, par exemple 15/03/2027.",
+            "Enter a valid date, for example 15/03/2027.",
+          ),
         );
       }
       if ((q.min && s < q.min) || (q.max && s > q.max)) {
@@ -501,31 +521,30 @@ export function reconcilier(
 // --- Contrôle avant l'envoi ----------------------------------------------------------------
 
 function messageObligatoire(q: QuestionQuestionnaire, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    switch (q.type) {
-      case "likert":
-      case "choix_unique":
-      case "oui_non":
-        return "This question is required: choose a response.";
-      case "choix_multiple":
-        return "This question is required: select at least one choice.";
-      case "date":
-        return "This question is required: enter a date.";
-      default:
-        return "This question is required: enter a response.";
-    }
-  }
+  const t = creerTraduire(langue);
   switch (q.type) {
     case "likert":
     case "choix_unique":
     case "oui_non":
-      return "Cette question est obligatoire : choisissez une réponse.";
+      return t(
+        "Cette question est obligatoire : choisissez une réponse.",
+        "This question is required: choose a response.",
+      );
     case "choix_multiple":
-      return "Cette question est obligatoire : cochez au moins un choix.";
+      return t(
+        "Cette question est obligatoire : cochez au moins un choix.",
+        "This question is required: select at least one choice.",
+      );
     case "date":
-      return "Cette question est obligatoire : indiquez une date.";
+      return t(
+        "Cette question est obligatoire : indiquez une date.",
+        "This question is required: enter a date.",
+      );
     default:
-      return "Cette question est obligatoire : renseignez une réponse.";
+      return t(
+        "Cette question est obligatoire : renseignez une réponse.",
+        "This question is required: enter a response.",
+      );
   }
 }
 
@@ -552,7 +571,10 @@ export function erreursAvantEnvoi(
   for (const q of questionsDe(def)) {
     if (!visibles.has(q.id)) continue;
     if (possede(conflits, q.id)) {
-      erreurs.push({ id: q.id, message: langue === "en" ? MESSAGE_CONFLIT_EN : MESSAGE_CONFLIT });
+      erreurs.push({
+        id: q.id,
+        message: creerTraduire(langue)(MESSAGE_CONFLIT, MESSAGE_CONFLIT_EN),
+      });
       continue;
     }
     const r = lireSaisie(q, propre(saisies, q.id), langue);
@@ -567,69 +589,72 @@ export function erreursAvantEnvoi(
 
 /** Aide sous un champ, construite d'après la question (bornes, nombre de choix, longueur). */
 export function aideChamp(q: QuestionQuestionnaire, langue: Langue = "fr"): string | null {
-  if (langue === "en") return aideChampEn(q);
+  const t = creerTraduire(langue);
   switch (q.type) {
     case "choix_multiple": {
       const min = q.minSelections ?? 1;
       const max = q.maxSelections ?? q.options.length;
-      if (min === max) return `Cochez ${min} choix.`;
-      if (min > 1) return `Cochez entre ${min} et ${max} choix.`;
-      return max < q.options.length ? `Cochez ${max} choix au plus.` : "Plusieurs choix possibles.";
-    }
-    case "numerique": {
-      if (q.min === undefined && q.max === undefined) {
-        const nature = q.entier ? "Nombre entier" : "Nombre, décimales séparées par une virgule";
-        return q.unite ? `${nature} ; unité : ${q.unite}.` : `${nature}.`;
-      }
-      const u = q.unite ? `${NBSP}${q.unite}` : "";
-      if (q.min !== undefined && q.max !== undefined) {
-        return `Entre ${formaterNombre(q.min, 4)} et ${formaterNombre(q.max, 4)}${u}${q.entier ? ", nombre entier" : ""}.`;
-      }
-      return q.min !== undefined
-        ? `Au moins ${formaterNombre(q.min, 4)}${u}.`
-        : `Au plus ${formaterNombre(q.max, 4)}${u}.`;
-    }
-    case "date":
-      if (q.min && q.max) return `Entre le ${formaterDate(q.min)} et le ${formaterDate(q.max)}.`;
-      if (q.min) return `À partir du ${formaterDate(q.min)}.`;
-      if (q.max) return `Jusqu'au ${formaterDate(q.max)}.`;
-      return null;
-    default:
-      return null;
-  }
-}
-
-function aideChampEn(q: QuestionQuestionnaire): string | null {
-  const l: Langue = "en";
-  switch (q.type) {
-    case "choix_multiple": {
-      const min = q.minSelections ?? 1;
-      const max = q.maxSelections ?? q.options.length;
-      if (min === max) return `Select ${min} choices.`;
-      if (min > 1) return `Select between ${min} and ${max} choices.`;
+      if (min === max) return t(`Cochez ${min} choix.`, `Select ${min} choices.`);
+      if (min > 1)
+        return t(
+          `Cochez entre ${min} et ${max} choix.`,
+          `Select between ${min} and ${max} choices.`,
+        );
       return max < q.options.length
-        ? `Select ${max} choices at most.`
-        : "Several choices possible.";
+        ? t(`Cochez ${max} choix au plus.`, `Select ${max} choices at most.`)
+        : t("Plusieurs choix possibles.", "Several choices possible.");
     }
     case "numerique": {
       if (q.min === undefined && q.max === undefined) {
-        const nature = q.entier ? "Whole number" : "Number, decimals separated by a period";
-        return q.unite ? `${nature}; unit: ${q.unite}.` : `${nature}.`;
+        const nature = q.entier
+          ? t("Nombre entier", "Whole number")
+          : t(
+              "Nombre, décimales séparées par une virgule",
+              "Number, decimals separated by a period",
+            );
+        return q.unite
+          ? t(`${nature} ; unité : ${q.unite}.`, `${nature}; unit: ${q.unite}.`)
+          : `${nature}.`;
       }
       const u = q.unite ? `${NBSP}${q.unite}` : "";
       if (q.min !== undefined && q.max !== undefined) {
-        return `Between ${formaterNombre(q.min, 4, l)} and ${formaterNombre(q.max, 4, l)}${u}${q.entier ? ", whole number" : ""}.`;
+        return q.entier
+          ? t(
+              `Entre ${formaterNombre(q.min, 4, langue)} et ${formaterNombre(q.max, 4, langue)}${u}, nombre entier.`,
+              `Between ${formaterNombre(q.min, 4, langue)} and ${formaterNombre(q.max, 4, langue)}${u}, whole number.`,
+            )
+          : t(
+              `Entre ${formaterNombre(q.min, 4, langue)} et ${formaterNombre(q.max, 4, langue)}${u}.`,
+              `Between ${formaterNombre(q.min, 4, langue)} and ${formaterNombre(q.max, 4, langue)}${u}.`,
+            );
       }
       return q.min !== undefined
-        ? `At least ${formaterNombre(q.min, 4, l)}${u}.`
-        : `At most ${formaterNombre(q.max, 4, l)}${u}.`;
+        ? t(
+            `Au moins ${formaterNombre(q.min, 4, langue)}${u}.`,
+            `At least ${formaterNombre(q.min, 4, langue)}${u}.`,
+          )
+        : t(
+            `Au plus ${formaterNombre(q.max, 4, langue)}${u}.`,
+            `At most ${formaterNombre(q.max, 4, langue)}${u}.`,
+          );
     }
     case "date":
       if (q.min && q.max) {
-        return `Between ${formaterDate(q.min, undefined, l)} and ${formaterDate(q.max, undefined, l)}.`;
+        return t(
+          `Entre le ${formaterDate(q.min, undefined, langue)} et le ${formaterDate(q.max, undefined, langue)}.`,
+          `Between ${formaterDate(q.min, undefined, langue)} and ${formaterDate(q.max, undefined, langue)}.`,
+        );
       }
-      if (q.min) return `From ${formaterDate(q.min, undefined, l)}.`;
-      if (q.max) return `Until ${formaterDate(q.max, undefined, l)}.`;
+      if (q.min)
+        return t(
+          `À partir du ${formaterDate(q.min, undefined, langue)}.`,
+          `From ${formaterDate(q.min, undefined, langue)}.`,
+        );
+      if (q.max)
+        return t(
+          `Jusqu'au ${formaterDate(q.max, undefined, langue)}.`,
+          `Until ${formaterDate(q.max, undefined, langue)}.`,
+        );
       return null;
     default:
       return null;
@@ -643,10 +668,10 @@ export const longueurMax = (q: Extract<QuestionQuestionnaire, { type: "texte" }>
 /** Compteur de caractères : « 120 caractères sur 2 000 ». */
 export function compteurCaracteres(texte: string, max: number, langue: Langue = "fr"): string {
   const n = texte.trim().length;
-  if (langue === "en") {
-    return `${formaterNombre(n, 0, langue)} character${n > 1 ? "s" : ""} of ${formaterNombre(max, 0, langue)}`;
-  }
-  return `${formaterNombre(n, 0)} caractère${n > 1 ? "s" : ""} sur ${formaterNombre(max, 0)}`;
+  return creerTraduire(langue)(
+    `${formaterNombre(n, 0, langue)} caractère${n > 1 ? "s" : ""} sur ${formaterNombre(max, 0, langue)}`,
+    `${formaterNombre(n, 0, langue)} character${n > 1 ? "s" : ""} of ${formaterNombre(max, 0, langue)}`,
+  );
 }
 
 /** Identifiant HTML du bloc d'une question (identifiants de question : `[a-z0-9_.-]`). */

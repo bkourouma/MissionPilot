@@ -48,8 +48,6 @@ export interface ElementPartage {
   href: string | null;
 }
 
-const pluriel = (n: number, un: string, plusieurs: string) => `${n} ${n > 1 ? plusieurs : un}`;
-
 /**
  * Résumé des partages pour l'accueil ; liste vide : rien n'a encore été partagé (ou rien
  * que ce rôle puisse voir). Une clé absente de la réponse compte comme rien de partagé.
@@ -67,10 +65,11 @@ export function resumePartages(
   if (nbMissions > 0) {
     elements.push({
       id: "missions",
+      // Une phrase par accord, nombre en placeholder : extractible pour le catalogue es / ar.
       texte:
-        langue === "en"
-          ? `${nbMissions} shared engagement${nbMissions > 1 ? "s" : ""}`
-          : pluriel(nbMissions, "mission partagée", "missions partagées"),
+        nbMissions > 1
+          ? t(`${nbMissions} missions partagées`, `${nbMissions} shared engagements`)
+          : t(`${nbMissions} mission partagée`, `${nbMissions} shared engagement`),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,
     });
   }
@@ -78,9 +77,15 @@ export function resumePartages(
     elements.push({
       id: "documents",
       texte:
-        langue === "en"
-          ? `${nbDocuments} document${nbDocuments > 1 ? "s" : ""} made available`
-          : pluriel(nbDocuments, "document mis à disposition", "documents mis à disposition"),
+        nbDocuments > 1
+          ? t(
+              `${nbDocuments} documents mis à disposition`,
+              `${nbDocuments} documents made available`,
+            )
+          : t(
+              `${nbDocuments} document mis à disposition`,
+              `${nbDocuments} document made available`,
+            ),
       href: missions ? `${CHEMIN_PORTAIL}/missions` : null,
     });
   }

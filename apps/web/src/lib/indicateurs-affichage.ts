@@ -70,7 +70,7 @@ export function formaterEcartJours(
 
 export function formaterDelai(jours: number | null | undefined, langue: Langue = "fr"): string {
   return estNombre(jours)
-    ? formaterNombre(jours, 1, langue) + (langue === "en" ? "\u00a0d" : "\u00a0j")
+    ? formaterNombre(jours, 1, langue) + creerTraduire(langue)("\u00a0j", "\u00a0d")
     : VALEUR_ABSENTE;
 }
 

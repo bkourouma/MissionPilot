@@ -81,7 +81,7 @@ export const NIVEAU_LIBELLES_EN: Record<NoeudSuivi["niveau"], string> = {
 
 /** Libellé d'un niveau de l'arbre dans la langue demandée. */
 export const libelleNiveau = (niveau: NoeudSuivi["niveau"], langue: Langue = "fr") =>
-  langue === "en" ? NIVEAU_LIBELLES_EN[niveau] : NIVEAU_LIBELLES[niveau];
+  creerTraduire(langue)(NIVEAU_LIBELLES[niveau], NIVEAU_LIBELLES_EN[niveau]);
 
 /** Ligne du tableau à plat : profondeur 0 (phase) à 2 (tâche d'un lot). */
 export interface LigneArbre {

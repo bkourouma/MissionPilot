@@ -10,6 +10,8 @@
 import {
   aPermission,
   creerTraduire,
+  traduireValeurs,
+  CONTROLE_CLOTURE_DESCRIPTIONS,
   CONTROLE_CLOTURE_LIBELLES,
   type Langue,
   type ControleCloture,
@@ -79,17 +81,17 @@ export const ETAT_ITEM_CLOTURE: Record<
   bloque: { libelle: "Bloquant", tonalite: "danger" },
 };
 
-const LIBELLES_ETAT_ITEM_EN: Record<EtatItemCloture, string> = {
-  inactif: "Disabled",
-  conforme: "Compliant",
-  avertissement: "To address (non-blocking)",
-  deroge: "Waiver granted",
-  bloque: "Blocking",
+const LIBELLES_ETAT_ITEM_EN: Record<EtatItemCloture, { libelle: string }> = {
+  inactif: { libelle: "Disabled" },
+  conforme: { libelle: "Compliant" },
+  avertissement: { libelle: "To address (non-blocking)" },
+  deroge: { libelle: "Waiver granted" },
+  bloque: { libelle: "Blocking" },
 };
 
 /** Libellé de l'état d'un item dans la langue demandée. */
 export const libelleEtatItemCloture = (etat: EtatItemCloture, langue: Langue = "fr"): string =>
-  langue === "en" ? LIBELLES_ETAT_ITEM_EN[etat] : ETAT_ITEM_CLOTURE[etat].libelle;
+  traduireValeurs(langue, ETAT_ITEM_CLOTURE, LIBELLES_ETAT_ITEM_EN)[etat].libelle;
 
 /** Libellé court des écarts d'un item, ou `null` s'il n'y a rien à dire. */
 export function libelleEcarts(
@@ -150,7 +152,35 @@ const CONTROLE_CLOTURE_LIBELLES_EN: Record<ControleCloture, string> = {
 };
 
 export const libelleControle = (controle: ControleCloture, langue: Langue = "fr"): string =>
-  langue === "en" ? CONTROLE_CLOTURE_LIBELLES_EN[controle] : CONTROLE_CLOTURE_LIBELLES[controle];
+  creerTraduire(langue)(
+    CONTROLE_CLOTURE_LIBELLES[controle],
+    CONTROLE_CLOTURE_LIBELLES_EN[controle],
+  );
+
+const CONTROLE_CLOTURE_DESCRIPTIONS_EN: Record<ControleCloture, string> = {
+  temps_valides: "No timesheet of the engagement is left as a draft, submitted or rejected.",
+  debours_traites:
+    "No expense of the engagement is awaiting a decision (draft or submitted); approved or rejected is enough.",
+  factures_emises:
+    "No invoice of the engagement is left to issue and no billing milestone is left to invoice.",
+  livrables_signes:
+    "Every R2 or R3 deliverable tracked by quality control is signed (quality tracking).",
+  encaissements_soldes: "All issued invoices of the engagement are paid in full.",
+  satisfaction_demandee: "A close-out satisfaction rating has been entered for the client.",
+  capitalisation_faite:
+    "The engagement's lessons learned have been captured (team attestation: the close-out does not yet read the lessons-learned feedback of the knowledge module).",
+};
+
+/**
+ * Description d'un contrôle dans la langue demandée. L'API sert le libellé et la description
+ * français de `@missionpilot/shared` (non modifiables par le cabinet) : l'écran les traduit
+ * d'après le code du contrôle plutôt que d'afficher le texte reçu.
+ */
+export const descriptionControle = (controle: ControleCloture, langue: Langue = "fr"): string =>
+  creerTraduire(langue)(
+    CONTROLE_CLOTURE_DESCRIPTIONS[controle],
+    CONTROLE_CLOTURE_DESCRIPTIONS_EN[controle],
+  );
 
 // --- Droits d'affichage ----------------------------------------------------------------------
 

@@ -42,7 +42,7 @@
   flex-direction: column;
   gap: var(--mp-esp-1);
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
 }
 
 /* ---------- Liste des plans ---------- */
@@ -149,7 +149,7 @@
 
 @media (min-width: 640px) {
   .mp-plan-element__enfants {
-    padding-left: var(--mp-esp-4);
+    padding-inline-start: var(--mp-esp-4);
   }
 }
 
@@ -183,7 +183,7 @@
   flex-direction: column;
   gap: var(--mp-esp-1);
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
 }
 
 /* ---------- Historique des versions ---------- */
@@ -289,7 +289,7 @@
 
 .mp-plan-etat caption {
   padding: var(--mp-esp-3) var(--mp-esp-4);
-  text-align: left;
+  text-align: start;
   font-weight: 700;
 }
 
@@ -297,7 +297,7 @@
 .mp-plan-etat td {
   padding: var(--mp-esp-2) var(--mp-esp-3);
   border-bottom: 1px solid var(--mp-bordure);
-  text-align: right;
+  text-align: end;
   vertical-align: top;
   white-space: nowrap;
 }
@@ -311,21 +311,21 @@
 
 .mp-plan-etat tbody th {
   position: sticky;
-  left: 0;
+  inset-inline-start: 0;
   z-index: 1;
   min-width: 11rem;
   max-width: 18rem;
   background: var(--mp-surface);
   font-weight: 500;
-  text-align: left;
+  text-align: start;
   white-space: normal;
 }
 
 .mp-plan-etat thead th:first-child {
   position: sticky;
-  left: 0;
+  inset-inline-start: 0;
   z-index: 2;
-  text-align: left;
+  text-align: start;
 }
 
 .mp-plan-etat__code {
@@ -352,7 +352,7 @@
 
 .mp-plan-etat td.mp-plan-etat__texte {
   min-width: 12rem;
-  text-align: left;
+  text-align: start;
   white-space: normal;
 }
 
@@ -586,7 +586,7 @@
   flex-direction: column;
   gap: var(--mp-esp-1);
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
 }
 
 /* ---------- KPI issus des objectifs (PLA-10) et notation liée ---------- */

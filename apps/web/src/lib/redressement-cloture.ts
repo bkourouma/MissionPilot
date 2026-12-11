@@ -21,11 +21,12 @@ import {
   type RedEvolutionCloture,
   type RedStatutCloture,
   type RedStatutReNotation,
+  type RedVoyant,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi } from "./api";
 import { formaterMontantMineur, formaterNombre, VALEUR_ABSENTE, type Devise } from "./format";
-import { FORME_RATIO, messageRedressement } from "./redressement";
+import { FORME_RATIO, libelleVoyant, messageRedressement } from "./redressement";
 
 const enc = encodeURIComponent;
 
@@ -138,18 +139,44 @@ const STATUT_RENOTATION_EN: Record<RedStatutReNotation, string> = {
   une_seule_version: "Only one published version: no comparison",
   aucune_version_publiee: "No published version of the rating",
 };
-const CONTROLES_EN: Record<string, string> = {
-  ratios_fin: "At least one accepted fiscal year (end state)",
-  alerte_fin: "A computed alert score (end state)",
-  urgence_fin: "A recorded urgency assessment (end state)",
-  tresorerie_fin: "A 13-week cash forecast (end state)",
-  plan_present: "A plan with at least one action",
-  causes_validees: "A root-cause map approved by a consultant",
-  ouverture_comparable: "An opening state distinct from the end state (ratios, alert, urgency)",
-  creanciers_saisis: "Creditors entered",
-  checklists_saisies: "Checklists filled in",
-  covenants_definis: "Covenants defined",
-  notation_comparable: "Two published versions of the engagement rating",
+/**
+ * Libellés des contrôles de complétude, en deux versions. Le français reprend mot pour mot
+ * `RED_CONTROLES_CLOTURE` (garde : `i18n-recette-r7.test.ts`) : c'est lui, extrait au catalogue, qui
+ * sert de clé à l'espagnol et à l'arabe ; le texte affiché en français reste celui du partagé.
+ */
+const CONTROLES_TRADUITS: Record<string, { fr: string; en: string }> = {
+  ratios_fin: {
+    fr: "Au moins un exercice financier accepté (état de fin)",
+    en: "At least one accepted fiscal year (end state)",
+  },
+  alerte_fin: {
+    fr: "Un score d'alerte calculé (état de fin)",
+    en: "A computed alert score (end state)",
+  },
+  urgence_fin: {
+    fr: "Une évaluation d'urgence enregistrée (état de fin)",
+    en: "A recorded urgency assessment (end state)",
+  },
+  tresorerie_fin: {
+    fr: "Une prévision de trésorerie à 13 semaines (état de fin)",
+    en: "A 13-week cash forecast (end state)",
+  },
+  plan_present: { fr: "Un plan avec au moins une action", en: "A plan with at least one action" },
+  causes_validees: {
+    fr: "Une cartographie des causes racines validée par un consultant",
+    en: "A root-cause map approved by a consultant",
+  },
+  ouverture_comparable: {
+    fr: "Un état d'ouverture distinct de l'état de fin (ratios, alerte, urgence)",
+    en: "An opening state distinct from the end state (ratios, alert, urgency)",
+  },
+  creanciers_saisis: { fr: "Des créanciers renseignés", en: "Creditors entered" },
+  checklists_saisies: { fr: "Des check-lists renseignées", en: "Checklists filled in" },
+  covenants_definis: { fr: "Des covenants définis", en: "Covenants defined" },
+  notation_comparable: {
+    fr: "Deux versions publiées de la notation de la mission",
+    en: "Two published versions of the engagement rating",
+  },
 };
 const RATIO_EN: Record<string, string> = {
   liquidite_generale: "Current ratio",
@@ -165,18 +192,20 @@ const RATIO_EN: Record<string, string> = {
 };
 
 export const libelleStatutCloture = (s: RedStatutCloture, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_CLOTURE_EN[s] ?? s) : (RED_STATUT_CLOTURE_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_STATUT_CLOTURE_LIBELLES[s] ?? s, STATUT_CLOTURE_EN[s] ?? s);
 export const libelleEvolution = (e: RedEvolutionCloture, langue: Langue = "fr") =>
-  langue === "en" ? (EVOLUTION_EN[e] ?? e) : (RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e);
+  creerTraduire(langue)(RED_EVOLUTION_CLOTURE_LIBELLES[e] ?? e, EVOLUTION_EN[e] ?? e);
 export const libelleChangementClasse = (c: RedChangementClasse, langue: Langue = "fr") =>
-  langue === "en" ? (CHANGEMENT_CLASSE_EN[c] ?? c) : (RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c);
+  creerTraduire(langue)(RED_CHANGEMENT_CLASSE_LIBELLES[c] ?? c, CHANGEMENT_CLASSE_EN[c] ?? c);
 export const libelleStatutReNotation = (s: RedStatutReNotation, langue: Langue = "fr") =>
-  langue === "en" ? (STATUT_RENOTATION_EN[s] ?? s) : (RED_STATUT_RENOTATION_LIBELLES[s] ?? s);
+  creerTraduire(langue)(RED_STATUT_RENOTATION_LIBELLES[s] ?? s, STATUT_RENOTATION_EN[s] ?? s);
 
 /** Libellé d'un code de contrôle (repli : le code lui-même). */
 export function libelleControle(code: string, langue: Langue = "fr"): string {
-  if (langue === "en") return CONTROLES_EN[code] ?? code;
-  return RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code;
+  return creerTraduire(langue)(
+    RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code,
+    CONTROLES_TRADUITS[code]?.en ?? code,
+  );
 }
 
 export function tonaliteStatutCloture(s: RedStatutCloture): TonaliteStatut {
@@ -209,8 +238,10 @@ export function formaterVariationPoints(
   langue: Langue = "fr",
 ): string {
   if (typeof n !== "number" || !Number.isFinite(n)) return VALEUR_ABSENTE;
-  const unite = langue === "en" || Math.abs(n) > 1 ? "points" : "point";
-  return `${formaterVariationEntier(n, langue)} ${unite}`;
+  const t = creerTraduire(langue);
+  const v = formaterVariationEntier(n, langue);
+  // Singulier français jusqu'à 1 en valeur absolue ; l'anglais dit toujours « points ».
+  return Math.abs(n) > 1 ? t(`${v} points`, `${v} points`) : t(`${v} point`, `${v} points`);
 }
 
 /**
@@ -225,19 +256,21 @@ export function formaterVariationRatio(
 ): string {
   if (typeof variation !== "number" || !Number.isFinite(variation)) return VALEUR_ABSENTE;
   const forme = FORME_RATIO[cle];
+  const t = creerTraduire(langue);
+  // Valeur et unité dans une même phrase : l'espagnol et l'arabe traduisent l'unité (« días »).
   if (forme === "jours") {
-    const plusieurs = Math.abs(variation) > 1;
-    const unite = langue === "en" ? (plusieurs ? "days" : "day") : plusieurs ? "jours" : "jour";
-    return `${avecSigne(formaterNombre(variation, 0, langue), variation)} ${unite}`;
+    const v = avecSigne(formaterNombre(variation, 0, langue), variation);
+    return Math.abs(variation) > 1 ? t(`${v} jours`, `${v} days`) : t(`${v} jour`, `${v} day`);
   }
   if (forme === "pourcentage") {
-    return `${avecSigne(formaterNombre(variation / 100, 2, langue), variation)} points`;
+    const v = avecSigne(formaterNombre(variation / 100, 2, langue), variation);
+    return t(`${v} points`, `${v} points`);
   }
   return avecSigne(formaterNombre(variation / 10_000, 2, langue), variation);
 }
 
 export const libelleRatioCloture = (cle: RedCleRatio, langue: Langue = "fr") =>
-  langue === "en" ? (RATIO_EN[cle] ?? cle) : (RED_RATIO_LIBELLES[cle] ?? cle);
+  creerTraduire(langue)(RED_RATIO_LIBELLES[cle] ?? cle, RATIO_EN[cle] ?? cle);
 
 /** Montant signé en unités mineures : « +1 500 000 FCFA ». */
 export function formaterVariationMontant(
@@ -260,15 +293,33 @@ export function formaterEcartDixiemes(d: number | null | undefined, langue: Lang
   return avecSigne(formaterNombre(d / 10, 1, langue), d);
 }
 
+/**
+ * État d'urgence d'un instant du bilan : « Rouge, 2 domaines critiques ». Une phrase par nombre :
+ * le pluriel collé au gabarit (« critical areas ») n'était pas extrait et restait anglais en es / ar.
+ */
+export function libelleUrgenceCloture(
+  u: { voyant: RedVoyant; domaines_rouges: number },
+  langue: Langue = "fr",
+): string {
+  const t = creerTraduire(langue);
+  const voyant = libelleVoyant(u.voyant, langue);
+  const nb = formaterNombre(u.domaines_rouges, 0, langue);
+  return u.domaines_rouges > 1
+    ? t(`${voyant}, ${nb} domaines critiques`, `${voyant}, ${nb} critical areas`)
+    : t(`${voyant}, ${nb} domaine critique`, `${voyant}, ${nb} critical area`);
+}
+
 /** « Semaine 4 » ou « Aucune » pour la première semaine de tension. */
 export function libelleSemaineTension(s: number | null | undefined, langue: Langue = "fr"): string {
-  if (langue === "en") return typeof s === "number" ? `week ${s}` : "none";
-  return typeof s === "number" ? `semaine ${s}` : "aucune";
+  return creerTraduire(langue)(
+    typeof s === "number" ? `semaine ${s}` : "aucune",
+    typeof s === "number" ? `week ${s}` : "none",
+  );
 }
 
 /** « 3 sur 8 » : décompte déjà calculé par le serveur. */
 export const libelleSurTotal = (n: number, total: number, langue: Langue = "fr") =>
-  `${formaterNombre(n, 0, langue)} ${langue === "en" ? "of" : "sur"} ${formaterNombre(total, 0, langue)}`;
+  `${formaterNombre(n, 0, langue)} ${creerTraduire(langue)("sur", "of")} ${formaterNombre(total, 0, langue)}`;
 
 // --- Messages d'erreur ------------------------------------------------------------------------------
 
@@ -283,14 +334,20 @@ export function messageClotureIncomplete(
   manquants: readonly string[],
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (manquants.length === 0)
-      return "The review is incomplete: blocking checks remain to be satisfied.";
-    return `The review is incomplete. Blocking checks to satisfy: ${manquants.map((m) => libelleControle(m, "en")).join("; ")}.`;
-  }
+  const t = creerTraduire(langue);
   if (manquants.length === 0)
-    return "Le bilan est incomplet : des contrôles bloquants restent à satisfaire.";
-  return `Le bilan est incomplet. Contrôles bloquants à satisfaire : ${manquants.map((m) => libelleControle(m)).join(" ; ")}.`;
+    return t(
+      "Le bilan est incomplet : des contrôles bloquants restent à satisfaire.",
+      "The review is incomplete: blocking checks remain to be satisfied.",
+    );
+  // Séparateur de liste : espace avant le point-virgule en français seulement (typographie).
+  const liste = manquants
+    .map((m) => libelleControle(m, langue))
+    .join(langue === "fr" ? " ; " : "; ");
+  return t(
+    `Le bilan est incomplet. Contrôles bloquants à satisfaire : ${liste}.`,
+    `The review is incomplete. Blocking checks to satisfy: ${liste}.`,
+  );
 }
 
 /** Vrai quand le bilan ne reflète plus l'état du dossier (il faut en établir un nouveau). */

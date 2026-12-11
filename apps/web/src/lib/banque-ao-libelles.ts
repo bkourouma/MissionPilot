@@ -12,6 +12,8 @@ import {
   type Permission,
   type Role,
   type SectionOffreTechnique,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { formaterNombre } from "./format";
 import {
@@ -64,7 +66,7 @@ export const SOUS_PAGES_BANQUES: readonly SousPageBanques[] = [
 ];
 
 export const libelleSousPageBanques = (p: SousPageBanques, langue: Langue = "fr") =>
-  langue === "en" ? p.libelleEn : p.libelle;
+  creerTraduire(langue)(p.libelle, p.libelleEn);
 
 export function sousPagesBanques(roles: readonly Role[]): SousPageBanques[] {
   return SOUS_PAGES_BANQUES.filter((p) => p.permissions.every((x) => aPermission(roles, x)));
@@ -101,7 +103,7 @@ export const LIBELLES_STATUT_OFFRE_EN: Record<StatutOffreTechnique, string> = {
 };
 
 export const libelleStatutOffre = (s: StatutOffreTechnique, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_STATUT_OFFRE_EN : LIBELLES_STATUT_OFFRE)[s];
+  creerTraduire(langue)(LIBELLES_STATUT_OFFRE[s], LIBELLES_STATUT_OFFRE_EN[s]);
 
 export function tonaliteStatutOffre(s: StatutOffreTechnique): "succes" | "attention" | "neutre" {
   if (s === "validee") return "succes";
@@ -121,7 +123,7 @@ export const LIBELLES_ORIGINE_EN: Record<VersionOffreTechnique["origine"], strin
 };
 
 export const libelleOrigine = (o: VersionOffreTechnique["origine"], langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_ORIGINE_EN : LIBELLES_ORIGINE)[o];
+  creerTraduire(langue)(LIBELLES_ORIGINE[o], LIBELLES_ORIGINE_EN[o]);
 
 export const LIBELLES_NIVEAU_DIPLOME_EN: Record<NiveauDiplomeAo, string> = {
   bac: "High school diploma",
@@ -133,7 +135,7 @@ export const LIBELLES_NIVEAU_DIPLOME_EN: Record<NiveauDiplomeAo, string> = {
 };
 
 export const libelleNiveauDiplome = (n: NiveauDiplomeAo, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_NIVEAU_DIPLOME_EN : LIBELLES_NIVEAU_DIPLOME)[n];
+  creerTraduire(langue)(LIBELLES_NIVEAU_DIPLOME[n], LIBELLES_NIVEAU_DIPLOME_EN[n]);
 
 /**
  * Libellés COURTS des niveaux de diplôme (affichage dans une phrase, saisie d'une ligne de
@@ -159,7 +161,7 @@ export const LIBELLES_NIVEAU_LANGUE_EN: Record<NiveauLangueAo, string> = {
   maternelle: "Native",
 };
 export const libelleNiveauLangue = (n: NiveauLangueAo, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_NIVEAU_LANGUE_EN : LIBELLES_NIVEAU_LANGUE)[n];
+  creerTraduire(langue)(LIBELLES_NIVEAU_LANGUE[n], LIBELLES_NIVEAU_LANGUE_EN[n]);
 
 export const LIBELLES_ROLE_REFERENCE_EN: Record<keyof typeof LIBELLES_ROLE_REFERENCE, string> = {
   seul: "Sole firm",
@@ -170,7 +172,7 @@ export const LIBELLES_ROLE_REFERENCE_EN: Record<keyof typeof LIBELLES_ROLE_REFER
 export const libelleRoleReference = (
   r: keyof typeof LIBELLES_ROLE_REFERENCE,
   langue: Langue = "fr",
-) => (langue === "en" ? LIBELLES_ROLE_REFERENCE_EN : LIBELLES_ROLE_REFERENCE)[r];
+) => creerTraduire(langue)(LIBELLES_ROLE_REFERENCE[r], LIBELLES_ROLE_REFERENCE_EN[r]);
 
 export const LIBELLES_TYPE_ATTESTATION_EN: Record<keyof typeof LIBELLES_TYPE_ATTESTATION, string> =
   {
@@ -182,7 +184,7 @@ export const LIBELLES_TYPE_ATTESTATION_EN: Record<keyof typeof LIBELLES_TYPE_ATT
 export const libelleTypeAttestation = (
   t: keyof typeof LIBELLES_TYPE_ATTESTATION,
   langue: Langue = "fr",
-) => (langue === "en" ? LIBELLES_TYPE_ATTESTATION_EN : LIBELLES_TYPE_ATTESTATION)[t];
+) => creerTraduire(langue)(LIBELLES_TYPE_ATTESTATION[t], LIBELLES_TYPE_ATTESTATION_EN[t]);
 
 export const LIBELLES_SECTION_OFFRE_EN: Record<SectionOffreTechnique, string> = {
   comprehension: "Understanding of the terms of reference",
@@ -191,7 +193,7 @@ export const LIBELLES_SECTION_OFFRE_EN: Record<SectionOffreTechnique, string> = 
   organisation: "Organization and team",
 };
 export const libelleSection = (s: SectionOffreTechnique, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_SECTION_OFFRE_EN : LIBELLES_SECTION_OFFRE)[s];
+  creerTraduire(langue)(LIBELLES_SECTION_OFFRE[s], LIBELLES_SECTION_OFFRE_EN[s]);
 export { SECTIONS_OFFRE_TECHNIQUE };
 
 const LIBELLES_CRITERE: Record<string, string> = {
@@ -209,8 +211,8 @@ const LIBELLES_CRITERE_EN: Record<string, string> = {
   experiences_bailleur: "Experience with the donor",
 };
 export const libelleCritere = (c: CritereControle, langue: Langue = "fr") => {
-  const en = langue === "en";
-  const base = (en ? LIBELLES_CRITERE_EN : LIBELLES_CRITERE)[c.code] ?? c.code;
+  const en = langue !== "fr";
+  const base = traduireValeurs(langue, LIBELLES_CRITERE, LIBELLES_CRITERE_EN)[c.code] ?? c.code;
   return c.objet ? `${base}${en ? ":" : " :"} ${c.objet}` : base;
 };
 
@@ -219,8 +221,8 @@ function habillerNiveau(code: string, valeur: string, langue: Langue): string {
   if (code === "diplome") {
     return valeur.replace(/^(bac_[2-5]|bac|doctorat)(?=$| )/, (n) =>
       n in LIBELLES_COURTS_DIPLOME
-        ? n === "doctorat" && langue === "en"
-          ? "Doctorate"
+        ? n === "doctorat"
+          ? creerTraduire(langue)("Doctorat", "Doctorate")
           : LIBELLES_COURTS_DIPLOME[n as NiveauDiplomeAo]
         : n,
     );
@@ -242,10 +244,10 @@ export const valeurCritere = (
 
 /** Mois « AAAA-MM » → « MM/AAAA » ; null → « en cours ». */
 export function moisAffiche(mois: string | null, langue: Langue = "fr"): string {
-  if (mois === null) return langue === "en" ? "ongoing" : "en cours";
+  if (mois === null) return creerTraduire(langue)("en cours", "ongoing");
   return /^\d{4}-\d{2}$/.test(mois) ? `${mois.slice(5, 7)}/${mois.slice(0, 4)}` : mois;
 }
 
 /** Jours en centièmes (API) → « 12,5 j ». Affichage seulement. */
 export const joursAffiches = (centiemes: number, langue: Langue = "fr") =>
-  `${formaterNombre(centiemes / 100, 2, langue)} ${langue === "en" ? "d" : "j"}`;
+  `${formaterNombre(centiemes / 100, 2, langue)} ${creerTraduire(langue)("j", "d")}`;

@@ -82,7 +82,7 @@ export default async function PageOffresTechniques({ searchParams }: { searchPar
                   </BadgeStatut>
                 ),
               },
-              { cle: "version", entete: "Version", alignement: "droite" },
+              { cle: "version", entete: t("Version", "Version"), alignement: "droite" },
               {
                 cle: "cree_le",
                 entete: t("Créée le", "Created on"),

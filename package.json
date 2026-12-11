@@ -15,6 +15,9 @@
     "test": "pnpm -r test",
     "db:up": "docker compose up -d postgres",
     "db:migrate": "pnpm --filter @missionpilot/api db:migrate",
+    "i18n:extraire": "node scripts/i18n-extraire.cjs",
+    "i18n:extraire-api": "node scripts/i18n-extraire-api.cjs",
+    "i18n:catalogues": "node scripts/i18n-construire-catalogues.cjs",
     "prepare": "node scripts/install-git-hooks.cjs"
   },
   "devDependencies": {

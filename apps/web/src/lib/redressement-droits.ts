@@ -5,6 +5,7 @@ import {
   type Langue,
   type RedDossierResume,
   type Role,
+  creerTraduire,
 } from "@missionpilot/shared";
 import type { MissionDetaillee } from "./missions";
 
@@ -60,7 +61,7 @@ export function raisonSansEcriture(
   roles: readonly Role[],
   langue: Langue = "fr",
 ): string {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   if (mission.statut === "cloturee") {
     return t(
       "La mission est clôturée : le dossier de redressement est en lecture seule.",
@@ -120,8 +121,10 @@ export function validationCauses(
     return {
       proposee: true,
       autorisee: false,
-      raison:
-        langue === "en" ? TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS_EN : TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS,
+      raison: creerTraduire(langue)(
+        TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS,
+        TEXTE_CAUSES_AUTEUR_NE_VALIDE_PAS_EN,
+      ),
     };
   }
   return { proposee: true, autorisee: true, raison: null };

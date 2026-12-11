@@ -2,16 +2,18 @@ import type { ReactNode } from "react";
 import type { Langue, RedClotureContenu, RedEvolutionCloture } from "@missionpilot/shared";
 import { formaterMontantMineur, formaterNombre, VALEUR_ABSENTE } from "../../lib/format";
 import { obtenirLangue, obtenirT } from "../../lib/i18n/serveur";
-import { libelleNiveauAlerte, libelleScore, libelleVoyant } from "../../lib/redressement";
+import { libelleNiveauAlerte, libelleScore } from "../../lib/redressement";
 import {
   formaterVariationEntier,
   formaterVariationMontant,
   formaterVariationPoints,
   libelleSemaineTension,
+  libelleUrgenceCloture,
 } from "../../lib/redressement-cloture";
 import { Carte } from "../ui/Carte";
 import { Tableau, type ColonneTableau } from "../ui/Tableau";
 import { EvolutionBadge } from "./ClotureRatios";
+import { creerTraduire } from "@missionpilot/shared";
 
 interface LigneEvolution {
   cle: string;
@@ -31,17 +33,10 @@ function texteAlerte(a: Instant<RedClotureContenu["alerte"]["fin"]>, langue: Lan
 }
 
 function texteUrgence(u: Instant<RedClotureContenu["urgence"]["fin"]>, langue: Langue): string {
-  if (!u) return VALEUR_ABSENTE;
-  const n = u.domaines_rouges;
-  const nb = formaterNombre(n, 0, langue);
-  if (langue === "en") {
-    return `${libelleVoyant(u.voyant, langue)}, ${nb} critical ${n > 1 ? "areas" : "area"}`;
-  }
-  return `${libelleVoyant(u.voyant, langue)}, ${nb} ${n > 1 ? "domaines" : "domaine"} critique${n > 1 ? "s" : ""}`;
+  return u ? libelleUrgenceCloture(u, langue) : VALEUR_ABSENTE;
 }
 
 function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
-  const en = langue === "en";
   const t = c.tresorerie;
   const devise = c.devise;
   const mt = (v: number | undefined) =>
@@ -49,7 +44,7 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
   return [
     {
       cle: "alerte",
-      libelle: en ? "Early-warning score" : "Score d'alerte précoce",
+      libelle: creerTraduire(langue)("Score d'alerte précoce", "Early-warning score"),
       ouverture: texteAlerte(c.alerte.ouverture, langue),
       fin: texteAlerte(c.alerte.fin, langue),
       variation: formaterVariationPoints(c.alerte.variation_points, langue),
@@ -57,7 +52,7 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
     },
     {
       cle: "urgence",
-      libelle: en ? "Urgency assessment" : "Évaluation d'urgence",
+      libelle: creerTraduire(langue)("Évaluation d'urgence", "Urgency assessment"),
       ouverture: texteUrgence(c.urgence.ouverture, langue),
       fin: texteUrgence(c.urgence.fin, langue),
       variation: formaterVariationEntier(c.urgence.variation_domaines_rouges, langue),
@@ -65,7 +60,10 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
     },
     {
       cle: "besoin",
-      libelle: en ? "Financing need (13 weeks)" : "Besoin de financement (13 semaines)",
+      libelle: creerTraduire(langue)(
+        "Besoin de financement (13 semaines)",
+        "Financing need (13 weeks)",
+      ),
       ouverture: mt(t.ouverture?.besoin_financement),
       fin: mt(t.fin?.besoin_financement),
       variation: formaterVariationMontant(t.variation_besoin_financement, devise, langue),
@@ -73,7 +71,7 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
     },
     {
       cle: "tension",
-      libelle: en ? "Cash strain weeks" : "Semaines de tension de trésorerie",
+      libelle: creerTraduire(langue)("Semaines de tension de trésorerie", "Cash strain weeks"),
       ouverture: t.ouverture
         ? formaterNombre(t.ouverture.semaines_tension, 0, langue)
         : VALEUR_ABSENTE,
@@ -83,7 +81,7 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
     },
     {
       cle: "premiere",
-      libelle: en ? "First strain week" : "Première semaine de tension",
+      libelle: creerTraduire(langue)("Première semaine de tension", "First strain week"),
       ouverture: t.ouverture
         ? libelleSemaineTension(t.ouverture.premiere_semaine_tension, langue)
         : VALEUR_ABSENTE,
@@ -93,7 +91,7 @@ function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {
     },
     {
       cle: "solde",
-      libelle: en ? "Forecast minimum balance" : "Solde minimum prévu",
+      libelle: creerTraduire(langue)("Solde minimum prévu", "Forecast minimum balance"),
       ouverture: mt(t.ouverture?.solde_minimum),
       fin: mt(t.fin?.solde_minimum),
       variation: VALEUR_ABSENTE,

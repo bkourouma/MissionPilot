@@ -42,6 +42,7 @@ import {
   EditeurEmprunts,
   EditeurInvestissements,
 } from "./SaisiesListes";
+import { creerTraduire } from "@missionpilot/shared";
 
 type Erreurs = Partial<Record<string, string>>;
 
@@ -264,7 +265,7 @@ function SectionOuverture({ s, maj, erreurs, devise }: SectionProps) {
       <div className="mp-grille-champs">
         {CLES_OUVERTURE.map((k) => {
           const c = CHAMPS_OUVERTURE[k];
-          const nom = langue === "en" ? c.libelleEn : c.libelle;
+          const nom = creerTraduire(langue)(c.libelle, c.libelleEn);
           return (
             <Champ
               key={k}
@@ -320,7 +321,7 @@ function SectionScenarios({ s, maj, erreurs }: SectionProps) {
         {CHAMPS_ECARTS.map((c) => (
           <Champ
             key={c.cle}
-            libelle={langue === "en" ? c.libelleEn : c.libelle}
+            libelle={creerTraduire(langue)(c.libelle, c.libelleEn)}
             inputMode="decimal"
             value={s[nom][c.cle]}
             onChange={(e) => {
