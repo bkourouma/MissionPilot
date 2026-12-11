@@ -209,9 +209,9 @@ export function formaterPart(points: number | null | undefined, langue: Langue =
   return `${formaterNombre(pointsVersPourcentage(points), 2, langue)}${NBSP}%`;
 }
 
-/** Valeur à remettre dans un champ de saisie : 3333 → « 33,33 ». */
-export function pointsVersSaisie(points: number): string {
-  return formaterNombre(pointsVersPourcentage(points), 2).replace(/\s/g, "");
+/** Valeur à remettre dans un champ de saisie : 3333 → « 33,33 » (« 33.33 » en anglais). */
+export function pointsVersSaisie(points: number, langue: Langue = "fr"): string {
+  return formaterNombre(pointsVersPourcentage(points), 2, langue).replace(/\s/g, "");
 }
 
 export const MESSAGE_POURCENTAGE =

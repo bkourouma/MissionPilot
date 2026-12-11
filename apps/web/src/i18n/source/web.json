@@ -2412,7 +2412,8 @@
         "apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx",
         "apps/web/src/components/agents/FormulairesAgents.tsx",
         "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
-        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -3020,7 +3021,7 @@
       "fr": "Activités internes",
       "en": "Internal activities",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx", "apps/web/src/lib/temps.ts"]
     },
     {
       "fr": "Activités opérationnelles",
@@ -3214,7 +3215,8 @@
         "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
         "apps/web/src/app/(app)/clients/[id]/page.tsx",
         "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
-        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -4986,6 +4988,12 @@
       "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
     },
     {
+      "fr": "Ancien format Excel (.xls) non pris en charge : ouvrez le fichier dans Excel et enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      "en": "Old Excel format (.xls) is not supported: open the file in Excel and save it as \"Excel Workbook (.xlsx)\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
+    },
+    {
       "fr": "Ancienne référence de justificatif : {0}",
       "en": "Previous supporting document reference: {0}",
       "motif": true,
@@ -6392,6 +6400,12 @@
       "fichiers": ["apps/web/src/app/(app)/connaissances/page.tsx"]
     },
     {
+      "fr": "Au moins deux options sont attendues.",
+      "en": "At least two options are expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "Au moins un cas du jeu d'essai n'a pas été réussi.",
       "en": "At least one case in the test set did not pass.",
       "motif": false,
@@ -6468,6 +6482,12 @@
       "en": "At least {0} characters. An easy-to-remember phrase works, e.g. \"My firm opens at 8 am\".",
       "motif": true,
       "fichiers": ["apps/web/src/app/invitation/FormulaireInvitation.tsx"]
+    },
+    {
+      "fr": "Au moins {0} éléments.",
+      "en": "At least {0} items.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Au moins {0} élément{1} : d'autres peuvent exister au-delà de ceux qui ont pu être examinés.",
@@ -8269,7 +8289,10 @@
       "fr": "Aucun état financier accepté pour ce client.",
       "en": "No accepted financial statement for this client.",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/lib/redressement-financement.ts"
+      ]
     },
     {
       "fr": "Aucun état financier accepté pour ce client. Importez un état dans le dossier client et faites-le accepter.",
@@ -11684,6 +11707,7 @@
         "apps/web/src/components/ia/ContreAnalyse.tsx",
         "apps/web/src/lib/banque-ao-libelles.ts",
         "apps/web/src/lib/capitalisation-libelles.ts",
+        "apps/web/src/lib/documents.ts",
         "apps/web/src/lib/ia-contenu.ts",
         "apps/web/src/lib/ingestion.ts",
         "apps/web/src/lib/plan-strategique.ts",
@@ -12561,7 +12585,10 @@
       "fr": "Capacité (%)",
       "en": "Capacity (%)",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Capacité d'autofinancement",
@@ -13263,7 +13290,10 @@
       "fr": "Ce fichier est identique à la version courante du document : aucune nouvelle version n'a été créée.",
       "en": "This file is identical to the current version of the document: no new version was created.",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/lib/fichiers.ts"
+      ]
     },
     {
       "fr": "Ce fichier est identique à la version déjà présente : aucune nouvelle version n'a été créée.",
@@ -13685,6 +13715,12 @@
       "en": "This monitoring result does not exist or no longer exists.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "Ce texte est obligatoire.",
+      "en": "This text is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Ce type de mission n'a pas encore de découpage.",
@@ -14514,6 +14550,12 @@
       ]
     },
     {
+      "fr": "Champs modifiés",
+      "en": "Fields changed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Changement d'étape impossible",
       "en": "Stage change failed",
       "motif": false,
@@ -14719,6 +14761,12 @@
       "en": "Every month",
       "motif": false,
       "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Chaque niveau de l'échelle doit avoir un libellé.",
+      "en": "Each level of the scale must have a label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Chaque niveau est décrit par un comportement observable : deux évaluateurs doivent arriver au même niveau en lisant la même description.",
@@ -16304,6 +16352,12 @@
       "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
     },
     {
+      "fr": "Choisissez au moins une valeur.",
+      "en": "Choose at least one value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "Choisissez ce que vous faites signer.",
       "en": "Choose what you are sending for signature.",
       "motif": false,
@@ -17539,10 +17593,28 @@
       "fichiers": ["apps/web/src/lib/dossier.ts", "apps/web/src/lib/fichiers.ts"]
     },
     {
+      "fr": "Classeur Excel .xlsx (2 Mo au plus) ou fichier CSV encodé en UTF-8 (1 Mo au plus), {0} lignes au plus. Un ancien classeur .xls s'enregistre d'abord au format « Classeur Excel (.xlsx) ».",
+      "en": "Excel workbook .xlsx (2 MB maximum) or UTF-8 encoded CSV file (1 MB maximum), {0} rows maximum. An old .xls workbook must first be saved as \"Excel Workbook (.xlsx)\".",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
+    },
+    {
       "fr": "Classeur Excel refusé",
       "en": "Excel workbook refused",
       "motif": false,
       "fichiers": ["apps/web/src/lib/import-temps-erreurs.ts"]
+    },
+    {
+      "fr": "Classeur OpenDocument (.ods) non pris en charge : enregistrez-le au format .xlsx ou .csv.",
+      "en": "OpenDocument workbook (.ods) is not supported: save it as .xlsx or .csv.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
+    },
+    {
+      "fr": "Classeur binaire (.xlsb) non pris en charge : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      "en": "Binary workbook (.xlsb) is not supported: save it as \"Excel Workbook (.xlsx)\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
     },
     {
       "fr": "Classeur ou CSV au gabarit à colonnes fixes. Un nouvel état du même exercice remplace l'état courant (l'historique reste consultable).",
@@ -17561,6 +17633,12 @@
       "en": "Workbook too large (2 MB at most).",
       "motif": false,
       "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Classeur à macros (.xlsm) refusé : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      "en": "Macro-enabled workbook (.xlsm) rejected: save it as \"Excel Workbook (.xlsx)\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/import-temps-fichier.ts"]
     },
     {
       "fr": "Classez au moins une option.",
@@ -19339,7 +19417,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
-        "apps/web/src/app/(app)/clients/[id]/page.tsx"
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -19506,7 +19585,8 @@
         "apps/web/src/app/(app)/collaborateurs/page.tsx",
         "apps/web/src/app/(app)/connaissances/competences/page.tsx",
         "apps/web/src/components/banque-ao/FormulairesCv.tsx",
-        "apps/web/src/lib/capitalisation-droits.ts"
+        "apps/web/src/lib/capitalisation-droits.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -20565,6 +20645,12 @@
     },
     {
       "fr": "Contact principal",
+      "en": "Main contact",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
+      "fr": "Contact principal",
       "en": "Primary contact",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
@@ -20694,6 +20780,12 @@
       "en": "Content generated without AI from a template",
       "motif": false,
       "fichiers": ["apps/web/src/components/ia/PanneauContenuIa.tsx"]
+    },
+    {
+      "fr": "Contenu généré, à relire par un consultant avant tout envoi au client.",
+      "en": "Generated content, to be reviewed by a consultant before anything is sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts"]
     },
     {
       "fr": "Contenu produit par l'IA : à valider avant tout partage.",
@@ -23052,6 +23144,12 @@
       "fichiers": ["apps/web/src/lib/dossier.ts"]
     },
     {
+      "fr": "Date au format AAAA-MM-JJ attendue.",
+      "en": "Date in YYYY-MM-DD format expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "Date au format AAAA-MM-JJ.",
       "en": "Date in YYYY-MM-DD format.",
       "motif": false,
@@ -23151,7 +23249,8 @@
         "apps/web/src/components/dossier/FormulaireFait.tsx",
         "apps/web/src/components/dossier/FormulaireParticipation.tsx",
         "apps/web/src/components/dossier/HistoriqueParticipations.tsx",
-        "apps/web/src/components/kpi/FormulairesActionKpi.tsx"
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -24561,7 +24660,10 @@
       "fr": "Devise de base",
       "en": "Base currency",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Devise de la mission",
@@ -25254,7 +25356,8 @@
       "fichiers": [
         "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
         "apps/web/src/app/(app)/catalogue/[id]/page.tsx",
-        "apps/web/src/components/redressement/FormulaireAction.tsx"
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -25885,6 +25988,12 @@
       "en": "Typical duration (calendar days)",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Durée type (jours)",
+      "en": "Standard duration (days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
     },
     {
       "fr": "Durée type : ",
@@ -27604,7 +27713,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
-        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -29843,6 +29953,12 @@
       "fichiers": ["apps/web/src/components/fichiers/ChoixFichier.tsx"]
     },
     {
+      "fr": "Envoi du fichier mal formé. Rechargez la page puis choisissez à nouveau le fichier.",
+      "en": "Malformed file upload. Reload the page, then choose the file again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
+    },
+    {
       "fr": "Envoi du fichier…",
       "en": "Uploading file…",
       "motif": false,
@@ -32033,7 +32149,13 @@
       "fr": "Fichier trop volumineux : {0} Mo au plus.",
       "en": "File too large: {0} MB at most.",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/transcriptions.ts"]
+      "fichiers": ["apps/web/src/lib/fichiers.ts", "apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Fichier trop volumineux : {0} Mo au plus. Réduisez-le (photo moins lourde, PDF compressé) puis réessayez.",
+      "en": "File too large: {0} MB at most. Reduce it (lighter photo, compressed PDF) and try again.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
     },
     {
       "fr": "Fichier trop volumineux : {0}.",
@@ -32512,7 +32634,10 @@
       "fr": "Fonction",
       "en": "Job title",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/clients/[id]/Contacts.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Fonction de {0}",
@@ -32700,7 +32825,8 @@
         "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
         "apps/web/src/app/(app)/clients/[id]/page.tsx",
         "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
-        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -32923,7 +33049,10 @@
       "fr": "Fête nationale",
       "en": "National holiday",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Gabarit",
@@ -33193,6 +33322,12 @@
         "apps/web/src/app/(app)/catalogue/grades/page.tsx",
         "apps/web/src/lib/navigation.ts"
       ]
+    },
+    {
+      "fr": "Grades ajoutés",
+      "en": "Grades added",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
     },
     {
       "fr": "Grades chiffrés sans taux : {0}. La proposition ne peut pas être validée tant qu'un taux manque.",
@@ -33751,7 +33886,10 @@
       "fr": "Heures par jour",
       "en": "Hours per day",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Historique",
@@ -34349,6 +34487,18 @@
       "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
     },
     {
+      "fr": "Identifiant de l'original",
+      "en": "Original ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
+      "fr": "Identifiant de l'utilisateur",
+      "en": "User ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Identifiant de l'élément",
       "en": "Item ID",
       "motif": false,
@@ -34361,16 +34511,40 @@
       "fichiers": ["apps/web/src/app/(app)/facturation/encaissements/FormulaireEncaissement.tsx"]
     },
     {
+      "fr": "Identifiant du client",
+      "en": "Client ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
+      "fr": "Identifiant du collaborateur",
+      "en": "Staff member ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Identifiant du livrable",
       "en": "Deliverable ID",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
     },
     {
+      "fr": "Identifiant du type de mission",
+      "en": "Engagement type ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Identifiant invalide : minuscules sans accent, chiffres, « _ », « . » ou « - ».",
       "en": "Invalid identifier: lowercase letters without accents, digits, \"_\", \".\" or \"-\".",
       "motif": false,
       "fichiers": ["apps/web/src/components/questionnaires/EditeurQuestion.tsx"]
+    },
+    {
+      "fr": "Identifiant invalide : minuscules, chiffres, « _ », « . » ou « - », 80 caractères au plus.",
+      "en": "Invalid identifier: lowercase letters, digits, \"_\", \".\" or \"-\", 80 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Identifiant invalide.",
@@ -36121,6 +36295,18 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx"]
     },
     {
+      "fr": "J'accepte de recevoir de mon cabinet de conseil, par SMS sur ce numéro, des rappels et des synthèses sans données confidentielles. Je peux me désinscrire à tout moment en répondant STOP ou depuis mon espace.",
+      "en": "I agree to receive from my consulting firm, by SMS on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "J'accepte de recevoir de mon cabinet de conseil, sur ce numéro, des rappels et des synthèses sans données confidentielles. Je peux me désinscrire à tout moment en répondant STOP ou depuis mon espace.",
+      "en": "I agree to receive from my consulting firm, on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
       "fr": "J'ai déjà un accès : me connecter",
       "en": "I already have access: sign in",
       "motif": false,
@@ -36218,7 +36404,8 @@
         "apps/web/src/components/redressement/SuiviReleveForm.tsx",
         "apps/web/src/lib/echeancier.ts",
         "apps/web/src/lib/plan-cascade.ts",
-        "apps/web/src/lib/redressement-suivi.ts"
+        "apps/web/src/lib/redressement-suivi.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -36662,7 +36849,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
-        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -36699,7 +36887,10 @@
       "fr": "Jours travaillés",
       "en": "Working days",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Jours types par grade",
@@ -37360,10 +37551,58 @@
       "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
     },
     {
+      "fr": "L'effet de marge est défavorable de {0} : le taux de marge d'EBE est de {1} contre {2} prévu.",
+      "en": "The margin effect is unfavorable by {0}: the EBITDA margin is {1} versus {2} planned.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet de marge est favorable de {0} : le taux de marge d'EBE est de {1} contre {2} prévu.",
+      "en": "The margin effect is favorable by {0}: the EBITDA margin is {1} versus {2} planned.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet de marge est nul.",
+      "en": "The margin effect is zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
       "fr": "L'effet ne se mesure qu'une fois la recommandation mise en oeuvre.",
       "en": "The effect can only be measured once the recommendation is implemented.",
       "motif": false,
       "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "L'effet volume est défavorable de {0} : le chiffre d'affaires réalisé ({1}) est inférieur au prévu ({2}).",
+      "en": "The volume effect is unfavorable by {0}: actual revenue ({1}) is lower than planned ({2}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet volume est défavorable de {0} : le chiffre d'affaires réalisé ({1}) est supérieur au prévu ({2}).",
+      "en": "The volume effect is unfavorable by {0}: actual revenue ({1}) is higher than planned ({2}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet volume est favorable de {0} : le chiffre d'affaires réalisé ({1}) est inférieur au prévu ({2}).",
+      "en": "The volume effect is favorable by {0}: actual revenue ({1}) is lower than planned ({2}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet volume est favorable de {0} : le chiffre d'affaires réalisé ({1}) est supérieur au prévu ({2}).",
+      "en": "The volume effect is favorable by {0}: actual revenue ({1}) is higher than planned ({2}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "L'effet volume est nul.",
+      "en": "The volume effect is zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
     },
     {
       "fr": "L'empreinte du document diffère",
@@ -37402,6 +37641,12 @@
       "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
+      "fr": "L'envoi a été interrompu (connexion perdue ou trop lente). Vos saisies sont conservées : réessayez quand le réseau revient.",
+      "en": "The upload was interrupted (connection lost or too slow). Your entries are kept: try again when the network is back.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
+    },
+    {
       "fr": "L'envoi a été interrompu. Le fichier est gardé sur cette page : réessayez dans un instant.",
       "en": "The upload was interrupted. The file is kept on this page: try again in a moment.",
       "motif": false,
@@ -37417,7 +37662,7 @@
       "fr": "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.",
       "en": "The firm's storage space is full: contact a partner to free up space.",
       "motif": false,
-      "fichiers": ["apps/web/src/lib/rapports.ts"]
+      "fichiers": ["apps/web/src/lib/fichiers.ts", "apps/web/src/lib/rapports.ts"]
     },
     {
       "fr": "L'espace que votre cabinet partage avec vous, au même endroit.",
@@ -37882,6 +38127,12 @@
       "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
     },
     {
+      "fr": "La combinaison doit contenir au moins une condition.",
+      "en": "The combination must contain at least one condition.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "La comparaison n'a pas pu être calculée.",
       "en": "The comparison could not be computed.",
       "motif": false,
@@ -38185,6 +38436,12 @@
       "en": "The maximum duration of a replay was reached: the remaining cases were not replayed.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
+    },
+    {
+      "fr": "La décomposition de l'écart d'EBE n'est pas disponible : le chiffre d'affaires prévu est nul.",
+      "en": "The EBITDA variance breakdown is not available: planned revenue is zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
     },
     {
       "fr": "La décomposition n'a pas pu être calculée.",
@@ -39186,6 +39443,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
     },
     {
+      "fr": "La section doit contenir au moins une question.",
+      "en": "The section must contain at least one question.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "La semaine précédente doit avoir son réalisé avant celle-ci.",
       "en": "The previous week must have its actuals before this one.",
       "motif": false,
@@ -39398,6 +39661,18 @@
       "en": "The daily task creates a reminder for each invoice whose delay reaches a new level.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/facturation/creances/ParametresRelances.tsx"]
+    },
+    {
+      "fr": "La valeur doit être au moins {0}.",
+      "en": "The value must be at least {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
+      "fr": "La valeur doit être au plus {0}.",
+      "en": "The value must be at most {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "La valeur doit être comprise entre {0} et {1}{2}.",
@@ -39781,7 +40056,8 @@
       "fichiers": [
         "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
         "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
-        "apps/web/src/components/banque-ao/FormulairesCv.tsx"
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -40761,6 +41037,12 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
     },
     {
+      "fr": "Le justificatif doit être téléversé comme un fichier (photo ou PDF).",
+      "en": "The supporting document must be uploaded as a file (photo or PDF).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
+    },
+    {
       "fr": "Le lancement d'un rejeu est réservé aux rôles qui gèrent les agents IA (expert métier, associé).",
       "en": "Running a replay is reserved for roles that manage AI agents (subject-matter expert, partner).",
       "motif": false,
@@ -41412,6 +41694,12 @@
       "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
     },
     {
+      "fr": "Le questionnaire doit contenir au moins une section.",
+      "en": "The questionnaire must contain at least one section.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "Le questionnaire n'a pas pu être chargé.",
       "en": "The questionnaire could not be loaded.",
       "motif": false,
@@ -41502,6 +41790,24 @@
       "en": "The report uses the accepted financial statements of the file. The report figures come from the calculation engine; your comment is added as is. The report is confidential and remains a draft to be reviewed before distribution.",
       "motif": false,
       "fichiers": ["apps/web/src/components/dossier/RapportEtatFinancier.tsx"]
+    },
+    {
+      "fr": "Le ratio est sans objet pour cet exercice.",
+      "en": "The ratio is not applicable for this fiscal year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement.ts"]
+    },
+    {
+      "fr": "Le ratio n'est pas calculable : des postes sont à renseigner.",
+      "en": "The ratio is not computable: some line items are to be filled in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement.ts"]
+    },
+    {
+      "fr": "Le ratio n'est pas significatif pour cet exercice.",
+      "en": "The ratio is not meaningful for this fiscal year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-financement.ts"]
     },
     {
       "fr": "Le rattachement est incohérent : élément d'une autre mission, lien absent ou catégorie inconnue.",
@@ -41670,6 +41976,12 @@
       "en": "The selected sector, subsector or country does not exist (or no longer exists), or the subsector does not belong to the sector.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/due-diligence.ts"]
+    },
+    {
+      "fr": "Le serveur a refusé ce fichier : son contenu ne correspond pas à un type accepté ({0}), ou il contient des éléments actifs. {1}",
+      "en": "The server refused this file: its content does not match an accepted type ({0}), or it contains active elements. {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
     },
     {
       "fr": "Le serveur a refusé l'envoi : la page n'est pas ouverte à l'adresse habituelle de CabinetPilot. Rien n'a été importé : rouvrez CabinetPilot à son adresse habituelle puis relancez la simulation. Si le problème persiste, prévenez l'administrateur.",
@@ -44186,7 +44498,8 @@
         "apps/web/src/components/methodes/FormulaireRegle.tsx",
         "apps/web/src/components/notation/EditeurGrille.tsx",
         "apps/web/src/components/plan/SaisiesListes.tsx",
-        "apps/web/src/components/redressement/EditeurCorrespondance.tsx"
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -45054,7 +45367,8 @@
         "apps/web/src/lib/ingestion-extractions.ts",
         "apps/web/src/lib/methodes-apercu.ts",
         "apps/web/src/lib/missions-types.ts",
-        "apps/web/src/lib/portail.ts"
+        "apps/web/src/lib/portail.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -46755,7 +47069,8 @@
         "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
         "apps/web/src/app/(app)/catalogue/[id]/page.tsx",
         "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
-        "apps/web/src/app/(app)/missions/[id]/page.tsx"
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -47345,6 +47660,7 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/lib/capitalisation-libelles.ts",
+        "apps/web/src/lib/documents.ts",
         "apps/web/src/lib/ia-contenu.ts",
         "apps/web/src/lib/ingestion.ts",
         "apps/web/src/lib/plan-strategique.ts",
@@ -49106,7 +49422,8 @@
         "apps/web/src/components/due-diligence/EspaceRisques.tsx",
         "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
         "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
-        "apps/web/src/components/rapports/ListeRapports.tsx"
+        "apps/web/src/components/rapports/ListeRapports.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -49365,7 +49682,8 @@
         "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
         "apps/web/src/app/(app)/page.tsx",
         "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
-        "apps/web/src/app/portail/(espace)/page.tsx"
+        "apps/web/src/app/portail/(espace)/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -51491,7 +51809,8 @@
         "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
         "apps/web/src/app/(app)/clients/[id]/page.tsx",
         "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
-        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -52178,7 +52497,10 @@
       "fr": "Ordre",
       "en": "Order",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Ordre d'affichage",
@@ -54378,7 +54700,8 @@
         "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
         "apps/web/src/components/services-candidats/PanneauRapprochement.tsx",
         "apps/web/src/lib/due-diligence.ts",
-        "apps/web/src/lib/services-candidats-libelles.ts"
+        "apps/web/src/lib/services-candidats-libelles.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -55796,6 +56119,12 @@
       "en": "Line without code",
       "motif": false,
       "fichiers": ["apps/web/src/lib/codes-lisibles.ts"]
+    },
+    {
+      "fr": "Poste sans code source (page {0}, ligne {1})",
+      "en": "Line without source code (page {0}, line {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
     },
     {
       "fr": "Poste sans code source (page {0}, ligne {1})",
@@ -58067,7 +58396,8 @@
         "apps/web/src/app/(app)/clients/[id]/page.tsx",
         "apps/web/src/app/(app)/clients/page.tsx",
         "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
-        "apps/web/src/app/(app)/parametres/facturation/page.tsx"
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -59723,6 +60053,12 @@
       "en": "Reviewed and corrected by a person, pending approval.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Relu et corrigé, en attente de validation par un responsable de la mission.",
+      "en": "Reviewed and corrected, pending approval by an engagement lead.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts"]
     },
     {
       "fr": "Relèvement…",
@@ -63579,7 +63915,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx",
-        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -65011,13 +65348,31 @@
       "fr": "Scénario optimiste",
       "en": "Optimistic scenario",
       "motif": false,
-      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+        "apps/web/src/lib/plan-modele-comparaison.ts"
+      ]
+    },
+    {
+      "fr": "Scénario optimiste : écart de {0}",
+      "en": "Optimistic scenario: {0} deviation",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-comparaison.ts"]
     },
     {
       "fr": "Scénario pessimiste",
       "en": "Pessimistic scenario",
       "motif": false,
-      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+        "apps/web/src/lib/plan-modele-comparaison.ts"
+      ]
+    },
+    {
+      "fr": "Scénario pessimiste : écart de {0}",
+      "en": "Pessimistic scenario: {0} deviation",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-comparaison.ts"]
     },
     {
       "fr": "Scénarios : {0}. {1} Les valeurs exactes figurent dans le tableau qui suit.",
@@ -65113,7 +65468,8 @@
         "apps/web/src/components/redressement/ChecklistCarte.tsx",
         "apps/web/src/components/redressement/ChecklistEditeur.tsx",
         "apps/web/src/lib/due-diligence.ts",
-        "apps/web/src/lib/services-candidats-libelles.ts"
+        "apps/web/src/lib/services-candidats-libelles.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -65209,7 +65565,8 @@
         "apps/web/src/components/banque-ao/FormulairesCv.tsx",
         "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
         "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
-        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -68241,6 +68598,24 @@
       "fichiers": ["apps/web/src/lib/services-candidats-libelles.ts"]
     },
     {
+      "fr": "Sur {0}, l'EBE réalisé ({1}) est inférieur de {2} à l'EBE prévu ({3}).",
+      "en": "Over {0}, actual EBITDA ({1}) is {2} lower than planned EBITDA ({3}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "Sur {0}, l'EBE réalisé ({1}) est supérieur de {2} à l'EBE prévu ({3}).",
+      "en": "Over {0}, actual EBITDA ({1}) is {2} higher than planned EBITDA ({3}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
+      "fr": "Sur {0}, l'EBE réalisé ({1}) est égal à l'EBE prévu.",
+      "en": "Over {0}, actual EBITDA ({1}) is equal to planned EBITDA.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
       "fr": "Surcharge",
       "en": "Overload",
       "motif": false,
@@ -68715,7 +69090,8 @@
         "apps/web/src/app/(app)/clients/[id]/page.tsx",
         "apps/web/src/app/(app)/clients/page.tsx",
         "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
-        "apps/web/src/lib/services-candidats-libelles.ts"
+        "apps/web/src/lib/services-candidats-libelles.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -71019,6 +71395,12 @@
       "fichiers": ["apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx"]
     },
     {
+      "fr": "Types ajoutés",
+      "en": "Types added",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Types de mission",
       "en": "Engagement types",
       "motif": false,
@@ -71242,7 +71624,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
-        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -71711,6 +72094,12 @@
       "en": "A number (6 decimals maximum), for example 120 or 4.5.",
       "motif": false,
       "fichiers": ["apps/web/src/components/connaissances/efficacite-outils.ts"]
+    },
+    {
+      "fr": "Un nombre entier est attendu.",
+      "en": "A whole number is expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Un par ligne : année | niveau (bac, bac+2… bac+5, master, doctorat) | intitulé | domaine | établissement.",
@@ -72805,7 +73194,10 @@
       "fr": "Unité de saisie des temps",
       "en": "Time entry unit",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
     },
     {
       "fr": "Unité de saisie, contrôle de la capacité journalière, seuil d'alerte et activités internes non facturables.",
@@ -73195,6 +73587,12 @@
       "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
     },
     {
+      "fr": "Valeur manquante ou de type inattendu.",
+      "en": "Missing value or unexpected type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
+    },
+    {
       "fr": "Valeur numérique, avec bornes et unité facultatives.",
       "en": "Numeric value, with optional bounds and unit.",
       "motif": false,
@@ -73238,6 +73636,12 @@
       "en": "Value rejected by the server: check this field.",
       "motif": false,
       "fichiers": ["apps/web/src/components/formulaires/useFormulaire.ts"]
+    },
+    {
+      "fr": "Valeur refusée.",
+      "en": "Value rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/questionnaires-definition-controle.ts"]
     },
     {
       "fr": "Valeur retenue",
@@ -73823,6 +74227,7 @@
         "apps/web/src/lib/avancement.ts",
         "apps/web/src/lib/capitalisation-libelles.ts",
         "apps/web/src/lib/debours.ts",
+        "apps/web/src/lib/documents.ts",
         "apps/web/src/lib/ia-contenu.ts",
         "apps/web/src/lib/ingestion.ts",
         "apps/web/src/lib/notation-augmentee-banque.ts",
@@ -73839,6 +74244,12 @@
       "en": "Approved (version {0})",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx"]
+    },
+    {
+      "fr": "Validé : contenu définitif.",
+      "en": "Approved: final content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts"]
     },
     {
       "fr": "Validé le",
@@ -76107,6 +76518,12 @@
       ]
     },
     {
+      "fr": "Vous avez trop de fichiers envoyés mais pas encore rattachés. Terminez ou annulez vos dépôts en cours, puis réessayez.",
+      "en": "You have too many uploaded files that are not yet attached. Finish or cancel your pending uploads, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/fichiers.ts"]
+    },
+    {
       "fr": "Vous avez été invité à utiliser CabinetPilot. Indiquez votre nom et choisissez un mot de passe pour créer votre compte.",
       "en": "You have been invited to use CabinetPilot. Enter your name and choose a password to create your account.",
       "motif": false,
@@ -76555,6 +76972,12 @@
       "en": "yyyy-mm-dd (2027-01-31)",
       "motif": false,
       "fichiers": ["apps/web/src/lib/export-comptable.ts"]
+    },
+    {
+      "fr": "acceptée",
+      "en": "accepted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/propositions-outils.ts"]
     },
     {
       "fr": "accès créé le",
@@ -77858,6 +78281,12 @@
       ]
     },
     {
+      "fr": "en revue",
+      "en": "under review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/propositions-outils.ts"]
+    },
+    {
       "fr": "enregistré le",
       "en": "recorded on",
       "motif": false,
@@ -78300,7 +78729,8 @@
         "apps/web/src/components/methodes/VuesMethode.tsx",
         "apps/web/src/lib/banque-ao-libelles.ts",
         "apps/web/src/lib/format.ts",
-        "apps/web/src/lib/plan-bancabilite.ts"
+        "apps/web/src/lib/plan-bancabilite.ts",
+        "apps/web/src/lib/temps.ts"
       ]
     },
     {
@@ -78396,6 +78826,7 @@
       "en": "days",
       "motif": false,
       "fichiers": [
+        "apps/web/src/lib/plan-montecarlo.ts",
         "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-formes.ts",
         "apps/web/src/lib/redressement-suivi.ts"
@@ -78581,6 +79012,12 @@
       "fichiers": ["apps/web/src/lib/agents-libelles.ts"]
     },
     {
+      "fr": "le premier trimestre",
+      "en": "the first quarter",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
+    },
+    {
       "fr": "le seuil",
       "en": "the threshold",
       "motif": false,
@@ -78591,6 +79028,12 @@
       "en": "the firm information",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "les {0} premiers trimestres",
+      "en": "the first {0} quarters",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-ecarts.ts"]
     },
     {
       "fr": "lettre O lue pour le chiffre 0",
@@ -79257,6 +79700,12 @@
       "fichiers": ["apps/web/src/lib/plan-graphique.ts"]
     },
     {
+      "fr": "points",
+      "en": "points",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
       "fr": "points d'attention",
       "en": "points of attention",
       "motif": false,
@@ -79359,6 +79808,12 @@
       "fichiers": ["apps/web/src/app/(app)/dossiers/[id]/page.tsx"]
     },
     {
+      "fr": "proposée",
+      "en": "proposed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/propositions-outils.ts"]
+    },
+    {
       "fr": "prorata temporel du cumul de la période",
       "en": "time-proportional share of the period's cumulative total",
       "motif": false,
@@ -79397,6 +79852,12 @@
         "apps/web/src/components/notation/HistoriqueAjustements.tsx",
         "apps/web/src/lib/plan-comparaison.ts"
       ]
+    },
+    {
+      "fr": "publiée",
+      "en": "published",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/connaissances/propositions-outils.ts"]
     },
     {
       "fr": "publiée le",
@@ -79487,7 +79948,10 @@
       "fr": "refusée",
       "en": "refused",
       "motif": false,
-      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/components/connaissances/propositions-outils.ts"
+      ]
     },
     {
       "fr": "registre des preuves",
@@ -80743,6 +81207,7 @@
         "apps/web/src/lib/parametres-facturation.ts",
         "apps/web/src/lib/plan-hypotheses.ts",
         "apps/web/src/lib/preuves-saisie.ts",
+        "apps/web/src/lib/questionnaires-definition-controle.ts",
         "apps/web/src/lib/questionnaires-envoi.ts",
         "apps/web/src/lib/questionnaires-ia.ts"
       ]
@@ -81314,10 +81779,34 @@
       "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
     },
     {
+      "fr": "{0} mot ajouté",
+      "en": "{0} word added",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-diff.ts"]
+    },
+    {
+      "fr": "{0} mot retiré",
+      "en": "{0} word removed",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-diff.ts"]
+    },
+    {
+      "fr": "{0} mots ajoutés",
+      "en": "{0} words added",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-diff.ts"]
+    },
+    {
       "fr": "{0} mots proposés, {1} validés · revue {2} · {3}",
       "en": "{0} words proposed, {1} approved · review {2} · {3}",
       "motif": true,
       "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "{0} mots retirés",
+      "en": "{0} words removed",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/ia-diff.ts"]
     },
     {
       "fr": "{0} n'a pas encore désigné d'interlocuteur pour cet espace. Vous pouvez continuer à joindre l'équipe de la mission comme d'habitude.",
@@ -81509,10 +81998,22 @@
       "fichiers": ["apps/web/src/lib/salle-mission-portail.ts"]
     },
     {
+      "fr": "{0} point",
+      "en": "{0} points",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "{0} point d'attention",
       "en": "{0} point of attention",
       "motif": true,
       "fichiers": ["apps/web/src/lib/portail-canaux.ts"]
+    },
+    {
+      "fr": "{0} points",
+      "en": "{0} points",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "{0} points au plus sur une option.",
@@ -82141,7 +82642,10 @@
       "fr": "{0} éléments au plus.",
       "en": "{0} items at most.",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+      "fichiers": [
+        "apps/web/src/lib/collaborateurs.ts",
+        "apps/web/src/lib/questionnaires-definition-controle.ts"
+      ]
     },
     {
       "fr": "{0} éléments de 80 caractères au plus.",
@@ -82838,7 +83342,8 @@
         "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
         "apps/web/src/app/(app)/missions/[id]/kpi/parametres/page.tsx",
         "apps/web/src/lib/encaissements.ts",
-        "apps/web/src/lib/propositions.ts"
+        "apps/web/src/lib/propositions.ts",
+        "apps/web/src/lib/utilisateurs.ts"
       ]
     },
     {
@@ -83771,6 +84276,12 @@
       "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
     },
     {
+      "fr": "Élément parent",
+      "en": "Parent item",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
       "fr": "Élément refusé : vérifier les champs.",
       "en": "Element rejected: check the fields.",
       "motif": false,
@@ -83994,6 +84505,12 @@
       "en": "Proposed team",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Équipe type",
+      "en": "Standard team",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/utilisateurs.ts"]
     },
     {
       "fr": "Équipe type",
@@ -84746,5 +85263,5 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
     }
   ],
-  "total": 12805
+  "total": 12879
 }

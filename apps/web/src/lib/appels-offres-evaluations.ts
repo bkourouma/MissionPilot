@@ -3,6 +3,7 @@ import {
   creerTraduire,
   type CategorieExigenceAo,
   type Langue,
+  LOCALES_INTL,
 } from "@missionpilot/shared";
 import { ou } from "./appels-offres-saisie-base";
 import { lireNombre, normaliserNombreSaisi, type Resultat } from "./saisie";
@@ -161,7 +162,11 @@ export function formaterPointsDeBaseLangue(bp: number | null | undefined, langue
   const dec = String(a % 100)
     .padStart(2, "0")
     .replace(/0+$/, "");
-  const corps = `${Math.trunc(a / 100)}${dec ? `${langue !== "fr" ? "." : ","}${dec}` : ""}`;
+  // Séparateur décimal de la langue (virgule en fr et en es, point en en et en ar).
+  const decimale =
+    new Intl.NumberFormat(LOCALES_INTL[langue]).formatToParts(1.5).find((p) => p.type === "decimal")
+      ?.value ?? ".";
+  const corps = `${Math.trunc(a / 100)}${dec ? `${decimale}${dec}` : ""}`;
   return creerTraduire(langue)(`${signe}${corps} %`, `${signe}${corps}%`);
 }
 

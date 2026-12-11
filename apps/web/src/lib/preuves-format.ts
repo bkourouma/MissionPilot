@@ -12,19 +12,22 @@ import type {
 // --- Mise en forme --------------------------------------------------------------------------
 
 /** Indice de 0 à 1 déjà arrondi par le moteur : « 0,875 », « 1 », « 0,4375 ». */
-export function formaterIndice(indice: number | null | undefined): string {
-  return formaterNombre(indice, 4);
+export function formaterIndice(indice: number | null | undefined, langue: Langue = "fr"): string {
+  return formaterNombre(indice, 4, langue);
 }
 
 /** Poids ou somme reçus en centièmes → « 0,75 » (affichage seulement). */
-export function formaterCentiemes(centiemes: number | null | undefined): string {
+export function formaterCentiemes(
+  centiemes: number | null | undefined,
+  langue: Langue = "fr",
+): string {
   if (typeof centiemes !== "number" || !Number.isFinite(centiemes)) return VALEUR_ABSENTE;
-  return formaterNombre(centiemes / 100, 2);
+  return formaterNombre(centiemes / 100, 2, langue);
 }
 
 /** Seuil reçu en dix-millièmes → « 0,75 » (affichage seulement). */
-export function formaterSeuil(dixMillieme: number): string {
-  return formaterNombre(dixMillieme / 10_000, 4);
+export function formaterSeuil(dixMillieme: number, langue: Langue = "fr"): string {
+  return formaterNombre(dixMillieme / 10_000, 4, langue);
 }
 
 export function libelleFiabilite(f: FiabiliteApi, langue: Langue = "fr"): string {
@@ -61,7 +64,7 @@ export function expliquerSolidite(s: SoliditeVue, langue: Langue = "fr"): string
         s.fiabilites_retenues
           .map(
             (f) =>
-              `${libelleTypeSourcePreuve(f.type_source, langue).toLowerCase()} (${f.fiabilite}, ${formaterCentiemes(f.poids_centiemes)})`,
+              `${libelleTypeSourcePreuve(f.type_source, langue).toLowerCase()} (${f.fiabilite}, ${formaterCentiemes(f.poids_centiemes, langue)})`,
           )
           .join(", ") +
         ".",
@@ -69,12 +72,12 @@ export function expliquerSolidite(s: SoliditeVue, langue: Langue = "fr"): string
     lignes.push(
       s.plafonnee
         ? creerTraduire(langue)(
-            `Somme ${formaterCentiemes(s.somme_centiemes)}, plafonnée à ${formaterCentiemes(s.plafond_centiemes)}.`,
-            `Sum ${formaterCentiemes(s.somme_centiemes)}, capped at ${formaterCentiemes(s.plafond_centiemes)}.`,
+            `Somme ${formaterCentiemes(s.somme_centiemes, langue)}, plafonnée à ${formaterCentiemes(s.plafond_centiemes, langue)}.`,
+            `Sum ${formaterCentiemes(s.somme_centiemes, langue)}, capped at ${formaterCentiemes(s.plafond_centiemes, langue)}.`,
           )
         : creerTraduire(langue)(
-            `Somme ${formaterCentiemes(s.somme_centiemes)} (plafond ${formaterCentiemes(s.plafond_centiemes)}).`,
-            `Sum ${formaterCentiemes(s.somme_centiemes)} (cap ${formaterCentiemes(s.plafond_centiemes)}).`,
+            `Somme ${formaterCentiemes(s.somme_centiemes, langue)} (plafond ${formaterCentiemes(s.plafond_centiemes, langue)}).`,
+            `Sum ${formaterCentiemes(s.somme_centiemes, langue)} (cap ${formaterCentiemes(s.plafond_centiemes, langue)}).`,
           ),
     );
   }
@@ -95,14 +98,14 @@ export function expliquerSolidite(s: SoliditeVue, langue: Langue = "fr"): string
   }
   lignes.push(
     creerTraduire(langue)(
-      `Indice : ${formaterCentiemes(s.numerateur)} sur ${formaterCentiemes(s.denominateur)}, soit ${formaterIndice(s.indice)}.`,
-      `Index: ${formaterCentiemes(s.numerateur)} out of ${formaterCentiemes(s.denominateur)}, i.e. ${formaterIndice(s.indice)}.`,
+      `Indice : ${formaterCentiemes(s.numerateur, langue)} sur ${formaterCentiemes(s.denominateur, langue)}, soit ${formaterIndice(s.indice, langue)}.`,
+      `Index: ${formaterCentiemes(s.numerateur, langue)} out of ${formaterCentiemes(s.denominateur, langue)}, i.e. ${formaterIndice(s.indice, langue)}.`,
     ),
   );
   lignes.push(
     creerTraduire(langue)(
-      `Lecture : solide à partir de ${formaterSeuil(s.seuil_solide)}, étayée à partir de ${formaterSeuil(s.seuil_etayee)}, fragile en dessous.`,
-      `Reading: solid from ${formaterSeuil(s.seuil_solide)}, supported from ${formaterSeuil(s.seuil_etayee)}, fragile below.`,
+      `Lecture : solide à partir de ${formaterSeuil(s.seuil_solide, langue)}, étayée à partir de ${formaterSeuil(s.seuil_etayee, langue)}, fragile en dessous.`,
+      `Reading: solid from ${formaterSeuil(s.seuil_solide, langue)}, supported from ${formaterSeuil(s.seuil_etayee, langue)}, fragile below.`,
     ),
   );
   return lignes;

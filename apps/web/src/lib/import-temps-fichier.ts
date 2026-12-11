@@ -24,18 +24,20 @@ export const TYPE_XLSX = "application/vnd.openxmlformats-officedocument.spreadsh
 /** Types proposés au choix de fichier (sous-ensemble de la liste blanche partagée). */
 export const TYPES_IMPORT: readonly TypeFichier[] = [TYPE_XLSX, "text/csv"];
 
-export const AIDE_FICHIER_IMPORT =
-  `Classeur Excel .xlsx (2 Mo au plus) ou fichier CSV encodé en UTF-8 (1 Mo au plus), ` +
-  `${formaterNombre(IMPORT_TEMPS_MAX_LIGNES, 0)} lignes au plus. Un ancien classeur .xls ` +
-  `s'enregistre d'abord au format « Classeur Excel (.xlsx) ».`;
-
-export const aideFichierImport = (langue: Langue = "fr") =>
-  creerTraduire(langue)(
-    AIDE_FICHIER_IMPORT,
+/** Aide sous le choix du fichier ; le nombre de lignes est formaté dans la langue demandée. */
+export function aideFichierImport(langue: Langue = "fr"): string {
+  const lignes = formaterNombre(IMPORT_TEMPS_MAX_LIGNES, 0, langue);
+  return creerTraduire(langue)(
+    `Classeur Excel .xlsx (2 Mo au plus) ou fichier CSV encodé en UTF-8 (1 Mo au plus), ` +
+      `${lignes} lignes au plus. Un ancien classeur .xls ` +
+      `s'enregistre d'abord au format « Classeur Excel (.xlsx) ».`,
     `Excel workbook .xlsx (2 MB maximum) or UTF-8 encoded CSV file (1 MB maximum), ` +
-      `${formaterNombre(IMPORT_TEMPS_MAX_LIGNES, 0, "en")} rows maximum. An old .xls workbook ` +
+      `${lignes} rows maximum. An old .xls workbook ` +
       `must first be saved as "Excel Workbook (.xlsx)".`,
   );
+}
+
+export const AIDE_FICHIER_IMPORT = aideFichierImport("fr");
 
 export const LIMITES: Record<FormatImport, { octets: number; libelle: string }> = {
   xlsx: { octets: IMPORT_EXCEL_MAX_OCTETS, libelle: "2 Mo au plus pour un classeur Excel" },
@@ -51,43 +53,38 @@ const LIMITES_EN: Record<FormatImport, { libelle: string }> = {
 export const libelleLimite = (format: FormatImport, langue: Langue = "fr") =>
   traduireValeurs(langue, LIMITES, LIMITES_EN)[format].libelle;
 
-/** Taille lisible (ko / Mo en français, KB / MB en anglais). */
-function tailleLisible(octets: number, langue: Langue): string {
-  if (langue === "fr") return formaterTaille(octets);
-  if (!Number.isFinite(octets) || octets < 0) return "—";
-  if (octets < 1024) return `${octets} byte${octets > 1 ? "s" : ""}`;
-  if (octets < 1024 * 1024)
-    return `${formaterNombre(Math.max(1, Math.round(octets / 1024)), 0, "en")} KB`;
-  return `${formaterNombre(octets / (1024 * 1024), 1, "en")} MB`;
-}
-
-/** Formats voisins refusés, avec la marche à suivre (Map : pas de clé héritée d'Object). */
-const AUTRES_FORMATS_EN = new Map<string, string>([
+/**
+ * Formats voisins refusés, avec la marche à suivre (Map : pas de clé héritée d'Object). Chaque entrée
+ * porte ses deux versions : `traduireValeurs` ne parcourt pas une Map, es et ar restaient en anglais.
+ */
+const AUTRES_FORMATS = new Map<string, { fr: string; en: string }>([
   [
     "xls",
-    'Old Excel format (.xls) is not supported: open the file in Excel and save it as "Excel Workbook (.xlsx)".',
-  ],
-  ["xlsm", 'Macro-enabled workbook (.xlsm) rejected: save it as "Excel Workbook (.xlsx)".'],
-  ["xlsb", 'Binary workbook (.xlsb) is not supported: save it as "Excel Workbook (.xlsx)".'],
-  ["ods", "OpenDocument workbook (.ods) is not supported: save it as .xlsx or .csv."],
-]);
-
-const AUTRES_FORMATS = new Map<string, string>([
-  [
-    "xls",
-    "Ancien format Excel (.xls) non pris en charge : ouvrez le fichier dans Excel et enregistrez-le au format « Classeur Excel (.xlsx) ».",
+    {
+      fr: "Ancien format Excel (.xls) non pris en charge : ouvrez le fichier dans Excel et enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      en: 'Old Excel format (.xls) is not supported: open the file in Excel and save it as "Excel Workbook (.xlsx)".',
+    },
   ],
   [
     "xlsm",
-    "Classeur à macros (.xlsm) refusé : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+    {
+      fr: "Classeur à macros (.xlsm) refusé : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      en: 'Macro-enabled workbook (.xlsm) rejected: save it as "Excel Workbook (.xlsx)".',
+    },
   ],
   [
     "xlsb",
-    "Classeur binaire (.xlsb) non pris en charge : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+    {
+      fr: "Classeur binaire (.xlsb) non pris en charge : enregistrez-le au format « Classeur Excel (.xlsx) ».",
+      en: 'Binary workbook (.xlsb) is not supported: save it as "Excel Workbook (.xlsx)".',
+    },
   ],
   [
     "ods",
-    "Classeur OpenDocument (.ods) non pris en charge : enregistrez-le au format .xlsx ou .csv.",
+    {
+      fr: "Classeur OpenDocument (.ods) non pris en charge : enregistrez-le au format .xlsx ou .csv.",
+      en: "OpenDocument workbook (.ods) is not supported: save it as .xlsx or .csv.",
+    },
   ],
 ]);
 
@@ -115,9 +112,9 @@ export function controlerFichierImport(
   const t = creerTraduire(langue);
   const format = formatDe(f.name);
   if (!format) {
-    const autres = traduireValeurs(langue, AUTRES_FORMATS, AUTRES_FORMATS_EN);
-    const defaut = creerTraduire(langue)(FORMAT_NON_ACCEPTE, FORMAT_NON_ACCEPTE_EN);
-    return { ok: false, message: autres.get(extensionDe(f.name)) ?? defaut };
+    const autre = AUTRES_FORMATS.get(extensionDe(f.name));
+    const message = autre ? t(autre.fr, autre.en) : t(FORMAT_NON_ACCEPTE, FORMAT_NON_ACCEPTE_EN);
+    return { ok: false, message };
   }
   if (f.size <= 0)
     return {
@@ -132,8 +129,8 @@ export function controlerFichierImport(
     return {
       ok: false,
       message: t(
-        `Fichier trop volumineux (${tailleLisible(f.size, langue)}) : ${libelleLimite(format, langue)}. Découpez l'historique en plusieurs fichiers.`,
-        `File too large (${tailleLisible(f.size, langue)}): ${libelleLimite(format, langue)}. Split the history into several files.`,
+        `Fichier trop volumineux (${formaterTaille(f.size, langue)}) : ${libelleLimite(format, langue)}. Découpez l'historique en plusieurs fichiers.`,
+        `File too large (${formaterTaille(f.size, langue)}): ${libelleLimite(format, langue)}. Split the history into several files.`,
       ),
     };
   }

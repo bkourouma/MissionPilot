@@ -195,9 +195,11 @@ export type CleCentile = (typeof CENTILES)[number][0];
 
 /** Unité d'un paramètre de loi, pour l'aide à la saisie. */
 export const uniteCible = (cible: CibleMonteCarlo, langue: Langue = "fr") =>
-  langue !== "fr" && CIBLE_MONTE_CARLO_UNITES[cible] === "jours"
-    ? "days"
-    : CIBLE_MONTE_CARLO_UNITES[cible];
+  CIBLE_MONTE_CARLO_UNITES[cible] === "jours"
+    ? creerTraduire(langue)("jours", "days")
+    : CIBLE_MONTE_CARLO_UNITES[cible] === "points"
+      ? creerTraduire(langue)("points", "points")
+      : CIBLE_MONTE_CARLO_UNITES[cible];
 
 export function libelleVersionProposee(v: VersionProposee, langue: Langue = "fr"): string {
   const t = creerTraduire(langue);

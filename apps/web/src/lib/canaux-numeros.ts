@@ -110,6 +110,22 @@ export function validerReferencePreuve(
   return { ok: true, charge: { statut: "accorde", reference_preuve: reference } };
 }
 
+/**
+ * Traduction d'affichage des mentions en vigueur. Le français DOIT rester identique au texte de
+ * `MENTIONS_CONSENTEMENT` (garde : `i18n-recette-r6.test.ts`) : c'est lui, extrait au catalogue, qui
+ * sert de clé à l'espagnol et à l'arabe ; le texte affiché en français reste celui du partagé.
+ */
+const MENTIONS_TRADUITES: Record<CanalMessagerie, { fr: string; en: string }> = {
+  whatsapp: {
+    fr: "J'accepte de recevoir de mon cabinet de conseil, sur ce numéro, des rappels et des synthèses sans données confidentielles. Je peux me désinscrire à tout moment en répondant STOP ou depuis mon espace.",
+    en: "I agree to receive from my consulting firm, on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space.",
+  },
+  sms: {
+    fr: "J'accepte de recevoir de mon cabinet de conseil, par SMS sur ce numéro, des rappels et des synthèses sans données confidentielles. Je peux me désinscrire à tout moment en répondant STOP ou depuis mon espace.",
+    en: "I agree to receive from my consulting firm, by SMS on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space.",
+  },
+};
+
 /** Texte intégral de la mention en vigueur pour un canal (la version est celle envoyée au serveur). */
 export function mentionPourCanal(
   canal: CanalMessagerie,
@@ -119,15 +135,12 @@ export function mentionPourCanal(
   texte: string;
 } {
   const version = MENTION_COURANTE[canal];
-  if (langue !== "fr") {
-    // Traduction d'affichage seulement : la version envoyée au serveur reste celle du texte français.
-    const texte =
-      canal === "whatsapp"
-        ? "I agree to receive from my consulting firm, on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space."
-        : "I agree to receive from my consulting firm, by SMS on this number, reminders and summaries containing no confidential data. I can unsubscribe at any time by replying STOP or from my space.";
-    return { version, texte };
-  }
-  return { version, texte: MENTIONS_CONSENTEMENT[version].texte };
+  // Traduction d'affichage seulement : la version envoyée au serveur reste celle du texte français.
+  const texte = creerTraduire(langue)(
+    MENTIONS_CONSENTEMENT[version].texte,
+    MENTIONS_TRADUITES[canal].en,
+  );
+  return { version, texte };
 }
 
 /** Ce que le cabinet peut faire d'un destinataire (la source de vérité reste l'API). */

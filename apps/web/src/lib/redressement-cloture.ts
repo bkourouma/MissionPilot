@@ -211,8 +211,10 @@ export function formaterVariationPoints(
   langue: Langue = "fr",
 ): string {
   if (typeof n !== "number" || !Number.isFinite(n)) return VALEUR_ABSENTE;
-  const unite = langue !== "fr" || Math.abs(n) > 1 ? "points" : "point";
-  return `${formaterVariationEntier(n, langue)} ${unite}`;
+  const t = creerTraduire(langue);
+  const v = formaterVariationEntier(n, langue);
+  // Singulier français jusqu'à 1 en valeur absolue ; l'anglais dit toujours « points ».
+  return Math.abs(n) > 1 ? t(`${v} points`, `${v} points`) : t(`${v} point`, `${v} points`);
 }
 
 /**

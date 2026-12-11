@@ -159,7 +159,7 @@ export const NOM_UNITE: Record<UniteSaisie, string> = {
 };
 
 export const symboleUnite = (u: UniteSaisie, langue: Langue = "fr") =>
-  u === "demi_journee" && langue !== "fr" ? "d" : SYMBOLE_UNITE[u];
+  u === "demi_journee" ? creerTraduire(langue)("j", "d") : SYMBOLE_UNITE[u];
 
 export const nomUnite = (u: UniteSaisie, langue: Langue = "fr") =>
   creerTraduire(langue)(NOM_UNITE[u], u === "heure" ? "hours" : "days (0.5 steps)");
@@ -226,7 +226,9 @@ export interface Rangee {
 export const GROUPE_INTERNE = "Activités internes";
 /** Libellé affiché d'un groupe de rangées (le nom du groupe interne se traduit). */
 export const libelleGroupe = (groupe: string, langue: Langue = "fr") =>
-  langue !== "fr" && groupe === GROUPE_INTERNE ? "Internal activities" : groupe;
+  groupe === GROUPE_INTERNE
+    ? creerTraduire(langue)("Activités internes", "Internal activities")
+    : groupe;
 export const cleTache = (id: string) => `t:${id}`;
 export const cleActivite = (id: string) => `a:${id}`;
 export const cleCase = (rangee: string, date: string) => `${rangee}|${date}`;

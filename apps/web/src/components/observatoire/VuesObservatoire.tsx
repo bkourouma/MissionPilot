@@ -149,7 +149,7 @@ function Repartition({
       <ul>
         {lignesRepartition(repartition).map((l) => (
           <li key={l.tranche}>
-            {l.tranche} : {formaterEntier(l.pourcentage, langue)} {langue !== "fr" ? "%" : "%"}
+            {l.tranche} : {formaterEntier(l.pourcentage, langue)} %
           </li>
         ))}
       </ul>

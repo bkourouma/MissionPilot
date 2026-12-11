@@ -112,7 +112,9 @@ export function compterSignificatifs(lignes: readonly Pick<LigneEcart, "signific
 
 /**
  * Phrase rédigée à partir des FAITS du moteur (effet volume, effet de marge, taux de marge), sans
- * aucun calcul : elle ne fait que nommer le sens des montants signés fournis.
+ * aucun calcul : elle ne fait que nommer le sens des montants signés fournis. Chaque phrase est un
+ * `t(fr, en)` complet (es et ar passent par le catalogue) ; le sens (supérieur, favorable…) choisit
+ * la phrase, il n'est jamais inséré comme un mot.
  */
 export function phraseEcartEbe(
   e: ExplicationEcartEbe | null,
@@ -120,57 +122,82 @@ export function phraseEcartEbe(
   devise: Devise,
   langue: Langue = "fr",
 ): string {
-  if (langue !== "fr") return phraseEcartEbeEn(e, trimestres, devise);
+  const t = creerTraduire(langue);
   if (!e) {
-    return "La décomposition de l'écart d'EBE n'est pas disponible : le chiffre d'affaires prévu est nul.";
+    return t(
+      "La décomposition de l'écart d'EBE n'est pas disponible : le chiffre d'affaires prévu est nul.",
+      "The EBITDA variance breakdown is not available: planned revenue is zero.",
+    );
   }
   const m = (v: number) => formaterMontantMineur(Math.abs(v), devise, langue);
-  const sens = (v: number, plus: string, moins: string) => (v > 0 ? plus : v < 0 ? moins : "égal");
   const periode =
-    trimestres <= 1 ? "le premier trimestre" : `les ${trimestres} premiers trimestres`;
-  const phrases = [
-    e.ecartEbe === 0
-      ? `Sur ${periode}, l'EBE réalisé (${m(e.ebeReel)}) est égal à l'EBE prévu.`
-      : `Sur ${periode}, l'EBE réalisé (${m(e.ebeReel)}) est ${sens(e.ecartEbe, "supérieur", "inférieur")} de ${m(e.ecartEbe)} à l'EBE prévu (${m(e.ebePrevu)}).`,
-    e.effetVolume === 0
-      ? "L'effet volume est nul."
-      : `L'effet volume est ${sens(e.effetVolume, "favorable", "défavorable")} de ${m(e.effetVolume)} : le chiffre d'affaires réalisé (${m(e.chiffreAffairesReel)}) est ${e.chiffreAffairesReel >= e.chiffreAffairesPrevu ? "supérieur" : "inférieur"} au prévu (${m(e.chiffreAffairesPrevu)}).`,
-    e.effetMarge === 0
-      ? "L'effet de marge est nul."
-      : `L'effet de marge est ${sens(e.effetMarge, "favorable", "défavorable")} de ${m(e.effetMarge)} : le taux de marge d'EBE est de ${formaterPourcentage(
-          (e.tauxMargeReelPointsDeBase ?? 0) / 10_000,
-          2,
-        )} contre ${formaterPourcentage(e.tauxMargePrevuPointsDeBase / 10_000, 2, langue)} prévu.`,
-  ];
-  return phrases.join(" ");
-}
+    trimestres <= 1
+      ? t("le premier trimestre", "the first quarter")
+      : t(`les ${trimestres} premiers trimestres`, `the first ${trimestres} quarters`);
+  const ebeReel = m(e.ebeReel);
+  const ebePrevu = m(e.ebePrevu);
+  const ecartEbe = m(e.ecartEbe);
+  const effetVolume = m(e.effetVolume);
+  const caReel = m(e.chiffreAffairesReel);
+  const caPrevu = m(e.chiffreAffairesPrevu);
+  const effetMarge = m(e.effetMarge);
+  const tauxReel = formaterPourcentage((e.tauxMargeReelPointsDeBase ?? 0) / 10_000, 2, langue);
+  const tauxPrevu = formaterPourcentage(e.tauxMargePrevuPointsDeBase / 10_000, 2, langue);
+  const caSuperieur = e.chiffreAffairesReel >= e.chiffreAffairesPrevu;
 
-function phraseEcartEbeEn(
-  e: ExplicationEcartEbe | null,
-  trimestres: number,
-  devise: Devise,
-): string {
-  if (!e) {
-    return "The EBITDA variance breakdown is not available: planned revenue is zero.";
-  }
-  const langue: Langue = "en";
-  const m = (v: number) => formaterMontantMineur(Math.abs(v), devise, langue);
-  const sens = (v: number, plus: string, moins: string) => (v > 0 ? plus : v < 0 ? moins : "equal");
-  const periode = trimestres <= 1 ? "the first quarter" : `the first ${trimestres} quarters`;
-  const phrases = [
+  const phraseEbe =
     e.ecartEbe === 0
-      ? `Over ${periode}, actual EBITDA (${m(e.ebeReel)}) is equal to planned EBITDA.`
-      : `Over ${periode}, actual EBITDA (${m(e.ebeReel)}) is ${m(e.ecartEbe)} ${sens(e.ecartEbe, "higher", "lower")} than planned EBITDA (${m(e.ebePrevu)}).`,
-    e.effetVolume === 0
-      ? "The volume effect is zero."
-      : `The volume effect is ${sens(e.effetVolume, "favorable", "unfavorable")} by ${m(e.effetVolume)}: actual revenue (${m(e.chiffreAffairesReel)}) is ${e.chiffreAffairesReel >= e.chiffreAffairesPrevu ? "higher" : "lower"} than planned (${m(e.chiffreAffairesPrevu)}).`,
+      ? t(
+          `Sur ${periode}, l'EBE réalisé (${ebeReel}) est égal à l'EBE prévu.`,
+          `Over ${periode}, actual EBITDA (${ebeReel}) is equal to planned EBITDA.`,
+        )
+      : e.ecartEbe > 0
+        ? t(
+            `Sur ${periode}, l'EBE réalisé (${ebeReel}) est supérieur de ${ecartEbe} à l'EBE prévu (${ebePrevu}).`,
+            `Over ${periode}, actual EBITDA (${ebeReel}) is ${ecartEbe} higher than planned EBITDA (${ebePrevu}).`,
+          )
+        : t(
+            `Sur ${periode}, l'EBE réalisé (${ebeReel}) est inférieur de ${ecartEbe} à l'EBE prévu (${ebePrevu}).`,
+            `Over ${periode}, actual EBITDA (${ebeReel}) is ${ecartEbe} lower than planned EBITDA (${ebePrevu}).`,
+          );
+
+  let phraseVolume: string;
+  if (e.effetVolume === 0) {
+    phraseVolume = t("L'effet volume est nul.", "The volume effect is zero.");
+  } else if (e.effetVolume > 0) {
+    phraseVolume = caSuperieur
+      ? t(
+          `L'effet volume est favorable de ${effetVolume} : le chiffre d'affaires réalisé (${caReel}) est supérieur au prévu (${caPrevu}).`,
+          `The volume effect is favorable by ${effetVolume}: actual revenue (${caReel}) is higher than planned (${caPrevu}).`,
+        )
+      : t(
+          `L'effet volume est favorable de ${effetVolume} : le chiffre d'affaires réalisé (${caReel}) est inférieur au prévu (${caPrevu}).`,
+          `The volume effect is favorable by ${effetVolume}: actual revenue (${caReel}) is lower than planned (${caPrevu}).`,
+        );
+  } else {
+    phraseVolume = caSuperieur
+      ? t(
+          `L'effet volume est défavorable de ${effetVolume} : le chiffre d'affaires réalisé (${caReel}) est supérieur au prévu (${caPrevu}).`,
+          `The volume effect is unfavorable by ${effetVolume}: actual revenue (${caReel}) is higher than planned (${caPrevu}).`,
+        )
+      : t(
+          `L'effet volume est défavorable de ${effetVolume} : le chiffre d'affaires réalisé (${caReel}) est inférieur au prévu (${caPrevu}).`,
+          `The volume effect is unfavorable by ${effetVolume}: actual revenue (${caReel}) is lower than planned (${caPrevu}).`,
+        );
+  }
+
+  const phraseMarge =
     e.effetMarge === 0
-      ? "The margin effect is zero."
-      : `The margin effect is ${sens(e.effetMarge, "favorable", "unfavorable")} by ${m(e.effetMarge)}: the EBITDA margin is ${formaterPourcentage(
-          (e.tauxMargeReelPointsDeBase ?? 0) / 10_000,
-          2,
-          langue,
-        )} versus ${formaterPourcentage(e.tauxMargePrevuPointsDeBase / 10_000, 2, langue)} planned.`,
-  ];
-  return phrases.join(" ");
+      ? t("L'effet de marge est nul.", "The margin effect is zero.")
+      : e.effetMarge > 0
+        ? t(
+            `L'effet de marge est favorable de ${effetMarge} : le taux de marge d'EBE est de ${tauxReel} contre ${tauxPrevu} prévu.`,
+            `The margin effect is favorable by ${effetMarge}: the EBITDA margin is ${tauxReel} versus ${tauxPrevu} planned.`,
+          )
+        : t(
+            `L'effet de marge est défavorable de ${effetMarge} : le taux de marge d'EBE est de ${tauxReel} contre ${tauxPrevu} prévu.`,
+            `The margin effect is unfavorable by ${effetMarge}: the EBITDA margin is ${tauxReel} versus ${tauxPrevu} planned.`,
+          );
+
+  return [phraseEbe, phraseVolume, phraseMarge].join(" ");
 }
