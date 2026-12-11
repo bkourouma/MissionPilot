@@ -1,6 +1,6 @@
 /** Aide pure de `Pagination` : la plage d'éléments affichée (« 21–40 sur 134 »). */
 import type { Langue } from "@missionpilot/shared";
-import { creerTraduire } from "@missionpilot/shared";
+import { creerTraduire, LOCALES_INTL } from "@missionpilot/shared";
 
 export interface PlageAffichee {
   /** Premier élément affiché (numéroté à partir de 1). */
@@ -32,7 +32,8 @@ export function plageAffichee(
 
 /** « 21–40 sur 134 » (français) ou « 21–40 of 134 » (anglais), nombres groupés selon la langue. */
 export function libellePlage(plage: PlageAffichee, langue: Langue): string {
-  const nombre = new Intl.NumberFormat(langue !== "fr" ? "en-US" : "fr-FR");
+  // L'anglais garde « en-US » (groupement identique à en-GB) ; es et ar suivent leur locale.
+  const nombre = new Intl.NumberFormat(langue === "en" ? "en-US" : LOCALES_INTL[langue]);
   const debut = nombre.format(plage.debut);
   const fin = nombre.format(plage.fin);
   const total = nombre.format(plage.total);

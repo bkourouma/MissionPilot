@@ -375,6 +375,11 @@
     "source": "t( `${suggestions.length === 1 ? \"1 personne proposée\" : `${suggestions.length} personnes proposées`} : flèches pour choisir, Entrée pour insérer.`, `${suggesti"
   },
   {
+    "fichier": "apps/web/src/components/connaissances/propositions-outils.ts",
+    "ligne": 15,
+    "source": "creerTraduire(langue)(l.fr, l.en)"
+  },
+  {
     "fichier": "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
     "ligne": 140,
     "source": "t( `Motif : ${x.motif_rejet ?? \"non précisé\"}. Rien n'a été repris dans le dossier.`, `Reason: ${x.motif_rejet ?? \"not specified\"}. Nothing was carried into the"
@@ -740,6 +745,11 @@
     "source": "traduireValeurs(langue, fr, en)"
   },
   {
+    "fichier": "apps/web/src/lib/canaux-numeros.ts",
+    "ligne": 139,
+    "source": "creerTraduire(langue)( MENTIONS_CONSENTEMENT[version].texte, MENTIONS_TRADUITES[canal].en, )"
+  },
+  {
     "fichier": "apps/web/src/lib/canaux-simulateur.ts",
     "ligne": 38,
     "source": "creerTraduire(langue)(x.libelle, x.libelleEn)"
@@ -763,6 +773,11 @@
     "fichier": "apps/web/src/lib/dossier-groupes.ts",
     "ligne": 288,
     "source": "creerTraduire(langue)( `${formaterNombre(points, 0, langue)} sur 1${NNBSP}000`, `${formaterNombre(points, 0, langue)} out of 1,000`, )"
+  },
+  {
+    "fichier": "apps/web/src/lib/due-diligence-saisie.ts",
+    "ligne": 1787,
+    "source": "t(message, messageSaisieEn(message))"
   },
   {
     "fichier": "apps/web/src/lib/due-diligence.ts",
@@ -811,13 +826,8 @@
   },
   {
     "fichier": "apps/web/src/lib/import-temps-fichier.ts",
-    "ligne": 33,
-    "source": "creerTraduire(langue)( AIDE_FICHIER_IMPORT, `Excel workbook .xlsx (2 MB maximum) or UTF-8 encoded CSV file (1 MB maximum), ` + `${formaterNombre(IMPORT_TEMPS_MA"
-  },
-  {
-    "fichier": "apps/web/src/lib/import-temps-fichier.ts",
-    "ligne": 118,
-    "source": "traduireValeurs(langue, AUTRES_FORMATS, AUTRES_FORMATS_EN)"
+    "ligne": 116,
+    "source": "t(autre.fr, autre.en)"
   },
   {
     "fichier": "apps/web/src/lib/import-temps-rapport.ts",
@@ -1015,11 +1025,6 @@
     "source": "creerTraduire(langue)( `${avec} objectif${avec > 1 ? \"s\" : \"\"} sur ${actifs.length} ${avec > 1 ? \"ont\" : \"a\"} au moins un KPI.`, `${avec} of ${actifs.length} ob"
   },
   {
-    "fichier": "apps/web/src/lib/plan-modele-comparaison.ts",
-    "ligne": 150,
-    "source": "creerTraduire(langue)( `Scénario ${scenario}${champ ? ` : écart de ${champ}` : \"\"}`, `${scenario === \"optimiste\" ? \"Optimistic\" : \"Pessimistic\"} scenario${champ"
-  },
-  {
     "fichier": "apps/web/src/lib/plan-modele-lignes-base.ts",
     "ligne": 31,
     "source": "creerTraduire(langue)(l.libelle, l.libelleEn ?? l.libelle)"
@@ -1118,6 +1123,11 @@
     "fichier": "apps/web/src/lib/qualite-libelles.ts",
     "ligne": 200,
     "source": "creerTraduire(langue)(signe.replace(\".\", \",\"), signe)"
+  },
+  {
+    "fichier": "apps/web/src/lib/questionnaires-definition-controle.ts",
+    "ligne": 75,
+    "source": "t(tableau.fr, tableau.en)"
   },
   {
     "fichier": "apps/web/src/lib/questionnaires-libelles.ts",

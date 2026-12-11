@@ -147,10 +147,16 @@ export function libelleChemin(chemin: string, langue: Langue = "fr"): string {
   const scenario = segments[0];
   if (scenario === "optimiste" || scenario === "pessimiste") {
     const champ = segments[1] ? (LIB_SOUS[segments[1]] ?? segments[1]) : null;
-    return creerTraduire(langue)(
-      `Scénario ${scenario}${champ ? ` : écart de ${champ}` : ""}`,
-      `${scenario === "optimiste" ? "Optimistic" : "Pessimistic"} scenario${champ ? `: ${champ} deviation` : ""}`,
-    );
+    // Une phrase entière par cas : un gabarit à ternaire imbriqué n'entre pas au catalogue es / ar.
+    const t = creerTraduire(langue);
+    if (scenario === "optimiste") {
+      return champ
+        ? t(`Scénario optimiste : écart de ${champ}`, `Optimistic scenario: ${champ} deviation`)
+        : t("Scénario optimiste", "Optimistic scenario");
+    }
+    return champ
+      ? t(`Scénario pessimiste : écart de ${champ}`, `Pessimistic scenario: ${champ} deviation`)
+      : t("Scénario pessimiste", "Pessimistic scenario");
   }
   const premier = SEGMENT.exec(segments[0] ?? "");
   if (!premier || !premier[1] || !LIB_HYP[premier[1]]) return chemin;

@@ -144,7 +144,8 @@ export function libelleMoisCourt(mois: string, langue: Langue = "fr"): string {
   const m = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(mois);
   if (!m) return mois;
   if (estLangueACatalogue(langue)) return moisIntl(m[1] as string, m[2] as string, langue, "short");
-  if (langue !== "fr") return `${(MOIS_EN[Number(m[2]) - 1] as string).slice(0, 3)} ${m[1]}`;
+  // es et ar sont servis par `Intl` ci-dessus : seul l'anglais garde sa table.
+  if (langue === "en") return `${(MOIS_EN[Number(m[2]) - 1] as string).slice(0, 3)} ${m[1]}`;
   const nom = MOIS_FR[Number(m[2]) - 1] as string;
   return `${nom.length > 4 ? `${nom.slice(0, 3)}.` : nom} ${m[1]}`;
 }

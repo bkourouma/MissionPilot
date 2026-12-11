@@ -27,88 +27,104 @@ export function cheminDepuisSegments(segments: readonly (string | number)[]): st
   );
 }
 
-const TABLEAUX: Record<string, [code: string, message: string]> = {
-  sections: ["SECTIONS_VIDES", "Le questionnaire doit contenir au moins une section."],
-  questions: ["QUESTIONS_VIDES", "La section doit contenir au moins une question."],
-  options: ["OPTIONS_INSUFFISANTES", "Au moins deux options sont attendues."],
-  libelles: ["ECHELLE_INVALIDE", "Chaque niveau de l'échelle doit avoir un libellé."],
-  conditions: ["CONDITION_VIDE", "La combinaison doit contenir au moins une condition."],
-  valeurs: ["CONDITION_VIDE", "Choisissez au moins une valeur."],
+/** Tableau vide ou trop court, selon le nom du tableau : code et message dans les deux langues. */
+const TABLEAUX: Record<string, { code: string; fr: string; en: string }> = {
+  sections: {
+    code: "SECTIONS_VIDES",
+    fr: "Le questionnaire doit contenir au moins une section.",
+    en: "The questionnaire must contain at least one section.",
+  },
+  questions: {
+    code: "QUESTIONS_VIDES",
+    fr: "La section doit contenir au moins une question.",
+    en: "The section must contain at least one question.",
+  },
+  options: {
+    code: "OPTIONS_INSUFFISANTES",
+    fr: "Au moins deux options sont attendues.",
+    en: "At least two options are expected.",
+  },
+  libelles: {
+    code: "ECHELLE_INVALIDE",
+    fr: "Chaque niveau de l'échelle doit avoir un libellé.",
+    en: "Each level of the scale must have a label.",
+  },
+  conditions: {
+    code: "CONDITION_VIDE",
+    fr: "La combinaison doit contenir au moins une condition.",
+    en: "The combination must contain at least one condition.",
+  },
+  valeurs: {
+    code: "CONDITION_VIDE",
+    fr: "Choisissez au moins une valeur.",
+    en: "Choose at least one value.",
+  },
 };
-
-const TABLEAUX_EN: Record<string, [code: string, message: string]> = {
-  sections: ["SECTIONS_VIDES", "The questionnaire must contain at least one section."],
-  questions: ["QUESTIONS_VIDES", "The section must contain at least one question."],
-  options: ["OPTIONS_INSUFFISANTES", "At least two options are expected."],
-  libelles: ["ECHELLE_INVALIDE", "Each level of the scale must have a label."],
-  conditions: ["CONDITION_VIDE", "The combination must contain at least one condition."],
-  valeurs: ["CONDITION_VIDE", "Choose at least one value."],
-};
-
-function traduireEn(p: Probleme): [code: string, message: string] {
-  const dernier = [...p.path].reverse().find((s) => typeof s === "string") as string | undefined;
-  switch (p.code) {
-    case "too_small":
-      if (p.type === "string") return ["LIBELLE_VIDE", "This text is required."];
-      if (p.type === "array")
-        return TABLEAUX_EN[dernier ?? ""] ?? ["TROP_COURT", `At least ${String(p.minimum)} items.`];
-      return ["VALEUR_HORS_BORNES", `The value must be at least ${String(p.minimum)}.`];
-    case "too_big":
-      if (p.type === "string")
-        return ["TEXTE_TROP_LONG", `${String(p.maximum)} characters at most.`];
-      if (p.type === "array") return ["TROP_D_ELEMENTS", `${String(p.maximum)} items at most.`];
-      return ["VALEUR_HORS_BORNES", `The value must be at most ${String(p.maximum)}.`];
-    case "invalid_string":
-      if (dernier === "min" || dernier === "max" || dernier === "valeur") {
-        return ["DATE_INVALIDE", "Date in YYYY-MM-DD format expected."];
-      }
-      return [
-        "IDENTIFIANT_INVALIDE",
-        'Invalid identifier: lowercase letters, digits, "_", "." or "-", 80 characters at most.',
-      ];
-    case "not_finite":
-    case "invalid_type":
-      return ["VALEUR_MANQUANTE", "Missing value or unexpected type."];
-    case "not_multiple_of":
-      return ["VALEUR_HORS_BORNES", "A whole number is expected."];
-    case "custom":
-      return ["VALEUR_INVALIDE", p.message];
-    default:
-      return ["FORME_INVALIDE", "Value rejected."];
-  }
-}
 
 function traduire(p: Probleme, langue: Langue = "fr"): [code: string, message: string] {
-  if (langue !== "fr") return traduireEn(p);
+  const t = creerTraduire(langue);
   const dernier = [...p.path].reverse().find((s) => typeof s === "string") as string | undefined;
   switch (p.code) {
-    case "too_small":
-      if (p.type === "string") return ["LIBELLE_VIDE", "Ce texte est obligatoire."];
-      if (p.type === "array")
-        return TABLEAUX[dernier ?? ""] ?? ["TROP_COURT", `Au moins ${String(p.minimum)} éléments.`];
-      return ["VALEUR_HORS_BORNES", `La valeur doit être au moins ${String(p.minimum)}.`];
-    case "too_big":
+    case "too_small": {
       if (p.type === "string")
-        return ["TEXTE_TROP_LONG", `${String(p.maximum)} caractères au plus.`];
-      if (p.type === "array") return ["TROP_D_ELEMENTS", `${String(p.maximum)} éléments au plus.`];
-      return ["VALEUR_HORS_BORNES", `La valeur doit être au plus ${String(p.maximum)}.`];
+        return ["LIBELLE_VIDE", t("Ce texte est obligatoire.", "This text is required.")];
+      if (p.type === "array") {
+        const tableau = Object.hasOwn(TABLEAUX, dernier ?? "")
+          ? TABLEAUX[dernier ?? ""]
+          : undefined;
+        if (tableau) return [tableau.code, t(tableau.fr, tableau.en)];
+        const minimum = String(p.minimum);
+        return ["TROP_COURT", t(`Au moins ${minimum} éléments.`, `At least ${minimum} items.`)];
+      }
+      const minimum = String(p.minimum);
+      return [
+        "VALEUR_HORS_BORNES",
+        t(`La valeur doit être au moins ${minimum}.`, `The value must be at least ${minimum}.`),
+      ];
+    }
+    case "too_big": {
+      const maximum = String(p.maximum);
+      if (p.type === "string")
+        return [
+          "TEXTE_TROP_LONG",
+          t(`${maximum} caractères au plus.`, `${maximum} characters at most.`),
+        ];
+      if (p.type === "array")
+        return ["TROP_D_ELEMENTS", t(`${maximum} éléments au plus.`, `${maximum} items at most.`)];
+      return [
+        "VALEUR_HORS_BORNES",
+        t(`La valeur doit être au plus ${maximum}.`, `The value must be at most ${maximum}.`),
+      ];
+    }
     case "invalid_string":
       if (dernier === "min" || dernier === "max" || dernier === "valeur") {
-        return ["DATE_INVALIDE", "Date au format AAAA-MM-JJ attendue."];
+        return [
+          "DATE_INVALIDE",
+          t("Date au format AAAA-MM-JJ attendue.", "Date in YYYY-MM-DD format expected."),
+        ];
       }
       return [
         "IDENTIFIANT_INVALIDE",
-        "Identifiant invalide : minuscules, chiffres, « _ », « . » ou « - », 80 caractères au plus.",
+        t(
+          "Identifiant invalide : minuscules, chiffres, « _ », « . » ou « - », 80 caractères au plus.",
+          'Invalid identifier: lowercase letters, digits, "_", "." or "-", 80 characters at most.',
+        ),
       ];
     case "not_finite":
     case "invalid_type":
-      return ["VALEUR_MANQUANTE", "Valeur manquante ou de type inattendu."];
+      return [
+        "VALEUR_MANQUANTE",
+        t("Valeur manquante ou de type inattendu.", "Missing value or unexpected type."),
+      ];
     case "not_multiple_of":
-      return ["VALEUR_HORS_BORNES", "Un nombre entier est attendu."];
+      return [
+        "VALEUR_HORS_BORNES",
+        t("Un nombre entier est attendu.", "A whole number is expected."),
+      ];
     case "custom":
       return ["VALEUR_INVALIDE", p.message];
     default:
-      return ["FORME_INVALIDE", "Valeur refusée."];
+      return ["FORME_INVALIDE", t("Valeur refusée.", "Value rejected.")];
   }
 }
 

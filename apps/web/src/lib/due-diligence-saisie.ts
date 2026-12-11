@@ -37,6 +37,7 @@ import {
   type TypeOperationDd,
   type VerdictDd,
   type Langue,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { estIdentifiant } from "./identifiant";
 import { DEVISES, type Devise } from "./format";
@@ -1780,8 +1781,10 @@ export function messageSaisieEn(m: string): string {
 function localiser<C, K extends string>(r: Resultat<C, K>, langue: Langue): Resultat<C, K> {
   if (langue === "fr" || r.ok) return r;
   const erreurs: Partial<Record<K, string>> = {};
+  const t = creerTraduire(langue);
   for (const [cle, message] of Object.entries(r.erreurs) as [K, string][]) {
-    erreurs[cle] = messageSaisieEn(message);
+    // es et ar : le message français est cherché au catalogue, l'anglais reste le repli.
+    erreurs[cle] = t(message, messageSaisieEn(message));
   }
   return { ok: false, erreurs };
 }

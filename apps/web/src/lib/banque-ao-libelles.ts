@@ -221,8 +221,8 @@ function habillerNiveau(code: string, valeur: string, langue: Langue): string {
   if (code === "diplome") {
     return valeur.replace(/^(bac_[2-5]|bac|doctorat)(?=$| )/, (n) =>
       n in LIBELLES_COURTS_DIPLOME
-        ? n === "doctorat" && langue !== "fr"
-          ? "Doctorate"
+        ? n === "doctorat"
+          ? creerTraduire(langue)("Doctorat", "Doctorate")
           : LIBELLES_COURTS_DIPLOME[n as NiveauDiplomeAo]
         : n,
     );

@@ -28,10 +28,24 @@ import { TAILLE_PAGE_JOURNAL } from "./canaux-journal";
 export function formaterValeurSaisie(valeur: string, langue: Langue = "fr"): string {
   const m = /^(-?)(\d+)(?:\.(\d+))?$/.exec(valeur.trim());
   if (!m) return valeur;
-  const en = langue !== "fr";
-  const entier = (m[2] ?? "0").replace(/\B(?=(\d{3})+(?!\d))/g, en ? "," : " ");
+  const { milliers, decimale } = separateursNombre(langue);
+  const entier = (m[2] ?? "0").replace(/\B(?=(\d{3})+(?!\d))/g, milliers);
   const decimales = (m[3] ?? "").replace(/0+$/, "");
-  return `${m[1]}${entier}${decimales ? `${en ? "." : ","}${decimales}` : ""}`;
+  return `${m[1]}${entier}${decimales ? `${decimale}${decimales}` : ""}`;
+}
+
+/**
+ * Séparateurs de milliers et décimal d'une langue. Le français garde ceux de ses écrans (espace fine
+ * insécable, virgule) ; les autres langues suivent `Intl` (es : « 1.234,5 » ; en, et ar en chiffres
+ * latins : « 1,234.5 »).
+ */
+function separateursNombre(langue: Langue): { milliers: string; decimale: string } {
+  if (langue === "fr") return { milliers: " ", decimale: "," };
+  const parties = new Intl.NumberFormat(LOCALES_INTL[langue]).formatToParts(1234567.5);
+  return {
+    milliers: parties.find((p) => p.type === "group")?.value ?? ",",
+    decimale: parties.find((p) => p.type === "decimal")?.value ?? ".",
+  };
 }
 
 export const peutReprendreSaisie = (s: Pick<SaisieKpiApi, "statut">) => s.statut === "confirmee";

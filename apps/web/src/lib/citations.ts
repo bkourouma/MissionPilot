@@ -91,7 +91,7 @@ export function libelleSoliditeCitee(
 ): string {
   if (!s) return creerTraduire(langue)("Non évaluée", "Not rated");
   const lecture = libelleLecture(s.lecture, langue);
-  return `${lecture} (${formaterIndice(s.indice)})`;
+  return `${lecture} (${formaterIndice(s.indice, langue)})`;
 }
 
 /** « [1], [2] » ; chaîne vide sans renvoi. */

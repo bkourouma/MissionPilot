@@ -160,14 +160,10 @@ export function montantVersSaisie(mineur: number | null | undefined, devise: Dev
 export function aideMontant(devise: Devise, langue: Langue = "fr"): string {
   const entier = FACTEUR_MINEUR[devise] === 1;
   const t = creerTraduire(langue);
-  if (langue === "fr") {
-    return entier
-      ? "Montant entier, sans décimale (ex. 150 000)."
-      : "Deux décimales au plus (ex. 1 500,50).";
-  }
   // Exemple dans la convention de saisie de la langue (`normaliserNombreSaisi`) ; phrase traduite
   // par le catalogue en es et en ar (gabarit à placeholder : l'exemple n'est pas un mot).
-  const exemples: Record<Exclude<Langue, "fr">, [string, string]> = {
+  const exemples: Record<Langue, [string, string]> = {
+    fr: ["150 000", "1 500,50"],
     en: ["150,000", "1,500.50"],
     es: ["150 000", "1500,50"],
     ar: ["150000", "1500.50"],

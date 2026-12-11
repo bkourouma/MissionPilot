@@ -201,56 +201,63 @@ export function erreurReprenable(e: unknown): boolean {
   );
 }
 
-/** Message français pour une erreur de téléversement, selon le code de l'API. */
+/** Message pour une erreur de téléversement, selon le code de l'API (français par défaut). */
 export function messageTeleversement(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e, langue);
-  if (langue !== "fr") {
-    switch (e.code) {
-      case "TYPE_FICHIER_REFUSE":
-        return `The server refused this file: its content does not match an accepted type (${extensionsLisibles(TYPES_FICHIER, langue)}), or it contains active elements. ${e.message}`;
-      case "MULTIPART_ATTENDU":
-        return "Malformed file upload. Reload the page, then choose the file again.";
-      case "FICHIER_TROP_VOLUMINEUX":
-        return `File too large: ${MO_MAX} MB at most. Reduce it (lighter photo, compressed PDF) and try again.`;
-      case "QUOTA_STOCKAGE_ATTEINT":
-        return "The firm's storage space is full: contact a partner to free up space.";
-      case "TELEVERSEMENTS_EN_ATTENTE":
-        return "You have too many uploaded files that are not yet attached. Finish or cancel your pending uploads, then try again.";
-      case "CONTENU_IDENTIQUE":
-        return "This file is identical to the current version of the document: no new version was created.";
-      case "JUSTIFICATIF_PAR_TELEVERSEMENT":
-        return "The supporting document must be uploaded as a file (photo or PDF).";
-      case "RESEAU_INDISPONIBLE":
-      case "DELAI_DEPASSE":
-        return "The upload was interrupted (connection lost or too slow). Your entries are kept: try again when the network is back.";
-      default:
-        if (e.statut === 413) return `File too large: ${MO_MAX} MB at most.`;
-        return messageErreur(e, langue);
-    }
-  }
+  const t = creerTraduire(langue);
   switch (e.code) {
-    case "TYPE_FICHIER_REFUSE":
-      return `Le serveur a refusé ce fichier : son contenu ne correspond pas à un type accepté (${extensionsLisibles()}), ou il contient des éléments actifs. ${e.message}`;
+    case "TYPE_FICHIER_REFUSE": {
+      const extensions = extensionsLisibles(TYPES_FICHIER, langue);
+      return t(
+        `Le serveur a refusé ce fichier : son contenu ne correspond pas à un type accepté (${extensions}), ou il contient des éléments actifs. ${e.message}`,
+        `The server refused this file: its content does not match an accepted type (${extensions}), or it contains active elements. ${e.message}`,
+      );
+    }
     case "MULTIPART_ATTENDU":
-      return "Envoi du fichier mal formé. Rechargez la page puis choisissez à nouveau le fichier.";
+      return t(
+        "Envoi du fichier mal formé. Rechargez la page puis choisissez à nouveau le fichier.",
+        "Malformed file upload. Reload the page, then choose the file again.",
+      );
     case "FICHIER_TROP_VOLUMINEUX":
-      return `Fichier trop volumineux : ${MO_MAX} Mo au plus. Réduisez-le (photo moins lourde, PDF compressé) puis réessayez.`;
+      return t(
+        `Fichier trop volumineux : ${MO_MAX} Mo au plus. Réduisez-le (photo moins lourde, PDF compressé) puis réessayez.`,
+        `File too large: ${MO_MAX} MB at most. Reduce it (lighter photo, compressed PDF) and try again.`,
+      );
     case "QUOTA_STOCKAGE_ATTEINT":
-      return "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.";
+      return t(
+        "L'espace de stockage du cabinet est plein : contactez un associé pour libérer de la place.",
+        "The firm's storage space is full: contact a partner to free up space.",
+      );
     case "TELEVERSEMENTS_EN_ATTENTE":
-      return "Vous avez trop de fichiers envoyés mais pas encore rattachés. Terminez ou annulez vos dépôts en cours, puis réessayez.";
+      return t(
+        "Vous avez trop de fichiers envoyés mais pas encore rattachés. Terminez ou annulez vos dépôts en cours, puis réessayez.",
+        "You have too many uploaded files that are not yet attached. Finish or cancel your pending uploads, then try again.",
+      );
     case "CONTENU_IDENTIQUE":
-      return "Ce fichier est identique à la version courante du document : aucune nouvelle version n'a été créée.";
+      return t(
+        "Ce fichier est identique à la version courante du document : aucune nouvelle version n'a été créée.",
+        "This file is identical to the current version of the document: no new version was created.",
+      );
     case "JUSTIFICATIF_PAR_TELEVERSEMENT":
-      return "Le justificatif doit être téléversé comme un fichier (photo ou PDF).";
+      return t(
+        "Le justificatif doit être téléversé comme un fichier (photo ou PDF).",
+        "The supporting document must be uploaded as a file (photo or PDF).",
+      );
     case "RESEAU_INDISPONIBLE":
     case "DELAI_DEPASSE":
-      return "L'envoi a été interrompu (connexion perdue ou trop lente). Vos saisies sont conservées : réessayez quand le réseau revient.";
+      return t(
+        "L'envoi a été interrompu (connexion perdue ou trop lente). Vos saisies sont conservées : réessayez quand le réseau revient.",
+        "The upload was interrupted (connection lost or too slow). Your entries are kept: try again when the network is back.",
+      );
     default:
       if (e.statut === 413) {
-        return `Fichier trop volumineux : ${MO_MAX} Mo au plus.`;
+        return t(
+          `Fichier trop volumineux : ${MO_MAX} Mo au plus.`,
+          `File too large: ${MO_MAX} MB at most.`,
+        );
       }
-      return messageErreur(e);
+      // Français : langue par défaut de `messageErreur` (celle du navigateur), comme avant.
+      return langue === "fr" ? messageErreur(e) : messageErreur(e, langue);
   }
 }
 

@@ -329,7 +329,10 @@ export function libelleRaisonCovenantLangue(c: RedCovenantVue, langue: Langue = 
   if (e.raison === "ratio_non_calculable" && e.manquants.length > 0) {
     return libelleRaisonRatio("postes_manquants", e.manquants, langue);
   }
-  return RAISON_COVENANT_EN[e.raison] ?? e.raison;
+  return creerTraduire(langue)(
+    RED_COVENANT_RAISON_LIBELLES[e.raison] ?? e.raison,
+    RAISON_COVENANT_EN[e.raison] ?? e.raison,
+  );
 }
 
 /** Couverture en points de base de l'API : « 125 % » ; absente : « — ». */

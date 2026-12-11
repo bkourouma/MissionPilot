@@ -570,8 +570,11 @@ export function formaterConstat(c: ConstatEtat, devise: Devise, langue: Langue =
   const remplacer = (texte: string) =>
     texte.replace(/\bL(\d+)_(\d+)\b/g, (code) => {
       const g = /^L(\d+)_(\d+)$/.exec(code);
-      return langue !== "fr" && g
-        ? `Line without source code (page ${g[1]}, line ${g[2]})`
+      return g
+        ? t(
+            `Poste sans code source (page ${g[1]}, ligne ${g[2]})`,
+            `Line without source code (page ${g[1]}, line ${g[2]})`,
+          )
         : libellePosteEtat(code);
     });
   const nom = `${libelleControle(c.code, langue)}${c.cible ? ` (${cible(c.cible)})` : ""}`;
