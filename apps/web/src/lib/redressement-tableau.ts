@@ -253,8 +253,13 @@ const BLOCS_VIDES_EN: Record<BlocTableau, { titre: string; texte: string; lien: 
 
 /** Bloc vide d'un onglet, dans la langue demandée. */
 export function blocVide(bloc: BlocTableau, langue: Langue = "fr"): BlocVide {
-  const fr = BLOCS_VIDES[bloc];
-  return traduireValeurs(langue, fr, { ...fr, ...BLOCS_VIDES_EN[bloc] });
+  // Les deux tables passées telles quelles : l'extraction apparie leurs textes clé à clé (un objet
+  // reconstruit ici n'était pas extrait, et l'espagnol et l'arabe retombaient sur l'anglais).
+  const traduit = traduireValeurs(langue, BLOCS_VIDES[bloc], BLOCS_VIDES_EN[bloc]);
+  // Un titre identique en français et en anglais (« Covenants ») est laissé tel quel par
+  // `traduireValeurs` : il passe par le catalogue, où il a sa traduction arabe.
+  const titre = creerTraduire(langue)(BLOCS_VIDES[bloc].titre, BLOCS_VIDES_EN[bloc].titre);
+  return { ...BLOCS_VIDES[bloc], ...traduit, titre };
 }
 
 // --- Libellés et tonalités ----------------------------------------------------------------------------------

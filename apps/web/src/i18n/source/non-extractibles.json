@@ -680,11 +680,6 @@
     "source": "creerTraduire(langue)(c.libelle, libelleControle(c.code, langue))"
   },
   {
-    "fichier": "apps/web/src/components/redressement/ClotureEvolutions.tsx",
-    "ligne": 38,
-    "source": "creerTraduire(langue)( `${libelleVoyant(u.voyant, langue)}, ${nb} ${n > 1 ? \"domaines\" : \"domaine\"} critique${n > 1 ? \"s\" : \"\"}`, `${libelleVoyant(u.voyant, lan"
-  },
-  {
     "fichier": "apps/web/src/components/redressement/CovenantsTableau.tsx",
     "ligne": 105,
     "source": "t( ` Exercice évalué : ${exercice.exercice} (clôture du ${formaterDate(exercice.date_cloture, \"UTC\", langue)})${exercice.accepte_sous_reserve ? \", accepté sous "
@@ -1136,8 +1131,8 @@
   },
   {
     "fichier": "apps/web/src/lib/redressement-cloture.ts",
-    "ligne": 178,
-    "source": "creerTraduire(langue)( RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code, CONTROLES_EN[code] ?? code, )"
+    "ligne": 205,
+    "source": "creerTraduire(langue)( RED_CONTROLES_CLOTURE.find((c) => c.code === code)?.libelle ?? code, CONTROLES_TRADUITS[code]?.en ?? code, )"
   },
   {
     "fichier": "apps/web/src/lib/redressement-diagnostic-saisie.ts",
@@ -1155,19 +1150,14 @@
     "source": "creerTraduire(langue)( MSG_MONTANT(devise), devise === \"XOF\" || devise === \"XAF\" ? \"Unreadable amount: enter a whole number, without decimals (e.g. 1,200,000).\""
   },
   {
-    "fichier": "apps/web/src/lib/redressement-saisie-correspondance.ts",
-    "ligne": 126,
-    "source": "creerTraduire(langue)( `${repondues} question${s} sur ${total} renseignée${s}`, `${repondues} question${s} out of ${total} answered`, )"
-  },
-  {
     "fichier": "apps/web/src/lib/redressement-suivi.ts",
     "ligne": 126,
     "source": "creerTraduire(langue)(RED_SUIVI_GRAVITE_LIBELLES[g] ?? g, GRAVITE_EN[g] ?? g)"
   },
   {
     "fichier": "apps/web/src/lib/redressement-tableau.ts",
-    "ligne": 257,
-    "source": "traduireValeurs(langue, fr, { ...fr, ...BLOCS_VIDES_EN[bloc] })"
+    "ligne": 261,
+    "source": "creerTraduire(langue)(BLOCS_VIDES[bloc].titre, BLOCS_VIDES_EN[bloc].titre)"
   },
   {
     "fichier": "apps/web/src/lib/salle-mission.ts",
