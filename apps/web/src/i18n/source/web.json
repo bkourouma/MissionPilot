@@ -6418,6 +6418,12 @@
       "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
     },
     {
+      "fr": "Au moins un exercice financier accepté (état de fin)",
+      "en": "At least one accepted fiscal year (end state)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Au moins un jalon est attendu.",
       "en": "At least one milestone is expected.",
       "motif": false,
@@ -7099,6 +7105,12 @@
         "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
         "apps/web/src/components/redressement/ListeCreanciers.tsx"
       ]
+    },
+    {
+      "fr": "Aucun créancier n'est enregistré.",
+      "en": "No creditor is saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
     },
     {
       "fr": "Aucun destinataire pour ce client.",
@@ -8441,6 +8453,12 @@
       "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
     },
     {
+      "fr": "Aucune action n'est enregistrée dans le plan.",
+      "en": "No action is saved in the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Aucune action n'est planifiée : ajoutez la première ci-dessous.",
       "en": "No action is planned: add the first one below.",
       "motif": false,
@@ -8671,6 +8689,12 @@
       "en": "No review campaign.",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/qualite/revue-froide/page.tsx"]
+    },
+    {
+      "fr": "Aucune cartographie des causes n'est établie.",
+      "en": "No root-cause map has been established.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
     },
     {
       "fr": "Aucune cartographie pour l'instant. Demandez une proposition à l'IA : elle s'appuie sur le diagnostic du dossier.",
@@ -10142,6 +10166,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
     },
     {
+      "fr": "Aucune version de covenants n'est enregistrée.",
+      "en": "No version of covenants is saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Aucune version de covenants.",
       "en": "No covenant version.",
       "motif": false,
@@ -10190,10 +10220,22 @@
       "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
     },
     {
+      "fr": "Aucune version du plan de financement n'est enregistrée.",
+      "en": "No version of the financing plan is saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Aucune version du plan de financement.",
       "en": "No financing plan version.",
       "motif": false,
       "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
+    },
+    {
+      "fr": "Aucune version du plan de trésorerie n'est enregistrée.",
+      "en": "No version of the cash plan is saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
     },
     {
       "fr": "Aucune version en vigueur : le modèle ne peut pas encore être activé.",
@@ -11342,7 +11384,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
-        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/lib/redressement-tableau.ts"
       ]
     },
     {
@@ -12983,7 +13026,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx",
-        "apps/web/src/components/redressement/ClotureAvancement.tsx"
+        "apps/web/src/components/redressement/ClotureAvancement.tsx",
+        "apps/web/src/lib/redressement-tableau.ts"
       ]
     },
     {
@@ -22326,7 +22370,8 @@
         "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
         "apps/web/src/components/redressement/CarteSynthese.tsx",
         "apps/web/src/components/redressement/ClotureAvancement.tsx",
-        "apps/web/src/lib/redressement-chemins.ts"
+        "apps/web/src/lib/redressement-chemins.ts",
+        "apps/web/src/lib/redressement-tableau.ts"
       ]
     },
     {
@@ -24262,6 +24307,12 @@
       ]
     },
     {
+      "fr": "Des check-lists renseignées",
+      "en": "Checklists filled in",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Des collègues ont modifié {0} questions que vous étiez en train de remplir : choisissez les réponses à garder.",
       "en": "Colleagues edited {0} questions you were filling in: choose the responses to keep.",
       "motif": true,
@@ -24272,6 +24323,18 @@
       "en": "Conflicts of interest were detected: accepting, conditioning or declining requires a reason.",
       "motif": false,
       "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Des covenants définis",
+      "en": "Covenants defined",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
+      "fr": "Des créanciers renseignés",
+      "en": "Creditors entered",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "Des décisions ou des actions de la revue sont encore ouvertes : terminez-les, ou abandonnez-les avec un motif, avant de clôturer.",
@@ -24614,6 +24677,12 @@
     {
       "fr": "Deux versions publiées comparées",
       "en": "Two published versions compared",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
+      "fr": "Deux versions publiées de la notation de la mission",
+      "en": "Two published versions of the engagement rating",
       "motif": false,
       "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
@@ -40112,6 +40181,12 @@
       "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
     },
     {
+      "fr": "Le bilan de clôture apparaît une fois le dossier clos.",
+      "en": "The close-out review appears once the file is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Le bilan de clôture compare l'état du dossier à l'ouverture et à la fin. Il est construit par le serveur à partir des calculs du dossier ; seul le directeur de la mission le valide, et un bilan validé est figé.",
       "en": "The close-out review compares the state of the file at opening and at the end. It is built by the server from the file's computations; only the engagement director approves it, and an approved review is frozen.",
       "motif": false,
@@ -42172,6 +42247,12 @@
       "en": "The status could not be refreshed (or the request is taking unusually long).",
       "motif": false,
       "fichiers": ["apps/web/src/components/agents/EvaluationOpenRouter.tsx"]
+    },
+    {
+      "fr": "Le suivi après mission apparaît une fois le dossier clos et son plan de suivi créé.",
+      "en": "Post-engagement follow-up appears once the file is closed and its follow-up plan created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
     },
     {
       "fr": "Le suivi automatique s'est arrêté.",
@@ -53214,6 +53295,48 @@
       "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
     },
     {
+      "fr": "Ouvrir l'onglet Clôture",
+      "en": "Open the Close-out tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Créanciers",
+      "en": "Open the Creditors tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Diagnostic",
+      "en": "Open the Diagnosis tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Financement",
+      "en": "Open the Financing tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Plan",
+      "en": "Open the Plan tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Suivi",
+      "en": "Open the Follow-up tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
+      "fr": "Ouvrir l'onglet Trésorerie",
+      "en": "Open the Cash tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Ouvrir l'écran concerné",
       "en": "Open the related screen",
       "motif": false,
@@ -55217,6 +55340,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
     },
     {
+      "fr": "Plan d'actions",
+      "en": "Action plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Plan d'amélioration",
       "en": "Improvement plan",
       "motif": false,
@@ -55252,7 +55381,8 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx",
-        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx",
+        "apps/web/src/lib/redressement-tableau.ts"
       ]
     },
     {
@@ -68152,6 +68282,12 @@
       ]
     },
     {
+      "fr": "Suivi après mission",
+      "en": "Post-engagement follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-tableau.ts"]
+    },
+    {
       "fr": "Suivi créé.",
       "en": "Follow-up created.",
       "motif": false,
@@ -71028,7 +71164,8 @@
         "apps/web/src/components/plan/ResultatModele.tsx",
         "apps/web/src/components/redressement/CarteSynthese.tsx",
         "apps/web/src/lib/plan-modele-lignes-flux.ts",
-        "apps/web/src/lib/redressement-chemins.ts"
+        "apps/web/src/lib/redressement-chemins.ts",
+        "apps/web/src/lib/redressement-tableau.ts"
       ]
     },
     {
@@ -72114,6 +72251,12 @@
       "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
     },
     {
+      "fr": "Un plan avec au moins une action",
+      "en": "A plan with at least one action",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Un point chiffré par semaine pour le client : vous relisez, complétez l'introduction et le commentaire, puis vous validez. Du plus récent au plus ancien.",
       "en": "A weekly update with figures for the client: you review, complete the introduction and the comment, then approve. Most recent first.",
       "motif": false,
@@ -72210,6 +72353,12 @@
       "fichiers": ["apps/web/src/lib/questionnaires-actions.ts"]
     },
     {
+      "fr": "Un score d'alerte calculé (état de fin)",
+      "en": "A computed alert score (end state)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Un score n'est affiché qu'à partir de {0} recommandations évaluées dans le contexte. {1} évaluée(s) sur {2} suivie(s).",
       "en": "A score is only shown from {0} recommendations assessed in the context. {1} assessed out of {2} tracked.",
       "motif": true,
@@ -72298,6 +72447,12 @@
       "en": "A checked item can no longer be shared (document replaced or AI content not approved). Reload the page.",
       "motif": false,
       "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Un état d'ouverture distinct de l'état de fin (ratios, alerte, urgence)",
+      "en": "An opening state distinct from the end state (ratios, alert, urgency)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "Un état dont des contrôles échouent, ou qui ne peut pas être contrôlé entièrement, n'est jamais accepté automatiquement : ouvrez-le pour l'accepter (avec un motif) ou le rejeter.",
@@ -72436,6 +72591,12 @@
       "en": "A mapping has {0} causes at most.",
       "motif": true,
       "fichiers": ["apps/web/src/lib/redressement-diagnostic-saisie.ts"]
+    },
+    {
+      "fr": "Une cartographie des causes racines validée par un consultant",
+      "en": "A root-cause map approved by a consultant",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "Une case (secteur et taille) n'est publiée qu'à partir de 5 entreprises issues d'au moins 3 cabinets ; en dessous, elle reste masquée.",
@@ -72922,6 +73083,12 @@
       "fichiers": ["apps/web/src/components/due-diligence/FormulairesHypothese.tsx"]
     },
     {
+      "fr": "Une prévision de trésorerie à 13 semaines (état de fin)",
+      "en": "A 13-week cash forecast (end state)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "Une publication de cette note est déjà active : retirez-la avant d'en publier une autre.",
       "en": "A publication of this memo is already active: withdraw it before publishing another.",
       "motif": false,
@@ -73136,6 +73303,12 @@
       "en": "One due date per month, on approved time not yet invoiced (computed by the server at the engagement rate).",
       "motif": false,
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx"]
+    },
+    {
+      "fr": "Une évaluation d'urgence enregistrée (état de fin)",
+      "en": "A recorded urgency assessment (end state)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "Une évaluation incomplète ne débloque rien : relancez le rejeu une fois la cause levée.",
@@ -77782,12 +77955,6 @@
       "fichiers": ["apps/web/src/lib/plan-modele-comparaison.ts"]
     },
     {
-      "fr": "créancier",
-      "en": "creditor",
-      "motif": false,
-      "fichiers": ["apps/web/src/components/redressement/CarteSynthese.tsx"]
-    },
-    {
       "fr": "créateur de la mission",
       "en": "created the engagement",
       "motif": false,
@@ -78276,8 +78443,7 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/app/(app)/mes-taches/CarteTache.tsx",
-        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
-        "apps/web/src/components/redressement/CarteSynthese.tsx"
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"
       ]
     },
     {
@@ -78804,7 +78970,6 @@
       "en": "day",
       "motif": false,
       "fichiers": [
-        "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-formes.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
@@ -78827,7 +78992,6 @@
       "motif": false,
       "fichiers": [
         "apps/web/src/lib/plan-montecarlo.ts",
-        "apps/web/src/lib/redressement-cloture.ts",
         "apps/web/src/lib/redressement-formes.ts",
         "apps/web/src/lib/redressement-suivi.ts"
       ]
@@ -80164,8 +80328,7 @@
       "fichiers": [
         "apps/web/src/components/redressement/CarteSynthese.tsx",
         "apps/web/src/components/redressement/TableauFinances.tsx",
-        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx",
-        "apps/web/src/lib/redressement-financement.ts"
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
       ]
     },
     {
@@ -80178,13 +80341,22 @@
       "fr": "semaine {0}",
       "en": "week {0}",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-cloture.ts",
+        "apps/web/src/lib/redressement-financement.ts"
+      ]
     },
     {
       "fr": "semaine {0} de {1}",
       "en": "week {0} of {1}",
       "motif": true,
       "fichiers": ["apps/web/src/lib/kpi-libelles.ts"]
+    },
+    {
+      "fr": "semaines {0}",
+      "en": "weeks {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement.ts"]
     },
     {
       "fr": "semestre(s)",
@@ -80637,6 +80809,12 @@
       "fichiers": ["apps/web/src/lib/rapports.ts"]
     },
     {
+      "fr": "version {0}",
+      "en": "version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
       "fr": "versé par l'équipe :",
       "en": "uploaded by the team:",
       "motif": false,
@@ -81023,6 +81201,18 @@
       "fichiers": ["apps/web/src/app/plateforme/(console)/console-logique.ts"]
     },
     {
+      "fr": "{0} action en retard",
+      "en": "{0} action overdue",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "{0} actions en retard",
+      "en": "{0} actions overdue",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
       "fr": "{0} activité(s) sur des tâches qui ne vous sont pas affectées : ignorée(s).",
       "en": "{0} activity(ies) on tasks not assigned to you: ignored.",
       "motif": true,
@@ -81360,6 +81550,18 @@
       "fichiers": ["apps/web/src/lib/redressement-financement-saisie.ts"]
     },
     {
+      "fr": "{0} créancier",
+      "en": "{0} creditor",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "{0} créanciers",
+      "en": "{0} creditors",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
       "fr": "{0} dans la cible, {1} à surveiller, {2} hors cible, {3} non évalué",
       "en": "{0} on target, {1} to watch, {2} off target, {3} not rated",
       "motif": true,
@@ -81647,10 +81849,19 @@
       "fichiers": ["apps/web/src/lib/evaluations-openrouter.ts"]
     },
     {
+      "fr": "{0} jour",
+      "en": "{0} day",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
       "fr": "{0} jours",
       "en": "{0} days",
       "motif": true,
-      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+        "apps/web/src/lib/redressement-cloture.ts"
+      ]
     },
     {
       "fr": "{0} jours après l'émission",
@@ -81999,9 +82210,18 @@
     },
     {
       "fr": "{0} point",
+      "en": "{0} point",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-formes.ts"]
+    },
+    {
+      "fr": "{0} point",
       "en": "{0} points",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-cloture.ts",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
     },
     {
       "fr": "{0} point d'attention",
@@ -82013,7 +82233,10 @@
       "fr": "{0} points",
       "en": "{0} points",
       "motif": true,
-      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+      "fichiers": [
+        "apps/web/src/lib/redressement-cloture.ts",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
     },
     {
       "fr": "{0} points au plus sur une option.",
@@ -82103,6 +82326,12 @@
       "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
     },
     {
+      "fr": "{0} question sur {1} renseignée",
+      "en": "{0} question out of {1} answered",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
+    },
+    {
       "fr": "{0} questions demandent votre attention",
       "en": "{0} questions need your attention",
       "motif": true,
@@ -82119,6 +82348,12 @@
       "en": "{0} of {1} required questions answered",
       "motif": true,
       "fichiers": ["apps/web/src/lib/portail-questionnaires-libelles.ts"]
+    },
+    {
+      "fr": "{0} questions sur {1} renseignées",
+      "en": "{0} questions out of {1} answered",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-saisie-correspondance.ts"]
     },
     {
       "fr": "{0} qui dérive",
@@ -82317,6 +82552,12 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
     },
     {
+      "fr": "{0} semaine",
+      "en": "{0} week",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-financement.ts"]
+    },
+    {
       "fr": "{0} semaine en surcharge",
       "en": "{0} week overloaded",
       "motif": true,
@@ -82332,7 +82573,10 @@
       "fr": "{0} semaines",
       "en": "{0} weeks",
       "motif": true,
-      "fichiers": ["apps/web/src/app/(app)/charge/page.tsx"]
+      "fichiers": [
+        "apps/web/src/app/(app)/charge/page.tsx",
+        "apps/web/src/lib/redressement-financement.ts"
+      ]
     },
     {
       "fr": "{0} semaines en surcharge",
@@ -82733,6 +82977,18 @@
       "en": "{0}, {1} MB at most. In simulated mode, only a test recording is accepted.",
       "motif": true,
       "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "{0}, {1} domaine critique",
+      "en": "{0}, {1} critical area",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
+    },
+    {
+      "fr": "{0}, {1} domaines critiques",
+      "en": "{0}, {1} critical areas",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/redressement-cloture.ts"]
     },
     {
       "fr": "{0}, {1}, {2} au total. Vérifiez ce résumé puis lancez l'import.{3}",
@@ -85263,5 +85519,5 @@
       "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
     }
   ],
-  "total": 12879
+  "total": 12919
 }

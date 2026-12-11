@@ -257,9 +257,13 @@ export function formaterVariationPoints(
 ): string {
   if (typeof pb !== "number" || !Number.isFinite(pb)) return VALEUR_ABSENTE;
   const points = pb / 100;
-  const texte = formaterNombre(points, 2, langue);
-  const unite = Math.abs(points) >= 2 ? "points" : "point";
-  return `${points > 0 ? "+" : ""}${texte} ${unite}`;
+  const v = `${points > 0 ? "+" : ""}${formaterNombre(points, 2, langue)}`;
+  const t = traducteur(langue);
+  // Valeur et unité dans une même phrase, traduite (« puntos ») : singulier français sous 2 points ;
+  // l'anglais garde le singulier pour exactement 1 point.
+  if (Math.abs(points) >= 2) return t(`${v} points`, `${v} points`);
+  if (Math.abs(points) === 1) return t(`${v} point`, `${v} point`);
+  return t(`${v} point`, `${v} points`);
 }
 
 // --- Alerte précoce -------------------------------------------------------------------------------
@@ -280,8 +284,22 @@ export function libelleSourceSeuils(
   }
   const base = creerTraduire(langue)(RED_SOURCE_SEUILS_LIBELLES[source], SOURCE_SEUILS_EN[source]);
   const sect = secteur ? `, ${t("secteur", "sector")} ${libelleSecteur(secteur, langue)}` : "";
-  const v = version !== null ? `, version ${version}` : "";
+  const v = version !== null ? `, ${t(`version ${version}`, `version ${version}`)}` : "";
   return `${base}${sect}${v}`;
+}
+
+/** « 3 créanciers » / « 1 créancier » (synthèse du dossier) : une phrase par nombre, traduite. */
+export function libelleNombreCreanciers(n: number, langue: Langue = "fr"): string {
+  const t = traducteur(langue);
+  return n > 1 ? t(`${n} créanciers`, `${n} creditors`) : t(`${n} créancier`, `${n} creditor`);
+}
+
+/** « 2 actions en retard » / « 1 action en retard » (synthèse du dossier). */
+export function libelleActionsEnRetard(n: number, langue: Langue = "fr"): string {
+  const t = traducteur(langue);
+  return n > 1
+    ? t(`${n} actions en retard`, `${n} actions overdue`)
+    : t(`${n} action en retard`, `${n} action overdue`);
 }
 
 /** Score sur 100 ou « Données insuffisantes ». */

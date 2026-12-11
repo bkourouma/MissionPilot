@@ -2,12 +2,13 @@ import type { ReactNode } from "react";
 import type { Langue, RedClotureContenu, RedEvolutionCloture } from "@missionpilot/shared";
 import { formaterMontantMineur, formaterNombre, VALEUR_ABSENTE } from "../../lib/format";
 import { obtenirLangue, obtenirT } from "../../lib/i18n/serveur";
-import { libelleNiveauAlerte, libelleScore, libelleVoyant } from "../../lib/redressement";
+import { libelleNiveauAlerte, libelleScore } from "../../lib/redressement";
 import {
   formaterVariationEntier,
   formaterVariationMontant,
   formaterVariationPoints,
   libelleSemaineTension,
+  libelleUrgenceCloture,
 } from "../../lib/redressement-cloture";
 import { Carte } from "../ui/Carte";
 import { Tableau, type ColonneTableau } from "../ui/Tableau";
@@ -32,13 +33,7 @@ function texteAlerte(a: Instant<RedClotureContenu["alerte"]["fin"]>, langue: Lan
 }
 
 function texteUrgence(u: Instant<RedClotureContenu["urgence"]["fin"]>, langue: Langue): string {
-  if (!u) return VALEUR_ABSENTE;
-  const n = u.domaines_rouges;
-  const nb = formaterNombre(n, 0, langue);
-  return creerTraduire(langue)(
-    `${libelleVoyant(u.voyant, langue)}, ${nb} ${n > 1 ? "domaines" : "domaine"} critique${n > 1 ? "s" : ""}`,
-    `${libelleVoyant(u.voyant, langue)}, ${nb} critical ${n > 1 ? "areas" : "area"}`,
-  );
+  return u ? libelleUrgenceCloture(u, langue) : VALEUR_ABSENTE;
 }
 
 function lignes(c: RedClotureContenu, langue: Langue): LigneEvolution[] {

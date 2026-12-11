@@ -261,13 +261,19 @@ export function libelleMois(mois: string, langue: Langue = "fr"): string {
 
 /** « 2 semaines » / « 1 semaine » (semaines réalisées d'un mois). */
 export const libelleNombreSemaines = (n: number, langue: Langue = "fr") =>
-  `${n} ${creerTraduire(langue)("semaine", "week")}${n > 1 ? "s" : ""}`;
+  n > 1
+    ? creerTraduire(langue)(`${n} semaines`, `${n} weeks`)
+    : creerTraduire(langue)(`${n} semaine`, `${n} week`);
 
 /** « semaines 3, 4 » / « semaine 3 » ; liste vide : « — ». */
 export function libelleSemainesTension(semaines: readonly number[], langue: Langue = "fr"): string {
   if (semaines.length === 0) return VALEUR_ABSENTE;
-  const mot = creerTraduire(langue)("semaine", "week");
-  return `${mot}${semaines.length > 1 ? "s" : ""} ${semaines.join(", ")}`;
+  const t = creerTraduire(langue);
+  const liste = semaines.join(", ");
+  // Une phrase par nombre : le « s » collé au mot traduit donnait « أسبوعs » en arabe.
+  return semaines.length > 1
+    ? t(`semaines ${liste}`, `weeks ${liste}`)
+    : t(`semaine ${liste}`, `week ${liste}`);
 }
 
 // --- Covenants : seuils, valeurs et marges ---------------------------------------------------------------

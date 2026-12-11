@@ -88,7 +88,8 @@
   }
 }
 
-/* Le bouton de déconnexion garde son libellé : c'est la marque qui se tronque. */
+/* Le bouton de déconnexion garde son libellé : c'est le nom de l'entreprise qui se tronque (sous
+   768 px, le compte passe aussi à la ligne plutôt que d'écraser le logo, voir plus bas). */
 .mp-portail__compte {
   display: flex;
   flex-shrink: 0;
@@ -111,6 +112,56 @@
   }
   .mp-portail__espace {
     max-width: 24rem;
+  }
+}
+
+/*
+ * Téléphone et petite tablette : le menu de langue s'est ajouté au bouton de déconnexion, et les
+ * deux ne laissent plus la place du logo (375 px : le lien était réduit à ~28 px, symbole écrasé et
+ * mot « CabinetPilot » débordant sous le menu de langue, quelle que soit la langue). Le logo n'est
+ * donc jamais réduit sous sa largeur (symbole et mot) ; quand il ne tient pas à côté des actions du
+ * compte, celles-ci passent sur une seconde ligne, calées en fin de ligne (à gauche en arabe). Le
+ * nom de l'entreprise (à partir de 480 px) ne compte dans cette largeur minimale que pour 6 rem :
+ * il occupe la place restante et se tronque, sans tomber à une simple ellipse. Propriétés logiques
+ * seulement : la même règle vaut de droite à gauche.
+ */
+@media (max-width: 767px) {
+  .mp-portail__entete {
+    flex-wrap: wrap;
+    row-gap: var(--mp-esp-1);
+  }
+  .mp-portail__marque {
+    flex: 1 1 0%;
+    min-width: min-content;
+  }
+  .mp-portail__marque .mp-marque {
+    flex: none;
+  }
+  .mp-portail__espace {
+    flex: 1 1 auto;
+    min-width: 6rem;
+    contain: inline-size;
+  }
+  .mp-portail__compte {
+    margin-inline-start: auto;
+  }
+  /* Le menu de langue est le premier élément du compte : ouvert vers la fin de la ligne, il ne
+     déborde jamais de l'écran (aligné sur sa fin, il sortait par le début à 360 px). */
+  .mp-portail__entete .mp-langue__menu {
+    inset-inline: 0 auto;
+  }
+}
+
+/* Très petit écran (320 px) : le menu de langue ne montre que le code (« FR »), le nom de la langue
+   reste lu par les lecteurs d'écran ; la liste ouverte garde les noms complets. */
+@media (max-width: 359px) {
+  .mp-portail__entete .mp-langue__bouton > span[lang] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 
