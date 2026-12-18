@@ -11,7 +11,7 @@
 }
 @media (max-width: 639px) {
   .mp-periode {
-    text-align: right;
+    text-align: end;
   }
 }
 
@@ -46,7 +46,7 @@ dl.mp-totaux dd {
   gap: 0;
   margin: 0;
   max-width: 34rem;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 100%;
 }
 .mp-totaux-facture > div {
@@ -150,7 +150,7 @@ dl.mp-totaux dd {
 @media (min-width: 640px) {
   .mp-synthese > div + div {
     border-top: 0;
-    border-left: 1px solid var(--mp-bordure);
+    border-inline-start: 1px solid var(--mp-bordure);
   }
 }
 .mp-synthese dt {
@@ -232,7 +232,8 @@ dl.mp-totaux dd {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
   gap: var(--mp-esp-2);
   margin: 0;
-  padding: var(--mp-esp-3) var(--mp-esp-3) var(--mp-esp-3) var(--mp-esp-6);
+  padding: var(--mp-esp-3);
+  padding-inline-start: var(--mp-esp-6);
   background: var(--mp-surface-2);
   border-radius: var(--mp-rayon);
 }

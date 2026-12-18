@@ -3,6 +3,7 @@ import type { Langue } from "@missionpilot/shared";
 import { traduireMessageMoteur } from "./plan-modele-comparaison";
 import { ErreurApi, messageErreur } from "./api";
 import { MESSAGE_PLAFOND, MESSAGE_PLAFOND_EN } from "./plan-modele-versions";
+import { creerTraduire, traduireValeurs } from "@missionpilot/shared";
 
 // --- Messages d'erreur ------------------------------------------------------------------------
 
@@ -34,22 +35,26 @@ export const MESSAGE_INTROUVABLE_MODELE =
 
 /** Message français d'une erreur du modèle financier (400 du moteur, 403, 404, 409…). */
 export function messageModele(e: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
   if (e instanceof ErreurApi) {
-    const titre = (en ? CODES_MOTEUR_EN : CODES_MOTEUR)[e.code];
+    const titre = traduireValeurs(langue, CODES_MOTEUR, CODES_MOTEUR_EN)[e.code];
     if (titre) return `${titre} ${traduireMessageMoteur(e.message, langue)}`;
-    if (e.code === "PLAN_PLAFOND_VERSIONS") return en ? MESSAGE_PLAFOND_EN : MESSAGE_PLAFOND;
+    if (e.code === "PLAN_PLAFOND_VERSIONS")
+      return creerTraduire(langue)(MESSAGE_PLAFOND, MESSAGE_PLAFOND_EN);
     if (e.code === "VALIDATION_REQUISE") {
-      return en ? `Segregation of duties: ${e.message}` : `Séparation des tâches : ${e.message}`;
+      return creerTraduire(langue)(
+        `Séparation des tâches : ${e.message}`,
+        `Segregation of duties: ${e.message}`,
+      );
     }
     if (e.code === "CONTENU_VALIDE") return e.message;
-    if (e.statut === 404) return en ? MESSAGE_INTROUVABLE_MODELE_EN : MESSAGE_INTROUVABLE_MODELE;
+    if (e.statut === 404)
+      return creerTraduire(langue)(MESSAGE_INTROUVABLE_MODELE, MESSAGE_INTROUVABLE_MODELE_EN);
     if (e.statut === 409) return e.message;
     if (e.statut === 403) {
-      if (en) {
-        return "Your role does not allow this action: only an engagement lead (director, engagement manager or partner) approves a version, and only plan authors simulate or save.";
-      }
-      return "Votre rôle ne vous permet pas cette action : seul un responsable de la mission (directeur, chef de mission ou associé) valide une version, et seuls les rédacteurs du plan simulent ou enregistrent.";
+      return creerTraduire(langue)(
+        "Votre rôle ne vous permet pas cette action : seul un responsable de la mission (directeur, chef de mission ou associé) valide une version, et seuls les rédacteurs du plan simulent ou enregistrent.",
+        "Your role does not allow this action: only an engagement lead (director, engagement manager or partner) approves a version, and only plan authors simulate or save.",
+      );
     }
     if (e.code === "REQUETE_INVALIDE" && e.message !== "Données invalides.") return e.message;
   }

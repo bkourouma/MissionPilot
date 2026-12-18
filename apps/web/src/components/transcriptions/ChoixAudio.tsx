@@ -75,8 +75,8 @@ export function ChoixAudio({
       </legend>
       <p className="mp-champ__aide" id={idAide}>
         {t(
-          `${extensionsAudioLisibles()}, ${MO_MAX} Mo au plus. En mode simulé, seul un enregistrement de test est accepté.`,
-          `${extensionsAudioLisibles("en")}, ${MO_MAX} MB at most. In simulated mode, only a test recording is accepted.`,
+          `${extensionsAudioLisibles(langue)}, ${MO_MAX} Mo au plus. En mode simulé, seul un enregistrement de test est accepté.`,
+          `${extensionsAudioLisibles(langue)}, ${MO_MAX} MB at most. In simulated mode, only a test recording is accepted.`,
         )}
       </p>
       {fichier ? (

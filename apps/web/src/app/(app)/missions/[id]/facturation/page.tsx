@@ -166,11 +166,11 @@ export default async function PageFacturationMission({
                   <span className="mp-texte-doux">
                     {f.date_emission
                       ? t(
-                          `Émise le ${formaterDate(f.date_emission)}`,
+                          `Émise le ${formaterDate(f.date_emission, "UTC", langue)}`,
                           `Issued on ${formaterDate(f.date_emission, "UTC", langue)}`,
                         )
                       : t(
-                          `Créée le ${formaterDate(f.cree_le, "Africa/Abidjan")}`,
+                          `Créée le ${formaterDate(f.cree_le, "Africa/Abidjan", langue)}`,
                           `Created on ${formaterDate(f.cree_le, "Africa/Abidjan", langue)}`,
                         )}
                   </span>
@@ -204,7 +204,7 @@ function EncoursMissionCarte({ r, langue }: { r: ReponseEncoursMission; langue: 
   return (
     <Carte
       titre={t(
-        `Encours de production au ${formaterDate(r.date)}`,
+        `Encours de production au ${formaterDate(r.date, "UTC", langue)}`,
         `Work in progress as of ${formaterDate(r.date, "UTC", langue)}`,
       )}
     >

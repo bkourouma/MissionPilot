@@ -58,7 +58,7 @@ export default async function PageDetailOffreFinanciere({
       <EnteteDePage
         titre={o.titre}
         soustitre={t(
-          `Version ${v.version} du ${formaterDate(v.cree_le)}`,
+          `Version ${v.version} du ${formaterDate(v.cree_le, "UTC", langue)}`,
           `Version ${v.version} of ${formaterDate(v.cree_le, "UTC", langue)}`,
         )}
         retour={retour}
@@ -75,7 +75,7 @@ export default async function PageDetailOffreFinanciere({
           {o.versions.map((x) => (
             <li key={x.version}>
               {t(
-                `Version ${x.version} du ${formaterDate(x.cree_le)}`,
+                `Version ${x.version} du ${formaterDate(x.cree_le, "UTC", langue)}`,
                 `Version ${x.version} of ${formaterDate(x.cree_le, "UTC", langue)}`,
               )}
               {x.motif ? ` : ${x.motif}` : t(" (création)", " (creation)")}

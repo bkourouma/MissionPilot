@@ -51,7 +51,7 @@
 
 .mp-avc-liste {
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
   display: flex;
   flex-direction: column;
   gap: var(--mp-esp-2);
@@ -59,7 +59,7 @@
 
 .mp-avc-liste--nue {
   list-style: none;
-  padding-left: 0;
+  padding-inline-start: 0;
 }
 
 .mp-avc-ligne {
@@ -79,7 +79,7 @@
 .mp-avc-compteur {
   color: var(--mp-texte-doux);
   font-size: var(--mp-taille-s);
-  text-align: right;
+  text-align: end;
 }
 
 .mp-avc-compteur--depasse {

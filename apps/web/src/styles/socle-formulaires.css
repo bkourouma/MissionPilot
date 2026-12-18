@@ -27,7 +27,8 @@
   flex-shrink: 0;
   width: 1.375rem;
   height: 1.375rem;
-  margin: 0.6875rem 0 0 0.5rem;
+  margin: 0.6875rem 0 0;
+  margin-inline-start: 0.5rem;
   accent-color: var(--mp-primaire);
   cursor: pointer;
 }
@@ -49,7 +50,8 @@
   flex-direction: column;
   justify-content: center;
   min-height: var(--mp-cible);
-  padding: var(--mp-esp-2) var(--mp-esp-3) var(--mp-esp-2) var(--mp-esp-2);
+  padding-block: var(--mp-esp-2);
+  padding-inline: var(--mp-esp-2) var(--mp-esp-3);
   cursor: pointer;
 }
 
@@ -59,7 +61,8 @@
 }
 
 .mp-case__texte > .mp-champ__erreur {
-  padding: 0 var(--mp-esp-3) var(--mp-esp-2) var(--mp-esp-2);
+  padding-block: 0 var(--mp-esp-2);
+  padding-inline: var(--mp-esp-2) var(--mp-esp-3);
 }
 
 .mp-case__controle:disabled {
@@ -95,7 +98,7 @@
   color: var(--mp-texte-doux);
   font-size: var(--mp-taille-xs);
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: end;
 }
 .mp-zone-texte__compteur--proche {
   color: var(--mp-attention);
@@ -151,4 +154,22 @@
   .mp-confirmation__boutons > .mp-bouton {
     flex: 1 1 100%;
   }
+}
+
+/* ---------- Saisies de gauche à droite en écriture RTL (ADR-015) ----------
+   E-mail, URL, téléphone et nombres se lisent et se saisissent de gauche à droite même dans une page
+   arabe : sinon « 1 500,5 » ou « nom@cabinet.fr » s'affichent dans le désordre. Le champ vide garde
+   le sens de la page (son texte indicatif est de la langue de l'interface) ; rempli, il passe en
+   direction ltr et s'aligne au bord de fin de la page (`end` = droite en ltr, donc à droite en arabe). */
+[dir="rtl"]
+  :is(
+    input[type="email"],
+    input[type="url"],
+    input[type="tel"],
+    input[type="number"],
+    input[inputmode="decimal"],
+    input[inputmode="numeric"]
+  ):not(:placeholder-shown) {
+  direction: ltr;
+  text-align: end;
 }

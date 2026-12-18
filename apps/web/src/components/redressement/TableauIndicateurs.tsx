@@ -31,10 +31,10 @@ export async function TableauIndicateurs({
           alignement: "droite",
           rendu: (i) => formaterIndicateur(i, langue),
         },
-        { cle: "source", entete: "Source", rendu: (i) => i.source },
+        { cle: "source", entete: t("Source", "Source"), rendu: (i) => i.source },
         {
           cle: "date",
-          entete: "Date",
+          entete: t("Date", "Date"),
           rendu: (i) => (i.date ? formaterDate(i.date, "UTC", langue) : "—"),
         },
       ]}

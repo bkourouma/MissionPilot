@@ -4,6 +4,7 @@
  * lisible : soulignés remplacés par des espaces. Ne plante jamais. Testé dans `codes-lisibles.test.ts`.
  */
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Repli lisible d'un identifiant : « kpi_pertes_post_recolte » -> « Kpi pertes post recolte ». */
 export function libelleLisible(code: unknown): string {
@@ -50,14 +51,14 @@ const CODE_LIGNE_GENERE = /^L(\d+)_(\d+)$/;
  * « Poste sans code ».
  */
 export function libellePosteEtat(code: unknown, langue: Langue = "fr"): string {
-  const en = langue === "en";
   if (typeof code !== "string" || code.trim() === "")
-    return en ? "Line without code" : "Poste sans code";
+    return creerTraduire(langue)("Poste sans code", "Line without code");
   const m = CODE_LIGNE_GENERE.exec(code.trim());
   if (!m) return code.trim();
-  return en
-    ? `Line without source code (page ${m[1]}, row ${m[2]})`
-    : `Poste sans code source (page ${m[1]}, ligne ${m[2]})`;
+  return creerTraduire(langue)(
+    `Poste sans code source (page ${m[1]}, ligne ${m[2]})`,
+    `Line without source code (page ${m[1]}, row ${m[2]})`,
+  );
 }
 
 /**
@@ -76,5 +77,5 @@ export function remplacerCodesLignes(texte: string, langue: Langue = "fr"): stri
 export function libelleCibleControle(cible: string, langue: Langue = "fr"): string {
   const m = CODE_LIGNE_GENERE.exec(cible.trim());
   if (!m) return cible.trim();
-  return langue === "en" ? `page ${m[1]}, row ${m[2]}` : `page ${m[1]}, ligne ${m[2]}`;
+  return creerTraduire(langue)(`page ${m[1]}, ligne ${m[2]}`, `page ${m[1]}, row ${m[2]}`);
 }

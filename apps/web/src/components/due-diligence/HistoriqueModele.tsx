@@ -61,7 +61,7 @@ export function HistoriqueModele({ id }: { id: string }) {
                   {formaterDateHeure(v.cree_le, undefined, langue)}
                 </p>
                 {v.motif ? (
-                  <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.motif}`}</p>
+                  <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.motif}`}</p>
                 ) : null}
                 <p className="mp-texte-petit">
                   {t(

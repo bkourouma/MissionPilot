@@ -127,7 +127,7 @@
   .mp-missions-en-vol .mp-tableau th:first-child,
   .mp-missions-en-vol .mp-tableau td:first-child {
     min-width: 11rem;
-    padding-left: var(--mp-esp-3);
+    padding-inline-start: var(--mp-esp-3);
   }
   .mp-missions-en-vol .mp-tableau td:nth-child(2) {
     white-space: nowrap;
@@ -154,7 +154,7 @@
     display: block;
     padding: 0;
     border: 0;
-    text-align: left;
+    text-align: start;
   }
   .mp-missions-en-vol .mp-tableau td::before {
     display: none;
@@ -215,6 +215,6 @@
   }
   .mp-cap__chiffres dd {
     font-size: var(--mp-taille-l);
-    text-align: right;
+    text-align: end;
   }
 }

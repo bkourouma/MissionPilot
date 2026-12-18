@@ -234,7 +234,7 @@ export function FinancementFormulaire({
                 <Bouton
                   variante="discret"
                   aria-label={t(
-                    `Retirer la ligne ${i + 1} (${libelleNatureFinancement(l.nature)}, période ${l.periode})`,
+                    `Retirer la ligne ${i + 1} (${libelleNatureFinancement(l.nature, langue)}, période ${l.periode})`,
                     `Remove line ${i + 1} (${libelleNatureFinancement(l.nature, langue)}, period ${l.periode})`,
                   )}
                   onClick={() => {

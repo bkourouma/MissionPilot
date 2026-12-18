@@ -214,7 +214,7 @@ export default async function PageRatios({ params }: { params: Promise<{ id: str
                 },
                 {
                   cle: "date",
-                  entete: "Date",
+                  entete: t("Date", "Date"),
                   rendu: (h) => formaterDateHeure(h.cree_le, undefined, langue),
                 },
                 { cle: "auteur", entete: t("Auteur", "Author"), rendu: (h) => h.cree_par.nom },

@@ -5,6 +5,7 @@ import { useLangue } from "../i18n/FournisseurLangue";
 import { Alerte } from "../ui/Alerte";
 import { textesCanaux } from "../../lib/canaux";
 import "./canaux.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface BandeauSimuleProps {
   /** Précision sous le titre (ex. ce qui est simulé sur cet écran). */
@@ -21,9 +22,10 @@ export function BandeauSimule({ children }: BandeauSimuleProps) {
     <Alerte tonalite="info" annonce="aucune" titre={textesCanaux(langue).bandeauSimule}>
       {children ?? (
         <p>
-          {langue === "en"
-            ? "Channels are simulators: neither WhatsApp, SMS nor any real operator is contacted, and only test numbers are accepted."
-            : "Les canaux sont des simulateurs : ni WhatsApp, ni SMS, ni opérateur réel n'est contacté, et seuls des numéros de test sont acceptés."}
+          {creerTraduire(langue)(
+            "Les canaux sont des simulateurs : ni WhatsApp, ni SMS, ni opérateur réel n'est contacté, et seuls des numéros de test sont acceptés.",
+            "Channels are simulators: neither WhatsApp, SMS nor any real operator is contacted, and only test numbers are accepted.",
+          )}
         </p>
       )}
     </Alerte>

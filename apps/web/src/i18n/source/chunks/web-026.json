@@ -1,0 +1,2163 @@
+{
+  "morceau": 26,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Signer exige une double authentification active sur votre compte. Activez-la depuis « Sécurité du compte », puis revenez ici.",
+      "en": "Signing requires active two-factor authentication on your account. Enable it from \"Account security\", then come back here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Signer le document",
+      "en": "Sign the document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Vous signez dans CabinetPilot, sous votre identité. Lisez d'abord le document : la lecture est inscrite dans le journal de preuves.",
+      "en": "You sign in CabinetPilot, under your identity. Read the document first: the reading is recorded in the evidence log.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Aucun fournisseur de signature externe n'est contacté.",
+      "en": "No external signature provider is contacted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/AvertissementSignature.tsx"]
+    },
+    {
+      "fr": "La signature se fait dans CabinetPilot, après reconfirmation de votre identité. Elle ne remplace ni une signature électronique qualifiée ni une signature manuscrite, et elle n'a aucun effet sur le budget ni sur le statut de la mission.",
+      "en": "Signing takes place in CabinetPilot, after your identity is reconfirmed. It replaces neither a qualified electronic signature nor a handwritten signature, and it has no effect on the budget or on the engagement status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/AvertissementSignature.tsx"]
+    },
+    {
+      "fr": "Dossier de preuve exporté : fichier JSON « {0} » téléchargé.",
+      "en": "Evidence file exported: JSON file \"{0}\" downloaded.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/signatures/ExporterDossierPreuve.tsx"]
+    },
+    {
+      "fr": "Exporter le dossier de preuve",
+      "en": "Export the evidence file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ExporterDossierPreuve.tsx"]
+    },
+    {
+      "fr": "Aucune preuve enregistrée pour le moment.",
+      "en": "No evidence recorded yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/FriseSignature.tsx"]
+    },
+    {
+      "fr": "Frise des preuves de la demande",
+      "en": "Request evidence timeline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/FriseSignature.tsx"]
+    },
+    {
+      "fr": "Aucun PDF de ce type n'est déposé dans la mission : ajoutez-le d'abord dans l'onglet « Documents ».",
+      "en": "No PDF of this type has been uploaded to the engagement: add it first in the \"Documents\" tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Aucun signataire proposé",
+      "en": "No signatory proposed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Aucune personne ne peut être proposée comme signataire.",
+      "en": "No one can be proposed as a signatory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Ce que vous faites signer",
+      "en": "What you are sending for signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Choisir un document…",
+      "en": "Choose a document…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Créer la demande",
+      "en": "Create the request",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "De {0} à {1} jours, à compter de l'envoi (l'échéance définitive est fixée à l'envoi).",
+      "en": "From {0} to {1} days, counted from sending (the final due date is set when sent).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Demande créée en brouillon. Ouvrez-la pour l'envoyer aux signataires.",
+      "en": "Request created as a draft. Open it to send it to the signatories.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Demande impossible",
+      "en": "Could not create the request",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Demander une signature",
+      "en": "Request a signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Document PDF de la mission",
+      "en": "Engagement PDF document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Durée de validité (jours)",
+      "en": "Validity period (days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Ordre des signatures",
+      "en": "Signing order",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"]
+    },
+    {
+      "fr": "Empreinte du document",
+      "en": "Document fingerprint",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Le document sera disponible dès que ce sera votre tour de signer.",
+      "en": "The document will be available as soon as it is your turn to sign.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Lire le document (nouvel onglet)",
+      "en": "Read the document (new tab)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Lisez d'abord le document. Pour signer, confirmez votre identité : mot de passe et code de votre application de double authentification.",
+      "en": "Read the document first. To sign, confirm your identity: password and code from your two-factor authentication app.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Refuser",
+      "en": "Decline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Signature enregistrée",
+      "en": "Signature saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Télécharger le document à signer",
+      "en": "Download the document to sign",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Votre refus est enregistré.",
+      "en": "Your refusal has been recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/SignaturePortail.tsx"]
+    },
+    {
+      "fr": "Aller à la semaine du",
+      "en": "Go to the week of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/NavigationSemaine.tsx"]
+    },
+    {
+      "fr": "Cette semaine",
+      "en": "This week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/NavigationSemaine.tsx"]
+    },
+    {
+      "fr": "Semaine précédente",
+      "en": "Previous week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/NavigationSemaine.tsx"]
+    },
+    {
+      "fr": "Semaine suivante",
+      "en": "Next week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/NavigationSemaine.tsx"]
+    },
+    {
+      "fr": "Appliquer à la grille",
+      "en": "Apply to the grid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Cette feuille est soumise, validée ou verrouillée : aucune proposition.",
+      "en": "This timesheet is submitted, approved or locked: no suggestion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Feuille non modifiable",
+      "en": "Timesheet cannot be edited",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Ignorer",
+      "en": "Dismiss",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Lignes proposées",
+      "en": "Suggested rows",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Non proposé : ",
+      "en": "Not suggested: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Proposition appliquée à la grille",
+      "en": "Suggestion applied to the grid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Proposition de saisie",
+      "en": "Entry suggestion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Proposition indisponible",
+      "en": "Suggestion unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Pré-remplir",
+      "en": "Pre-fill",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Recherche…",
+      "en": "Searching…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Rien à proposer pour cette semaine.",
+      "en": "Nothing to suggest for this week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "{0} activité(s) sur des tâches qui ne vous sont pas affectées : ignorée(s).",
+      "en": "{0} activity(ies) on tasks not assigned to you: ignored.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Établie depuis vos affectations et votre activité sur la plateforme (aucun agenda n'est connecté). Cochez ce que vous confirmez : rien n'est appliqué à la grille avant votre confirmation, et la feuille n'est soumise que par vous.",
+      "en": "Based on your assignments and your activity on the platform (no calendar is connected). Tick what you confirm: nothing is applied to the grid before your confirmation, and the timesheet is only submitted by you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/PreRemplissage.tsx"]
+    },
+    {
+      "fr": "Aucune ligne.",
+      "en": "No rows.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/temps/TableauLignes.tsx"]
+    },
+    {
+      "fr": "Aucune correction à enregistrer.",
+      "en": "No correction to save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Chaque enregistrement ajoute une version ; les versions précédentes restent consultables.",
+      "en": "Each save adds a version; previous versions remain available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Correction enregistrée : une nouvelle version humaine a été ajoutée.",
+      "en": "Correction saved: a new human version was added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Corriger le texte",
+      "en": "Correct the text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Motif du rejet",
+      "en": "Reason for the rejection",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Obligatoire : expliquez brièvement pourquoi le texte est rejeté.",
+      "en": "Required: briefly explain why the text is rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Rejeter la transcription",
+      "en": "Reject the transcription",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Texte à corriger",
+      "en": "Text to correct",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Transcription rejetée.",
+      "en": "Transcription rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Validation impossible",
+      "en": "Could not approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Valider ce texte ? Il deviendra la version de référence de la transcription.",
+      "en": "Approve this text? It will become the reference version of the transcription.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Valider la transcription",
+      "en": "Approve the transcription",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ActionsTranscription.tsx"]
+    },
+    {
+      "fr": "Choisir un autre enregistrement",
+      "en": "Choose another recording",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "Choisir un enregistrement",
+      "en": "Choose a recording",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "Enregistrement audio",
+      "en": "Audio recording",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "Envoi de l'enregistrement",
+      "en": "Uploading the recording",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "Retirer l'enregistrement choisi {0}",
+      "en": "Remove the chosen recording {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/transcriptions/ChoixAudio.tsx"]
+    },
+    {
+      "fr": "Choisissez l'enregistrement à transcrire.",
+      "en": "Choose the recording to transcribe.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Comment et quand le consentement a été recueilli (10 caractères au moins).",
+      "en": "How and when consent was obtained (at least 10 characters).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Durée annoncée (minutes, facultatif)",
+      "en": "Stated duration (minutes, optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Enregistrement envoyé : la transcription est en cours.",
+      "en": "Recording uploaded: the transcription is in progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Enregistrement refusé : en mode simulé, seul un audio de test passe.",
+      "en": "Recording rejected: in simulated mode, only a test audio is accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Envoi de l'enregistrement…",
+      "en": "Uploading the recording…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Envoyer et transcrire",
+      "en": "Upload and transcribe",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "La personne enregistrée a consenti à l'enregistrement et à sa transcription",
+      "en": "The person recorded consented to the recording and its transcription",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Langue de l'enregistrement",
+      "en": "Recording language",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Référence du consentement",
+      "en": "Consent reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Sans elle, le plafond mensuel compte 30 minutes.",
+      "en": "Without it, the monthly limit counts 30 minutes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Transcription impossible",
+      "en": "Could not transcribe",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Transcrire un enregistrement",
+      "en": "Transcribe a recording",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/transcriptions/NouvelleTranscription.tsx"]
+    },
+    {
+      "fr": "Calculé",
+      "en": "Computed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Calcule.tsx"]
+    },
+    {
+      "fr": "Calculé par le moteur de calcul du cabinet",
+      "en": "Computed by the firm's calculation engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Calcule.tsx"]
+    },
+    {
+      "fr": "Pagination",
+      "en": "Pagination",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/ui/EtatListe.tsx",
+        "apps/web/src/components/ui/Pagination.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir au début",
+      "en": "Back to start",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/EtatListe.tsx"]
+    },
+    {
+      "fr": "Fil d'Ariane",
+      "en": "Breadcrumb",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/FilAriane.tsx"]
+    },
+    {
+      "fr": "Page ",
+      "en": "Page ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Pagination.tsx"]
+    },
+    {
+      "fr": "Page {0} sur {1}",
+      "en": "Page {0} of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ui/Pagination.tsx"]
+    },
+    {
+      "fr": "Suivante",
+      "en": "Next",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Pagination.tsx"]
+    },
+    {
+      "fr": "Chargement du tableau…",
+      "en": "Loading the table…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/SqueletteTableau.tsx"]
+    },
+    {
+      "fr": " (activer pour trier)",
+      "en": " (activate to sort)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Tableau.tsx"]
+    },
+    {
+      "fr": " (tri croissant, activer pour inverser)",
+      "en": " (sorted ascending, activate to reverse)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Tableau.tsx"]
+    },
+    {
+      "fr": " (tri décroissant, activer pour retirer)",
+      "en": " (sorted descending, activate to clear)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Tableau.tsx"]
+    },
+    {
+      "fr": "Aucun élément à afficher.",
+      "en": "No items to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/Tableau.tsx"]
+    },
+    {
+      "fr": "Limite de caractères atteinte",
+      "en": "Character limit reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/ui/ZoneTexteCompteur.tsx"]
+    },
+    {
+      "fr": "{0} caractères",
+      "en": "{0} characters",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ui/ZoneTexteCompteur.tsx"]
+    },
+    {
+      "fr": "{0} caractères restants",
+      "en": "{0} characters left",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/ui/ZoneTexteCompteur.tsx"]
+    },
+    {
+      "fr": "2 000 caractères au plus.",
+      "en": "2,000 characters maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Cas invalides : de 1 à 50 cas, chacun avec un code unique, ses variables et ses critères.",
+      "en": "Invalid cases: 1 to 50 cases, each with a unique code, its variables and its criteria.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez la gravité.",
+      "en": "Choose the severity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez un agent.",
+      "en": "Choose an agent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez une classe.",
+      "en": "Choose a class.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Code : minuscules, chiffres, « _ », « . » et « - ».",
+      "en": "Code: lowercase letters, digits, \"_\", \".\" and \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Décrivez l'incident.",
+      "en": "Describe the incident.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Les cas doivent être un tableau JSON valide.",
+      "en": "The cases must be a valid JSON array.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "N4 est réservé aux briques de classe R0.",
+      "en": "N4 is reserved for class R0 building blocks.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "Nom de prompt : minuscules, chiffres et tiret bas.",
+      "en": "Prompt name: lowercase letters, digits and underscore.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts"]
+    },
+    {
+      "fr": "{0} caractères au plus.",
+      "en": "{0} characters maximum.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/agents-saisie.ts", "apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "2 000 caractères au plus.",
+      "en": "2,000 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/appels-offres-evaluations.ts",
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/services-candidats-guichets.ts"
+      ]
+    },
+    {
+      "fr": "200 000 caractères au plus.",
+      "en": "200,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "60 caractères au plus.",
+      "en": "60 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Choisissez une catégorie.",
+      "en": "Choose a category.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts", "apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Collez le texte du dossier (50 caractères au moins).",
+      "en": "Paste the tender document text (at least 50 characters).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Décrivez l'exigence.",
+      "en": "Describe the requirement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Jours disponibles : nombre entier.",
+      "en": "Days available: whole number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Jours requis : nombre entier.",
+      "en": "Days required: whole number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Les concurrents forts font partie des concurrents connus.",
+      "en": "Strong competitors are part of the known competitors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Motivez en 10 caractères au moins.",
+      "en": "Give a reason of at least 10 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Nombre entier de 0 à 100.",
+      "en": "Whole number from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Note entière de 0 à 100.",
+      "en": "Whole score from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Pourcentage de 0,01 à 100.",
+      "en": "Percentage from 0.01 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "Pourcentage de −100 à 100, deux décimales au plus.",
+      "en": "Percentage from −100 to 100, at most two decimals.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-evaluations.ts"]
+    },
+    {
+      "fr": "200 fiches au plus par import.",
+      "en": "200 records at most per import.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "300 caractères au plus.",
+      "en": "300 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts", "apps/web/src/lib/factures.ts"]
+    },
+    {
+      "fr": "Adresse http ou https.",
+      "en": "An http or https address.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Code pays à deux lettres (ex. CI, SN).",
+      "en": "Two-letter country code (e.g. CI, SN).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Date au format AAAA-MM-JJ.",
+      "en": "Date in YYYY-MM-DD format.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Donnez l'intitulé de l'appel d'offres.",
+      "en": "Enter the tender title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "En-tête sans colonne « titre ».",
+      "en": "Header has no “titre” column.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Montant illisible.",
+      "en": "Unreadable amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Valeurs refusées (devise, date ou longueur).",
+      "en": "Values rejected (currency, date or length).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez un fichier .csv ou .json.",
+      "en": "Choose a .csv or .json file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "Le fichier dépasse 1 Mo : découpez-le en plusieurs imports.",
+      "en": "The file exceeds 1 MB: split it into several imports.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "Le fichier est vide.",
+      "en": "The file is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} avis lu(s)",
+      "en": "{0} notice(s) read",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} déjà connu(s)",
+      "en": "{0} already known",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} ligne(s) en erreur",
+      "en": "{0} line(s) in error",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} nouveau(x)",
+      "en": "{0} new",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "{0} refusé(s) : plafond de résultats atteint",
+      "en": "{0} rejected: results limit reached",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/appels-offres-veille.ts"]
+    },
+    {
+      "fr": "Aucun indicateur suivi",
+      "en": "No KPI tracked",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Aucun livrable",
+      "en": "No deliverables",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Aucun élément",
+      "en": "No items",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts", "apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Ce rapport est déjà validé.",
+      "en": "This report is already approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Commentaire rédigé",
+      "en": "Comment written",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Relisez le commentaire proposé par l'IA (réécrivez-le ou effacez-le) avant de valider.",
+      "en": "Review the comment proposed by the AI (rewrite or clear it) before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Seuls un associé, le directeur ou le chef de la mission peuvent valider, et la mission ne doit pas être clôturée.",
+      "en": "Only a partner, the director or the manager of the engagement can approve, and the engagement must not be closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "élément",
+      "en": "item",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "éléments",
+      "en": "items",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/avancement.ts"]
+    },
+    {
+      "fr": "Le nom de l'expert est obligatoire.",
+      "en": "The expert's name is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "Le titre ou poste est obligatoire.",
+      "en": "The title or position is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "Ligne {0} : ",
+      "en": "Line {0}: ",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "Ligne {0} : « langue : niveau » attendu.",
+      "en": "Line {0}: “language: level” expected.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "année sur quatre chiffres attendue.",
+      "en": "four-digit year expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "intitulé et domaine sont obligatoires.",
+      "en": "title and field are required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "intitulé et employeur sont obligatoires.",
+      "en": "title and employer are required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "la fin précède le début.",
+      "en": "the end precedes the start.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "mois au format AAAA-MM attendus.",
+      "en": "months in YYYY-MM format expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "niveau inconnu (bac, bac+2… doctorat).",
+      "en": "unknown level (bac, bac+2… doctorate).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "pays en code ISO à deux lettres (CI, SN…).",
+      "en": "country as a two-letter ISO code (CI, SN…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-cv.ts"]
+    },
+    {
+      "fr": "Choisissez le niveau.",
+      "en": "Choose the level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Choisissez le rôle.",
+      "en": "Choose the role.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Code pays à deux lettres (CI, SN…).",
+      "en": "Two-letter country code (CI, SN…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Date de début obligatoire.",
+      "en": "The start date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Date invalide.",
+      "en": "Invalid date.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/banque-ao-saisie-offres.ts",
+        "apps/web/src/lib/decoupage.ts",
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/kpi-saisie.ts",
+        "apps/web/src/lib/missions-saisie.ts",
+        "apps/web/src/lib/plan-cascade.ts",
+        "apps/web/src/lib/preuves-saisie.ts",
+        "apps/web/src/lib/services-candidats-guichets.ts",
+        "apps/web/src/lib/taches-collaboration.ts",
+        "apps/web/src/lib/taux-clients.ts"
+      ]
+    },
+    {
+      "fr": "Entier de 0 à 60.",
+      "en": "Whole number from 0 to 60.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Indiquez les années exigées dans ce secteur.",
+      "en": "Enter the years required in this sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "La fin précède le début.",
+      "en": "The end precedes the start.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Ligne {0} : montant invalide.",
+      "en": "Line {0}: invalid amount.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Mois AAAA-MM attendu.",
+      "en": "Month in YYYY-MM format expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Montant du marché invalide.",
+      "en": "Invalid contract amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Taux de 0 à 100.",
+      "en": "Rate from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/banque-ao-saisie-offres.ts"]
+    },
+    {
+      "fr": "Le délai de 30 jours après la clôture est écoulé : le retour d'expérience est figé.",
+      "en": "The 30-day period after close-out has elapsed: the lessons learned are locked.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/bilan.ts"]
+    },
+    {
+      "fr": "Le retour d'expérience est rédigé par le directeur de la mission ou un associé.",
+      "en": "The lessons learned are written by the engagement director or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/bilan.ts"]
+    },
+    {
+      "fr": "Au moins {0} élément{1} : d'autres peuvent exister au-delà de ceux qui ont pu être examinés.",
+      "en": "At least {0} item{1}: others may exist beyond those that could be examined.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Ce jour-là",
+      "en": "That day",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "D'autres éléments peuvent exister au-delà de ceux qui ont pu être examinés.",
+      "en": "Other items may exist beyond those that could be examined.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Depuis {0} jour{1}",
+      "en": "For {0} day{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Le brief n'a pas pu être chargé.",
+      "en": "The brief could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Trop de consultations du brief.",
+      "en": "Too many brief views.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "{0} à décider",
+      "en": "{0} to decide",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "{0} élément{1}",
+      "en": "{0} item{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "2000 caractères au plus.",
+      "en": "2,000 characters maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Cette révision attend la validation du directeur de la mission ou d'un associé (selon le montant des écarts).",
+      "en": "This revision is awaiting approval by the engagement director or a partner (depending on the size of the variances).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "En cours de révision",
+      "en": "Revision in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Figée — historique",
+      "en": "Frozen — history",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Figée — référence",
+      "en": "Frozen — baseline",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de la révision (obligatoire).",
+      "en": "Enter the reason for the revision (required).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "La mission est clôturée.",
+      "en": "The engagement is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "La mission n'a pas encore de budget initial.",
+      "en": "The engagement has no initial budget yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Le budget se révise après la signature de la lettre de mission.",
+      "en": "The budget can be revised after the engagement letter is signed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Une révision est déjà en cours : la valider ou l'abandonner.",
+      "en": "A revision is already in progress: approve or abandon it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "Vous êtes l'auteur de cette révision : elle doit être validée par un associé.",
+      "en": "You are the author of this revision: a partner must approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/budget.ts"]
+    },
+    {
+      "fr": "120 caractères au plus.",
+      "en": "120 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/cabinet.ts",
+        "apps/web/src/lib/catalogue.ts",
+        "apps/web/src/lib/clients.ts",
+        "apps/web/src/lib/missions-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez un pays.",
+      "en": "Choose a country.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts", "apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "Choisissez une devise.",
+      "en": "Choose a currency.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/cabinet.ts",
+        "apps/web/src/lib/missions-saisie.ts",
+        "apps/web/src/lib/pipeline.ts",
+        "apps/web/src/lib/plan-strategique.ts",
+        "apps/web/src/lib/services-candidats-guichets.ts",
+        "apps/web/src/lib/services-candidats-libelles.ts",
+        "apps/web/src/lib/services-candidats-rapprochement.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez une unité de saisie.",
+      "en": "Choose an entry unit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Cochez au moins un jour travaillé.",
+      "en": "Check at least one working day.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Deux décimales au plus.",
+      "en": "At most two decimals.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Le nom ne doit pas dépasser 200 caractères.",
+      "en": "The name must not exceed 200 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du cabinet.",
+      "en": "Enter the firm name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du jour férié (ex. Fête de l'Indépendance).",
+      "en": "Enter the name of the public holiday (e.g. Independence Day).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Saisissez le nombre d'heures par jour.",
+      "en": "Enter the number of hours per day.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre entre 1 et 24 (ex. 8 ou 7,5).",
+      "en": "Enter a number between 1 and 24 (e.g. 8 or 7.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cabinet.ts"]
+    },
+    {
+      "fr": "Seul un associé peut activer un canal ou changer ses options ; vous pouvez seulement le désactiver.",
+      "en": "Only a partner can enable a channel or change its options; you can only disable it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-comptes.ts"]
+    },
+    {
+      "fr": "(vérifié)",
+      "en": "(verified)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "(à vérifier)",
+      "en": "(to verify)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Aucun numéro",
+      "en": "No number",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Ce canal n'est pas activé par le cabinet : rien ne sera envoyé.",
+      "en": "This channel is not enabled by the firm: nothing will be sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Ce code a expiré (10 minutes). Enregistrez à nouveau le numéro pour en recevoir un nouveau.",
+      "en": "This code has expired (10 minutes). Save the number again to receive a new one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Cette personne a répondu STOP : seule elle peut redonner son accord, depuis son espace du portail.",
+      "en": "This person replied STOP: only they can grant consent again, from their portal space.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Code incorrect. Vérifiez-le ou demandez-en un nouveau en enregistrant à nouveau le numéro.",
+      "en": "Incorrect code. Check it or request a new one by saving the number again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Décrivez la preuve du consentement en 10 caractères au moins (ex. formulaire signé le 12/03/2027, dossier n° 24).",
+      "en": "Describe the proof of consent in at least 10 characters (e.g. form signed on 12/03/2027, file no. 24).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "La mention de consentement a changé. Rechargez la page pour lire la version en vigueur.",
+      "en": "The consent notice has changed. Reload the page to read the current version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "La référence ne doit pas dépasser 500 caractères.",
+      "en": "The reference must not exceed 500 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts", "apps/web/src/lib/transcriptions.ts"]
+    },
+    {
+      "fr": "Le code comporte exactement 6 chiffres.",
+      "en": "The code has exactly 6 digits.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Le numéro doit d'abord être vérifié par le code reçu.",
+      "en": "The number must first be verified with the code received.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Les canaux sont simulés : seuls les numéros de test sont acceptés (par exemple {0}). Aucune donnée réelle de personne n'entre.",
+      "en": "Channels are simulated: only test numbers are accepted (for example {0}). No real personal data is entered.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Numéro invalide : saisissez-le avec l'indicatif (ex. +225…).",
+      "en": "Invalid number: enter it with the country code (e.g. +225…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts", "apps/web/src/lib/portail-canaux.ts"]
+    },
+    {
+      "fr": "Numéro invalide : saisissez-le avec l'indicatif du pays (ex. +225…).",
+      "en": "Invalid number: enter it with the country code (e.g. +225…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Saisissez le code reçu.",
+      "en": "Enter the code you received.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Saisissez le numéro de téléphone.",
+      "en": "Enter the phone number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Trop de demandes en peu de temps. Patientez quelques instants avant de réessayer.",
+      "en": "Too many requests in a short time. Wait a moment before trying again.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/canaux-numeros.ts",
+        "apps/web/src/lib/signatures.ts",
+        "apps/web/src/lib/transcriptions.ts"
+      ]
+    },
+    {
+      "fr": "Trop de tentatives. Patientez avant de réessayer.",
+      "en": "Too many attempts. Wait before trying again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Un consentement est requis avant cette action.",
+      "en": "Consent is required before this action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-numeros.ts"]
+    },
+    {
+      "fr": "Saisies reçues",
+      "en": "Entries received",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-onglets.ts"]
+    },
+    {
+      "fr": "Date invalide : choisissez un jour entre 2000 et 2100.",
+      "en": "Invalid date: choose a day between 2000 and 2100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-saisies.ts"]
+    },
+    {
+      "fr": "Indiquez le motif du rejet.",
+      "en": "Enter the reason for rejection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-saisies.ts"]
+    },
+    {
+      "fr": "Le commentaire ne doit pas dépasser 500 caractères.",
+      "en": "The comment must not exceed 500 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-saisies.ts"]
+    },
+    {
+      "fr": "Le motif ne doit pas dépasser 500 caractères.",
+      "en": "The reason must not exceed 500 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/canaux-saisies.ts",
+        "apps/web/src/lib/signatures.ts",
+        "apps/web/src/lib/transcriptions.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez le message envoyé concerné.",
+      "en": "Choose the sent message concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "Le message ne doit pas dépasser {0} caractères.",
+      "en": "The message must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "Message vocal de test",
+      "en": "Test voice message",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "Message écrit",
+      "en": "Written message",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "Saisissez le contenu du message.",
+      "en": "Enter the message content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "Statut d'un message envoyé",
+      "en": "Status of a sent message",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/canaux-simulateur.ts"]
+    },
+    {
+      "fr": "100 briques au plus.",
+      "en": "100 building blocks maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "50 briques au plus.",
+      "en": "50 building blocks maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "Cette section est obligatoire.",
+      "en": "This section is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "Codes invalides : {0}.",
+      "en": "Invalid codes: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "Indiquez au moins une brique.",
+      "en": "Enter at least one building block.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "Minuscules, chiffres, point, tiret ou tiret bas.",
+      "en": "Lowercase letters, digits, dot, hyphen or underscore.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "Un entier de 3 à 20.",
+      "en": "A whole number from 3 to 20.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/capitalisation-saisie.ts"]
+    },
+    {
+      "fr": "160 caractères au plus.",
+      "en": "160 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/catalogue.ts",
+        "apps/web/src/lib/clients.ts",
+        "apps/web/src/lib/collaborateurs.ts",
+        "apps/web/src/lib/missions.ts"
+      ]
+    },
+    {
+      "fr": "200 caractères au plus.",
+      "en": "200 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/catalogue.ts",
+        "apps/web/src/lib/decoupage.ts",
+        "apps/web/src/lib/documents.ts",
+        "apps/web/src/lib/echeancier.ts",
+        "apps/web/src/lib/kpi-pilotage-saisies.ts",
+        "apps/web/src/lib/missions-saisie.ts",
+        "apps/web/src/lib/missions.ts",
+        "apps/web/src/lib/pipeline.ts",
+        "apps/web/src/lib/plan-cascade.ts",
+        "apps/web/src/lib/plan-strategique.ts",
+        "apps/web/src/lib/propositions.ts",
+        "apps/web/src/lib/salle-mission.ts",
+        "apps/web/src/lib/services-candidats-guichets.ts",
+        "apps/web/src/lib/services-candidats-libelles.ts",
+        "apps/web/src/lib/taches-collaboration.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez un mode de facturation.",
+      "en": "Choose a billing mode.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts", "apps/web/src/lib/missions-saisie.ts"]
+    },
+    {
+      "fr": "Code : minuscules, chiffres et tiret bas, 40 caractères au plus (ex. plan_strategique).",
+      "en": "Code: lowercase letters, digits and underscores, 40 characters at most (e.g. strategic_plan).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "Jours au pas de 0,5 (ex. 2 ou 2,5), entre 0 et 1000.",
+      "en": "Days in steps of 0.5 (e.g. 2 or 2.5), between 0 and 1000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours entre 1 et 3650, ou laisser vide.",
+      "en": "Whole number of days between 1 and 3650, or leave empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "Nombre entier entre 0 et 10 000.",
+      "en": "Whole number between 0 and 10,000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "Nombre entier entre 0 et 50.",
+      "en": "Whole number between 0 and 50.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts", "apps/web/src/lib/propositions.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé du type de mission.",
+      "en": "Enter the engagement type label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts", "apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "Saisissez un libellé.",
+      "en": "Enter a label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts", "apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "un lot",
+      "en": "a work package",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "une tâche",
+      "en": "a task",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/catalogue.ts"]
+    },
+    {
+      "fr": "40 caractères au plus.",
+      "en": "40 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "Adresse e-mail invalide. Exemple : prenom.nom@entreprise.ci",
+      "en": "Invalid email address. Example: first.last@company.ci",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts", "apps/web/src/lib/portail-gestion-acces.ts"]
+    },
+    {
+      "fr": "Chiffres, espaces et signes + ( ) . - uniquement. Exemple : +225 07 00 00 00 00",
+      "en": "Digits, spaces and the signs + ( ) . - only. Example: +225 07 00 00 00 00",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "Choisissez une taille dans la liste.",
+      "en": "Choose a size from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "Saisissez la raison sociale.",
+      "en": "Enter the company name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du contact.",
+      "en": "Enter the contact name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/clients.ts"]
+    },
+    {
+      "fr": "1 écart",
+      "en": "1 discrepancy",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de la dérogation.",
+      "en": "Enter the reason for the waiver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Items bloquants à traiter ou à déroger : {0}.",
+      "en": "Blocking items to resolve or waive: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "La mission doit d'abord passer au statut « À clôturer ».",
+      "en": "The engagement must first be set to the \"To close\" status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "La mission est déjà clôturée.",
+      "en": "The engagement is already closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Le motif doit comporter au moins {0} caractères.",
+      "en": "The reason must be at least {0} characters long.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Nombre d'écarts réservé aux droits de facturation",
+      "en": "Number of discrepancies restricted to billing permissions",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Non attestée",
+      "en": "Not attested",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "Non vérifié",
+      "en": "Not verified",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "{0} écarts",
+      "en": "{0} discrepancies",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/cloture.ts"]
+    },
+    {
+      "fr": "80 caractères au plus.",
+      "en": "80 characters at most.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/collaborateurs.ts",
+        "apps/web/src/lib/planification.ts",
+        "apps/web/src/lib/services-candidats-rapprochement.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez un type.",
+      "en": "Choose a type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Code : minuscules, chiffres et tiret bas, 40 caractères au plus (ex. senior).",
+      "en": "Code: lowercase letters, digits and underscore, 40 characters at most (e.g. senior).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "La capacité est comprise entre 0 et 100 %.",
+      "en": "Capacity is between 0 and 100%.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé du grade.",
+      "en": "Enter the grade label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du collaborateur.",
+      "en": "Enter the team member's name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre entier entre 0 et 100.",
+      "en": "Enter a whole number between 0 and 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre entier entre 0 et 1000.",
+      "en": "Enter a whole number between 0 and 1000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/collaborateurs.ts"]
+    },
+    {
+      "fr": "Adresse e-mail invalide. Exemple : prenom.nom@cabinet.ci",
+      "en": "Invalid email address. Example: first.last@firm.ci",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/connexion.ts",
+        "apps/web/src/lib/plateforme.ts",
+        "apps/web/src/lib/utilisateurs.ts"
+      ]
+    },
+    {
+      "fr": "Le mot de passe ne doit pas dépasser 200 caractères.",
+      "en": "The password must not exceed 200 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/connexion.ts",
+        "apps/web/src/lib/double-authentification.ts",
+        "apps/web/src/lib/invitation.ts"
+      ]
+    },
+    {
+      "fr": "Aucune objection relevée",
+      "en": "No objection raised",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/contradicteur.ts"]
+    },
+    {
+      "fr": "{0} objection{1} à examiner",
+      "en": "{0} objection{1} to consider",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/contradicteur.ts"]
+    },
+    {
+      "fr": "Cette proposition a expiré : reformulez votre demande pour en obtenir une nouvelle.",
+      "en": "This proposal has expired: rephrase your request to get a new one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Demande routée par l'IA du cabinet",
+      "en": "Request routed by the firm's AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Délai de validité inconnu.",
+      "en": "Validity period unknown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Expire dans moins d'une minute.",
+      "en": "Expires in less than a minute.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Expire dans {0} minute{1}.",
+      "en": "Expires in {0} minute{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Le copilote est désactivé par votre cabinet.",
+      "en": "The copilot is disabled by your firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Le message contient un caractère refusé.",
+      "en": "The message contains a forbidden character.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Mode sans IA",
+      "en": "No-AI mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Mode sans IA : l'IA est momentanément indisponible.",
+      "en": "No-AI mode: AI is temporarily unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Mode sans IA : l'IA n'est pas activée pour votre cabinet.",
+      "en": "No-AI mode: AI is not enabled for your firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Mode sans IA : l'IA n'est pas ouverte à votre rôle.",
+      "en": "No-AI mode: AI is not open to your role.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Saisissez une question.",
+      "en": "Enter a question.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Votre message dépasse {0} caractères ({1}).",
+      "en": "Your message exceeds {0} characters ({1}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "Vous avez envoyé trop de messages en peu de temps. Patientez quelques minutes avant de poser une nouvelle question.",
+      "en": "You have sent too many messages in a short time. Wait a few minutes before asking a new question.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/copilote.ts"]
+    },
+    {
+      "fr": "200 caractères au plus.",
+      "en": "200 characters maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Décrivez la dépense (ex. Taxi aéroport – hôtel).",
+      "en": "Describe the expense (e.g. Airport taxi – hotel).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Montant positif, deux décimales au plus (ex. 45,50).",
+      "en": "Positive amount, up to two decimals (e.g. 45.50).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Montant positif, sans décimale (ex. 15 000).",
+      "en": "Positive amount, no decimals (e.g. 15,000).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Saisissez la date de la dépense.",
+      "en": "Enter the expense date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "Saisissez le montant de la dépense.",
+      "en": "Enter the expense amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/debours.ts"]
+    },
+    {
+      "fr": "50 lignes au plus par tâche.",
+      "en": "50 lines at most per task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Choisissez la tâche précédente.",
+      "en": "Choose the preceding task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Choisissez la tâche suivante.",
+      "en": "Choose the following task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Choisissez une phase.",
+      "en": "Choose a phase.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Jours positifs, au centième au plus (ex. 2,5).",
+      "en": "Positive days, to two decimals at most (e.g. 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Lot : ",
+      "en": "Work package: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours ouvrés entre -365 et 365.",
+      "en": "Whole number of working days between -365 and 365.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours ouvrés, entre 1 et 1000.",
+      "en": "Whole number of working days, between 1 and 1000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "Une tâche ne dépend pas d'elle-même.",
+      "en": "A task cannot depend on itself.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/decoupage.ts"]
+    },
+    {
+      "fr": "1 compte",
+      "en": "1 account",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/demo-connexion.ts"]
+    },
+    {
+      "fr": "Aucun compte",
+      "en": "No accounts",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/demo-connexion.ts"]
+    },
+    {
+      "fr": "{0} comptes",
+      "en": "{0} accounts",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/demo-connexion.ts"]
+    },
+    {
+      "fr": "Choisissez le type de document.",
+      "en": "Choose the document type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts", "apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "La validation revient au chef ou au directeur de la mission, ou à un associé.",
+      "en": "Approval is up to the engagement manager or director, or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts"]
+    },
+    {
+      "fr": "Saisissez le nom du document.",
+      "en": "Enter the document name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts", "apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "Vous avez déposé ou modifié ce contenu : un autre responsable doit le valider.",
+      "en": "You uploaded or edited this content: another lead must approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/documents.ts"]
+    },
+    {
+      "fr": "Ce dossier détient l'autre dossier (l'autre est sa filiale)",
+      "en": "This file holds the other file (the other is its subsidiary)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Ce dossier est détenu par l'autre dossier (l'autre est détenteur)",
+      "en": "This file is held by the other file (the other is the holder)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Choisissez l'autre dossier.",
+      "en": "Choose the other file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Contrôlée (part cumulée supérieure à 50 %)",
+      "en": "Controlled (cumulative share above 50%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Date comprise entre 2000 et 2100 attendue.",
+      "en": "Date between 2000 and 2100 expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Date d'effet attendue.",
+      "en": "Effective date expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Détenteurs (au-dessus du dossier)",
+      "en": "Holders (above the file)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Filiales (en dessous du dossier)",
+      "en": "Subsidiaries (below the file)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Le motif est obligatoire pour mettre fin à une détention.",
+      "en": "A reason is required to end a holding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Non contrôlée (comptée seulement en proportionnelle)",
+      "en": "Not controlled (counted in proportional consolidation only)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Saisie refusée.",
+      "en": "Entry rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Structure du groupe depuis la société de tête",
+      "en": "Group structure from the parent company",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": "Un dossier ne peut pas se détenir lui-même.",
+      "en": "A file cannot hold itself.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier-groupes.ts"]
+    },
+    {
+      "fr": " : conforme.",
+      "en": ": compliant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": " : non vérifiable. ",
+      "en": ": cannot be verified. ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": " : écart de ",
+      "en": ": gap of ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Ancienneté du dernier exercice",
+      "en": "Age of the latest fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Certification des comptes",
+      "en": "Accounts certification",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Cohérence des états financiers",
+      "en": "Consistency of financial statements",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Finances",
+      "en": "Finance",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Frise",
+      "en": "Timeline",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Part de l'informel",
+      "en": "Share of informal activity",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Qualité des sources",
+      "en": "Source quality",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "Vue d'ensemble",
+      "en": "Overview",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "attendu",
+      "en": "expected",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "cellule",
+      "en": "cell",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "confiance de la page",
+      "en": "page confidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "constaté",
+      "en": "found",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "feuille",
+      "en": "sheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "ligne",
+      "en": "line",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    },
+    {
+      "fr": "page",
+      "en": "page",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/dossier.ts"]
+    }
+  ]
+}

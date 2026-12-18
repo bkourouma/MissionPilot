@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import {
   FormulaireComparaison,
   ResultatComparaison,
@@ -201,9 +201,10 @@ export default async function PageModelePlan({
             <p className="mp-texte-doux mp-texte-petit">
               {libelleVersionModele(version, langue)}
               {version.commentaire
-                ? langue === "en"
-                  ? ` — \u201c${version.commentaire}\u201d`
-                  : ` — « ${version.commentaire} »`
+                ? creerTraduire(langue)(
+                    ` — « ${version.commentaire} »`,
+                    ` — \u201c${version.commentaire}\u201d`,
+                  )
                 : ""}
             </p>
             <ValidationVersionModele

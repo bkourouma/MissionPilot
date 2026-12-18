@@ -9,6 +9,7 @@ import {
   type NatureKpiApi,
   type PerspectiveKpi,
   type SensLectureKpiApi,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import {
@@ -60,10 +61,10 @@ export function libelleStatutKpi(
   statut: string | null | undefined,
   langue: Langue = "fr",
 ): LibelleTonalite {
-  const table = langue === "en" ? STATUT_KPI_EN : STATUT_KPI;
+  const table = traduireValeurs(langue, STATUT_KPI, STATUT_KPI_EN);
   return statut && statut in table
     ? table[statut as StatutKpi]
-    : { libelle: langue === "en" ? "Unknown status" : "Statut inconnu", tonalite: "neutre" };
+    : { libelle: creerTraduire(langue)("Statut inconnu", "Unknown status"), tonalite: "neutre" };
 }
 
 export const SENS_LIBELLES: Record<SensLectureKpiApi, string> = {
@@ -120,21 +121,18 @@ export const SANS_PERSPECTIVE = "Sans perspective";
 export const SANS_PERSPECTIVE_EN = "No perspective";
 
 export const libellePerspective = (p: PerspectiveKpi | null | undefined, langue: Langue = "fr") =>
-  langue === "en"
-    ? p
-      ? (PERSPECTIVE_LIBELLES_EN[p] ?? SANS_PERSPECTIVE_EN)
-      : SANS_PERSPECTIVE_EN
-    : p
-      ? (PERSPECTIVE_LIBELLES[p] ?? SANS_PERSPECTIVE)
-      : SANS_PERSPECTIVE;
+  creerTraduire(langue)(
+    p ? (PERSPECTIVE_LIBELLES[p] ?? SANS_PERSPECTIVE) : SANS_PERSPECTIVE,
+    p ? (PERSPECTIVE_LIBELLES_EN[p] ?? SANS_PERSPECTIVE_EN) : SANS_PERSPECTIVE_EN,
+  );
 
 /** Libellé d'un sens de lecture, d'une nature ou d'une fréquence dans la langue demandée. */
 export const libelleSens = (c: SensLectureKpiApi, langue: Langue = "fr") =>
-  (langue === "en" ? SENS_LIBELLES_EN : SENS_LIBELLES)[c];
+  creerTraduire(langue)(SENS_LIBELLES[c], SENS_LIBELLES_EN[c]);
 export const libelleNature = (c: NatureKpiApi, langue: Langue = "fr") =>
-  (langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES)[c];
+  creerTraduire(langue)(NATURE_LIBELLES[c], NATURE_LIBELLES_EN[c]);
 export const libelleFrequence = (c: FrequenceKpiApi, langue: Langue = "fr") =>
-  (langue === "en" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES)[c];
+  creerTraduire(langue)(FREQUENCE_LIBELLES[c], FREQUENCE_LIBELLES_EN[c]);
 
 export const METHODE_PROJECTION_LIBELLES: Record<MethodeProjectionKpi, string> = {
   prorata: "prorata temporel du cumul de la période",
@@ -151,7 +149,7 @@ export const METHODE_PROJECTION_LIBELLES_EN: Record<MethodeProjectionKpi, string
 };
 
 export const libelleMethodeProjection = (m: MethodeProjectionKpi, langue: Langue = "fr") =>
-  (langue === "en" ? METHODE_PROJECTION_LIBELLES_EN : METHODE_PROJECTION_LIBELLES)[m] ?? m;
+  creerTraduire(langue)(METHODE_PROJECTION_LIBELLES[m], METHODE_PROJECTION_LIBELLES_EN[m]) ?? m;
 
 export const ORIGINE_LIBELLES: Record<MesureKpi["origine"], string> = {
   cabinet: "Cabinet",
@@ -164,7 +162,7 @@ export const ORIGINE_LIBELLES_EN: Record<MesureKpi["origine"], string> = {
 };
 
 export const libelleOrigine = (o: MesureKpi["origine"], langue: Langue = "fr") =>
-  (langue === "en" ? ORIGINE_LIBELLES_EN : ORIGINE_LIBELLES)[o];
+  creerTraduire(langue)(ORIGINE_LIBELLES[o], ORIGINE_LIBELLES_EN[o]);
 
 const MOIS = [
   "janvier",
@@ -233,42 +231,47 @@ const rangOrdinalEn = (n: number) => (n === 1 ? "1st" : n === 2 ? "2nd" : `${n}t
  */
 export function libellePeriode(cle: string | null | undefined, langue: Langue = "fr"): string {
   if (!cle) return VALEUR_ABSENTE;
-  const en = langue === "en";
   let m = /^(\d{4})-W(\d{2})$/.exec(cle);
-  if (m) return en ? `week ${Number(m[2])} of ${m[1]}` : `semaine ${Number(m[2])} de ${m[1]}`;
+  if (m)
+    return creerTraduire(langue)(
+      `semaine ${Number(m[2])} de ${m[1]}`,
+      `week ${Number(m[2])} of ${m[1]}`,
+    );
   m = /^(\d{4})-(\d{2})$/.exec(cle);
   if (m) {
-    const mois = (en ? MOIS_EN : MOIS)[Number(m[2]) - 1];
+    const mois = traduireValeurs(langue, MOIS, MOIS_EN)[Number(m[2]) - 1];
     return mois ? `${mois} ${m[1]}` : cle;
   }
   m = /^(\d{4})-T([1-4])$/.exec(cle);
   if (m) {
-    return en
-      ? `${rangOrdinalEn(Number(m[2]))} quarter ${m[1]}`
-      : `${rangOrdinal(Number(m[2]))} trimestre ${m[1]}`;
+    return creerTraduire(langue)(
+      `${rangOrdinal(Number(m[2]))} trimestre ${m[1]}`,
+      `${rangOrdinalEn(Number(m[2]))} quarter ${m[1]}`,
+    );
   }
   m = /^(\d{4})-S([12])$/.exec(cle);
   if (m) {
-    return en
-      ? `${rangOrdinalEn(Number(m[2]))} half ${m[1]}`
-      : `${rangOrdinal(Number(m[2]))} semestre ${m[1]}`;
+    return creerTraduire(langue)(
+      `${rangOrdinal(Number(m[2]))} semestre ${m[1]}`,
+      `${rangOrdinalEn(Number(m[2]))} half ${m[1]}`,
+    );
   }
-  if (/^\d{4}$/.test(cle)) return en ? `year ${cle}` : `année ${cle}`;
+  if (/^\d{4}$/.test(cle)) return creerTraduire(langue)(`année ${cle}`, `year ${cle}`);
   return cle;
 }
 
 /** Libellé court d'axe de graphique : « mars 26 », « S41 26 », « T1 26 », « S2 26 », « 2026 ». */
 export function libellePeriodeCourt(cle: string, langue: Langue = "fr"): string {
-  const en = langue === "en";
   let m = /^(\d{4})-W(\d{2})$/.exec(cle);
-  if (m) return `${en ? "W" : "S"}${Number(m[2])} ${m[1]!.slice(2)}`;
+  if (m) return `${creerTraduire(langue)("S", "W")}${Number(m[2])} ${m[1]!.slice(2)}`;
   m = /^(\d{4})-(\d{2})$/.exec(cle);
   if (m) {
-    const mois = (en ? MOIS_COURTS_EN : MOIS_COURTS)[Number(m[2]) - 1];
+    const mois = traduireValeurs(langue, MOIS_COURTS, MOIS_COURTS_EN)[Number(m[2]) - 1];
     return mois ? `${mois} ${m[1]!.slice(2)}` : cle;
   }
   m = /^(\d{4})-([TS])([1-4])$/.exec(cle);
-  if (m) return `${en ? (m[2] === "T" ? "Q" : "H") : m[2]}${m[3]} ${m[1]!.slice(2)}`;
+  if (m)
+    return `${traduireValeurs(langue, m[2], m[2] === "T" ? "Q" : "H")}${m[3]} ${m[1]!.slice(2)}`;
   return cle;
 }
 

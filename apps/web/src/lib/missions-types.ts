@@ -6,6 +6,8 @@ import {
   type ModeFacturation,
   type StatutMission,
   type TypeDocument,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { Devise } from "./format";
@@ -62,18 +64,18 @@ export const STATUT_MISSION: Record<StatutMission, { libelle: string; tonalite: 
     cloturee: { libelle: "Clôturée", tonalite: "neutre" },
   };
 
-export const STATUT_MISSION_EN: Record<StatutMission, string> = {
-  opportunite: "Opportunity",
-  proposition: "Proposal",
-  signee: "Signed",
-  en_cours: "In progress",
-  a_cloturer: "To close",
-  cloturee: "Closed",
+export const STATUT_MISSION_EN: Record<StatutMission, { libelle: string }> = {
+  opportunite: { libelle: "Opportunity" },
+  proposition: { libelle: "Proposal" },
+  signee: { libelle: "Signed" },
+  en_cours: { libelle: "In progress" },
+  a_cloturer: { libelle: "To close" },
+  cloturee: { libelle: "Closed" },
 };
 
 /** Libellé d'un statut de mission dans la langue demandée. */
 export const libelleStatutMission = (statut: StatutMission, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_MISSION_EN[statut] : STATUT_MISSION[statut].libelle;
+  traduireValeurs(langue, STATUT_MISSION, STATUT_MISSION_EN)[statut].libelle;
 
 export const OPTIONS_STATUTS_MISSION = STATUTS_MISSION.map((s) => ({
   valeur: s,
@@ -99,7 +101,7 @@ export const TYPE_DOCUMENT_LIBELLES_EN: Record<TypeDocument, string> = {
 
 /** Libellé d'un type de document dans la langue demandée. */
 export const libelleTypeDocument = (type: TypeDocument, langue: Langue = "fr") =>
-  langue === "en" ? TYPE_DOCUMENT_LIBELLES_EN[type] : TYPE_DOCUMENT_LIBELLES[type];
+  creerTraduire(langue)(TYPE_DOCUMENT_LIBELLES[type], TYPE_DOCUMENT_LIBELLES_EN[type]);
 
 export const OPTIONS_TYPES_DOCUMENT = TYPES_DOCUMENT.map((t) => ({
   valeur: t,

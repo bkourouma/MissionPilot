@@ -8,6 +8,7 @@ import {
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { PaginationCurseur } from "../ui/EtatListe";
 import { Tableau } from "../ui/Tableau";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface ListeSimulationsProps {
   missionId: string;
@@ -28,7 +29,7 @@ export async function ListeSimulations({
   curseurSuivant,
 }: ListeSimulationsProps) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   return (
     <>
       <Tableau

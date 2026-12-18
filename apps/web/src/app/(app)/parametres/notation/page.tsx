@@ -83,7 +83,7 @@ export default async function PageParametresNotation() {
             </dl>
             <p className="mp-texte-doux">
               {t(
-                `Planchers imposés : seuil de ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} au moins et ${REPONDANTS_CIBLE_PLANCHER} répondants cibles au moins. Ils empêchent de vider la garde de publication de sa substance. Les valeurs par défaut et les planchers sont à calibrer au pilote.`,
+                `Planchers imposés : seuil de ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} au moins et ${REPONDANTS_CIBLE_PLANCHER} répondants cibles au moins. Ils empêchent de vider la garde de publication de sa substance. Les valeurs par défaut et les planchers sont à calibrer au pilote.`,
                 `Mandatory floors: a threshold of at least ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} and at least ${REPONDANTS_CIBLE_PLANCHER} target respondents. They keep the publication guard from being emptied of its substance. Default values and floors are to be calibrated during the pilot.`,
               )}
             </p>

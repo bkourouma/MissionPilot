@@ -157,7 +157,7 @@ export function DemandeCabinet({ missionId, demande, contexte, aujourdhui }: Dem
         <ul className="mp-salle__meta">
           <li>
             {demande.echeance
-              ? `${t("Échéance", "Due date")} : ${formaterDate(demande.echeance, "UTC", langue)}`
+              ? `${t("Échéance", "Due date")}${t(" :", ":")} ${formaterDate(demande.echeance, "UTC", langue)}`
               : t("Pas d'échéance", "No due date")}
             {depassee ? t(" (dépassée)", " (overdue)") : ""}
           </li>

@@ -1,0 +1,2228 @@
+{
+  "morceau": 11,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Aucune saisie dans cet état.",
+      "en": "No entry in this state.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Date de mesure",
+      "en": "Measurement date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les saisies reçues",
+      "en": "Filter the entries received",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Indicateur",
+      "en": "KPI",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
+        "apps/web/src/components/due-diligence/FrisePlan100j.tsx"
+      ]
+    },
+    {
+      "fr": "Les saisies apparaissent ici quand une personne désignée sur un indicateur envoie sa valeur par message, une fois l'option activée sur le compte WhatsApp.",
+      "en": "Entries appear here when a person assigned to a KPI sends their value by message, once the option is enabled on the WhatsApp account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Les saisies n'ont pas pu être chargées.",
+      "en": "The entries could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Pages des saisies reçues",
+      "en": "Entries received pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Saisies reçues par message",
+      "en": "Entries received by message",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Une personne a envoyé une valeur d'indicateur et l'a confirmée par OUI. Vérifiez-la, puis reprenez-la dans le KPI ou rejetez-la.",
+      "en": "A person sent a KPI value and confirmed it with YES. Check it, then take it up into the KPI or reject it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Vraisemblance",
+      "en": "Plausibility",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx"]
+    },
+    {
+      "fr": "Aucun message simulé pour le moment.",
+      "en": "No simulated message yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Boîte des messages « envoyés »",
+      "en": "Mailbox of \"sent\" messages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Ce que les canaux simulés « enverraient », et de quoi leur faire « recevoir » un message. Rien ne quitte CabinetPilot.",
+      "en": "What the simulated channels would \"send\", and a way to make them \"receive\" a message. Nothing leaves CabinetPilot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Il n'existe qu'en mode simulé, sur une installation locale de développement.",
+      "en": "It only exists in simulated mode, on a local development installation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "La boîte du simulateur n'a pas pu être chargée.",
+      "en": "The simulator mailbox could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Le simulateur n'est pas disponible.",
+      "en": "The simulator is not available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Message reçu d'un destinataire de test",
+      "en": "Message received from a test recipient",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx",
+        "apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"
+      ]
+    },
+    {
+      "fr": "Simulateur (développement)",
+      "en": "Simulator (development)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx",
+        "apps/web/src/lib/canaux-onglets.ts"
+      ]
+    },
+    {
+      "fr": "Simulateur des canaux",
+      "en": "Channel simulator",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx"]
+    },
+    {
+      "fr": "à",
+      "en": "to",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/simulateur/page.tsx",
+        "apps/web/src/components/observatoire/VuesObservatoire.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx",
+        "apps/web/src/lib/methodes.ts",
+        "apps/web/src/lib/plan-montecarlo.ts"
+      ]
+    },
+    {
+      "fr": "Enregistrement impossible",
+      "en": "Saving failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/services-candidats/FormulairePrix.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer le modèle",
+      "en": "Save template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx"]
+    },
+    {
+      "fr": "Items du modèle de clôture",
+      "en": "Close-out template items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx"]
+    },
+    {
+      "fr": "Modifications non enregistrées.",
+      "en": "Unsaved changes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx"]
+    },
+    {
+      "fr": "Modèle de check-list enregistré.",
+      "en": "Checklist template saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx"]
+    },
+    {
+      "fr": "Check-list de clôture des missions",
+      "en": "Engagement close-out checklist",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/page.tsx"]
+    },
+    {
+      "fr": "Choisissez les vérifications exigées avant de clôturer une mission et celles qui bloquent. Un item bloquant non conforme interdit la clôture, sauf dérogation motivée d'un directeur de mission ou d'un associé.",
+      "en": "Choose the checks required before closing an engagement and which ones block. A non-compliant blocking item prevents close-out, unless an engagement director or partner grants a reasoned waiver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture-mission/page.tsx"]
+    },
+    {
+      "fr": "Items du modèle",
+      "en": "Template items",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/cloture-mission/page.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Le modèle n'a pas pu être chargé.",
+      "en": "The template could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/cloture-mission/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Clôturer",
+      "en": "Close",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Clôturer {0}",
+      "en": "Close {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Clôturer {0} ? Les temps du mois seront verrouillés ; toute modification passera par une correction tracée.",
+      "en": "Close {0}? The month's time entries will be locked; any change will go through a tracked correction.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "La réouverture est journalisée avec son motif.",
+      "en": "The reopening is logged together with its reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Motif de la réouverture",
+      "en": "Reason for reopening",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Rouvrir la période",
+      "en": "Reopen the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Rouvrir {0}",
+      "en": "Reopen {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Rouvrir…",
+      "en": "Reopen…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Réouverture…",
+      "en": "Reopening…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "{0} clôturé.",
+      "en": "{0} closed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "{0} rouvert : la saisie et les corrections directes sont de nouveau possibles.",
+      "en": "{0} reopened: entry and direct corrections are possible again.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"]
+    },
+    {
+      "fr": "Changer d'année",
+      "en": "Change year",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/cloture/page.tsx",
+        "apps/web/src/app/(app)/parametres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Clôture des temps",
+      "en": "Time close-out",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Clôture mensuelle des temps",
+      "en": "Monthly time close-out",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Clôturé le {0}",
+      "en": "Closed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Feuille de temps › Corrections",
+      "en": "Timesheet › Corrections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Les demandes de correction des temps verrouillés se décident dans",
+      "en": "Correction requests for locked time entries are decided in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Les périodes n'ont pas pu être chargées.",
+      "en": "The periods could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Mois de {0}",
+      "en": "Months of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Mois en cours ou à venir",
+      "en": "Current or upcoming month",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Mois terminé, prêt à clôturer si toutes les feuilles sont validées",
+      "en": "Month finished, ready to close if all timesheets are approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Périodes {0}",
+      "en": "{0} periods",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Un mois terminé se clôture quand toutes ses feuilles sont validées : ses temps sont alors verrouillés et toute correction est tracée. Seul un associé rouvre une période, avec un motif.",
+      "en": "A finished month is closed once all its timesheets are approved: its time entries are then locked and every correction is tracked. Only a partner can reopen a period, with a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/cloture/page.tsx"]
+    },
+    {
+      "fr": "Activités, secteurs et pays exclus pour un investisseur ou pour tous. Chaque revue environnementale et sociale applique la version courante d'une liste.",
+      "en": "Activities, sectors and countries excluded for one investor or for all. Each environmental and social review applies the current version of a list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Aucune liste d'exclusion.",
+      "en": "No exclusion list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Cadre public de référence",
+      "en": "Public reference framework",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger cette liste",
+      "en": "Edit this list",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Créez une liste générale ou propre à un investisseur.",
+      "en": "Create a general list or one specific to an investor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Générale",
+      "en": "General",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Investisseur",
+      "en": "Investor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule : la maintenance des listes revient aux experts du cabinet.",
+      "en": "Read-only: list maintenance is up to the firm's experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Les experts du cabinet créeront les listes d'exclusion.",
+      "en": "The firm's experts will create the exclusion lists.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Les listes n'ont pas pu être chargées.",
+      "en": "The lists could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Listes d'exclusion",
+      "en": "Exclusion lists",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Nouvelle liste",
+      "en": "New list",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Version {0} · {1} règle{2}",
+      "en": "Version {0} · {1} rule{2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx"]
+    },
+    {
+      "fr": "Sections des paramètres de la due diligence",
+      "en": "Due diligence settings sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des paramètres de la due diligence…",
+      "en": "Loading the due diligence settings…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/loading.tsx"]
+    },
+    {
+      "fr": "Ajoutez un modèle pour un secteur et une analyse : aucun contenu n'est fourni par défaut.",
+      "en": "Add a template for a sector and an analysis: no content is provided by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule : la rédaction des modèles revient aux experts du cabinet.",
+      "en": "Read-only: writing the templates is up to the firm's experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Les experts du cabinet alimenteront cette bibliothèque.",
+      "en": "The firm's experts will fill this library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Les modèles n'ont pas pu être chargés.",
+      "en": "The templates could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/app/(app)/redressement/checklists/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modèles sectoriels",
+      "en": "Sector templates",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Nouveau modèle",
+      "en": "New template",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version ou retrait",
+      "en": "New version or removal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Pagination des modèles",
+      "en": "Template pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Points à examiner par secteur et par analyse, rédigés par les experts du cabinet. Ce sont des rappels : ils n'ajoutent aucune affirmation au dossier.",
+      "en": "Points to examine by sector and by analysis, written by the firm's experts. They are reminders: they add no statement to the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "Retiré",
+      "en": "Removed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/components/methodes/ResultatModulation.tsx",
+        "apps/web/src/components/plan/BadgeStatutPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Version {0} · {1} point(s) à examiner",
+      "en": "Version {0} · {1} point(s) to examine",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx"]
+    },
+    {
+      "fr": "{0}, points à examiner",
+      "en": "{0}, points to examine",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/components/due-diligence/EncartModeleSecteur.tsx"
+      ]
+    },
+    {
+      "fr": "Ce réglage est réservé aux associés et aux directeurs de mission du cabinet.",
+      "en": "This setting is reserved for the firm's partners and engagement directors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx"]
+    },
+    {
+      "fr": "L'option n'a pas pu être chargée.",
+      "en": "The option could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule : seul un associé peut activer ou désactiver cette option.",
+      "en": "Read-only: only a partner can enable or disable this option.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx"]
+    },
+    {
+      "fr": "Partage avec les investisseurs",
+      "en": "Sharing with investors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx"]
+    },
+    {
+      "fr": "Permet aux investisseurs invités de consulter, en lecture seule, les notes de due diligence validées que vous publiez depuis un dossier.",
+      "en": "Allows invited investors to view, read-only, the approved due diligence memos you publish from a file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx"]
+    },
+    {
+      "fr": "Portail investisseur",
+      "en": "Investor portal",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/portail/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Ajoutez les signaux d'alerte propres à vos secteurs et pays : aucun contenu n'est fourni par défaut.",
+      "en": "Add the warning signals specific to your sectors and countries: no content is provided by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Aucun signal ne correspond.",
+      "en": "No signal matches.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Bibliothèque des signaux par secteur et pays, maintenue par les experts du cabinet. Le moteur propose à chaque dossier ceux qui s'appliquent.",
+      "en": "Library of signals by sector and country, maintained by the firm's experts. The engine offers each file the ones that apply.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Corriger ce signal",
+      "en": "Edit this signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les signaux",
+      "en": "Filter the signals",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "La bibliothèque est vide.",
+      "en": "The library is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Lecture seule : la maintenance de la bibliothèque revient aux experts du cabinet.",
+      "en": "Read-only: library maintenance is up to the firm's experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Les experts du cabinet alimenteront la bibliothèque.",
+      "en": "The firm's experts will fill the library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Les signaux n'ont pas pu être chargés.",
+      "en": "The signals could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Nouveau signal",
+      "en": "New signal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Pagination des signaux",
+      "en": "Signal pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Question à poser",
+      "en": "Question to ask",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx"
+      ]
+    },
+    {
+      "fr": "Référence publique",
+      "en": "Public reference",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx"
+      ]
+    },
+    {
+      "fr": "Secteur : {0} · Pays : {1} · version {2}",
+      "en": "Sector: {0} · Country: {1} · version {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Secteur ou filière",
+      "en": "Sector or subsector",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Signaux d'alerte",
+      "en": "Warning signals",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "tous",
+      "en": "all",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx"
+      ]
+    },
+    {
+      "fr": "Élargissez les filtres pour revoir tous les signaux.",
+      "en": "Widen the filters to see all signals again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"]
+    },
+    {
+      "fr": "Appliquer une retenue sur les nouvelles factures",
+      "en": "Apply a withholding on new invoices",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Assiette",
+      "en": "Base",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Autres coordonnées de paiement",
+      "en": "Other payment details",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Chiffres du compteur",
+      "en": "Counter digits",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Coordonnées masquées : laissez-les telles quelles pour les conserver, ou saisissez les nouvelles coordonnées complètes.",
+      "en": "Details masked: leave them as they are to keep them, or enter the new full details.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Enregistrer les mentions",
+      "en": "Save the mentions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Espaces acceptés. Un IBAN modifié change le compte où vos clients paient : vérifiez-le.",
+      "en": "Spaces accepted. A changed IBAN changes the account your clients pay into: double-check it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Format : {0}. Le numéro définitif est attribué à l'émission, sans trou.",
+      "en": "Format: {0}. The final number is assigned at issuance, with no gaps.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "IBAN masqué : laissez-le tel quel pour le conserver, ou saisissez le nouvel IBAN complet. Un IBAN modifié change le compte où vos clients paient : vérifiez-le.",
+      "en": "IBAN masked: leave it as is to keep it, or enter the new full IBAN. A changed IBAN changes the account your clients pay into: double-check it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Mentions complémentaires",
+      "en": "Additional mentions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Mentions et coordonnées enregistrées.",
+      "en": "Legal mentions and details saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Mobile Money, chèque à l'ordre de…",
+      "en": "Mobile Money, check payable to…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Numérotation continue",
+      "en": "Continuous numbering",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Préfixe des avoirs",
+      "en": "Credit note prefix",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Préfixe des factures",
+      "en": "Invoice prefix",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Pénalités de retard, conditions particulières…",
+      "en": "Late payment penalties, special conditions…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Retenue à la source",
+      "en": "Withholding tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Souvent 0 : débours hors champ de la TVA.",
+      "en": "Often 0: expenses outside the scope of VAT.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Séparés par « ; », ex. 0 ; 18",
+      "en": "Separated by \";\", e.g. 0 ; 18",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "TVA des débours refacturés (%)",
+      "en": "VAT on re-billed expenses (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "TVA par défaut des honoraires (%)",
+      "en": "Default VAT on fees (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "TVA, retenue et délai enregistrés.",
+      "en": "VAT, withholding and payment term saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Taux (%)",
+      "en": "Rate (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Taux de TVA autorisés (%)",
+      "en": "Allowed VAT rates (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Valeurs validées par le métier",
+      "en": "Values approved by the business",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "À cocher une fois les taux vérifiés par votre expert-comptable.",
+      "en": "Tick once the rates have been checked by your chartered accountant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx"]
+    },
+    {
+      "fr": "Banque",
+      "en": "Bank",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Compte contribuable",
+      "en": "Taxpayer account number",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Dernière modification le",
+      "en": "Last modified on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Délai de paiement",
+      "en": "Payment term",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Format : {0}",
+      "en": "Format: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "IBAN (masqué)",
+      "en": "IBAN (masked)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Les paramètres de facturation n'ont pas pu être chargés.",
+      "en": "The billing settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Mentions légales, coordonnées de paiement, numérotation, TVA et retenues appliquées aux factures du cabinet (FIN-07).",
+      "en": "Legal mentions, payment details, numbering, VAT and withholdings applied to the firm's invoices (FIN-07).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Mentions légales, coordonnées et numérotation",
+      "en": "Legal mentions, details and numbering",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Mentions à compléter avant toute émission",
+      "en": "Mentions to complete before any issuance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Modifiables par un associé (gestion du cabinet).",
+      "en": "Editable by a partner (firm management).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Numérotation",
+      "en": "Numbering",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Paramètres de facturation",
+      "en": "Billing settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Retenue",
+      "en": "Withholding",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Régime fiscal",
+      "en": "Tax regime",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "TVA à 18 % (Côte d'Ivoire), retenue à la source désactivée et délai de 30 jours sont des valeurs de départ. Faites-les vérifier par votre expert-comptable, puis cochez « Valeurs validées par le métier ».",
+      "en": "VAT at 18% (Côte d'Ivoire), withholding disabled and a 30-day term are starting values. Have them checked by your chartered accountant, then tick \"Values approved by the business\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "TVA, retenue et délai de paiement",
+      "en": "VAT, withholding and payment term",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Une facture ne peut pas être émise sans : {0}.",
+      "en": "An invoice cannot be issued without: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Valeurs de départ à valider par le métier",
+      "en": "Starting values to be approved by the business",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "{0} jours",
+      "en": "{0} days",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "{0} par défaut ; débours {1}",
+      "en": "{0} by default; expenses {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/facturation/page.tsx"]
+    },
+    {
+      "fr": "Activer le cache",
+      "en": "Enable the cache",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CacheIa.tsx"]
+    },
+    {
+      "fr": "Désactiver et vider le cache",
+      "en": "Disable and clear the cache",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CacheIa.tsx"]
+    },
+    {
+      "fr": "Clé API OpenRouter",
+      "en": "OpenRouter API key",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "Clé de la plateforme",
+      "en": "Platform key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Clé du cabinet",
+      "en": "Firm key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Clé du cabinet retirée. Les associés en sont avertis.",
+      "en": "Firm key removed. The partners have been notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Clé utilisée",
+      "en": "Key used",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créée dans votre compte OpenRouter (rubrique « Keys »). Elle est chiffrée par le serveur et ne sera plus jamais affichée. Les associés sont avertis de tout changement.",
+      "en": "Created in your OpenRouter account (\"Keys\" section). It is encrypted by the server and will never be shown again. The partners are notified of any change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Disponible : utilisée quand le cabinet n'a pas de clé.",
+      "en": "Available: used when the firm has no key.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Enregistrer la clé",
+      "en": "Save the key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Enregistrer une clé",
+      "en": "Save a key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "L'IA utilisera alors la clé de la plateforme CabinetPilot.",
+      "en": "AI will then use the CabinetPilot platform key.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Non fournie",
+      "en": "Not provided",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Nouvelle clé API OpenRouter",
+      "en": "New OpenRouter API key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Oui, retirer la clé",
+      "en": "Yes, remove the key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Remplacer la clé",
+      "en": "Replace the key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Retirer la clé API du cabinet ?",
+      "en": "Remove the firm's API key?",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Retirer la clé du cabinet",
+      "en": "Remove the firm key",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Sans autre clé disponible, l'IA passera en mode gabarit.",
+      "en": "With no other key available, AI will switch to template mode.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Si le test de connexion ou une alerte signale une clé illisible, enregistrez-la de nouveau : la clé de la plateforme ne la remplace jamais.",
+      "en": "If the connection test or an alert reports an unreadable key, save it again: the platform key never replaces it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx"]
+    },
+    {
+      "fr": "Appels",
+      "en": "Calls",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Appels facturés",
+      "en": "Billed calls",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Aucune mission n'a encore consommé d'IA.",
+      "en": "No engagement has used AI yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Budget non figé",
+      "en": "Budget not frozen",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Choix du mois",
+      "en": "Month selection",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coût / prix",
+      "en": "Cost / price",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coût IA cumulé par mission",
+      "en": "Cumulative AI cost per engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coût IA des douze derniers mois",
+      "en": "AI cost over the last twelve months",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coût estimé",
+      "en": "Estimated cost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coût estimé du mois",
+      "en": "Estimated cost for the month",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Coûts IA",
+      "en": "AI costs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Générations servies par le cache",
+      "en": "Generations served from cache",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Le coût IA par mission n'a pas pu être chargé.",
+      "en": "The AI cost per engagement could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Les coûts IA n'ont pas pu être chargés.",
+      "en": "The AI costs could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Mission sans intitulé",
+      "en": "Untitled engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Mois",
+      "en": "Month",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Mois précédent",
+      "en": "Previous month",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Mois suivant",
+      "en": "Next month",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Non calculable",
+      "en": "Not computable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
+    },
+    {
+      "fr": "Pages du coût par mission",
+      "en": "Cost per engagement pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Part du plafond appliqué consommée",
+      "en": "Share of the applied ceiling used",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Plafond mensuel du cabinet",
+      "en": "Firm's monthly ceiling",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Prix de la mission",
+      "en": "Engagement price",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Servies par le cache",
+      "en": "Served from cache",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "au-delà de {0}",
+      "en": "above {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "le seuil",
+      "en": "the threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "sous {0}",
+      "en": "below {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"]
+    },
+    {
+      "fr": "Activer l'IA",
+      "en": "Enable AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Aucune clé API disponible : enregistrez la clé du cabinet pour tester la connexion.",
+      "en": "No API key available: save the firm key to test the connection.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Connexion réussie",
+      "en": "Connection successful",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Désactiver l'IA",
+      "en": "Disable AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Désactiver l'IA fait passer toutes les générations sur les gabarits déterministes, sans appel au fournisseur.",
+      "en": "Disabling AI switches all generations to deterministic templates, with no call to the provider.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "L'IA n'est pas activée : activez-la (bouton « Activer l'IA ») pour tester la connexion au fournisseur.",
+      "en": "AI is not enabled: enable it (\"Enable AI\" button) to test the connection to the provider.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "L'IA reste désactivée tant que le cabinet ne l'active pas : jusque-là, tout contenu est produit par les gabarits. Une fois l'IA activée, les textes à traiter sont envoyés au fournisseur OpenRouter après masquage des e-mails, téléphones, identifiants et noms signalés. Chaque contenu reste un brouillon jusqu'à sa validation par un consultant.",
+      "en": "AI stays disabled until the firm enables it: until then, all content is produced by templates. Once AI is enabled, the texts to process are sent to the OpenRouter provider after masking e-mails, phone numbers, identifiers and flagged names. Each piece of content remains a draft until a consultant approves it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Le modèle choisi pour cette tâche reçoit un message de quelques jetons ; l'appel est compté dans la consommation du mois.",
+      "en": "The model chosen for this task receives a message of a few tokens; the call counts toward this month's usage.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Test en cours…",
+      "en": "Testing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Tester la connexion",
+      "en": "Test the connection",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Tâche à tester",
+      "en": "Task to test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/EtatIa.tsx"]
+    },
+    {
+      "fr": "Aucun autre modèle n'est proposé pour l'instant : chaque tâche suit le modèle recommandé.",
+      "en": "No other model is offered for now: each task follows the recommended model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Aucun changement à enregistrer.",
+      "en": "No change to save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Enregistrer les modèles",
+      "en": "Save the models",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Il suit les mises à jour de CabinetPilot.",
+      "en": "It follows CabinetPilot's updates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Liste des modèles autorisés : le plafond mensuel reste fiable.",
+      "en": "List of allowed models: the monthly ceiling remains reliable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Modèle",
+      "en": "Model",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Modèle choisi par le cabinet",
+      "en": "Model chosen by the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Modèle recommandé",
+      "en": "Recommended model",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"
+      ]
+    },
+    {
+      "fr": "Modèles par tâche enregistrés.",
+      "en": "Models per task saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Recommandé par CabinetPilot :",
+      "en": "Recommended by CabinetPilot:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Seuls les modèles au tarif connu de CabinetPilot sont proposés. Avant d'en retenir un, vérifiez chez OpenRouter que son fournisseur ne s'entraîne pas sur les données envoyées.",
+      "en": "Only models with a price known to CabinetPilot are offered. Before choosing one, check with OpenRouter that its provider does not train on the data sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Suivre le modèle recommandé",
+      "en": "Follow the recommended model",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx"]
+    },
+    {
+      "fr": "Enregistrer le plafond",
+      "en": "Save the ceiling",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx"]
+    },
+    {
+      "fr": "Plafond inchangé : rien à enregistrer.",
+      "en": "Ceiling unchanged: nothing to save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx"]
+    },
+    {
+      "fr": "Plafond mensuel (dollars US)",
+      "en": "Monthly ceiling (US dollars)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx"]
+    },
+    {
+      "fr": "Plafond mensuel enregistré.",
+      "en": "Monthly ceiling saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx"]
+    },
+    {
+      "fr": "Activation…",
+      "en": "Activating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+        "apps/web/src/components/redressement/ChecklistActivation.tsx"
+      ]
+    },
+    {
+      "fr": "Activer la version {0}",
+      "en": "Activate version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Afficher plus de prompts",
+      "en": "Show more prompts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Aucun prompt",
+      "en": "No prompt",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Chargement…",
+      "en": "Loading…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+        "apps/web/src/components/agents/EvaluationOpenRouter.tsx",
+        "apps/web/src/components/collaboration/Commentaires.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueModele.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/ingestion/VisionneusePages.tsx",
+        "apps/web/src/components/kpi/EvolutionKpi.tsx",
+        "apps/web/src/components/plan-ateliers/InvitationAtelier.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx",
+        "apps/web/src/components/qualite/FroideAffectation.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx",
+        "apps/web/src/components/ui/Squelette.tsx",
+        "apps/web/src/components/ui/SqueletteCartes.tsx"
+      ]
+    },
+    {
+      "fr": "Consigne système",
+      "en": "System instruction",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Consigne utilisateur",
+      "en": "User instruction",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Consignes de la version {0}",
+      "en": "Instructions of version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Exemple",
+      "en": "Example",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx"
+      ]
+    },
+    {
+      "fr": "Format de sortie",
+      "en": "Output format",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "La suite de la liste n'a pas pu être chargée.",
+      "en": "The rest of the list could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Les prompts d'exemple apparaissent ici.",
+      "en": "Example prompts appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Masquer les versions",
+      "en": "Hide the versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Une génération utilise la version active de son prompt, figée dans sa traçabilité. Les variables entre doubles accolades sont remplies par l'écran ; « chiffres » l'est par CabinetPilot avec les résultats des moteurs de calcul.",
+      "en": "A generation uses the active version of its prompt, frozen in its traceability. Variables between double braces are filled in by the screen; \"chiffres\" is filled in by CabinetPilot with the results of the calculation engines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Variables",
+      "en": "Variables",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Version {0} active",
+      "en": "Version {0} active",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Version {0} de « {1} » activée : les prochaines générations l'utiliseront.",
+      "en": "Version {0} of \"{1}\" activated: the next generations will use it.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Versions du prompt {0}",
+      "en": "Versions of prompt {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Versions et consignes",
+      "en": "Versions and instructions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "Versions plus anciennes",
+      "en": "Older versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/PromptsIa.tsx"]
+    },
+    {
+      "fr": "(choisi par le cabinet)",
+      "en": "(chosen by the firm)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Chaque tâche suit un modèle choisi pour son équilibre entre coût, qualité et rapidité. Les plafonds de coût du cabinet et des missions s'appliquent à toutes les tâches.",
+      "en": "Each task follows a model chosen for its balance between cost, quality and speed. The firm's and engagements' cost ceilings apply to all tasks.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Critère du choix",
+      "en": "Selection criterion",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Le routage des modèles n'est pas disponible.",
+      "en": "Model routing is not available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Modèle appliqué",
+      "en": "Applied model",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Routage des modèles par tâche",
+      "en": "Model routing per task",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sortie maximale",
+      "en": "Maximum output",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx"]
+    },
+    {
+      "fr": "Aucun prompt d'exemple actif",
+      "en": "No active example prompt",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Lancer l'essai",
+      "en": "Run the test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Les prompts d'exemple du cabinet apparaissent ici dès qu'une version est active.",
+      "en": "The firm's example prompts appear here as soon as a version is active.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Noms à masquer avant l'envoi (facultatif)",
+      "en": "Names to mask before sending (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Prompt d'exemple",
+      "en": "Example prompt",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Renseignez ce texte.",
+      "en": "Fill in this text.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Texte à traiter",
+      "en": "Text to process",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Un par ligne : personnes, entreprises, lieux. Ils sont remplacés par des jetons avant l'envoi au fournisseur, puis rétablis dans la réponse. E-mails, téléphones, IBAN et identifiants fiscaux sont masqués d'office.",
+      "en": "One per line: people, companies, places. They are replaced by tokens before being sent to the provider, then restored in the response. E-mails, phone numbers, IBANs and tax identifiers are masked automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Variable « {0} »",
+      "en": "Variable \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/EssaiGeneration.tsx"]
+    },
+    {
+      "fr": "Aucune génération pour l'instant.",
+      "en": "No generation yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Demandée par {0}",
+      "en": "Requested by {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Essai de génération",
+      "en": "Generation test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Essai de génération IA",
+      "en": "AI generation test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Générations récentes",
+      "en": "Recent generations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Intelligence artificielle",
+      "en": "Artificial intelligence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/essai/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "La génération n'a pas pu être chargée.",
+      "en": "The generation could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Les générations récentes n'ont pas pu être chargées.",
+      "en": "The recent generations could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Les prompts n'ont pas pu être chargés.",
+      "en": "The prompts could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/essai/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvel essai",
+      "en": "New test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Pages des générations récentes",
+      "en": "Recent generation pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Résultat de l'essai",
+      "en": "Test result",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": "Testez un prompt d'exemple : le contenu suit le circuit complet (brouillon IA, modification, validation) sans rien envoyer à un client.",
+      "en": "Test an example prompt: the content goes through the full process (AI draft, edit, approval) without anything being sent to a client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/essai/page.tsx"]
+    },
+    {
+      "fr": " (borné par l'opérateur pour la clé de la plateforme)",
+      "en": " (capped by the operator for the platform key)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Cache des réponses",
+      "en": "Response cache",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Essayer une génération",
+      "en": "Try a generation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Fournisseur",
+      "en": "Provider",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Fournisseur OpenRouter, modèle par tâche, plafond de coût et prompts versionnés. L'IA propose, l'expert dispose : tout contenu généré reste un brouillon jusqu'à sa validation par un consultant, et aucun chiffre ne vient du modèle.",
+      "en": "OpenRouter provider, model per task, cost ceiling and versioned prompts. AI proposes, the expert decides: any generated content remains a draft until a consultant approves it, and no figure comes from the model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "IA du cabinet",
+      "en": "Firm AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Les paramètres IA n'ont pas pu être chargés.",
+      "en": "The AI settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Mode",
+      "en": "Mode",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/ia/page.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx"
+      ]
+    },
+    {
+      "fr": "Modèle par tâche",
+      "en": "Model per task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Non activée",
+      "en": "Not enabled",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Plafond appliqué ce mois",
+      "en": "Ceiling applied this month",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Plafond mensuel de coût",
+      "en": "Monthly cost ceiling",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Prompts versionnés",
+      "en": "Versioned prompts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Test de connexion",
+      "en": "Connection test",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "État de l'IA",
+      "en": "AI status",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/page.tsx"]
+    },
+    {
+      "fr": "Désactivé par défaut. {0}",
+      "en": "Disabled by default. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "Une génération strictement identique (même prompt et même version, même modèle, mêmes données masquées) peut reprendre la réponse obtenue dans les {0} précédentes, sans nouvel appel facturé. Le contenu repris reste un brouillon IA à valider ; les plafonds, la vérification des chiffres et les droits s'appliquent comme d'habitude. Jamais de cache pour le copilote, les entretiens, les contenus de clients ni une donnée identifiante restée en clair.",
+      "en": "A strictly identical generation (same prompt and version, same model, same masked data) can reuse the response obtained in the previous {0}, without a new billed call. The reused content remains an AI draft to approve; ceilings, number checks and permissions apply as usual. No cache is ever used for the copilot, interviews, client content or identifying data left in clear.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "{0} Le désactiver supprime aussitôt les réponses gardées du cabinet.",
+      "en": "{0} Disabling it immediately deletes the firm's stored responses.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "{0} heure{1}",
+      "en": "{0} hour{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/ia/routage-cache.ts"]
+    },
+    {
+      "fr": "Afficher {0}",
+      "en": "Show {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Avertissement",
+      "en": "Warning",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/components/due-diligence/ControleNote.tsx",
+        "apps/web/src/components/methodes/ControleCoherence.tsx"
+      ]
+    },
+    {
+      "fr": "Avertissements (lignes importées quand même)",
+      "en": "Warnings (rows imported anyway)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Avertissements (lignes importées)",
+      "en": "Warnings (rows imported)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Choisissez le fichier complété (.xlsx) ou un CSV aux mêmes colonnes.",
+      "en": "Choose the completed file (.xlsx) or a CSV with the same columns.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Coller un contenu CSV plutôt qu'un fichier",
+      "en": "Paste CSV content instead of a file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Contenu du CSV",
+      "en": "CSV content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Envoi du fichier…",
+      "en": "Uploading the file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Erreur",
+      "en": "Error",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/components/methodes/ControleCoherence.tsx"
+      ]
+    },
+    {
+      "fr": "Erreurs ligne par ligne",
+      "en": "Errors row by row",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Feuilles de temps créées",
+      "en": "Timesheets created",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Feuilles de temps à créer",
+      "en": "Timesheets to create",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Fichier à importer",
+      "en": "File to import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Import en cours…",
+      "en": "Import in progress…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/lib/import-temps-rapport.ts"
+      ]
+    },
+    {
+      "fr": "Importer un autre fichier",
+      "en": "Import another file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Importer…",
+      "en": "Import…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "L'import se lance après une simulation sans erreur du fichier choisi.",
+      "en": "The import starts after an error-free simulation of the chosen file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Ligne",
+      "en": "Row",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/app/(app)/temps/corrections/page.tsx",
+        "apps/web/src/components/temps/TableauLignes.tsx"
+      ]
+    },
+    {
+      "fr": "Lignes en erreur",
+      "en": "Rows with errors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Lignes importées",
+      "en": "Rows imported",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Lignes lues",
+      "en": "Rows read",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Lignes valides",
+      "en": "Valid rows",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Numéro de la ligne dans le fichier, en-tête compris (ligne 1). Dans un CSV, les lignes vides ne sont pas comptées.",
+      "en": "Row number in the file, header included (row 1). In a CSV, empty rows are not counted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Oui, importer",
+      "en": "Yes, import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Première ligne : collaborateur;mission;tache;date;jours (séparateur « ; » ou « , »).",
+      "en": "First row: collaborateur;mission;tache;date;jours (separator \";\" or \",\").",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Préparation du modèle…",
+      "en": "Preparing the template…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Rapport d'import",
+      "en": "Import report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Rapport de simulation",
+      "en": "Simulation report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Réduire la liste",
+      "en": "Collapse the list",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Si la simulation est sans erreur, confirmez l'import.",
+      "en": "If the simulation has no errors, confirm the import.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Simulation…",
+      "en": "Simulating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/components/methodes/Simulateur.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/SimulateurLevier.tsx"
+      ]
+    },
+    {
+      "fr": "Simuler l'import",
+      "en": "Simulate the import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Simulez l'import : chaque ligne est vérifiée, rien n'est encore écrit.",
+      "en": "Simulate the import: every row is checked, nothing is written yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Total des temps",
+      "en": "Total time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Téléchargement du modèle impossible. {0}",
+      "en": "Could not download the template. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Télécharger le modèle Excel (.xlsx)",
+      "en": "Download the Excel template (.xlsx)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Téléchargez le modèle Excel et complétez la feuille « Temps » : une ligne par collaborateur, tâche et jour (colonnes Collaborateur, Mission, Tâche, Date, Jours). Le classeur contient aussi un mode d'emploi.",
+      "en": "Download the Excel template and fill in the \"Temps\" sheet: one row per employee, task and day (columns Collaborateur, Mission, Tâche, Date, Jours). The workbook also contains instructions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Un fichier est choisi : retirez-le pour importer un contenu collé.",
+      "en": "A file is chosen: remove it to import pasted content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "autre avertissement",
+      "en": "more warning",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "autre erreur",
+      "en": "more error",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "autres avertissements",
+      "en": "more warnings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "autres erreurs",
+      "en": "more errors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx"]
+    },
+    {
+      "fr": "Import de l'historique des temps",
+      "en": "Time history import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/page.tsx"]
+    },
+    {
+      "fr": "Import des temps",
+      "en": "Time import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/page.tsx"]
+    },
+    {
+      "fr": "Importer l'historique",
+      "en": "Import the history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/page.tsx"]
+    },
+    {
+      "fr": "Reprise des temps d'un ancien outil, depuis un classeur Excel (.xlsx) ou un fichier CSV : une simulation vérifie chaque ligne (collaborateur, mission, tâche, date, période clôturée) avant tout import.",
+      "en": "Carry over time from a previous tool, from an Excel workbook (.xlsx) or a CSV file: a simulation checks every row (employee, engagement, task, date, closed period) before any import.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/import-temps/page.tsx"]
+    },
+    {
+      "fr": "Aucune entrée ne correspond à ces filtres.",
+      "en": "No entry matches these filters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Entrées du journal",
+      "en": "Log entries",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Filtrer le journal",
+      "en": "Filter the log",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Journal d'audit",
+      "en": "Audit log",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Le journal d'audit n'a pas pu être chargé.",
+      "en": "The audit log could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Pagination du journal",
+      "en": "Log pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Toutes les créations, modifications et suppressions du cabinet, de la plus récente à la plus ancienne.",
+      "en": "All creations, updates and deletions in the firm, from most recent to oldest.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Voir le détail",
+      "en": "View details",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx"
+      ]
+    },
+    {
+      "fr": "système",
+      "en": "system",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    }
+  ]
+}

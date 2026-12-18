@@ -124,7 +124,7 @@ export default async function PageQuestionnaires({
                     </Link>
                     <span className="mp-texte-doux mp-texte-petit">
                       {t(
-                        `Code ${m.code} · ${origineModele(m.origine)} · modifié le ${formaterDateHeure(m.modifie_le)}`,
+                        `Code ${m.code} · ${origineModele(m.origine, langue)} · modifié le ${formaterDateHeure(m.modifie_le, undefined, langue)}`,
                         `Code ${m.code} · ${origineModele(m.origine, langue)} · edited on ${formaterDateHeure(m.modifie_le, undefined, langue)}`,
                       )}
                     </span>

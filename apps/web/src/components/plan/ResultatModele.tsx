@@ -71,7 +71,7 @@ export function AlertesModele({
                 <p key={c} className="mp-texte-petit">
                   <strong>
                     {info.libelle}
-                    {langue === "en" ? ":" : " :"}
+                    {langue !== "fr" ? ":" : " :"}
                   </strong>{" "}
                   {info.explication}
                 </p>

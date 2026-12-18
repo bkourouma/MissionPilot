@@ -29,14 +29,19 @@ export function validerCleApi(
   saisie: string,
   langue: Langue = "fr",
 ): Resultat<{ cle_api: string }, "cle_api"> {
-  const en = langue === "en";
   const cle = saisie.trim();
   if (cle === "") {
-    return { ok: false, erreurs: { cle_api: en ? ERREUR_CLE_VIDE_EN : ERREUR_CLE_VIDE } };
+    return {
+      ok: false,
+      erreurs: { cle_api: creerTraduire(langue)(ERREUR_CLE_VIDE, ERREUR_CLE_VIDE_EN) },
+    };
   }
   const r = cleApiIaSchema.safeParse(cle);
   if (!r.success) {
-    return { ok: false, erreurs: { cle_api: en ? ERREUR_CLE_FORMAT_EN : ERREUR_CLE_FORMAT } };
+    return {
+      ok: false,
+      erreurs: { cle_api: creerTraduire(langue)(ERREUR_CLE_FORMAT, ERREUR_CLE_FORMAT_EN) },
+    };
   }
   return { ok: true, charge: { cle_api: r.data } };
 }
@@ -55,7 +60,7 @@ export function formaterMicroUsd(micro: number | null | undefined, langue: Langu
     minimumFractionDigits: 2,
     maximumFractionDigits: petit ? 6 : 2,
   }).format(usd);
-  return `${nombre}${NBSP}${langue === "en" ? "USD" : "$US"}`;
+  return `${nombre}${NBSP}${creerTraduire(langue)("$US", "USD")}`;
 }
 
 /** Plafond de l'API → texte modifiable (« 50 », « 49,9 »). */
@@ -79,12 +84,14 @@ export function lirePlafond(
   saisie: string,
   langue: Langue = "fr",
 ): Resultat<{ plafond_mensuel_micro_usd: number }, "plafond"> {
-  const en = langue === "en";
   const n = lireNombre(saisie);
   if (n === null) {
-    return { ok: false, erreurs: { plafond: en ? ERREUR_PLAFOND_VIDE_EN : ERREUR_PLAFOND_VIDE } };
+    return {
+      ok: false,
+      erreurs: { plafond: creerTraduire(langue)(ERREUR_PLAFOND_VIDE, ERREUR_PLAFOND_VIDE_EN) },
+    };
   }
-  const format = en ? ERREUR_PLAFOND_FORMAT_EN : ERREUR_PLAFOND_FORMAT;
+  const format = creerTraduire(langue)(ERREUR_PLAFOND_FORMAT, ERREUR_PLAFOND_FORMAT_EN);
   if (Number.isNaN(n) || n < 0) return { ok: false, erreurs: { plafond: format } };
   const centimes = Math.round(n * 100);
   if (Math.abs(n * 100 - centimes) > 1e-6) {
@@ -92,7 +99,10 @@ export function lirePlafond(
   }
   const micro = centimes * (MICRO_PAR_USD / 100);
   if (!Number.isSafeInteger(micro) || micro > PLAFOND_IA_MAX_MICRO_USD) {
-    return { ok: false, erreurs: { plafond: en ? ERREUR_PLAFOND_MAX_EN : ERREUR_PLAFOND_MAX } };
+    return {
+      ok: false,
+      erreurs: { plafond: creerTraduire(langue)(ERREUR_PLAFOND_MAX, ERREUR_PLAFOND_MAX_EN) },
+    };
   }
   return { ok: true, charge: { plafond_mensuel_micro_usd: micro } };
 }
@@ -127,12 +137,12 @@ export function textePlafondPlateforme(
   }
   const t = creerTraduire(langue);
   const limite = t(
-    `Avec la clé de la plateforme, l'opérateur limite le plafond à ${formaterMicroUsd(p.plafond_plateforme_micro_usd)} par mois`,
+    `Avec la clé de la plateforme, l'opérateur limite le plafond à ${formaterMicroUsd(p.plafond_plateforme_micro_usd, langue)} par mois`,
     `With the platform key, the operator limits the ceiling to ${formaterMicroUsd(p.plafond_plateforme_micro_usd, langue)} per month`,
   );
   return plafondBorne(p)
     ? t(
-        `${limite} : le plafond appliqué est donc de ${formaterMicroUsd(p.plafond_effectif_micro_usd)}, quel que soit celui du cabinet.`,
+        `${limite} : le plafond appliqué est donc de ${formaterMicroUsd(p.plafond_effectif_micro_usd, langue)}, quel que soit celui du cabinet.`,
         `${limite}: the ceiling applied is therefore ${formaterMicroUsd(p.plafond_effectif_micro_usd, langue)}, whatever the firm's ceiling.`,
       )
     : t(

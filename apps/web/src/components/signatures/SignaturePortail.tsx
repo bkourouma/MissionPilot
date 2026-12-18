@@ -97,11 +97,11 @@ export function SignaturePortail({
         >
           <p>
             {t(
-              `Signée le ${dateHeureCourte(accuse.signe_le)}.`,
-              `Signed on ${dateHeureCourte(accuse.signe_le, "en")}.`,
+              `Signée le ${dateHeureCourte(accuse.signe_le, langue)}.`,
+              `Signed on ${dateHeureCourte(accuse.signe_le, langue)}.`,
             )}
           </p>
-          <p className="mp-canaux__empreinte">{`${t("Empreinte du document", "Document fingerprint")} : ${empreinteLisible(accuse.empreinte_document)}`}</p>
+          <p className="mp-canaux__empreinte">{`${t("Empreinte du document", "Document fingerprint")}${t(" :", ":")} ${empreinteLisible(accuse.empreinte_document)}`}</p>
           <p>{avertissementSignatureSimulee(langue)}.</p>
         </Alerte>
       ) : null}

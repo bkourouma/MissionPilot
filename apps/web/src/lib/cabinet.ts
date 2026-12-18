@@ -6,6 +6,7 @@ import {
   type FerieCreation,
   type Langue,
   type UniteSaisieTemps,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { DEVISES, type Devise } from "./format";
 import { lireNombre, type Resultat } from "./saisie";
@@ -66,7 +67,7 @@ export const PAYS: readonly { code: string; nom: string }[] = [
 export function nomPays(code: string | null | undefined, langue: Langue = "fr"): string {
   if (!code) return "—";
   const fr = PAYS.find((p) => p.code === code)?.nom ?? code;
-  if (langue !== "en") return fr;
+  if (langue === "fr") return fr;
   try {
     return new Intl.DisplayNames([LOCALES_INTL[langue]], { type: "region" }).of(code) ?? fr;
   } catch {
@@ -99,7 +100,7 @@ const DEVISE_LIBELLES_EN: Record<Devise, string> = {
 export function optionsDevises(langue: Langue = "fr"): { valeur: Devise; libelle: string }[] {
   return DEVISES.map((d) => ({
     valeur: d,
-    libelle: langue === "en" ? DEVISE_LIBELLES_EN[d] : DEVISE_LIBELLES[d],
+    libelle: creerTraduire(langue)(DEVISE_LIBELLES[d], DEVISE_LIBELLES_EN[d]),
   }));
 }
 
@@ -115,36 +116,26 @@ const UNITE_LIBELLES_EN: Record<UniteSaisieTemps, string> = {
 
 /** Unités de saisie proposées, libellées dans la langue de l'interface. */
 export function optionsUnites(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
-  const table = langue === "en" ? UNITE_LIBELLES_EN : UNITE_LIBELLES;
+  const table = traduireValeurs(langue, UNITE_LIBELLES, UNITE_LIBELLES_EN);
   return Object.entries(table).map(([valeur, libelle]) => ({ valeur, libelle }));
 }
 
 /** Numérotation ISO : 1 = lundi … 7 = dimanche. */
-export const JOURS_SEMAINE: readonly { numero: number; nom: string }[] = [
-  { numero: 1, nom: "Lundi" },
-  { numero: 2, nom: "Mardi" },
-  { numero: 3, nom: "Mercredi" },
-  { numero: 4, nom: "Jeudi" },
-  { numero: 5, nom: "Vendredi" },
-  { numero: 6, nom: "Samedi" },
-  { numero: 7, nom: "Dimanche" },
-];
-
-const JOURS_SEMAINE_EN = [
-  "Monday",
-  "Tuesday",
-  "Wednesday",
-  "Thursday",
-  "Friday",
-  "Saturday",
-  "Sunday",
+export const JOURS_SEMAINE: readonly { numero: number; nom: string; nomEn: string }[] = [
+  { numero: 1, nom: "Lundi", nomEn: "Monday" },
+  { numero: 2, nom: "Mardi", nomEn: "Tuesday" },
+  { numero: 3, nom: "Mercredi", nomEn: "Wednesday" },
+  { numero: 4, nom: "Jeudi", nomEn: "Thursday" },
+  { numero: 5, nom: "Vendredi", nomEn: "Friday" },
+  { numero: 6, nom: "Samedi", nomEn: "Saturday" },
+  { numero: 7, nom: "Dimanche", nomEn: "Sunday" },
 ];
 
 /** Jours de la semaine proposés, libellés dans la langue de l'interface. */
 export function optionsJours(langue: Langue = "fr"): { valeur: string; libelle: string }[] {
   return JOURS_SEMAINE.map((j) => ({
     valeur: String(j.numero),
-    libelle: langue === "en" ? (JOURS_SEMAINE_EN[j.numero - 1] ?? j.nom) : j.nom,
+    libelle: creerTraduire(langue)(j.nom, j.nomEn),
   }));
 }
 

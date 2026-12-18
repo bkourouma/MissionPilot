@@ -24,6 +24,7 @@ import {
   type RedStatutDossier,
   type RedVoyant,
   type RedVoyantPilotage,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterNombre, VALEUR_ABSENTE } from "./format";
@@ -252,8 +253,13 @@ const BLOCS_VIDES_EN: Record<BlocTableau, { titre: string; texte: string; lien: 
 
 /** Bloc vide d'un onglet, dans la langue demandée. */
 export function blocVide(bloc: BlocTableau, langue: Langue = "fr"): BlocVide {
-  const fr = BLOCS_VIDES[bloc];
-  return langue === "en" ? { ...fr, ...BLOCS_VIDES_EN[bloc] } : fr;
+  // Les deux tables passées telles quelles : l'extraction apparie leurs textes clé à clé (un objet
+  // reconstruit ici n'était pas extrait, et l'espagnol et l'arabe retombaient sur l'anglais).
+  const traduit = traduireValeurs(langue, BLOCS_VIDES[bloc], BLOCS_VIDES_EN[bloc]);
+  // Un titre identique en français et en anglais (« Covenants ») est laissé tel quel par
+  // `traduireValeurs` : il passe par le catalogue, où il a sa traduction arabe.
+  const titre = creerTraduire(langue)(BLOCS_VIDES[bloc].titre, BLOCS_VIDES_EN[bloc].titre);
+  return { ...BLOCS_VIDES[bloc], ...traduit, titre };
 }
 
 // --- Libellés et tonalités ----------------------------------------------------------------------------------
@@ -271,9 +277,15 @@ const GRAVITE_MOTIF_EN: Record<string, string> = {
 };
 
 export const libelleVoyantPilotage = (v: RedVoyantPilotage, langue: Langue = "fr") =>
-  langue === "en" ? (VOYANT_PILOTAGE_EN[v] ?? v) : (RED_VOYANT_PILOTAGE_LIBELLES[v] ?? v);
+  traduireValeurs(
+    langue,
+    RED_VOYANT_PILOTAGE_LIBELLES as Record<string, string>,
+    VOYANT_PILOTAGE_EN,
+  )[v] ?? v;
 export const libelleGravite = (g: RedGraviteMotif, langue: Langue = "fr") =>
-  langue === "en" ? (GRAVITE_MOTIF_EN[g] ?? g) : (RED_GRAVITE_MOTIF_LIBELLES[g] ?? g);
+  traduireValeurs(langue, RED_GRAVITE_MOTIF_LIBELLES as Record<string, string>, GRAVITE_MOTIF_EN)[
+    g
+  ] ?? g;
 
 export function tonaliteVoyantPilotage(v: RedVoyantPilotage): TonaliteStatut {
   if (v === "rouge") return "danger";
@@ -296,15 +308,18 @@ const STATUT_CLOTURE_DOSSIER_EN: Record<string, string> = {
 
 /** Statut du bilan de clôture résumé dans le tableau de bord. */
 export const libelleStatutClotureDossier = (s: string, langue: Langue = "fr") =>
-  langue === "en"
-    ? (STATUT_CLOTURE_DOSSIER_EN[s] ?? s)
-    : ((RED_STATUT_CLOTURE_DOSSIER_LIBELLES as Record<string, string>)[s] ?? s);
+  traduireValeurs(
+    langue,
+    RED_STATUT_CLOTURE_DOSSIER_LIBELLES as Record<string, string>,
+    STATUT_CLOTURE_DOSSIER_EN,
+  )[s] ?? s;
 
 /** Texte alternatif du voyant : état en toutes lettres, jamais la couleur seule. */
 export const texteAlternatifVoyant = (v: RedVoyantPilotage, langue: Langue = "fr") =>
-  langue === "en"
-    ? `Steering light: ${libelleVoyantPilotage(v, langue).toLowerCase()} (indicative)`
-    : `Voyant de pilotage : ${libelleVoyantPilotage(v).toLowerCase()} (indicatif)`;
+  creerTraduire(langue)(
+    `Voyant de pilotage : ${libelleVoyantPilotage(v, langue).toLowerCase()} (indicatif)`,
+    `Steering light: ${libelleVoyantPilotage(v, langue).toLowerCase()} (indicative)`,
+  );
 
 /** Valeur d'un indicateur : codes de voyant et de niveau libellés, nombres en fr-FR, absence « — ». */
 export function formaterIndicateur(

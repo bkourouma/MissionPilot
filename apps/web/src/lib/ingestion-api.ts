@@ -15,6 +15,7 @@ import type {
   PageDocumentsIngestion,
   PageIngestion,
 } from "./ingestion";
+import { creerTraduire } from "@missionpilot/shared";
 
 const enc = encodeURIComponent;
 
@@ -251,9 +252,9 @@ export const TEXTE_TOLERANCE_EN =
   "automatic acceptance: with a positive tolerance, the statement always goes to review.";
 
 export const texteAcceptationAuto = (langue: Langue = "fr") =>
-  langue === "en" ? TEXTE_ACCEPTATION_AUTO_EN : TEXTE_ACCEPTATION_AUTO;
+  creerTraduire(langue)(TEXTE_ACCEPTATION_AUTO, TEXTE_ACCEPTATION_AUTO_EN);
 export const texteTolerance = (langue: Langue = "fr") =>
-  langue === "en" ? TEXTE_TOLERANCE_EN : TEXTE_TOLERANCE;
+  creerTraduire(langue)(TEXTE_TOLERANCE, TEXTE_TOLERANCE_EN);
 
 /** Lien vers une page citée d'un document : `?page=N` la met en évidence, `#page-N` y fait défiler. */
 export const hrefPageCitee = (hrefDocument: string, numero: number) =>

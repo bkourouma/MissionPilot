@@ -1,0 +1,2949 @@
+{
+  "morceau": 1,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Accès refusé",
+      "en": "Access denied",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/acces-refuse/page.tsx"]
+    },
+    {
+      "fr": "Erreur 403",
+      "en": "Error 403",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/acces-refuse/page.tsx"]
+    },
+    {
+      "fr": "Retour au tableau de bord",
+      "en": "Back to the dashboard",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/acces-refuse/page.tsx",
+        "apps/web/src/app/not-found.tsx",
+        "apps/web/src/components/shell/MessageErreur.tsx"
+      ]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas d'ouvrir cette page. Si vous pensez en avoir besoin, demandez à un associé de votre cabinet de modifier vos droits.",
+      "en": "Your role does not allow you to open this page. If you think you need it, ask a partner at your firm to change your permissions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/acces-refuse/page.tsx"]
+    },
+    {
+      "fr": "Analyse interne (R1) : la revue reste un brouillon IA non bloquant, lancé à la demande d'un consultant.",
+      "en": "Internal analysis (R1): the review remains a non-blocking AI draft, run at a consultant's request.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "Brique « revue_contradictoire » confiée à l'agent contradicteur, au niveau {0} au plus.",
+      "en": "Building block \"revue_contradictoire\" assigned to the contradictor agent, at level {0} at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "Choisissez un niveau.",
+      "en": "Choose a level.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx",
+        "apps/web/src/lib/agents-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Déclarer la brique",
+      "en": "Declare the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "Enregistrement…",
+      "en": "Saving…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx",
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/creances/ParametresRelances.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/FormulaireEncaissement.tsx",
+        "apps/web/src/app/(app)/finance/export/PlanComptable.tsx",
+        "apps/web/src/app/(app)/mes-taches/CarteTache.tsx",
+        "apps/web/src/app/(app)/mes-taches/FormulaireTache.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/EnregistrerPlan.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/app/(app)/parametres/cloture-mission/ModeleCloture.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CacheIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/EtatIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/ModelesIa.tsx",
+        "apps/web/src/app/(app)/parametres/ia/PlafondIa.tsx",
+        "apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx",
+        "apps/web/src/app/(app)/parametres/securite/FormulairePolitiqueTfa.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/components/agents/FormulairesAgents.tsx",
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx",
+        "apps/web/src/components/avancement/ParametresAvancement.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/ActionsSaisieKpi.tsx",
+        "apps/web/src/components/canaux/CarteCompteCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/collaboration/CommentairesSaisie.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/dossier/DecisionEtat.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/dossier/FormulaireParticipation.tsx",
+        "apps/web/src/components/due-diligence/DecisionExclusion.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx",
+        "apps/web/src/components/due-diligence/FormulaireVerdict.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/due-diligence/LiensHypothese.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx",
+        "apps/web/src/components/due-diligence/ValidationDecision.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/kpi/ActivationKpi.tsx",
+        "apps/web/src/components/kpi/ContributeursKpi.tsx",
+        "apps/web/src/components/kpi/FormulaireCible.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/kpi/FormulaireParametresKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/FormulaireCasType.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx",
+        "apps/web/src/components/methodes/MethodeMissionFormulaires.tsx",
+        "apps/web/src/components/methodes/NotesVersion.tsx",
+        "apps/web/src/components/notation-augmentee/CotationCas.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/notation/FormulaireAjustement.tsx",
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/plan/FormulairePorteur.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx",
+        "apps/web/src/components/plan/PrioritisationPortefeuille.tsx",
+        "apps/web/src/components/plateforme/ConfirmationAction.tsx",
+        "apps/web/src/components/portail-gestion/Partages.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx",
+        "apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx",
+        "apps/web/src/components/qualite/DefinitionTermine.tsx",
+        "apps/web/src/components/qualite/FormulaireAcceptation.tsx",
+        "apps/web/src/components/qualite/FormulaireSatisfaction.tsx",
+        "apps/web/src/components/qualite/FroideGrille.tsx",
+        "apps/web/src/components/qualite/FroideSuiviAction.tsx",
+        "apps/web/src/components/qualite/ParcoursRevueGuidee.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/components/redressement/ChecklistSaisie.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/SaisieRealise.tsx",
+        "apps/web/src/components/redressement/SuiviEvenementForm.tsx",
+        "apps/web/src/components/redressement/SuiviReleveForm.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/FormulairePrix.tsx",
+        "apps/web/src/components/transcriptions/ActionsTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "La brique « revue_contradictoire » est déjà confiée à l'agent : son niveau se décide dans le détail de la brique.",
+      "en": "The building block \"revue_contradictoire\" is already assigned to the agent: its level is decided in the building block detail.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "La préparation crée le prompt du cabinet et son jeu d'essai recommandé ; elle peut être relancée sans risque. Lancez ensuite l'évaluation de non-régression.",
+      "en": "The preparation creates the firm's prompt and its recommended test set; it can be run again safely. Then run the non-regression evaluation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "Niveau d'autonomie maximal de la brique",
+      "en": "Maximum autonomy level of the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": "Préparation…",
+      "en": "Preparing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx",
+        "apps/web/src/app/(app)/finance/export/ExportComptable.tsx",
+        "apps/web/src/app/(app)/temps/ActionsFeuille.tsx",
+        "apps/web/src/components/avancement/BoutonPreparer.tsx",
+        "apps/web/src/components/kpi/BoutonDossierRevue.tsx"
+      ]
+    },
+    {
+      "fr": "Préparer la revue contradictoire",
+      "en": "Prepare the counter-analysis review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/PreparationContradicteur.tsx"]
+    },
+    {
+      "fr": " :",
+      "en": ":",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Acceptées sans modification majeure",
+      "en": "Accepted without major edits",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Accordé",
+      "en": "Granted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Agent inconnu",
+      "en": "Unknown agent",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/agents/autonomie/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun incident signalé.",
+      "en": "No incidents reported.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Aucun événement.",
+      "en": "No events.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Autonomie d'une brique",
+      "en": "Building block autonomy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Brique introuvable.",
+      "en": "Building block not found.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Brique {0}",
+      "en": "Building block {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Depuis le",
+      "en": "Since",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Décision d'un associé",
+      "en": "Partner decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Effectif",
+      "en": "Effective",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Effectif {0}",
+      "en": "Effective {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/agents/autonomie/page.tsx"
+      ]
+    },
+    {
+      "fr": "Exécutions décidées",
+      "en": "Executions decided",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Historique des niveaux",
+      "en": "Level history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Incidents",
+      "en": "Incidents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Incidents majeurs (90 jours)",
+      "en": "Major incidents (90 days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "La brique n'a pas pu être chargée.",
+      "en": "The building block could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Limité par",
+      "en": "Limited by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Majeur",
+      "en": "Major",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Mineur",
+      "en": "Minor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Niveau d'autonomie",
+      "en": "Autonomy level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Plafond appliqué",
+      "en": "Ceiling applied",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx"
+      ]
+    },
+    {
+      "fr": "Résultats au niveau actuel",
+      "en": "Results at the current level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Seuls les 100 éléments les plus récents sont affichés.",
+      "en": "Only the 100 most recent items are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Signaler un incident",
+      "en": "Report an incident",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Taux d'acceptation",
+      "en": "Acceptance rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "Toutes les briques",
+      "en": "All building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "automatique",
+      "en": "automatic",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx"]
+    },
+    {
+      "fr": "plafond",
+      "en": "ceiling",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/[code]/page.tsx",
+        "apps/web/src/app/(app)/agents/autonomie/page.tsx"
+      ]
+    },
+    {
+      "fr": "Prompt de la revue contradictoire prêt",
+      "en": "Counter-analysis prompt ready",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/contradicteur-agent.ts"]
+    },
+    {
+      "fr": "Prompt de la revue contradictoire prêt (version {0})",
+      "en": "Counter-analysis prompt ready (version {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/contradicteur-agent.ts"]
+    },
+    {
+      "fr": "jeu d'essai déjà enregistré",
+      "en": "test set already saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/contradicteur-agent.ts"]
+    },
+    {
+      "fr": "jeu d'essai recommandé enregistré",
+      "en": "recommended test set saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/contradicteur-agent.ts"]
+    },
+    {
+      "fr": "{0}, {1}. Lancez maintenant l'évaluation de non-régression.",
+      "en": "{0}, {1}. Now run the non-regression evaluation.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/contradicteur-agent.ts"]
+    },
+    {
+      "fr": "Accordé {0}",
+      "en": "Granted {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Activé",
+      "en": "On",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Aucune autre brique.",
+      "en": "No other building block.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Aucune brique confiée à un agent.",
+      "en": "No building block assigned to an agent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Aucune exécution automatique vers les clients : les briques N4 fonctionnent en N3.",
+      "en": "No automatic execution towards clients: N4 building blocks run at N3.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Autonomie des agents",
+      "en": "Agent autonomy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Autonomie par brique",
+      "en": "Autonomy per building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Briques confiées aux agents",
+      "en": "Building blocks assigned to agents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Confier une brique à un agent",
+      "en": "Assign a building block to an agent",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Coupe-circuit N4",
+      "en": "N4 circuit breaker",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "L'autonomie se mérite, se mesure et se retire : promotion en N3 ou N4 sur décision d'un associé après 50 exécutions dont 95 % acceptées et aucun incident majeur sur 90 jours ; le premier incident majeur ramène la brique en N2.",
+      "en": "Autonomy is earned, measured and withdrawn: promotion to N3 or N4 on a partner's decision after 50 executions with 95% accepted and no major incident in 90 days; the first major incident brings the building block back to N2.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Les briques R0 promues en N4 peuvent écrire aux clients (relances, accusés de réception).",
+      "en": "R0 building blocks promoted to N4 can write to clients (reminders, acknowledgements of receipt).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Les briques n'ont pas pu être chargées.",
+      "en": "The building blocks could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/autonomie/page.tsx",
+        "apps/web/src/app/(app)/connaissances/estimation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Levé",
+      "en": "Lifted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Revue contradictoire (agent contradicteur)",
+      "en": "Counter-analysis review (contradictor agent)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Un expert métier ou un associé confie une brique à un agent, au niveau N2 au plus.",
+      "en": "A subject-matter expert or a partner assigns a building block to an agent, at level N2 at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/autonomie/page.tsx"]
+    },
+    {
+      "fr": "Aucun livrable mesuré.",
+      "en": "No deliverable measured.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Aucune autre mesure.",
+      "en": "No other measurement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Certains textes très longs ont été mesurés par estimation prudente.",
+      "en": "Some very long texts were measured using a conservative estimate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Contribution de l'IA",
+      "en": "AI contribution",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "La contribution de l'IA n'a pas pu être chargée.",
+      "en": "The AI contribution could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "La part de l'IA est une mesure, pas une affirmation : mots du brouillon conservés dans le texte validé, modifications majeures (plus de 25 % du texte, seuil à calibrer) et temps de revue.",
+      "en": "The AI's share is a measurement, not a claim: draft words kept in the approved text, major edits (more than 25% of the text, threshold to be calibrated) and review time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Livrable",
+      "en": "Deliverable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/contribution/page.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageLot.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Livrables mesurés",
+      "en": "Deliverables measured",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Modification majeure",
+      "en": "Major edit",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Modifications majeures",
+      "en": "Major edits",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Part du brouillon conservée",
+      "en": "Share of the draft kept",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Synthèse",
+      "en": "Summary",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/contribution/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/synthese/page.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/lib/due-diligence.ts",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Temps de revue cumulé",
+      "en": "Total review time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "Une mesure est prise quand un brouillon d'agent est validé par le circuit humain.",
+      "en": "A measurement is taken when an agent's draft is approved through the human review process.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": "{0} % conservés",
+      "en": "{0}% kept",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/contribution/page.tsx"]
+    },
+    {
+      "fr": " (active)",
+      "en": " (active)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": " comparée à v{0}",
+      "en": " compared with v{0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": " · brique {0}",
+      "en": " · building block {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Aucun jeu d'essai.",
+      "en": "No test set.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Aucune évaluation pour l'instant.",
+      "en": "No evaluation yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Dernières évaluations",
+      "en": "Latest evaluations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Jeu",
+      "en": "Set",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Jeux d'essai",
+      "en": "Test sets",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "L'évaluation locale n'appelle aucun modèle : elle sert à préparer un jeu d'essai sans frais. Elle ne suffit pas pour activer un prompt en production, où seul un rejeu réussi sur OpenRouter est accepté.",
+      "en": "The local evaluation calls no model: it is used to prepare a test set at no cost. It is not enough to activate a prompt in production, where only a successful replay on OpenRouter is accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Les jeux d'essai n'ont pas pu être chargés.",
+      "en": "The test sets could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Les évaluations n'ont pas pu être chargées.",
+      "en": "The evaluations could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Nouveau jeu d'essai",
+      "en": "New test set",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Réussie",
+      "en": "Passed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Tout changement de prompt ou de modèle rejoue le jeu d'essai de référence avant activation : la base refuse d'activer une version ou un modèle sans évaluation réussie.",
+      "en": "Any change of prompt or model replays the reference test set before activation: the database refuses to activate a version or a model without a successful evaluation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Un jeu d'essai protège un prompt : ses nouvelles versions doivent le réussir.",
+      "en": "A test set protects a prompt: its new versions must pass it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "fournisseur local",
+      "en": "local provider",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "jeu",
+      "en": "set",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/evaluations/page.tsx",
+        "apps/web/src/components/agents/EvaluationOpenRouter.tsx"
+      ]
+    },
+    {
+      "fr": "{0} / {1} cas",
+      "en": "{0} / {1} cases",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "{0} cas",
+      "en": "{0} cases",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "{0} régression(s)",
+      "en": "{0} regression(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Échecs :",
+      "en": "Failures:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Échouée",
+      "en": "Failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Évaluation de non-régression sur OpenRouter",
+      "en": "Non-regression evaluation on OpenRouter",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Évaluation locale (hors production)",
+      "en": "Local evaluation (non-production)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Évaluations de non-régression",
+      "en": "Non-regression evaluations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Évaluations des agents",
+      "en": "Agent evaluations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/evaluations/page.tsx"]
+    },
+    {
+      "fr": "Aucune autre exécution.",
+      "en": "No other execution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Aucune exécution visible.",
+      "en": "No visible execution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Chaque sortie d'agent garde ses sources, la version du prompt, le modèle, le niveau d'autonomie et la décision humaine. L'entrée envoyée au modèle n'est jamais conservée en clair : seule son empreinte l'est.",
+      "en": "Each agent output keeps its sources, the prompt version, the model, the autonomy level and the human decision. The input sent to the model is never stored in clear: only its fingerprint is.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Chiffres non vérifiés",
+      "en": "Unverified figures",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/executions/page.tsx",
+        "apps/web/src/components/ia/HistoriqueVersionsIa.tsx"
+      ]
+    },
+    {
+      "fr": "Contenus clients traités comme données :",
+      "en": "Client content treated as data:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Empreinte de l'entrée",
+      "en": "Input fingerprint",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "En attente de décision",
+      "en": "Awaiting decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Exécutions des agents",
+      "en": "Agent executions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Les exécutions apparaissent dès qu'un module fait travailler un agent.",
+      "en": "Executions appear as soon as a module puts an agent to work.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Les exécutions n'ont pas pu être chargées.",
+      "en": "The executions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Mode dégradé",
+      "en": "Degraded mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Sortie non conforme",
+      "en": "Non-compliant output",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Sources :",
+      "en": "Sources:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "gabarit déterministe (mode dégradé)",
+      "en": "deterministic template (degraded mode)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/executions/page.tsx"]
+    },
+    {
+      "fr": "Sections des agents IA",
+      "en": "AI agent sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des agents IA…",
+      "en": "Loading the AI agents…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/loading.tsx"]
+    },
+    {
+      "fr": " (standard : {0})",
+      "en": " (standard: {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Agents IA",
+      "en": "AI agents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Aucun agent dans le registre.",
+      "en": "No agent in the registry.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Aucun.",
+      "en": "None.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/page.tsx",
+        "apps/web/src/components/plan/ComparaisonModeles.tsx"
+      ]
+    },
+    {
+      "fr": "Chaque agent a une mission bornée, une liste fermée d'outils et un niveau d'autonomie maximal. Il agit toujours dans vos droits ; ce qu'il produit reste une proposition tant qu'un humain ne l'a pas validée, et aucun chiffre ne vient du modèle.",
+      "en": "Each agent has a bounded mission, a closed list of tools and a maximum autonomy level. It always acts within your permissions; what it produces remains a proposal until a person approves it, and no figure comes from the model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Contenus clients",
+      "en": "Client content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Droits exigés du déclencheur",
+      "en": "Permissions required of the person triggering it",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Désactivé",
+      "en": "Disabled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/[arbreId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/arbres/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/lib/due-diligence-portail.ts"
+      ]
+    },
+    {
+      "fr": "Entrées",
+      "en": "Inputs",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/agents/page.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Jusqu'à {0}",
+      "en": "Up to {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Le registre des agents n'a pas pu être chargé.",
+      "en": "The agent registry could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Lus comme des données non fiables, jamais comme des consignes.",
+      "en": "Read as untrusted data, never as instructions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Ne fait jamais :",
+      "en": "Never does:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Niveau maximal",
+      "en": "Maximum level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Outils autorisés",
+      "en": "Authorized tools",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Restreindre pour le cabinet",
+      "en": "Restrict for the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Utiliser l'IA",
+      "en": "Use AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Équipe d'agents IA",
+      "en": "AI agent team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/agents/page.tsx"]
+    },
+    {
+      "fr": "Aucune décision.",
+      "en": "No decisions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Aucune évaluation.",
+      "en": "No evaluation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Critères éliminatoires :",
+      "en": "Disqualifying criteria:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Décision de l'associé",
+      "en": "Partner decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Décisions",
+      "en": "Decisions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/note/[noteId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Fiche",
+      "en": "Record",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+        "apps/web/src/components/appels-offres/NavigationFicheAo.tsx"
+      ]
+    },
+    {
+      "fr": "Go/no-go",
+      "en": "Go/no-go",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Le go/no-go n'a pas pu être chargé.",
+      "en": "The go/no-go could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle évaluation",
+      "en": "New evaluation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "N°",
+      "en": "#",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Renseignez la charge et la concurrence connue : le score est calculé par le moteur.",
+      "en": "Enter the workload and known competition: the score is computed by the engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "le moteur recommande, l'associé décide.",
+      "en": "the engine recommends, the partner decides.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "non évalué",
+      "en": "not assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "poids",
+      "en": "weight",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx",
+        "apps/web/src/components/kpi/CarteKpi.tsx",
+        "apps/web/src/components/qualite/FroideGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Évaluation n° {0} : {1}/100",
+      "en": "Evaluation #{0}: {1}/100",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Évaluations précédentes",
+      "en": "Previous evaluations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": "Évaluer l'appel d'offres",
+      "en": "Evaluate the tender",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/go-no-go/page.tsx"]
+    },
+    {
+      "fr": " Des nombres sont à vérifier dans le dossier.",
+      "en": " Some numbers need to be checked against the document.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": " Le dossier a été lu en partie seulement.",
+      "en": " The document was only partly read.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Ajouter une exigence",
+      "en": "Add a requirement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Aucune exigence dans la matrice.",
+      "en": "No requirements in the matrix.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Aucune exigence n'a été saisie.",
+      "en": "No requirement has been entered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Brouillon IA",
+      "en": "AI draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/ia/ContreAnalyse.tsx"
+      ]
+    },
+    {
+      "fr": "Contenu à relire avec prudence (consignes adressées à l'IA, jamais suivies) :",
+      "en": "Content to review with caution (instructions aimed at the AI, never followed):",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Dossier d'appel d'offres",
+      "en": "Tender document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Dossier n° {0}",
+      "en": "Document #{0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Dossiers enregistrés",
+      "en": "Saved documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Découpage automatique",
+      "en": "Automatic split",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoTexte.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrez le dossier pour extraire les exigences, ou ajoutez-les une par une.",
+      "en": "Save the tender document to extract requirements, or add them one by one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Exigences",
+      "en": "Requirements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Exigences proposées ({0})",
+      "en": "Proposed requirements ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "La matrice n'a pas pu être chargée.",
+      "en": "The matrix could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/app/(app)/connaissances/competences/page.tsx"
+      ]
+    },
+    {
+      "fr": "Matrice : {0}",
+      "en": "Matrix: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Matrice de conformité",
+      "en": "Compliance matrix",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/appels-offres/NavigationFicheAo.tsx"
+      ]
+    },
+    {
+      "fr": "Prête au dépôt",
+      "en": "Ready for submission",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Réessayez dans un instant.",
+      "en": "Try again in a moment.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"
+      ]
+    },
+    {
+      "fr": "caractères",
+      "en": "characters",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx"
+      ]
+    },
+    {
+      "fr": "facultative",
+      "en": "optional",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoTexte.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"
+      ]
+    },
+    {
+      "fr": "obligatoire",
+      "en": "mandatory",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoTexte.tsx"
+      ]
+    },
+    {
+      "fr": "pièce",
+      "en": "document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "{0} exigence(s) obligatoire(s) bloquent le dépôt",
+      "en": "{0} mandatory requirement(s) block submission",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "À relire et valider : rien n'entre dans la matrice sans votre validation.",
+      "en": "To review and approve: nothing enters the matrix without your approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/matrice/page.tsx"]
+    },
+    {
+      "fr": "Appel d'offres",
+      "en": "Tender",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx"
+      ]
+    },
+    {
+      "fr": "Appels d'offres",
+      "en": "Tenders",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx"
+      ]
+    },
+    {
+      "fr": "Avis",
+      "en": "Notice",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/components/appels-offres/VeilleResultats.tsx"
+      ]
+    },
+    {
+      "fr": "Avis en ligne",
+      "en": "Online notice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Bailleur",
+      "en": "Donor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx"
+      ]
+    },
+    {
+      "fr": "Compétences retrouvées",
+      "en": "Skills found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Date limite",
+      "en": "Deadline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Historique",
+      "en": "History",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/[id]/page.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/qualite/FroideListeActions.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Import",
+      "en": "Import",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "La fiche n'a pas pu être chargée.",
+      "en": "The record could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Montant estimé",
+      "en": "Estimated amount",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Ouvrir l'avis",
+      "en": "Open the notice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Pays · secteur",
+      "en": "Country · sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Rapprochement : {0}/100",
+      "en": "Match: {0}/100",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Responsable",
+      "en": "Owner",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FrisePlan100j.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/qualite/FroideListeActions.tsx",
+        "apps/web/src/components/qualite/FroidePlanFormulaire.tsx",
+        "apps/web/src/components/qualite/FroideSuiviAction.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Référence",
+      "en": "Reference",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Références",
+      "en": "References",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie",
+      "en": "Manual entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Score déterministe calculé avec les compétences, secteurs et références du cabinet.",
+      "en": "Deterministic score computed from the firm's skills, sectors and references.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "aucune",
+      "en": "none",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/[kpiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx"
+      ]
+    },
+    {
+      "fr": "{0} du secteur, {1} du pays, {2} du bailleur",
+      "en": "{0} in the sector, {1} in the country, {2} with the donor",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Générer le rétro-planning",
+      "en": "Generate the backward schedule",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/GenererRetroplanningAo.tsx"
+      ]
+    },
+    {
+      "fr": "Alertes",
+      "en": "Alerts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/page.tsx",
+        "apps/web/src/components/plan/ResultatModele.tsx",
+        "apps/web/src/lib/plan-modele-scenarios.ts"
+      ]
+    },
+    {
+      "fr": "Aucun rétro-planning.",
+      "en": "No backward schedule.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "Date limite non renseignée",
+      "en": "Deadline not set",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "En retard",
+      "en": "Late",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Faite",
+      "en": "Done",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "Le rétro-planning n'a pas pu être chargé.",
+      "en": "The backward schedule could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "Les étapes standard se placent à rebours de la date limite.",
+      "en": "The standard steps are placed backward from the deadline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "Renseignez d'abord la date limite sur la fiche.",
+      "en": "Set the deadline on the record first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "Rétro-planning",
+      "en": "Backward schedule",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+        "apps/web/src/components/appels-offres/NavigationFicheAo.tsx"
+      ]
+    },
+    {
+      "fr": "Rétro-planning : {0}",
+      "en": "Backward schedule: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx"]
+    },
+    {
+      "fr": "À faire",
+      "en": "To do",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/[id]/retroplanning/page.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/page.tsx"
+      ]
+    },
+    {
+      "fr": " (création)",
+      "en": " (creation)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": " : ",
+      "en": ": ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/CarteCompteCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/dossier/ArbreGroupe.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx",
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx",
+        "apps/web/src/components/methodes/ControleCoherence.tsx",
+        "apps/web/src/components/methodes/ResultatModulation.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/redressement/ChecklistActivation.tsx",
+        "apps/web/src/components/redressement/ChecklistSaisie.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx",
+        "apps/web/src/components/redressement/TableauRatios.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx",
+        "apps/web/src/lib/dossier.ts",
+        "apps/web/src/lib/methodes-apercu.ts",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "Anonymiser ce CV",
+      "en": "Anonymize this CV",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/AnonymisationCv.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune expérience.",
+      "en": "No experience.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Banque de CV",
+      "en": "CV bank",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"
+      ]
+    },
+    {
+      "fr": "CV",
+      "en": "CV",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "CV anonymisé",
+      "en": "CV anonymized",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/AnonymisationCv.tsx"
+      ]
+    },
+    {
+      "fr": "Ce CV n'a pas pu être chargé.",
+      "en": "This CV could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Compétences :",
+      "en": "Skills:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Contrôler contre les exigences d'un appel d'offres",
+      "en": "Check against a tender's requirements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Diplômes et langues",
+      "en": "Degrees and languages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Employeur",
+      "en": "Employer",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Expériences",
+      "en": "Experience",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx"
+      ]
+    },
+    {
+      "fr": "Gabarits indisponibles.",
+      "en": "Templates unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Historique des versions",
+      "en": "Version history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/connaissances/retours/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/cadrage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/exclusions/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/modeles/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx"
+      ]
+    },
+    {
+      "fr": "Le parcours de cette personne a été effacé de façon irréversible : ce CV n'est plus exportable, ne reçoit plus de nouvelle version et ne peut plus entrer dans une offre.",
+      "en": "This person's background was irreversibly erased: this CV can no longer be exported, receives no new version and cannot enter a bid.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mise au format d'un bailleur",
+      "en": "Format for a donor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle version",
+      "en": "New version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"
+      ]
+    },
+    {
+      "fr": "Pays",
+      "en": "Country",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Poste",
+      "en": "Position",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Période",
+      "en": "Period",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/finance/export/ExportComptable.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/planning/conges/page.tsx",
+        "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+        "apps/web/src/components/due-diligence/FrisePlan100j.tsx",
+        "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": "Secteurs",
+      "en": "Sectors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Secteurs :",
+      "en": "Sectors:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ajouter un CV",
+      "en": "Add a CV",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Aucun CV ne correspond.",
+      "en": "No matching CV.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "CV de la banque",
+      "en": "CVs in the bank",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "CV structurés et datés des experts du cabinet et des experts externes. Les années d'expérience sont calculées (mois distincts, années complètes) ; le contrôle des exigences d'un appel d'offres est déterministe.",
+      "en": "Structured, dated CVs of the firm's experts and external experts. Years of experience are computed (distinct months, full years); the check against a tender's requirements is deterministic.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Expert",
+      "en": "Expert",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx"
+      ]
+    },
+    {
+      "fr": "Expérience",
+      "en": "Experience",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les CV",
+      "en": "Filter CVs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "La banque de CV n'a pas pu être chargée.",
+      "en": "The CV bank could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Langue",
+      "en": "Language",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nom ou titre",
+      "en": "Name or title",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Rechercher",
+      "en": "Search",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx",
+        "apps/web/src/app/(app)/connaissances/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/components/referentiels/BarreRecherche.tsx"
+      ]
+    },
+    {
+      "fr": "Réinitialiser",
+      "en": "Reset",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/charge/page.tsx"
+      ]
+    },
+    {
+      "fr": "Secteur",
+      "en": "Sector",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/redressement/checklists/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/seuils/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/HistoriqueVersions.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/observatoire/VuesObservatoire.tsx",
+        "apps/web/src/components/redressement/ChecklistCarte.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Titre",
+      "en": "Title",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx",
+        "apps/web/src/app/(app)/mes-taches/FormulaireTache.tsx",
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "{0} an(s)",
+      "en": "{0} yr(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/cv/page.tsx"]
+    },
+    {
+      "fr": "Banques et offres",
+      "en": "Banks and bids",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des banques d'appels d'offres…",
+      "en": "Loading the tender banks…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/loading.tsx"]
+    },
+    {
+      "fr": "Calcul",
+      "en": "Computation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette offre n'a pas pu être chargée.",
+      "en": "This bid could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Offre enregistrée",
+      "en": "Saved bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Offre financière",
+      "en": "Financial bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx"]
+    },
+    {
+      "fr": "Offre sans version.",
+      "en": "Bid without a version.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Offres financières",
+      "en": "Financial bids",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune offre financière.",
+      "en": "No financial bids.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"]
+    },
+    {
+      "fr": "Créée le",
+      "en": "Created on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx",
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx"
+      ]
+    },
+    {
+      "fr": "Jours par expert, taux journaliers, per diem, débours et taxes, calculés par le moteur de l'application avec des arrondis exacts. Données confidentielles du cabinet.",
+      "en": "Days per expert, daily rates, per diem, expenses and taxes, computed by the application's engine with exact rounding. Confidential firm data.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"]
+    },
+    {
+      "fr": "Les offres n'ont pas pu être chargées.",
+      "en": "The bids could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle offre financière",
+      "en": "New financial bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"]
+    },
+    {
+      "fr": "Offre",
+      "en": "Bid",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Total HT",
+      "en": "Total excl. tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"]
+    },
+    {
+      "fr": "Total TTC",
+      "en": "Total incl. tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-financieres/page.tsx"]
+    },
+    {
+      "fr": " Nombres cités par l'IA sans source vérifiée : {0}.",
+      "en": " Numbers cited by the AI without a verified source: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ce contenu n'est pas encore validé : il ne doit pas être transmis au client.",
+      "en": "This content is not yet approved: it must not be sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "Modifier (nouvelle version)",
+      "en": "Edit (new version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "Offre technique",
+      "en": "Technical bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "Offres techniques",
+      "en": "Technical bids",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"
+      ]
+    },
+    {
+      "fr": "Valider la dernière version",
+      "en": "Approve the latest version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "À relire et valider",
+      "en": "To review and approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune offre technique.",
+      "en": "No technical bids.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"]
+    },
+    {
+      "fr": "Compréhension des termes de référence, méthodologie, planning et organisation. L'IA propose un brouillon ; rien n'est utilisable avant la validation d'un consultant. Le planning et l'équipe viennent de la méthode du cabinet et de la banque de CV, jamais du modèle.",
+      "en": "Understanding of the terms of reference, methodology, schedule and organization. The AI proposes a draft; nothing is usable until a consultant approves it. The schedule and team come from the firm's method and the CV bank, never from the model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"]
+    },
+    {
+      "fr": "Rédiger une offre technique",
+      "en": "Draft a technical bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx"]
+    },
+    {
+      "fr": "Statut",
+      "en": "Status",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/offres-techniques/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx",
+        "apps/web/src/app/(app)/clients/page.tsx",
+        "apps/web/src/app/(app)/collaborateurs/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/faits/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/finance/encours/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/[actionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/actions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoExigence.tsx",
+        "apps/web/src/components/appels-offres/VeilleResultats.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/ingestion/CorrectionsOcr.tsx",
+        "apps/web/src/components/ingestion/ListeDocumentsIngestion.tsx",
+        "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/rapports/ListeRapports.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/CovenantsTableau.tsx",
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+        "apps/web/src/components/redressement/PointMort.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx",
+        "apps/web/src/components/referentiels/BarreRecherche.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Aucune pièce.",
+      "en": "No documents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette référence n'a pas pu être chargée.",
+      "en": "This reference could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Montant du marché",
+      "en": "Contract amount",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx"
+      ]
+    },
+    {
+      "fr": "Pièces justificatives",
+      "en": "Supporting documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Retirer cette pièce",
+      "en": "Withdraw this document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Retirée : {0}",
+      "en": "Withdrawn: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Rôle du cabinet",
+      "en": "Firm's role",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx"
+      ]
+    },
+    {
+      "fr": "en cours",
+      "en": "ongoing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ajouter une référence",
+      "en": "Add a reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Aucune référence ne correspond.",
+      "en": "No matching reference.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Client",
+      "en": "Client",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/dossiers/page.tsx",
+        "apps/web/src/app/(app)/facturation/creances/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/FormulaireEncaissement.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Code à deux lettres.",
+      "en": "Two-letter code.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx"
+      ]
+    },
+    {
+      "fr": "Devise",
+      "en": "Currency",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/collaborateurs/[id]/FormulaireCouts.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/FormulaireEncaissement.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/dossier/ImportEtat.tsx",
+        "apps/web/src/components/dossier/ImportEtatDocument.tsx",
+        "apps/web/src/components/services-candidats/FormulairePrix.tsx"
+      ]
+    },
+    {
+      "fr": "Début",
+      "en": "Start",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Filtrer les références",
+      "en": "Filter references",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Les références n'ont pas pu être chargées.",
+      "en": "The references could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Mission",
+      "en": "Engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/connaissances/efficacite/page.tsx",
+        "apps/web/src/app/(app)/connaissances/missions/[id]/briques/page.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/finance/encours/page.tsx",
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CoutsIa.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/app/(app)/temps/debours/MesDebours.tsx",
+        "apps/web/src/app/(app)/temps/debours/page.tsx",
+        "apps/web/src/app/(app)/temps/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/factures/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/indicateurs/MissionsEnVol.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx",
+        "apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/temps/PreRemplissage.tsx",
+        "apps/web/src/lib/suivi.ts",
+        "apps/web/src/lib/temps.ts"
+      ]
+    },
+    {
+      "fr": "Missions réalisées et pièces de bonne exécution, à citer dans les offres. Un filtre de montant s'applique dans une seule devise.",
+      "en": "Completed engagements and performance certificates, to cite in bids. An amount filter applies in a single currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Montant",
+      "en": "Amount",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/PaiementFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx",
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Montant maximal",
+      "en": "Maximum amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Montant minimal",
+      "en": "Minimum amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Pièces",
+      "en": "Documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Références et attestations",
+      "en": "References and certificates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Rôle",
+      "en": "Role",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/app/connexion/EtapeComptesDemo.tsx"
+      ]
+    },
+    {
+      "fr": "Texte",
+      "en": "Text",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/banques/references/page.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "XOF, XAF, EUR ou USD.",
+      "en": "XOF, XAF, EUR or USD.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/banques/references/page.tsx"]
+    },
+    {
+      "fr": "Aucun appel d'offres.",
+      "en": "No tenders.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Détection, go/no-go de l'associé, matrice de conformité et rétro-planning jusqu'au dépôt.",
+      "en": "Detection, partner go/no-go, compliance matrix and backward schedule through submission.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Filtrer",
+      "en": "Filter",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/page.tsx",
+        "apps/web/src/app/(app)/facturation/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/risques/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/saisies/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx",
+        "apps/web/src/app/(app)/parametres/journal/page.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"
+      ]
+    },
+    {
+      "fr": "Filtrer les appels d'offres",
+      "en": "Filter tenders",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Importer des fiches",
+      "en": "Import records",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Les appels d'offres n'ont pas pu être chargés.",
+      "en": "The tenders could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle fiche",
+      "en": "New record",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Rapprochement",
+      "en": "Match",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/components/appels-offres/VeilleResultats.tsx"
+      ]
+    },
+    {
+      "fr": "Saisissez ou importez les avis repérés : le rapprochement avec le cabinet est immédiat.",
+      "en": "Enter or import the notices you found: matching against the firm is immediate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Tous les statuts",
+      "en": "All statuses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/page.tsx",
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"
+      ]
+    },
+    {
+      "fr": "Veille",
+      "en": "Monitoring",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "limite",
+      "en": "deadline",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Échéances à surveiller",
+      "en": "Deadlines to watch",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/page.tsx"]
+    },
+    {
+      "fr": "Avis",
+      "en": "Notices",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Avis de plusieurs sources, dédoublonnés et rapprochés des compétences, références et secteurs du cabinet.",
+      "en": "Notices from several sources, deduplicated and matched against the firm's skills, references and sectors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les avis",
+      "en": "Filter notices",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Importer un fichier",
+      "en": "Import a file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Les avis n'ont pas pu être chargés.",
+      "en": "The notices could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Les sources n'ont pas pu être chargées.",
+      "en": "The sources could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Page précédente",
+      "en": "Previous page",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Page suivante",
+      "en": "Next page",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/appels-offres/veille/page.tsx",
+        "apps/web/src/components/ui/EtatListe.tsx"
+      ]
+    },
+    {
+      "fr": "Pagination des avis",
+      "en": "Notices pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Saisir un avis",
+      "en": "Enter a notice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Score minimal",
+      "en": "Minimum score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Sources de veille",
+      "en": "Monitoring sources",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Veille des appels d'offres",
+      "en": "Tender monitoring",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "{0} avis suivi(s) sur {1} au plus",
+      "en": "{0} notice(s) tracked out of {1} at most",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/appels-offres/veille/page.tsx"]
+    },
+    {
+      "fr": "Calcul de votre brief…",
+      "en": "Computing your brief…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/brief/loading.tsx"]
+    },
+    {
+      "fr": "Ce qui attend votre décision, ce qui dérive et ce qui est prêt à partir, d'après vos droits. Les chiffres viennent des moteurs de calcul de la plateforme.",
+      "en": "What awaits your decision, what is drifting and what is ready to go, based on your permissions. Figures come from the platform's calculation engines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/brief/page.tsx"]
+    },
+    {
+      "fr": "Mon brief",
+      "en": "My brief",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/brief/page.tsx"]
+    },
+    {
+      "fr": "Annuler",
+      "en": "Cancel",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/ActionsType.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/clients/[id]/Contacts.tsx",
+        "apps/web/src/app/(app)/clients/[id]/taux/TauxNegocies.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/app/(app)/compte/securite/SecuriteCompte.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ActionsFacture.tsx",
+        "apps/web/src/app/(app)/facturation/[id]/ContenuFacture.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/ContrePassations.tsx",
+        "apps/web/src/app/(app)/facturation/encaissements/[id]/ActionsEncaissement.tsx",
+        "apps/web/src/app/(app)/mes-taches/FormulaireTache.tsx",
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DepotDocument.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/parametres/cloture/Cloture.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/app/(app)/parametres/import-temps/ImportTemps.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/app/(app)/questionnaires/FormulaireModele.tsx",
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/app/(app)/temps/feuilles/[id]/DecisionPartie.tsx",
+        "apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx",
+        "apps/web/src/components/appels-offres/VeilleActions.tsx",
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/ActionsSaisieKpi.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx",
+        "apps/web/src/components/collaboration/CommentairesSaisie.tsx",
+        "apps/web/src/components/copilote/CarteAction.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurOption.tsx",
+        "apps/web/src/components/due-diligence/ValidationDecision.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/facturation/LigneDebours.tsx",
+        "apps/web/src/components/formulaires/BoutonConfirmation.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/plan-ateliers/InvitationAtelier.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/plateforme/ConfirmationAction.tsx",
+        "apps/web/src/components/portail/LigneJalon.tsx",
+        "apps/web/src/components/qualite/DefinitionTermine.tsx",
+        "apps/web/src/components/qualite/FroideTerminer.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/NouvelleDemandeSignature.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx",
+        "apps/web/src/components/transcriptions/ActionsTranscription.tsx",
+        "apps/web/src/components/transcriptions/NouvelleTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun grade n'est défini : créez les grades du cabinet pour composer l'équipe type.",
+      "en": "No grade is defined: create the firm's grades to build the typical team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Code",
+      "en": "Code",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/app/(app)/notation/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/FormulaireCasType.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/notation/FormulaireCreationGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Créer le type de mission",
+      "en": "Create engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Domaine",
+      "en": "Domain",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Durée type (jours calendaires)",
+      "en": "Typical duration (calendar days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Enregistrer les modifications",
+      "en": "Save changes",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/clients/FormulaireClient.tsx",
+        "apps/web/src/app/(app)/collaborateurs/FormulaireCollaborateur.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx"
+      ]
+    },
+    {
+      "fr": "Ex. Plan stratégique, Audit organisationnel.",
+      "en": "E.g. Strategic plan, Organizational audit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Ex. Stratégie, Organisation, Finance.",
+      "en": "E.g. Strategy, Organization, Finance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Facultatif, ex. 90.",
+      "en": "Optional, e.g. 90.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Identifiant stable : minuscules, chiffres et tiret bas (ex. plan_strategique).",
+      "en": "Stable identifier: lowercase letters, digits and underscores (e.g. strategic_plan).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx"]
+    },
+    {
+      "fr": "Libellé",
+      "en": "Label",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/catalogue/FormulaireTypeMission.tsx",
+        "apps/web/src/app/(app)/catalogue/[id]/ArbreModele.tsx",
+        "apps/web/src/app/(app)/catalogue/grades/Grades.tsx",
+        "apps/web/src/app/(app)/dossiers/[id]/finances/[etatId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/FormulairesDecoupage.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/app/(app)/parametres/facturation/FormulairesFacturation.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/plan/SaisiesListes.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx"
+      ]
+    }
+  ]
+}

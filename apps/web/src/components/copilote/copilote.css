@@ -177,7 +177,7 @@
   width: 1em;
   height: 1em;
   border: 2px solid currentColor;
-  border-right-color: transparent;
+  border-inline-end-color: transparent;
   border-radius: 50%;
   animation: mp-rotation 0.8s linear infinite;
 }
@@ -190,7 +190,7 @@
 @media (prefers-reduced-motion: reduce) {
   .mp-copilote__points {
     animation: none;
-    border-right-color: currentColor;
+    border-inline-end-color: currentColor;
   }
 }
 

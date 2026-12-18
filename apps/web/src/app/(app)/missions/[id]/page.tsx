@@ -108,8 +108,8 @@ export default async function PageFicheMission({ params }: { params: Promise<{ i
             <dd>
               {m.date_debut || m.date_fin
                 ? t(
-                    `Du ${formaterDate(m.date_debut)} au ${formaterDate(m.date_fin)}`,
-                    `From ${formaterDate(m.date_debut, "UTC", "en")} to ${formaterDate(m.date_fin, "UTC", "en")}`,
+                    `Du ${formaterDate(m.date_debut, "UTC", langue)} au ${formaterDate(m.date_fin, "UTC", langue)}`,
+                    `From ${formaterDate(m.date_debut, "UTC", langue)} to ${formaterDate(m.date_fin, "UTC", langue)}`,
                   )
                 : t("Non planifiée", "Not scheduled")}
             </dd>

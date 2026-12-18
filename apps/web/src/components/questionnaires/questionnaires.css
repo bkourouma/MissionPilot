@@ -194,7 +194,8 @@ h4.mp-qe-entete__titre {
   flex-direction: column;
   gap: var(--mp-esp-3);
   margin: 0;
-  padding: 0 0 0 var(--mp-esp-2);
+  padding: 0;
+  padding-inline-start: var(--mp-esp-2);
   list-style: none;
 }
 
@@ -358,7 +359,7 @@ h4.mp-qe-entete__titre {
   min-width: 3.5rem;
   font-weight: 650;
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: end;
 }
 
 /* ---------- Répondants et réponses ---------- */

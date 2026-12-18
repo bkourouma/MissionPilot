@@ -1,4 +1,4 @@
-import { MOTEURS_STANDARD, type Langue, type Traduire } from "@missionpilot/shared";
+import { MOTEURS_STANDARD, type Langue, type Traduire, flecheFin } from "@missionpilot/shared";
 import { formaterNombre } from "../../lib/format";
 import { obtenirLangue, obtenirT } from "../../lib/i18n/serveur";
 import {
@@ -276,7 +276,7 @@ export async function VueMethodeEffective({
                         ? t("Automatique, journalisée", "Automatic, logged")
                         : b.garde_requise.etapes
                             .map((e) => libelleEtapeGarde(e, langue))
-                            .join(" → ")}
+                            .join(` ${flecheFin(langue)} `)}
                     </dd>
                   </div>
                   <div>

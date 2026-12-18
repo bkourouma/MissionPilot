@@ -62,7 +62,7 @@ export default async function DetailAvancementPortail({
         titre={libelleSemaineRapport(d, langue)}
         retour={retour}
         soustitre={t(
-          `${d.mission_intitule} · publié le ${formaterDate(d.valide_le, "Africa/Abidjan")}`,
+          `${d.mission_intitule} · publié le ${formaterDate(d.valide_le, "Africa/Abidjan", langue)}`,
           `${d.mission_intitule} · published on ${formaterDate(d.valide_le, "Africa/Abidjan", langue)}`,
         )}
         badges={

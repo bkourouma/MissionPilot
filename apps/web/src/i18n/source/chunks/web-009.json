@@ -1,0 +1,2347 @@
+{
+  "morceau": 9,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Re-prévisions passées",
+      "en": "Past re-forecasts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Re-prévoir l'exercice",
+      "en": "Re-forecast the fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Réalisés de l'exercice {0}",
+      "en": "Actuals for fiscal year {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Réalisés et re-prévision",
+      "en": "Actuals and re-forecast",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Réessayez.",
+      "en": "Try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Résultat de la re-prévision",
+      "en": "Re-forecast result",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Saisissez les réalisés d'un exercice puis lancez une re-prévision : les écarts entre le plan et le réel s'afficheront ici.",
+      "en": "Enter the actuals for a fiscal year, then run a re-forecast: the variances between plan and actual will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Chargement du portefeuille d'initiatives…",
+      "en": "Loading the initiative portfolio…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/loading.tsx"]
+    },
+    {
+      "fr": "Arbitrages du portefeuille",
+      "en": "Portfolio prioritizations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Arbitrages enregistrés",
+      "en": "Saved prioritizations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Aucun arbitrage enregistré pour ce plan.",
+      "en": "No prioritization saved for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Aucune initiative candidate.",
+      "en": "No candidate initiatives.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Conforme à la proposition du moteur.",
+      "en": "In line with the engine proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Historique indisponible",
+      "en": "History unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Initiative retirée",
+      "en": "Removed initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Initiatives du portefeuille",
+      "en": "Portfolio initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Initiatives à évaluer",
+      "en": "Initiatives to assess",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Le portefeuille d'initiatives n'a pas pu être chargé.",
+      "en": "The initiative portfolio could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Non évaluée",
+      "en": "Not assessed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Portefeuille d'initiatives",
+      "en": "Initiative portfolio",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Proposition et arbitrage",
+      "en": "Proposal and prioritization",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Rédigez des initiatives dans l'onglet « Contenus » (ou ajoutez-en depuis la bibliothèque) : seules les initiatives actives, ni terminées ni abandonnées, se priorisent.",
+      "en": "Write initiatives in the “Content” tab (or add some from the library): only active initiatives, neither completed nor abandoned, can be prioritized.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Seuls les 10 arbitrages les plus récents sont affichés.",
+      "en": "Only the 10 most recent prioritizations are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Valeur {0} · effort {1} · risque {2} · charge {3} j-h · score {4}",
+      "en": "Value {0} · effort {1} · risk {2} · workload {3} person-days · score {4}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "À évaluer",
+      "en": "To assess",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Écarts à la proposition du moteur",
+      "en": "Deviations from the engine proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/portefeuille/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la simulation…",
+      "en": "Loading the simulation…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/loading.tsx"]
+    },
+    {
+      "fr": "Aucune simulation pour ce plan.",
+      "en": "No simulation for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Aucune version du modèle financier à simuler.",
+      "en": "No financial model version to simulate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Cette simulation n'a pas pu être chargée.",
+      "en": "This simulation could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Cette simulation n'existe pas pour ce plan.",
+      "en": "This simulation does not exist for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Choisissez les hypothèses incertaines ci-dessus, puis lancez une simulation : la distribution de la VAN et le risque de tension de trésorerie s'afficheront ici.",
+      "en": "Choose the uncertain assumptions above, then run a simulation: the NPV distribution and the cash shortfall risk will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Enregistrez d'abord une version dans l'onglet",
+      "en": "First save a version in the",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Lancer une simulation",
+      "en": "Run a simulation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx",
+        "apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"
+      ]
+    },
+    {
+      "fr": "Lancer une simulation est réservé aux rédacteurs du plan.",
+      "en": "Running a simulation is restricted to plan authors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Les lois de départ n'ont pas pu être chargées.",
+      "en": "The starting distributions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Les rédacteurs du plan n'ont pas encore lancé de simulation.",
+      "en": "The plan authors have not run a simulation yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Les simulations n'ont pas pu être chargées.",
+      "en": "The simulations could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Simulation de Monte-Carlo du plan",
+      "en": "Plan Monte Carlo simulation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Simulation introuvable",
+      "en": "Simulation not found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Simulations passées",
+      "en": "Past simulations",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"]
+    },
+    {
+      "fr": "Chargement des plans stratégiques…",
+      "en": "Loading strategic plans…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/loading.tsx"]
+    },
+    {
+      "fr": "Aucun plan stratégique pour cette mission.",
+      "en": "No strategic plan for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Créez le premier plan ci-dessous : vous pourrez ensuite en rédiger les contenus avec l'équipe.",
+      "en": "Create the first plan below: you can then write its content with the team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Le plan stratégique réunit le diagnostic, l'analyse SWOT, la vision, les axes, les objectifs, les initiatives et le modèle financier prévisionnel. L'expert dispose : chaque contenu est validé par un responsable de la mission avant tout partage au client, et les chiffres du modèle sont calculés par le moteur de CabinetPilot.",
+      "en": "The strategic plan brings together the diagnostic, SWOT analysis, vision, axes, objectives, initiatives and the projected financial model. The expert decides: each item is approved by an engagement lead before anything is shared with the client, and the model figures are computed by the CabinetPilot engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Les plans de la mission n'ont pas pu être chargés.",
+      "en": "The engagement plans could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Nouveau plan stratégique",
+      "en": "New strategic plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Pages des plans",
+      "en": "Plan pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Plan stratégique de la mission",
+      "en": "Engagement strategic plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Plans de la mission",
+      "en": "Engagement plans",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "Un responsable de la mission (directeur, chef de mission ou associé) doit d'abord créer le plan.",
+      "en": "An engagement lead (director, engagement manager or partner) must create the plan first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/page.tsx"]
+    },
+    {
+      "fr": "0 : enchaînement direct. Négatif : chevauchement.",
+      "en": "0: back to back. Negative: overlap.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Ajouter la dépendance",
+      "en": "Add the dependency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Ajouter une dépendance",
+      "en": "Add a dependency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Aucune dépendance : chaque tâche démarre au plus tôt.",
+      "en": "No dependencies: each task starts as early as possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Décalage (jours ouvrés)",
+      "en": "Offset (business days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Dépendance ajoutée : le planning est recalculé.",
+      "en": "Dependency added: the schedule is recalculated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Dépendance supprimée : le planning est recalculé.",
+      "en": "Dependency deleted: the schedule is recalculated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Elle commencera après la fin de la tâche précédente.",
+      "en": "It will start after the preceding task ends.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Suppression impossible",
+      "en": "Could not delete",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Supprimer cette dépendance ?",
+      "en": "Delete this dependency?",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Supprimer la dépendance de {0} envers {1}",
+      "en": "Delete the dependency of {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Tâche précédente",
+      "en": "Preceding task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "Tâche suivante",
+      "en": "Following task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": "commence après la fin de",
+      "en": "starts after the end of",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx"]
+    },
+    {
+      "fr": " · enregistrement initial",
+      "en": " · initial entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "Assertions qui s'appuient sur cette preuve",
+      "en": "Assertions based on this evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "Cette preuve est un verbatim nominatif sans accord, masqué pour vous : son auteur et les responsables de la mission peuvent la corriger.",
+      "en": "This evidence is a named verbatim without consent, hidden from you: its author and the engagement leads can correct it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "Cette preuve n'est liée à aucune assertion.",
+      "en": "This evidence is not linked to any assertion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "Corriger la preuve",
+      "en": "Correct the evidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "La preuve n'a pas pu être chargée.",
+      "en": "The evidence could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "Lien",
+      "en": "Link",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "Preuve",
+      "en": "Evidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir au registre",
+      "en": "Back to the register",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "document {0}",
+      "en": "document {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "fichier {0}",
+      "en": "file {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": "recueillie par",
+      "en": "collected by",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/page.tsx",
+        "apps/web/src/components/preuves/AffichagePreuves.tsx"
+      ]
+    },
+    {
+      "fr": "réponse de questionnaire {0}",
+      "en": "questionnaire answer {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/[preuveId]/page.tsx"]
+    },
+    {
+      "fr": " · avis non signé",
+      "en": " · opinion unsigned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": " · avis signé",
+      "en": " · opinion signed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": " · formulation initiale",
+      "en": " · initial wording",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Assertion",
+      "en": "Assertion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune preuve ne contredit cette assertion.",
+      "en": "No evidence contradicts this assertion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune preuve ne va dans le sens de cette assertion.",
+      "en": "No evidence supports this assertion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Avis d'expert non signé",
+      "en": "Unsigned expert opinion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Avis d'expert signé",
+      "en": "Signed expert opinion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/components/preuves/CitationsLivrable.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger l'assertion",
+      "en": "Correct the assertion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "L'assertion n'a pas pu être chargée.",
+      "en": "The assertion could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Lier une preuve",
+      "en": "Link evidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Preuves contraires ({0})",
+      "en": "Opposing evidence ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Preuves en faveur ({0})",
+      "en": "Supporting evidence ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Revenir aux assertions",
+      "en": "Back to the assertions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Sans signature, cet avis ne tient pas lieu de preuve pour un livrable R2 ou R3.",
+      "en": "Without a signature, this opinion does not count as evidence for an R2 or R3 deliverable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/[assertionId]/page.tsx"]
+    },
+    {
+      "fr": "Enregistrement non disponible",
+      "en": "Saving is not available",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/nouvelle/page.tsx"
+      ]
+    },
+    {
+      "fr": "La mission est clôturée : son registre des preuves est figé.",
+      "en": "The engagement is closed: its evidence register is frozen.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/nouvelle/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle assertion",
+      "en": "New assertion",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Assertions",
+      "en": "Assertions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Assertions de la mission",
+      "en": "Engagement assertions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Aucune assertion de classe R2 ou R3 à contrôler pour le moment.",
+      "en": "No R2 or R3 assertion to check for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Aucune assertion enregistrée.",
+      "en": "No assertion recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Aucune assertion ne correspond.",
+      "en": "No assertion matches.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Classe de risque",
+      "en": "Risk class",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx",
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/due-diligence/ChampsAffirmation.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"
+      ]
+    },
+    {
+      "fr": "Comment lire l'indice",
+      "en": "How to read the index",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Contrôle des livrables R2 et R3",
+      "en": "R2 and R3 deliverable check",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Contrôle des livrables indisponible",
+      "en": "Deliverable check unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les assertions",
+      "en": "Filter the assertions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Formulez les conclusions que vous voulez écrire dans un livrable, puis reliez-les à leurs preuves.",
+      "en": "Write the conclusions you want to put in a deliverable, then link them to their evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Les assertions de la mission apparaîtront ici dès qu'un consultant les aura formulées.",
+      "en": "The engagement's assertions will appear here as soon as a consultant has written them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Les assertions n'ont pas pu être chargées.",
+      "en": "The assertions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Les {0} assertion(s) R2 et R3 reposent sur une preuve ou sur un avis d'expert signé.",
+      "en": "The {0} R2 and R3 assertion(s) rest on evidence or on a signed expert opinion.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Pagination des assertions",
+      "en": "Assertions pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Pour chaque type de source indépendant (questionnaire, entretien, observation, document, donnée externe), la meilleure fiabilité est retenue ; la somme est plafonnée puis ramenée entre 0 et 1. Une contradiction non arbitrée divise l'indice par deux. Ces valeurs sont calculées par le moteur de CabinetPilot et à calibrer au pilote.",
+      "en": "For each independent source type (questionnaire, interview, observation, document, external data), the best reliability is kept; the sum is capped then scaled between 0 and 1. An unarbitrated contradiction halves the index. These values are computed by the CabinetPilot engine and are to be calibrated during the pilot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "{0} assertion(s) R2 ou R3 ne reposent ni sur une preuve ni sur un avis d'expert signé : elles ne peuvent pas partir dans un livrable.",
+      "en": "{0} R2 or R3 assertion(s) rest neither on evidence nor on a signed expert opinion: they cannot go into a deliverable.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Élargissez les filtres pour revoir toutes les assertions.",
+      "en": "Widen the filters to see all the assertions again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/assertions/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la source citée…",
+      "en": "Loading the cited source…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/loading.tsx"
+      ]
+    },
+    {
+      "fr": "La source citée n'a pas pu être chargée.",
+      "en": "The cited source could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Source citée",
+      "en": "Cited source",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Voir la fiche complète de la preuve",
+      "en": "See the full evidence record",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/citations/[livrable]/[preuveId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune contradiction à arbitrer.",
+      "en": "No contradiction to arbitrate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Contradictions arbitrées ({0})",
+      "en": "Arbitrated contradictions ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Contradictions à arbitrer",
+      "en": "Contradictions to arbitrate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Contre ({0})",
+      "en": "Against ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "En faveur ({0})",
+      "en": "For ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "La file des contradictions n'a pas pu être chargée.",
+      "en": "The contradiction queue could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Preuves contraires",
+      "en": "Opposing evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Preuves en faveur",
+      "en": "Supporting evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Toutes les preuves contraires de la mission ont été arbitrées, ou il n'y en a pas.",
+      "en": "All opposing evidence on the engagement has been arbitrated, or there is none.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Une contradiction est une preuve qui va contre une assertion. Le consultant la tranche : il écarte la preuve contraire ou assume la contradiction, et motive sa décision.",
+      "en": "A contradiction is evidence that goes against an assertion. The consultant settles it: they set aside the opposing evidence or accept the contradiction, and justify the decision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "{0} à arbitrer",
+      "en": "{0} to arbitrate",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/contradictions/page.tsx"]
+    },
+    {
+      "fr": "Sections du registre des preuves",
+      "en": "Evidence register sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du registre des preuves…",
+      "en": "Loading the evidence register…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/loading.tsx"]
+    },
+    {
+      "fr": "Nouvelle preuve",
+      "en": "New evidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune preuve enregistrée.",
+      "en": "No evidence recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Aucune preuve ne correspond.",
+      "en": "No evidence matches.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Enregistrez les réponses, verbatims, observations et documents qui fondent vos conclusions.",
+      "en": "Record the answers, verbatims, observations and documents that underpin your conclusions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Fiabilité",
+      "en": "Reliability",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/components/dossier/EnteteDossier.tsx",
+        "apps/web/src/components/preuves/AffichagePreuves.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "Filtrer les preuves",
+      "en": "Filter the evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Le registre des preuves n'a pas pu être chargé.",
+      "en": "The evidence register could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Les preuves de la mission apparaîtront ici dès qu'un consultant les aura enregistrées.",
+      "en": "The engagement's evidence will appear here as soon as a consultant has recorded it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Pagination du registre",
+      "en": "Register pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Preuves de la mission",
+      "en": "Engagement evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Registre des preuves",
+      "en": "Evidence register",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Type de source",
+      "en": "Source type",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx"
+      ]
+    },
+    {
+      "fr": "Une preuve est un élément observé ; elle se corrige par une nouvelle version, jamais en l'écrasant. L'indice de solidité se lit sur les assertions.",
+      "en": "Evidence is an observed item; it is corrected with a new version, never by overwriting it. The solidity index is read on the assertions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": "Élargissez les filtres pour revoir toutes les preuves de la mission.",
+      "en": "Widen the filters to see all the engagement's evidence again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/page.tsx"]
+    },
+    {
+      "fr": ". Cherchez une source d'un autre type pour recouper.",
+      "en": ". Look for a source of another type to cross-check.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": ". Une assertion sur ces dimensions serait sans fondement.",
+      "en": ". An assertion on these dimensions would be unfounded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Aucune dimension déclarée.",
+      "en": "No dimension declared.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Aucune dimension n'est déclarée pour cette mission.",
+      "en": "No dimension is declared for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Aucune zone non couverte.",
+      "en": "No uncovered area.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Chaque dimension doit être éclairée par plusieurs types de source indépendants. Les cases « Non couverte » indiquent où chercher une preuve avant d'écrire l'analyse.",
+      "en": "Each dimension must be covered by several independent source types. The \"Not covered\" cells show where to look for evidence before writing the analysis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Dimensions de la mission",
+      "en": "Engagement dimensions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Dimensions sans aucune preuve",
+      "en": "Dimensions with no evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Dimensions éclairées par une seule source",
+      "en": "Dimensions covered by a single source",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Déclarez les axes d'analyse de la mission (gouvernance, finance, ressources humaines…) : la carte indiquera où les preuves manquent.",
+      "en": "Declare the engagement's analysis axes (governance, finance, human resources…): the map will show where evidence is missing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Désactivée",
+      "en": "Deactivated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx",
+        "apps/web/src/app/(app)/parametres/temps/page.tsx"
+      ]
+    },
+    {
+      "fr": "La carte de triangulation n'a pas pu être calculée.",
+      "en": "The triangulation map could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Preuves rattachées à une dimension retirée",
+      "en": "Evidence linked to a removed dimension",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Sources × dimensions",
+      "en": "Sources × dimensions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Triangulation des preuves",
+      "en": "Evidence triangulation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Types de source suivis",
+      "en": "Source types tracked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "Un consultant de la mission doit d'abord déclarer ses dimensions d'analyse.",
+      "en": "A consultant on the engagement must first declare its analysis dimensions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "{0} preuve(s) sous la fiabilité minimale sont écartées de la carte.",
+      "en": "{0} piece(s) of evidence below the minimum reliability are left off the map.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "{0} rattachement(s) ignoré(s) : la dimension a été désactivée. Réactivez-la ou corrigez les preuves.",
+      "en": "{0} link(s) ignored: the dimension was deactivated. Reactivate it or correct the evidence.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": "{0} zone(s) non couverte(s) sur les types de source attendus.",
+      "en": "{0} uncovered area(s) among the expected source types.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/preuves/triangulation/page.tsx"]
+    },
+    {
+      "fr": " Liste partielle : seuls les premiers répondants, par ordre alphabétique, sont proposés.",
+      "en": " Partial list: only the first respondents, in alphabetical order, are offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Actualisation…",
+      "en": "Refreshing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Actualiser la liste",
+      "en": "Refresh the list",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx",
+        "apps/web/src/components/redressement/ClotureRapportGeneration.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun questionnaire validé à envoyer.",
+      "en": "No approved questionnaire to send.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Chargement des questionnaires validés et des répondants…",
+      "en": "Loading approved questionnaires and respondents…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Choisir un questionnaire…",
+      "en": "Choose a questionnaire…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/components/notation/FormulaireCalcul.tsx"
+      ]
+    },
+    {
+      "fr": "Créer l'envoi en brouillon",
+      "en": "Create the sending as a draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Date limite",
+      "en": "Due date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dirigeants et contributeurs actifs du portail du client.",
+      "en": "Active executives and contributors of the client portal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "En mode « par fonction », la fonction de chaque répondant est obligatoire.",
+      "en": "In \"by role\" mode, each respondent's role is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Ex. Directeur général, DAF.",
+      "en": "E.g. CEO, CFO.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Facultative : rappelée dans les e-mails d'invitation et de relance. Passé ce jour (inclus), le portail refuse toute réponse jusqu'à ce que vous la prolongiez.",
+      "en": "Optional: mentioned in invitation and reminder emails. After this day (inclusive), the portal rejects any response until you extend it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Facultative.",
+      "en": "Optional.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulaireFiltrage.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Fonction de {0}",
+      "en": "Role of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "L'envoi est d'abord créé en brouillon : rien n'est transmis aux répondants avant que vous ne l'envoyiez depuis sa page.",
+      "en": "The sending is first created as a draft: nothing is sent to respondents until you send it from its page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "La fonction est facultative dans ce mode.",
+      "en": "The role is optional in this mode.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Les répondants n'ont pas pu être chargés.",
+      "en": "The respondents could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Liste partielle : seuls les premiers modèles sont proposés.",
+      "en": "Partial list: only the first templates are offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Mode de réponse",
+      "en": "Response mode",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ouvrir le portail client de {0}",
+      "en": "Open the client portal of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Préparation impossible",
+      "en": "Could not prepare the sending",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Préparer et valider un modèle",
+      "en": "Prepare and approve a template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Préparer l'envoi d'un questionnaire",
+      "en": "Prepare the sending of a questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Préparer un envoi",
+      "en": "Prepare a sending",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Questionnaire (dernière version validée)",
+      "en": "Questionnaire (latest approved version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Relances automatiques par e-mail",
+      "en": "Automatic email reminders",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Seule une version validée (figée) d'un modèle du cabinet s'envoie aux répondants.",
+      "en": "Only an approved (locked) version of a firm template can be sent to respondents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Tout cocher",
+      "en": "Select all",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Tout décocher",
+      "en": "Deselect all",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "obligatoire",
+      "en": "required",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/components/portail/questionnaires/ChampQuestion.tsx",
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx"
+      ]
+    },
+    {
+      "fr": "À J+3 puis J+7 après l'envoi, aux seuls répondants qui n'ont pas soumis ; désactivables à tout moment.",
+      "en": "At D+3 then D+7 after sending, only to respondents who have not submitted; can be turned off at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx"]
+    },
+    {
+      "fr": "Afficher les réponses soumises",
+      "en": "Show submitted responses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune réponse soumise pour l'instant.",
+      "en": "No submitted response yet.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des réponses soumises…",
+      "en": "Loading submitted responses…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Les réponses n'ont pas pu être chargées.",
+      "en": "The responses could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Masquer les réponses",
+      "en": "Hide responses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Réponse partagée",
+      "en": "Shared response",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Réponses soumises ({0})",
+      "en": "Submitted responses ({0})",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Seules les réponses soumises sont lisibles. D'une saisie en cours, le cabinet ne voit que la progression ; les réponses affichées ne sont conservées ni dans le navigateur ni hors de cette page.",
+      "en": "Only submitted responses are readable. For an entry in progress, the firm only sees the progress; displayed responses are not kept in the browser or outside this page.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Soumise le ",
+      "en": "Submitted on ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx"
+      ]
+    },
+    {
+      "fr": "Actions sur le questionnaire",
+      "en": "Questionnaire actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Aucune relance envoyée : {0} ne peut plus répondre (compte ou accès au portail inactif).",
+      "en": "No reminder sent: {0} can no longer respond (inactive account or portal access).",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Aucune saisie",
+      "en": "No entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Aucune saisie pour l'instant.",
+      "en": "No entry yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Clore le questionnaire",
+      "en": "Close the questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Clore le questionnaire ? Plus aucune saisie ni relance ne sera possible ; les réponses soumises restent lisibles.",
+      "en": "Close the questionnaire? No more entries or reminders will be possible; submitted responses remain readable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Contribue à la réponse partagée",
+      "en": "Contributes to the shared response",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Enregistrer les réglages",
+      "en": "Save settings",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/components/kpi/FormulaireParametresKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Envoyer aux {0} répondant{1}",
+      "en": "Send to the {0} respondent{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Facultative. Passé ce jour (inclus), le portail refuse toute saisie et toute soumission : repoussez la date pour prolonger, ou videz-la pour lever la limite.",
+      "en": "Optional. After this day (inclusive), the portal rejects any entry and submission: push the date back to extend, or clear it to remove the limit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "J+3 puis J+7 après l'envoi, aux seuls répondants qui n'ont pas soumis. Désactivées, les relances à venir ne partent pas.",
+      "en": "D+3 then D+7 after sending, only to respondents who have not submitted. When off, upcoming reminders are not sent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Mise à jour du suivi…",
+      "en": "Updating the tracking…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Oui, clore",
+      "en": "Yes, close",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, envoyer",
+      "en": "Yes, send",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx",
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, relancer",
+      "en": "Yes, remind",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Progression de la réponse partagée",
+      "en": "Progress of the shared response",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Progression de {0}",
+      "en": "Progress of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Questionnaire clos : la saisie est fermée.",
+      "en": "Questionnaire closed: entry is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Questionnaire envoyé à {0} répondant{1}.",
+      "en": "Questionnaire sent to {0} respondent{1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relance de {0} impossible",
+      "en": "Could not remind {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relancer",
+      "en": "Remind",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relancer les {0} répondant{1} en attente",
+      "en": "Remind the {0} pending respondent{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relancer {0} par e-mail",
+      "en": "Remind {0} by email",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relance…",
+      "en": "Reminding…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Relancé il y a moins de 24 h : une nouvelle relance sera refusée d'ici là.",
+      "en": "Reminded less than 24 hours ago: a new reminder will be refused until then.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Réglages",
+      "en": "Settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Réglages enregistrés.",
+      "en": "Settings saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Répondants ({0})",
+      "en": "Respondents ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Répondants du questionnaire",
+      "en": "Questionnaire respondents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Tous les répondants ont soumis : aucune relance à envoyer.",
+      "en": "All respondents have submitted: no reminder to send.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "{0} a été relancé par e-mail.",
+      "en": "{0} was reminded by email.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "À J+3 puis J+7 après l'envoi, aux seuls répondants qui n'ont pas soumis.",
+      "en": "At D+3 then D+7 after sending, only to respondents who have not submitted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx"]
+    },
+    {
+      "fr": "Chargement du suivi du questionnaire…",
+      "en": "Loading the questionnaire tracking…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/loading.tsx"]
+    },
+    {
+      "fr": "(passée, le portail n'accepte plus de réponse : prolongez-la ici si besoin)",
+      "en": "(passed, the portal no longer accepts responses: extend it here if needed)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Activées : e-mail à J+3 puis J+7 après l'envoi, aux répondants qui n'ont pas soumis.",
+      "en": "On: email at D+3 then D+7 after sending, to respondents who have not submitted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Créé le",
+      "en": "Created on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx"
+      ]
+    },
+    {
+      "fr": "Désactivées : relances manuelles seulement.",
+      "en": "Off: manual reminders only.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Envoyé le",
+      "en": "Sent on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "La réponse partagée est soumise.",
+      "en": "The shared response is submitted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "La réponse partagée n'est pas encore soumise.",
+      "en": "The shared response is not submitted yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Le questionnaire n'a pas pu être chargé.",
+      "en": "The questionnaire could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pas encore envoyé",
+      "en": "Not sent yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Questionnaires de la mission",
+      "en": "Engagement questionnaires",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Relances automatiques",
+      "en": "Automatic reminders",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Réponses soumises",
+      "en": "Submitted responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Suivi d'un questionnaire",
+      "en": "Questionnaire tracking",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Toutes les réponses sont soumises",
+      "en": "All responses are submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Voir le questionnaire envoyé (version figée)",
+      "en": "View the sent questionnaire (locked version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des questionnaires de la mission…",
+      "en": "Loading the engagement questionnaires…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/loading.tsx"]
+    },
+    {
+      "fr": "Aucun envoi n'a été préparé.",
+      "en": "No sending has been prepared.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Aucun questionnaire pour cette mission.",
+      "en": "No questionnaire for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Cette page est vide : revenez au début de la liste.",
+      "en": "This page is empty: go back to the start of the list.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Envois",
+      "en": "Sendings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Mission clôturée : les questionnaires restent consultables, plus aucun envoi ni relance n'est possible.",
+      "en": "Engagement closed: questionnaires remain viewable, but no sending or reminder is possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Pages des questionnaires de la mission",
+      "en": "Engagement questionnaire pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Préparez un envoi à partir d'un modèle validé du cabinet.",
+      "en": "Prepare a sending from an approved firm template.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Questionnaires envoyés aux dirigeants et contributeurs du client sur le portail, en mode individuel, collectif ou par fonction. Seules les réponses soumises sont lisibles ; d'une saisie en cours, vous ne voyez que la progression.",
+      "en": "Questionnaires sent to the client's executives and contributors on the portal, in individual, collective or by-role mode. Only submitted responses are readable; for an entry in progress, you only see the progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Votre rôle permet de consulter les questionnaires et leurs réponses, pas d'en envoyer.",
+      "en": "Your role lets you view questionnaires and their responses, not send them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"]
+    },
+    {
+      "fr": "Aucun rapport généré pour cette mission.",
+      "en": "No report generated for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Du plus récent au plus ancien. Seuls les rapports que vos droits vous permettent d'ouvrir sont listés.",
+      "en": "Most recent first. Only the reports your rights allow you to open are listed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Générer un état d'avancement",
+      "en": "Generate a progress report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Générez un état d'avancement ci-dessus : il apparaîtra ici, prêt à télécharger.",
+      "en": "Generate a progress report above: it will appear here, ready to download.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "La mission est clôturée : aucun rapport ne peut plus être généré.",
+      "en": "The engagement is closed: no more reports can be generated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Pages des rapports",
+      "en": "Report pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Rapports de la mission",
+      "en": "Engagement reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"]
+    },
+    {
+      "fr": "Rapports générés",
+      "en": "Generated reports",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/rapports/page.tsx",
+        "apps/web/src/components/rapports/ListeRapports.tsx"
+      ]
+    },
+    {
+      "fr": "Alerte précoce",
+      "en": "Early warning",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Historique des scores",
+      "en": "Score history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Incidents de paiement",
+      "en": "Payment incidents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx",
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx"
+      ]
+    },
+    {
+      "fr": "Les scores d'alerte n'ont pas pu être chargés.",
+      "en": "The alert scores could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx"]
+    },
+    {
+      "fr": "Les seuils se consultent et se rédigent dans",
+      "en": "Thresholds are viewed and drafted in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/alerte/page.tsx"]
+    },
+    {
+      "fr": "Aucun bilan de clôture.",
+      "en": "No close-out review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Aucun rapport : le bilan n'est pas validé.",
+      "en": "No report: the review is not approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Bilan de clôture du redressement",
+      "en": "Turnaround close-out review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Bilan de clôture établi depuis l'état courant du dossier.",
+      "en": "Close-out review created from the current state of the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Générer le rapport",
+      "en": "Generate the report",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx"
+      ]
+    },
+    {
+      "fr": "La validation est réservée au directeur de la mission.",
+      "en": "Approval is reserved for the engagement director.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Le serveur indique que ce bilan ne peut pas être validé en l'état par vous : contrôles bloquants, rôle ou séparation des tâches. La validation reste possible à tenter, son refus sera expliqué.",
+      "en": "The server indicates that this review cannot be approved as is by you: blocking checks, role or segregation of duties. You can still try to approve it; a refusal will be explained.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Les bilans de clôture n'ont pas pu être chargés.",
+      "en": "The close-out reviews could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Rapports de clôture",
+      "en": "Close-out reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Valider le bilan",
+      "en": "Approve the review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/components/redressement/ClotureValidation.tsx"
+      ]
+    },
+    {
+      "fr": "Établir un bilan de clôture",
+      "en": "Create a close-out review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"]
+    },
+    {
+      "fr": "Établissement impossible",
+      "en": "Creation not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/components/redressement/ClotureValidation.tsx"
+      ]
+    },
+    {
+      "fr": "Établissement…",
+      "en": "Creating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx",
+        "apps/web/src/components/redressement/ClotureValidation.tsx"
+      ]
+    },
+    {
+      "fr": "Accord :",
+      "en": "Agreement:",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Accord en vigueur",
+      "en": "Agreement in force",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter un événement",
+      "en": "Add an event",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Arrêtée au",
+      "en": "Cut off at",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créance courante",
+      "en": "Current claim",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créancier du redressement",
+      "en": "Turnaround creditor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créanciers",
+      "en": "Creditors",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/ClotureAvancement.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Dont échu",
+      "en": "Of which overdue",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx"
+      ]
+    },
+    {
+      "fr": "Encours initial :",
+      "en": "Initial outstanding:",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Encours restant",
+      "en": "Outstanding",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+      ]
+    },
+    {
+      "fr": "Fil de négociation",
+      "en": "Negotiation timeline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/FilNegociation.tsx"
+      ]
+    },
+    {
+      "fr": "Historique des versions de la créance",
+      "en": "Claim version history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Intérêts",
+      "en": "Interest",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Intérêts et pénalités",
+      "en": "Interest and penalties",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Le créancier n'a pas pu être chargé.",
+      "en": "The creditor could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Mettre à jour la créance",
+      "en": "Update the claim",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier le créancier",
+      "en": "Edit the creditor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Principal",
+      "en": "Principal",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir au registre des créanciers",
+      "en": "Back to the creditor register",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie par",
+      "en": "Entered by",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Versions de la créance",
+      "en": "Claim versions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "créance garantie",
+      "en": "secured claim",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "réf.",
+      "en": "ref.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Échéance initiale",
+      "en": "Initial due date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/[creancierId]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter un créancier",
+      "en": "Add a creditor",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun créancier enregistré.",
+      "en": "No creditor recorded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+      ]
+    },
+    {
+      "fr": "Concentration des trois plus gros",
+      "en": "Concentration of the three largest",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Créanciers du redressement",
+      "en": "Turnaround creditors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les créanciers",
+      "en": "Filter creditors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Inactifs",
+      "en": "Inactive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx",
+        "apps/web/src/app/(app)/parametres/due-diligence/signaux/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le registre des créanciers n'a pas pu être chargé.",
+      "en": "The creditor register could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Part garantie",
+      "en": "Secured share",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Situation au",
+      "en": "Position as of",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/creanciers/page.tsx"]
+    },
+    {
+      "fr": "Activer une check-list",
+      "en": "Activate a checklist",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx",
+        "apps/web/src/components/redressement/ChecklistActivation.tsx"
+      ]
+    },
+    {
+      "fr": "Activez une check-list de départ ou un modèle publié du cabinet pour structurer le diagnostic.",
+      "en": "Activate a starter checklist or a published firm template to structure the diagnostic.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Afficher cette version",
+      "en": "Show this version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Aucune cartographie.",
+      "en": "No mapping.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Aucune check-list activée.",
+      "en": "No checklist activated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Aucune check-list disponible à l'activation.",
+      "en": "No checklist available for activation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Cartographie, version {0}",
+      "en": "Mapping, version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Causes racines",
+      "en": "Root causes",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx",
+        "apps/web/src/components/redressement/ClotureAvancement.tsx"
+      ]
+    },
+    {
+      "fr": "Check-lists du dossier",
+      "en": "File checklists",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Demander une proposition",
+      "en": "Request a proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Diagnostic du dossier",
+      "en": "File diagnostic",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Les causes racines n'ont pas pu être chargées.",
+      "en": "The root causes could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Les check-lists n'ont pas pu être chargées.",
+      "en": "The checklists could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas de lancer une proposition de l'IA.",
+      "en": "Your role does not allow you to request an AI proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "{0} check-list(s) n'ont pas pu être chargées : actualisez la page.",
+      "en": "{0} checklist(s) could not be loaded: refresh the page.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/diagnostic/page.tsx"]
+    },
+    {
+      "fr": "Financement du dossier",
+      "en": "File financing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
+    },
+    {
+      "fr": "Historique des versions de covenants",
+      "en": "Covenant version history",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx",
+        "apps/web/src/components/redressement/FinancementHistoriques.tsx"
+      ]
+    },
+    {
+      "fr": "Historique des versions du plan",
+      "en": "Plan version history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
+    },
+    {
+      "fr": "La vue mensuelle n'a pas pu être chargée.",
+      "en": "The monthly view could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
+    },
+    {
+      "fr": "Le plan de financement n'a pas pu être chargé.",
+      "en": "The financing plan could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
+    },
+    {
+      "fr": "Les covenants n'ont pas pu être chargés.",
+      "en": "The covenants could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de covenants",
+      "en": "New covenant version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version du plan de financement",
+      "en": "New financing plan version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx"
+      ]
+    },
+    {
+      "fr": "Trésorerie par mois",
+      "en": "Cash by month",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Sections du dossier de redressement",
+      "en": "Turnaround file sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/layout.tsx"]
+    },
+    {
+      "fr": "Bibliothèque de leviers",
+      "en": "Lever library",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/leviers/page.tsx"]
+    }
+  ]
+}

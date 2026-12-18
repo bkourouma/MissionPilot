@@ -188,7 +188,7 @@
 
 .mp-froide-ineligibles {
   margin: 0;
-  padding-left: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-4);
 }
 
 /*

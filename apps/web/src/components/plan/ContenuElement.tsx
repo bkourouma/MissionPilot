@@ -97,7 +97,7 @@ function Initiative({
             <ol className="mp-liste-simple">
               {gains.map((g, i) => (
                 <li key={i}>
-                  {`${t("Année", "Year")} ${i + 1}${langue === "en" ? ":" : " :"} ${formaterMontantMineur(g, devise, langue)}`}
+                  {`${t("Année", "Year")} ${i + 1}${langue !== "fr" ? ":" : " :"} ${formaterMontantMineur(g, devise, langue)}`}
                 </li>
               ))}
             </ol>

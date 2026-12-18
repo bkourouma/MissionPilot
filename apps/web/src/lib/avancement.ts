@@ -9,7 +9,6 @@
  */
 import {
   creerTraduire,
-  LOCALES_INTL,
   TAILLE_COMMENTAIRE_AVANCEMENT,
   type Langue,
   TAILLE_INTRODUCTION_AVANCEMENT,
@@ -17,6 +16,7 @@ import {
   type ContenuAvancementPortail,
   type StatutAvancementRapport,
   type StatutCommentaireAvancement,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi, messageErreur } from "./api";
@@ -180,8 +180,9 @@ export const aucunRapportPortail = {
 
 /** Versions anglaises des libellés ci-dessus, regroupées pour les appelants. */
 export function libellesAvancement(langue: Langue = "fr") {
-  if (langue !== "en") {
-    return {
+  return traduireValeurs(
+    langue,
+    {
       mentionVisibiliteClient: MENTION_VISIBILITE_CLIENT,
       libelleBrouillonIa: LIBELLE_BROUILLON_IA,
       mentionBrouillonIa: MENTION_BROUILLON_IA,
@@ -190,27 +191,27 @@ export function libellesAvancement(langue: Langue = "fr") {
       aideEnvoiEmail: AIDE_ENVOI_EMAIL,
       aucunRapportCabinet,
       aucunRapportPortail,
-    };
-  }
-  return {
-    mentionVisibiliteClient:
-      "The client only sees this report once it is approved. No email is sent to the client.",
-    libelleBrouillonIa: "AI draft to review",
-    mentionBrouillonIa:
-      "The comment below was proposed by the AI. Review it, correct it or clear it: a report cannot be approved until this draft has been reviewed.",
-    mentionChiffresMoteur:
-      "These figures are computed by CabinetPilot from the engagement data. They cannot be edited here; \u201cRegenerate figures\u201d recomputes them as of today.",
-    libelleEnvoiEmail: "Send to the client by email",
-    aideEnvoiEmail: "Not available: no automatic sending to the client",
-    aucunRapportCabinet: {
-      titre: "No progress report for this engagement.",
-      aide: "Prepare this week's report: the figures are computed, then you complete the introduction and the comment before approving.",
     },
-    aucunRapportPortail: {
-      titre: "No progress report yet.",
-      aide: "Your firm publishes a weekly update here on the progress of your engagements, once it has reviewed and approved it. It will appear on this page.",
+    {
+      mentionVisibiliteClient:
+        "The client only sees this report once it is approved. No email is sent to the client.",
+      libelleBrouillonIa: "AI draft to review",
+      mentionBrouillonIa:
+        "The comment below was proposed by the AI. Review it, correct it or clear it: a report cannot be approved until this draft has been reviewed.",
+      mentionChiffresMoteur:
+        "These figures are computed by CabinetPilot from the engagement data. They cannot be edited here; \u201cRegenerate figures\u201d recomputes them as of today.",
+      libelleEnvoiEmail: "Send to the client by email",
+      aideEnvoiEmail: "Not available: no automatic sending to the client",
+      aucunRapportCabinet: {
+        titre: "No progress report for this engagement.",
+        aide: "Prepare this week's report: the figures are computed, then you complete the introduction and the comment before approving.",
+      },
+      aucunRapportPortail: {
+        titre: "No progress report yet.",
+        aide: "Your firm publishes a weekly update here on the progress of your engagements, once it has reviewed and approved it. It will appear on this page.",
+      },
     },
-  };
+  );
 }
 
 /** « Semaine du 5 au 11 octobre 2026 » / « Week of 5 to 11 October 2026 ». */
@@ -218,20 +219,10 @@ export const libelleSemaineRapport = (
   r: { semaine: string; semaine_fin: string },
   langue: Langue = "fr",
 ): string => {
-  const d = lireDate(r.semaine);
-  const f = lireDate(r.semaine_fin);
-  if (langue !== "en" || !d || !f) return libelleSemaine(r.semaine, r.semaine_fin);
-  const fmt = (o: Intl.DateTimeFormatOptions) =>
-    new Intl.DateTimeFormat(LOCALES_INTL.en, { ...o, timeZone: "UTC" });
-  const memeMois = d.getUTCMonth() === f.getUTCMonth() && d.getUTCFullYear() === f.getUTCFullYear();
-  const memeAnnee = d.getUTCFullYear() === f.getUTCFullYear();
-  const jourMois = fmt({ day: "numeric", month: "long" });
-  const gauche = memeMois
-    ? String(d.getUTCDate())
-    : memeAnnee
-      ? jourMois.format(d)
-      : `${jourMois.format(d)} ${d.getUTCFullYear()}`;
-  return `Week of ${gauche} to ${jourMois.format(f)} ${f.getUTCFullYear()}`;
+  // Horodatage éventuel (« 2026-10-05T00:00:00Z ») ramené à la date : `libelleSemaine` attend AAAA-MM-JJ.
+  const jour = (s: string) => (lireDate(s) && estDateIso(s.slice(0, 10)) ? s.slice(0, 10) : s);
+  // Mois dans la langue demandée (es, ar compris) et phrase traduite par le catalogue (ADR-015).
+  return libelleSemaine(jour(r.semaine), jour(r.semaine_fin), langue);
 };
 
 /** Pourcentage d'avancement fourni par le moteur : « 62 % », ou « Non calculé ». */
@@ -285,11 +276,12 @@ export const STATUT_KPI_AVANCEMENT: Record<
   non_evalue: { libelle: "Non évalué", tonalite: "neutre" },
 };
 
-const LIBELLES_KPI_EN: Record<keyof typeof STATUT_KPI_AVANCEMENT, string> = {
-  vert: "On target",
-  orange: "Watch",
-  rouge: "Off target",
-  non_evalue: "Not rated",
+// Même forme que la table française (libellé seul) : l'extracteur apparie les deux tables clé à clé.
+const LIBELLES_KPI_EN: Record<keyof typeof STATUT_KPI_AVANCEMENT, Pick<Libelle, "libelle">> = {
+  vert: { libelle: "On target" },
+  orange: { libelle: "Watch" },
+  rouge: { libelle: "Off target" },
+  non_evalue: { libelle: "Not rated" },
 };
 
 /** Libellé et tonalité d'un statut de KPI dans la langue demandée. */
@@ -297,8 +289,10 @@ export function statutKpiAvancement(
   statut: keyof typeof STATUT_KPI_AVANCEMENT,
   langue: Langue = "fr",
 ): Libelle {
-  const base = STATUT_KPI_AVANCEMENT[statut];
-  return langue === "en" ? { ...base, libelle: LIBELLES_KPI_EN[statut] } : base;
+  return {
+    ...STATUT_KPI_AVANCEMENT[statut],
+    ...traduireValeurs(langue, STATUT_KPI_AVANCEMENT, LIBELLES_KPI_EN)[statut],
+  };
 }
 
 export const LIBELLES_FAIT_SAILLANT: Record<
@@ -326,7 +320,7 @@ export const LIBELLES_FAIT_SAILLANT_EN: Record<keyof typeof LIBELLES_FAIT_SAILLA
 export const libelleFaitSaillant = (
   code: keyof typeof LIBELLES_FAIT_SAILLANT,
   langue: Langue = "fr",
-): string => (langue === "en" ? LIBELLES_FAIT_SAILLANT_EN[code] : LIBELLES_FAIT_SAILLANT[code]);
+): string => creerTraduire(langue)(LIBELLES_FAIT_SAILLANT[code], LIBELLES_FAIT_SAILLANT_EN[code]);
 
 /** Valeur de KPI avec son unité, « — » si absente. */
 export function formaterValeurKpi(
@@ -342,19 +336,30 @@ export function formaterValeurKpi(
 export function resumeKpis(k: ContenuAvancement["kpis"], langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (k.total === 0) return t("Aucun indicateur suivi", "No KPI tracked");
-  return t(
-    `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué${k.non_evalue > 1 ? "s" : ""}`,
-    `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
-  );
+  // Une phrase par accord : un gabarit au suffixe calculé (« évalué${s} ») n'est pas extractible.
+  return k.non_evalue > 1
+    ? t(
+        `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalués`,
+        `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
+      )
+    : t(
+        `${k.vert} dans la cible, ${k.orange} à surveiller, ${k.rouge} hors cible, ${k.non_evalue} non évalué`,
+        `${k.vert} on target, ${k.orange} to watch, ${k.rouge} off target, ${k.non_evalue} not rated`,
+      );
 }
 
 export function resumeLivrables(l: ContenuAvancement["livrables"], langue: Langue = "fr"): string {
   const t = creerTraduire(langue);
   if (l.total === 0) return t("Aucun livrable", "No deliverables");
-  return t(
-    `${l.partages} partagé${l.partages > 1 ? "s" : ""} avec le client sur ${l.total}`,
-    `${l.partages} of ${l.total} shared with the client`,
-  );
+  return l.partages > 1
+    ? t(
+        `${l.partages} partagés avec le client sur ${l.total}`,
+        `${l.partages} of ${l.total} shared with the client`,
+      )
+    : t(
+        `${l.partages} partagé avec le client sur ${l.total}`,
+        `${l.partages} of ${l.total} shared with the client`,
+      );
 }
 
 // --- Règles d'édition -----------------------------------------------------------------------
@@ -444,7 +449,7 @@ export function erreurLongueur(
   const n = valeur.trim().length;
   return n > max
     ? creerTraduire(langue)(
-        `${nom} : ${formaterNombre(n, 0)} caractères pour ${formaterNombre(max, 0)} au plus.`,
+        `${nom} : ${formaterNombre(n, 0, langue)} caractères pour ${formaterNombre(max, 0, langue)} au plus.`,
         `${nom}: ${formaterNombre(n, 0, langue)} characters, ${formaterNombre(max, 0, langue)} at most.`,
       )
     : undefined;
@@ -508,7 +513,7 @@ export const estConflitVersion = (e: unknown): boolean =>
 /** Message affichable (français) pour une erreur d'appel. */
 export function messageAvancement(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
-    const connu = (langue === "en" ? MESSAGES_AVANCEMENT_EN : MESSAGES_AVANCEMENT)[e.code];
+    const connu = traduireValeurs(langue, MESSAGES_AVANCEMENT, MESSAGES_AVANCEMENT_EN)[e.code];
     if (connu) return connu;
   }
   return messageErreur(e);

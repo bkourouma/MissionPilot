@@ -184,8 +184,8 @@ export function Signature({
           </legend>
           <p className="mp-champ__aide">
             {t(
-              `Débours${natures.includes("sous_traitance") ? " ou sous-traitance" : ""} prévus, au forfait. ${aideMontant(devise)}`,
-              `Planned expenses${natures.includes("sous_traitance") ? " or subcontracting" : ""}, as a lump sum. ${aideMontant(devise, "en")}`,
+              `Débours${natures.includes("sous_traitance") ? " ou sous-traitance" : ""} prévus, au forfait. ${aideMontant(devise, langue)}`,
+              `Planned expenses${natures.includes("sous_traitance") ? " or subcontracting" : ""}, as a lump sum. ${aideMontant(devise, langue)}`,
             )}
           </p>
           {s.lignes.map((l, i) => (

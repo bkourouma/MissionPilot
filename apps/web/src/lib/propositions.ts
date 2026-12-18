@@ -10,6 +10,7 @@ import {
   type Permission,
   type Role,
   type StatutProposition,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { MembreEquipe } from "./catalogue";
@@ -92,7 +93,7 @@ export const STATUT_PROPOSITION_EN: Record<
 };
 
 export const statutProposition = (s: StatutProposition, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_PROPOSITION_EN : STATUT_PROPOSITION)[s];
+  traduireValeurs(langue, STATUT_PROPOSITION, STATUT_PROPOSITION_EN)[s];
 
 /** Transitions autorisées par l'API et permission exigée (miroir de `routes/propositions.ts`). */
 export const TRANSITIONS_PROPOSITION: Record<
@@ -138,7 +139,7 @@ export function actionsStatutProposition(
   roles: readonly Role[],
   langue: Langue = "fr",
 ): ActionStatut[] {
-  const libelles = langue === "en" ? LIBELLES_ACTION_EN : LIBELLES_ACTION;
+  const libelles = traduireValeurs(langue, LIBELLES_ACTION, LIBELLES_ACTION_EN);
   return Object.entries(TRANSITIONS_PROPOSITION[statut])
     .filter(([, permission]) => aPermission(roles, permission as Permission))
     .map(([cible]) => ({

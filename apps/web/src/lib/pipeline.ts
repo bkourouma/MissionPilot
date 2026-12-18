@@ -9,6 +9,7 @@ import {
   type EtapeOpportunite,
   type Langue,
   type StatutOpportunite,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { DEVISES, formaterPourcentage, type Devise } from "./format";
@@ -71,8 +72,14 @@ export const ETAPE_LIBELLES_EN: Record<EtapeOpportunite, string> = {
   negociation: "Negotiation",
 };
 
-export const libelleEtape = (e: EtapeOpportunite, langue: Langue = "fr") =>
-  (langue === "en" ? ETAPE_LIBELLES_EN : ETAPE_LIBELLES)[e];
+export const libelleEtape = (e: EtapeOpportunite, langue: Langue = "fr") => {
+  const t = creerTraduire(langue);
+  // « Qualification » s'écrit de même en anglais : l'extracteur ignore une paire identique dans une
+  // table ; écrite ici, elle entre au catalogue es / ar.
+  return e === "qualification"
+    ? t("Qualification", "Qualification")
+    : t(ETAPE_LIBELLES[e], ETAPE_LIBELLES_EN[e]);
+};
 
 export const OPTIONS_ETAPES = ETAPES_OPPORTUNITE.map((e) => ({
   valeur: e,
@@ -101,7 +108,7 @@ export const STATUT_OPPORTUNITE_EN: Record<
 };
 
 export const statutOpportunite = (s: StatutOpportunite, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_OPPORTUNITE_EN : STATUT_OPPORTUNITE)[s];
+  traduireValeurs(langue, STATUT_OPPORTUNITE, STATUT_OPPORTUNITE_EN)[s];
 
 export const OPTIONS_DEVISES = DEVISES.map((d) => ({
   valeur: d,
@@ -114,9 +121,7 @@ export const optionsDevises = (langue: Langue = "fr") =>
     valeur: d,
     libelle:
       d === "XOF"
-        ? langue === "en"
-          ? "XOF (FCFA WAEMU)"
-          : "XOF (FCFA UEMOA)"
+        ? creerTraduire(langue)("XOF (FCFA UEMOA)", "XOF (FCFA WAEMU)")
         : d === "XAF"
           ? "XAF (FCFA CEMAC)"
           : d,

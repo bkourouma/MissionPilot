@@ -6,7 +6,7 @@
  * échelle linéaire, bornes, marge, coordonnées SVG. Aucun solde n'est calculé ici ; le tableau
  * équivalent (`lignesTableauSoldes`) porte toutes les valeurs, pour l'accessibilité.
  */
-import { LOCALES_INTL, type Langue } from "@missionpilot/shared";
+import { LOCALES_INTL, type Langue, creerTraduire } from "@missionpilot/shared";
 
 export interface SemaineSolde {
   semaine: number;
@@ -133,7 +133,7 @@ export function geometrieSoldes(
     abscisses: points.map((p) => ({
       semaine: p.semaine,
       x: p.x,
-      libelle: `${langue === "en" ? "W" : "S"}${p.semaine}`,
+      libelle: `${creerTraduire(langue)("S", "W")}${p.semaine}`,
     })),
     traitPrevu: points.map((p) => `${p.x},${p.yPrevu}`).join(" "),
     traitRetenu: points.map((p) => `${p.x},${p.yRetenu}`).join(" "),

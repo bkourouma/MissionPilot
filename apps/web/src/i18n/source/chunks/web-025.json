@@ -1,0 +1,2131 @@
+{
+  "morceau": 25,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Résultat de l'évaluation",
+      "en": "Assessment result",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/QuestionnaireUrgence.tsx"]
+    },
+    {
+      "fr": "Évaluation impossible",
+      "en": "Could not assess",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/QuestionnaireUrgence.tsx"]
+    },
+    {
+      "fr": "Évaluation…",
+      "en": "Assessing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/QuestionnaireUrgence.tsx"]
+    },
+    {
+      "fr": " : évaluation incomplète",
+      "en": ": incomplete assessment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResultatUrgence.tsx"]
+    },
+    {
+      "fr": "Domaine non évalué : trop peu de réponses",
+      "en": "Domain not assessed: too few answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResultatUrgence.tsx"]
+    },
+    {
+      "fr": "Voyant global :",
+      "en": "Overall indicator:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResultatUrgence.tsx"]
+    },
+    {
+      "fr": "Action n° {0} : ",
+      "en": "Action no. {0}: ",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Avancement :",
+      "en": "Progress:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Avertissements",
+      "en": "Warnings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Impact total attendu",
+      "en": "Total expected impact",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Le plan ne contient aucun quick win (action à 3 à 6 mois).",
+      "en": "The plan contains no quick win (action within 3 to 6 months).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Le plan ne contient aucune action.",
+      "en": "The plan contains no action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Ordres de grandeur du moteur : les effets des leviers ne se cumulent pas mécaniquement.",
+      "en": "Orders of magnitude from the engine: lever effects do not simply add up.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "{0} terminée(s) sur {1}, {2} abandonnée(s), {3} en retard",
+      "en": "{0} done out of {1}, {2} dropped, {3} overdue",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "{0}l'échéance de ce quick win dépasse 6 mois.",
+      "en": "{0}this quick win's due date is beyond 6 months.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "{0}l'échéance de cette restructuration sort de la fenêtre de 6 à 24 mois.",
+      "en": "{0}this restructuring's due date falls outside the 6 to 24-month window.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "À corriger avant la validation",
+      "en": "To fix before approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ResumePlan.tsx"]
+    },
+    {
+      "fr": "Cette semaine a déjà un réalisé ({0} correction(s)) : la nouvelle saisie le remplace.",
+      "en": "This week already has actuals ({0} correction(s)): the new entry replaces them.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Décaissements réalisés",
+      "en": "Actual disbursements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Encaissements réalisés",
+      "en": "Actual receipts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Enregistrer le réalisé",
+      "en": "Save the actuals",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "La semaine précédente doit avoir son réalisé avant celle-ci.",
+      "en": "The previous week must have its actuals before this one.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Quand il est renseigné, il remplace le solde prévu comme point de départ de la semaine suivante.",
+      "en": "When provided, it replaces the projected balance as the starting point of the following week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Réalisé enregistré : l'écart avec la prévision est recalculé.",
+      "en": "Actuals saved: the variance against the forecast is recomputed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Saisie du réalisé",
+      "en": "Actuals entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Saisie impossible",
+      "en": "Could not enter",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Solde bancaire constaté en fin de semaine (facultatif)",
+      "en": "Recorded bank balance at the end of the week (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SaisieRealise.tsx"]
+    },
+    {
+      "fr": "Calculé le",
+      "en": "Computed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ScoreAlerte.tsx"]
+    },
+    {
+      "fr": "Critères de l'alerte précoce",
+      "en": "Early-warning criteria",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ScoreAlerte.tsx"]
+    },
+    {
+      "fr": "Renseignez les incidents de paiement ci-dessous, puis lancez le calcul : les ratios viennent du dernier état accepté.",
+      "en": "Fill in the payment incidents below, then run the computation: the ratios come from the latest accepted statement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ScoreAlerte.tsx"]
+    },
+    {
+      "fr": "Voyant",
+      "en": "Indicator",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ScoreAlerte.tsx"]
+    },
+    {
+      "fr": "Compléter la correspondance dans l'onglet « Ratios »",
+      "en": "Complete the mapping in the \"Ratios\" tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SimulateurLevier.tsx"]
+    },
+    {
+      "fr": "Levier",
+      "en": "Lever",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SimulateurLevier.tsx"]
+    },
+    {
+      "fr": "Simuler un levier",
+      "en": "Simulate a lever",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SimulateurLevier.tsx"]
+    },
+    {
+      "fr": "Alertes du suivi",
+      "en": "Follow-up alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviAlertes.tsx"]
+    },
+    {
+      "fr": "Alertes du suivi post-mission",
+      "en": "Post-engagement follow-up alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviAlertes.tsx"]
+    },
+    {
+      "fr": "Aucune alerte à ce jour.",
+      "en": "No alert to date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviAlertes.tsx"]
+    },
+    {
+      "fr": "{0} alerte(s) : {1} à surveiller, {2} d'information.",
+      "en": "{0} alert(s): {1} to watch, {2} informational.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviAlertes.tsx"]
+    },
+    {
+      "fr": "Créer le suivi post-mission",
+      "en": "Create the post-engagement follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviCreation.tsx"]
+    },
+    {
+      "fr": "Jalon {0} : libellé (facultatif)",
+      "en": "Milestone {0}: label (optional)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviCreation.tsx"]
+    },
+    {
+      "fr": "Jalon {0} : mois après la clôture",
+      "en": "Milestone {0}: months after close-out",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviCreation.tsx"]
+    },
+    {
+      "fr": "Retirer le jalon {0}",
+      "en": "Remove milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviCreation.tsx"]
+    },
+    {
+      "fr": "Suivi créé.",
+      "en": "Follow-up created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviCreation.tsx"]
+    },
+    {
+      "fr": "Action sur le jalon",
+      "en": "Action on the milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Date de réalisation",
+      "en": "Completion date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Jalon marqué comme réalisé.",
+      "en": "Milestone marked as completed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Jalon reporté.",
+      "en": "Milestone postponed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Marquer comme réalisé",
+      "en": "Mark as completed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Mise à jour impossible",
+      "en": "Update not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Motif du report",
+      "en": "Reason for postponement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Nouvelle date prévue",
+      "en": "New planned date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Reporter le jalon",
+      "en": "Postpone the milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "Réaliser ou reporter ce jalon",
+      "en": "Complete or postpone this milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviEvenementForm.tsx"]
+    },
+    {
+      "fr": "(initialement {0})",
+      "en": "(originally {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": ", motif : ",
+      "en": ", reason: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Aucun relevé pour ce jalon.",
+      "en": "No reading for this milestone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Date prévue : {0}",
+      "en": "Planned date: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Dernier relevé du jalon {0} comparé à la clôture",
+      "en": "Latest reading of milestone {0} compared to close-out",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Enregistrer un relevé pour le jalon {0}",
+      "en": "Save a reading for milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Historique du jalon {0}",
+      "en": "History of milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Ratios du relevé",
+      "en": "Ratios of the reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Relevé",
+      "en": "Reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Relevé du {0}",
+      "en": "Reading of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Relevés",
+      "en": "Readings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Relevés du jalon {0}",
+      "en": "Readings of milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Réaliser ou reporter le jalon {0}",
+      "en": "Complete or postpone milestone {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Réalisé le {0}",
+      "en": "Completed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/SuiviJalon.tsx"]
+    },
+    {
+      "fr": "Choisir un jalon…",
+      "en": "Choose a milestone…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Date du relevé",
+      "en": "Reading date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Enregistrer le relevé",
+      "en": "Save the reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Enregistrer un relevé",
+      "en": "Save a reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Ratios relevés",
+      "en": "Ratios read",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Relevé enregistré.",
+      "en": "Reading saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Relevé impossible",
+      "en": "Reading not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Source du relevé",
+      "en": "Reading source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/SuiviReleveForm.tsx"]
+    },
+    {
+      "fr": "Alertes de suivi",
+      "en": "Follow-up alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Aucune version",
+      "en": "No version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Causes retenues",
+      "en": "Causes retained",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Dont points d'attention",
+      "en": "Of which attention points",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Dont échu",
+      "en": "Of which past due",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Modifié depuis la validation",
+      "en": "Modified since approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Nombre de créanciers",
+      "en": "Number of creditors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Oui, à faire valider de nouveau",
+      "en": "Yes, to be approved again",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Proposition à valider",
+      "en": "Proposal pending approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Statut du bilan",
+      "en": "Review status",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Validée par un expert",
+      "en": "Approved by an expert",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauAutres.tsx"]
+    },
+    {
+      "fr": "Version du plan",
+      "en": "Plan version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/TableauAutres.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": ", exercice {0}",
+      "en": ", fiscal year {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Besoin de financement prévu",
+      "en": "Forecast financing need",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Constat par covenant",
+      "en": "Observation by covenant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Couverture des emplois",
+      "en": "Coverage of uses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Dernière semaine réalisée",
+      "en": "Last realized week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Décaissements",
+      "en": "Disbursements",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Encaissements",
+      "en": "Receipts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Flux net",
+      "en": "Net flow",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Insuffisance cumulée maximale",
+      "en": "Maximum cumulative shortfall",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "La synthèse mensuelle n'est pas disponible.",
+      "en": "The monthly summary is not available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Mois de tension",
+      "en": "Strain months",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Non calculables",
+      "en": "Not computable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Non respectés",
+      "en": "Not met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Plan équilibré",
+      "en": "Balanced plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Première période insuffisante",
+      "en": "First period with a shortfall",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Respectés",
+      "en": "Met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Semaines de tension",
+      "en": "Strain weeks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Solde minimum mensuel",
+      "en": "Monthly minimum balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Solde minimum prévu",
+      "en": "Forecast minimum balance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Version {0}, début le {1}",
+      "en": "Version {0}, starting {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Version {0}, début le {1}, {2} période(s) ({3})",
+      "en": "Version {0}, starting {1}, {2} period(s) ({3})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "{0} sur {1}",
+      "en": "{0} of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauFinances.tsx"]
+    },
+    {
+      "fr": "Imprimer",
+      "en": "Print",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauImprimer.tsx"]
+    },
+    {
+      "fr": "Aucun indicateur disponible.",
+      "en": "No indicator available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauIndicateurs.tsx"]
+    },
+    {
+      "fr": "Indicateurs clés, avec leur source et leur date",
+      "en": "Key indicators, with their source and date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauIndicateurs.tsx"]
+    },
+    {
+      "fr": "Dossiers de la page par voyant",
+      "en": "Files on this page by steering light",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauPortefeuille.tsx"]
+    },
+    {
+      "fr": "Dossiers de la page, avec voyant de pilotage",
+      "en": "Files on this page, with steering light",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauPortefeuille.tsx"]
+    },
+    {
+      "fr": "Motifs principaux",
+      "en": "Main reasons",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauPortefeuille.tsx"]
+    },
+    {
+      "fr": "Voyant",
+      "en": "Steering light",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauPortefeuille.tsx"]
+    },
+    {
+      "fr": "Accepté sous réserve",
+      "en": "Accepted with reservations",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Aucun exercice précédent accepté : pas de tendance.",
+      "en": "No previous accepted fiscal year: no trend.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Aucune tendance : un seul exercice accepté, ou aucun.",
+      "en": "No trend: only one accepted fiscal year, or none.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Croissance du chiffre d'affaires",
+      "en": "Revenue growth",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Exercice {0}",
+      "en": "Fiscal year {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Fiabilité des comptes",
+      "en": "Accounts reliability",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Les deux derniers exercices n'ont pas la même devise.",
+      "en": "The last two fiscal years do not have the same currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Ratios par exercice",
+      "en": "Ratios by fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Remarque",
+      "en": "Note",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Tendances",
+      "en": "Trends",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Un état en revue, rejeté ou remplacé n'entre jamais dans un calcul.",
+      "en": "A statement under review, rejected or replaced never enters a computation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "{0} points sur 100",
+      "en": "{0} points out of 100",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "États non utilisés",
+      "en": "Statements not used",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Évolution de la marge brute",
+      "en": "Change in gross margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TableauRatios.tsx"]
+    },
+    {
+      "fr": "Aucune vue mensuelle.",
+      "en": "No monthly view.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Mois partiel",
+      "en": "Partial month",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Premier mois de tension",
+      "en": "First strain month",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Semaines réalisées",
+      "en": "Weeks realized",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Solde d'ouverture",
+      "en": "Opening balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Solde de fin",
+      "en": "Closing balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Tension",
+      "en": "Strain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Totaux de la fenêtre",
+      "en": "Window totals",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "{0} mois en tension sur {1}.",
+      "en": "{0} month(s) under strain out of {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/TresorerieMensuelleTableau.tsx"]
+    },
+    {
+      "fr": "Aucune version du plan : créez-en une pour la soumettre à validation.",
+      "en": "No plan version: create one to submit it for approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsPlan.tsx"]
+    },
+    {
+      "fr": "Créer une version à valider",
+      "en": "Create a version for approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsPlan.tsx"]
+    },
+    {
+      "fr": "Valider la version {0} du plan ?",
+      "en": "Approve version {0} of the plan?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/VersionsPlan.tsx"]
+    },
+    {
+      "fr": "Version du plan créée : elle attend sa validation.",
+      "en": "Plan version created: it awaits approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsPlan.tsx"]
+    },
+    {
+      "fr": "Version du plan validée.",
+      "en": "Plan version approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsPlan.tsx"]
+    },
+    {
+      "fr": "Aucune version de seuils pour ce secteur.",
+      "en": "No threshold version for this sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsSeuils.tsx"]
+    },
+    {
+      "fr": "Publier la version {0} ? Elle s'appliquera aux prochains scores du secteur.",
+      "en": "Publish version {0}? It will apply to the sector's next scores.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/VersionsSeuils.tsx"]
+    },
+    {
+      "fr": "Version publiée : elle s'applique aux prochains scores.",
+      "en": "Version published: it applies to the next scores.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsSeuils.tsx"]
+    },
+    {
+      "fr": "Versions de seuils",
+      "en": "Threshold versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VersionsSeuils.tsx"]
+    },
+    {
+      "fr": "Aucun motif n'est signalé.",
+      "en": "No reason is flagged.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VoyantPilotage.tsx"]
+    },
+    {
+      "fr": "Motifs du voyant, du plus grave au moins grave",
+      "en": "Indicator reasons, from most to least serious",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/VoyantPilotage.tsx"]
+    },
+    {
+      "fr": "Archivés",
+      "en": "Archived",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/referentiels/BarreRecherche.tsx"]
+    },
+    {
+      "fr": "Ajouter une pièce",
+      "en": "Add a document",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun dirigeant ni contributeur du client n'est actif sur le portail : invitez-en un depuis la fiche du client avant d'envoyer.",
+      "en": "No executive or contributor of the client is active on the portal: invite one from the client record before sending.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Aucune pièce pour l'instant.",
+      "en": "No documents yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Clore la demande",
+      "en": "Close the request",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Clore la demande ? Le client ne pourra plus rien y déposer.",
+      "en": "Close the request? The client will no longer be able to upload anything to it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Demande close.",
+      "en": "Request closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Demande envoyée : le client est prévenu par notification et par e-mail.",
+      "en": "Request sent: the client is notified by notification and by email.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Destinataires",
+      "en": "Recipients",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'échéance",
+      "en": "Save the due date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Envoyer au client",
+      "en": "Send to client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Modèle enregistré : il sera proposé pour vos prochaines demandes.",
+      "en": "Template saved: it will be offered for your next requests.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Nom du modèle",
+      "en": "Template name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Pièces demandées",
+      "en": "Requested documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Relance envoyée au client.",
+      "en": "Reminder sent to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Relancer maintenant",
+      "en": "Send reminder now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Relances automatiques (J−3, J+1, J+7)",
+      "en": "Automatic reminders (D−3, D+1, D+7)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Saisissez un nom de modèle.",
+      "en": "Enter a template name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Supprimer ce brouillon et ses pièces ? Cette action est définitive.",
+      "en": "Delete this draft and its documents? This cannot be undone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "aucun utilisateur actif du portail",
+      "en": "no active portal user",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "Échéance enregistrée.",
+      "en": "Due date saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/DemandeCabinet.tsx"]
+    },
+    {
+      "fr": "(méthode de la mission)",
+      "en": "(engagement method)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Aucun modèle (pièces saisies)",
+      "en": "No template (documents entered manually)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Chargement des modèles…",
+      "en": "Loading templates…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Créer le brouillon",
+      "en": "Create the draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Facultatif. Le client le lit en tête de la demande.",
+      "en": "Optional. The client reads it at the top of the request.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Les modèles n'ont pas pu être chargés",
+      "en": "The templates could not be loaded",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Les pièces du modèle sont copiées dans la demande ; vous pouvez en ajouter.",
+      "en": "The template's documents are copied into the request; you can add more.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Message au client",
+      "en": "Message to the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Nouvelle demande de documents",
+      "en": "New document request",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Obligatoire",
+      "en": "Required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour envoyer ; vous pourrez la repousser ensuite.",
+      "en": "Required to send; you can postpone it afterwards.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Pièce {0}",
+      "en": "Document {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Pièces supplémentaires",
+      "en": "Additional documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Précision pour le client",
+      "en": "Note for the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Retirer la pièce {0}",
+      "en": "Remove document {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "Visible du client, par exemple « Pièces du diagnostic financier ».",
+      "en": "Visible to the client, for example \"Financial diagnostic documents\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "{0} pièce(s) reprise(s) : {1}.",
+      "en": "{0} document(s) carried over: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/NouvelleDemande.tsx"]
+    },
+    {
+      "fr": "(facultative)",
+      "en": "(optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Acceptation…",
+      "en": "Accepting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Accepter la pièce « {0} »",
+      "en": "Accept the document \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Accusé suspendu (coupe-circuit)",
+      "en": "Acknowledgment suspended (circuit breaker)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Dites précisément ce qui manque ou ce qu'il faut corriger.",
+      "en": "State precisely what is missing or needs correcting.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Déposer pour le client",
+      "en": "Upload on behalf of the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Déposer une pièce reçue hors portail",
+      "en": "Upload a document received outside the portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Déposer une pièce reçue hors portail pour « {0} »",
+      "en": "Upload a document received outside the portal for \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Dépôt retiré.",
+      "en": "Upload removed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Dépôt versé au dossier de mission.",
+      "en": "Upload added to the engagement file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Dépôts de « {0} »",
+      "en": "Uploads for \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Fichier retiré",
+      "en": "File removed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Motif du rejet (envoyé au client)",
+      "en": "Rejection reason (sent to the client)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Motif du rejet adressé au client : ",
+      "en": "Rejection reason sent to the client: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Oui, retirer le dépôt",
+      "en": "Yes, remove the upload",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Pièce déposée pour le client.",
+      "en": "Document uploaded on behalf of the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Pièce rejetée : le client est prévenu.",
+      "en": "Document rejected: the client is notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Pièce reçue hors portail (courriel, remise en main propre)",
+      "en": "Document received outside the portal (email, hand delivery)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Rejeter et prévenir le client",
+      "en": "Reject and notify the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Rejeter la pièce « {0} »",
+      "en": "Reject the document \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Retirer ce dépôt",
+      "en": "Remove this upload",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Retirer ce dépôt ? Le fichier sera supprimé et le client pourra en déposer un autre.",
+      "en": "Remove this upload? The file will be deleted and the client will be able to upload another.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Retirer le dépôt {0} de « {1} »",
+      "en": "Remove the upload {0} from \"{1}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Verser au dossier de mission",
+      "en": "Add to the engagement file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Versé au dossier",
+      "en": "Added to the file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "déposé par",
+      "en": "uploaded by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "versé par l'équipe :",
+      "en": "uploaded by the team:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/salle-mission/PieceCabinet.tsx"]
+    },
+    {
+      "fr": "Confirmez votre identité",
+      "en": "Confirm your identity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/ChampsReconfirmation.tsx"]
+    },
+    {
+      "fr": "Affichés une seule fois",
+      "en": "Shown only once",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Chaque code permet une connexion si vous n'avez plus votre téléphone, et ne sert qu'une fois. Conservez-les hors de votre téléphone (papier, coffre-fort de mots de passe). Ils ne seront plus jamais affichés.",
+      "en": "Each code lets you sign in if you no longer have your phone, and can only be used once. Keep them away from your phone (paper, password manager). They will never be shown again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Cochez la case ci-dessus pour continuer.",
+      "en": "Tick the box above to continue.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Codes copiés dans le presse-papiers.",
+      "en": "Codes copied to the clipboard.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Codes de secours",
+      "en": "Backup codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Copie impossible sur cet appareil : téléchargez le fichier ou recopiez les codes.",
+      "en": "Copy is not possible on this device: download the file or copy the codes by hand.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Copier les codes",
+      "en": "Copy the codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Fichier des codes téléchargé.",
+      "en": "Codes file downloaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "J'ai noté mes codes de secours en lieu sûr",
+      "en": "I have saved my backup codes in a safe place",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Terminer",
+      "en": "Done",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Télécharger (fichier texte)",
+      "en": "Download (text file)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Vos 10 codes de secours",
+      "en": "Your 10 backup codes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/CodesSecours.tsx"]
+    },
+    {
+      "fr": "Le QR code n'a pas pu être affiché : saisissez la clé ci-dessous dans votre application.",
+      "en": "The QR code could not be displayed: enter the key below in your app.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/QrCodeTotp.tsx"]
+    },
+    {
+      "fr": "QR code à scanner avec votre application d'authentification",
+      "en": "QR code to scan with your authenticator app",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/securite/QrCodeTotp.tsx"]
+    },
+    {
+      "fr": "Activation impossible",
+      "en": "Activation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/ActivationService.tsx"]
+    },
+    {
+      "fr": "Activer le type de mission",
+      "en": "Enable the engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/ActivationService.tsx"]
+    },
+    {
+      "fr": "Le type de mission était déjà activé : rien n'a été ajouté.",
+      "en": "The engagement type was already enabled: nothing was added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/ActivationService.tsx"]
+    },
+    {
+      "fr": "Type de mission activé. Ces valeurs de départ sont à valider par un expert.",
+      "en": "Engagement type enabled. These starting values must be approved by an expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/ActivationService.tsx"]
+    },
+    {
+      "fr": "Cohérente",
+      "en": "Consistent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Incohérente",
+      "en": "Inconsistent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Non activé",
+      "en": "Not enabled",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Prix fixe",
+      "en": "Fixed price",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Valeurs de départ à valider",
+      "en": "Starting values pending approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Validé par le cabinet",
+      "en": "Approved by the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas de créer et de planifier une mission.",
+      "en": "Your role does not allow creating and planning an engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "{0} — version {1} publiée",
+      "en": "{0} — version {1} published",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/services-candidats/CarteService.tsx"]
+    },
+    {
+      "fr": "Adresse du guichet",
+      "en": "Funding source website",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Aucune case cochée : aucune restriction.",
+      "en": "No box checked: no restriction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Créer le guichet",
+      "en": "Create funding source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Date limite de candidature",
+      "en": "Application deadline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Devise des montants",
+      "en": "Amount currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Devises acceptées",
+      "en": "Accepted currencies",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Filières",
+      "en": "Value chains",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Guichet actif",
+      "en": "Active funding source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Les informations saisies ici sont à valider par un expert : aucune source externe n'est consultée.",
+      "en": "The information entered here must be approved by an expert: no external source is consulted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Lien http ou https, facultatif.",
+      "en": "http or https link, optional.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Montant entier ; vide : pas de borne.",
+      "en": "Whole amount; empty: no bound.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Montant maximum",
+      "en": "Maximum amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Montant minimum",
+      "en": "Minimum amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Nom du guichet",
+      "en": "Funding source name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Objets de financement",
+      "en": "Financing purposes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Obligatoire dès qu'une borne est donnée.",
+      "en": "Required as soon as a bound is given.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Pays",
+      "en": "Countries",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx",
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx"
+      ]
+    },
+    {
+      "fr": "Séparées par des virgules. Vide : aucune restriction.",
+      "en": "Separated by commas. Empty: no restriction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules. Vide : aucune restriction.",
+      "en": "Separated by commas. Empty: no restriction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Tailles d'entreprise",
+      "en": "Company sizes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Type de guichet",
+      "en": "Funding source type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Un guichet désactivé est exclu du rapprochement ; il n'est jamais supprimé.",
+      "en": "A disabled funding source is excluded from matching; it is never deleted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireGuichet.tsx"]
+    },
+    {
+      "fr": "Aucune méthode publiée à lier à la mission.",
+      "en": "No published method to link to the engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Créer une mission « {0} »",
+      "en": "Create an engagement \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "La mission a été créée, mais la méthode du standard n'a pas pu y être liée :",
+      "en": "The engagement was created, but the standard's method could not be linked to it:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Mission créée, méthode non liée",
+      "en": "Engagement created, method not linked",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Ouvrir la mission créée",
+      "en": "Open the created engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Réessayer la liaison de la méthode",
+      "en": "Retry linking the method",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Voir la mission",
+      "en": "View the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulaireMissionService.tsx"]
+    },
+    {
+      "fr": "Enregistrer le prix",
+      "en": "Save the price",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Mention (facultatif)",
+      "en": "Note (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Montant du prix fixe",
+      "en": "Fixed price amount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Montant entier ; laisser vide pour « sur devis » ou « à fixer ».",
+      "en": "Whole amount; leave empty for \"on quote\" or \"to be set\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Prix fixe enregistré.",
+      "en": "Fixed price saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Texte libre affiché avec le prix (ex. « DÉMONSTRATION »).",
+      "en": "Free text shown with the price (e.g. \"DEMONSTRATION\").",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/FormulairePrix.tsx"]
+    },
+    {
+      "fr": "Ajoutez les guichets que votre cabinet suit.",
+      "en": "Add the funding sources your firm follows.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Devises",
+      "en": "Currencies",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Désactivation…",
+      "en": "Disabling…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Désactiver le guichet {0}",
+      "en": "Disable funding source {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Désactiver « {0} » ? Il sera exclu du rapprochement.",
+      "en": "Disable \"{0}\"? It will be excluded from matching.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Liste tronquée",
+      "en": "Truncated list",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/services-candidats/GestionGuichets.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Nouveau guichet",
+      "en": "New funding source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Objets",
+      "en": "Purposes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Site du guichet (nouvel onglet)",
+      "en": "Funding source website (new tab)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Tailles",
+      "en": "Sizes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "À valider par un expert",
+      "en": "Pending expert approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/GestionGuichets.tsx"]
+    },
+    {
+      "fr": "Aucun client (profil saisi)",
+      "en": "No client (entered profile)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Aucun guichet n'est saisi : le rapprochement ne renverra aucun résultat.",
+      "en": "No funding source is entered: the matching will return no result.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Aucun guichet à rapprocher.",
+      "en": "No funding source to match.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires du dossier :",
+      "en": "File revenue:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Compare un client, ou un profil saisi, aux guichets de votre cabinet. Les champs renseignés ci-dessous remplacent ceux de la fiche du client.",
+      "en": "Compares a client, or an entered profile, with your firm's funding sources. The fields filled in below replace those of the client record.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Critères évalués",
+      "en": "Criteria evaluated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Devise du montant",
+      "en": "Amount currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Facultatif : pays, secteur, taille et filières viennent de son dossier.",
+      "en": "Optional: country, industry, size and value chains come from its file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Lancer le rapprochement",
+      "en": "Run the matching",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Montant entier ; jamais déduit du chiffre d'affaires du client.",
+      "en": "Whole amount; never derived from the client's revenue.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Montant recherché",
+      "en": "Amount sought",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Objet du financement",
+      "en": "Purpose of the financing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Raisons d'exclusion",
+      "en": "Reasons for exclusion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Rapprochement",
+      "en": "Matching",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Rapprochement impossible",
+      "en": "Matching failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Rapprochement…",
+      "en": "Matching…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Résultat indicatif",
+      "en": "Indicative result",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Résultats du rapprochement",
+      "en": "Matching results",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Score : ",
+      "en": "Score: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Taille d'entreprise",
+      "en": "Company size",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "date limite",
+      "en": "deadline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "millions (information seulement ; ce n'est pas le montant recherché).",
+      "en": "million (for information only; this is not the amount sought).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "{0} compatible(s), {1} partiel(s), {2} exclu(s).",
+      "en": "{0} compatible, {1} partial, {2} excluded.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/services-candidats/PanneauRapprochement.tsx"]
+    },
+    {
+      "fr": "Déconnexion en cours",
+      "en": "Signing out",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/BoutonDeconnexion.tsx"]
+    },
+    {
+      "fr": "Nouvelle notification.",
+      "en": "New notification.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/ClocheNotifications.tsx"]
+    },
+    {
+      "fr": "Nouvelles notifications.",
+      "en": "New notifications.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/ClocheNotifications.tsx"]
+    },
+    {
+      "fr": "(pas encore disponible)",
+      "en": "(not yet available)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/LienNavigation.tsx"]
+    },
+    {
+      "fr": "Bientôt",
+      "en": "Soon",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/LienNavigation.tsx"]
+    },
+    {
+      "fr": "Pas encore disponible",
+      "en": "Not yet available",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/LienNavigation.tsx"]
+    },
+    {
+      "fr": "Cette page n'a pas pu s'afficher",
+      "en": "This page could not be displayed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Copie impossible : sélectionnez la référence.",
+      "en": "Copy failed: select the text.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Copier la référence",
+      "en": "Copy reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Recharger la page",
+      "en": "Reload page",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Référence :",
+      "en": "Reference:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Référence copiée.",
+      "en": "Reference copied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Une erreur est survenue",
+      "en": "An error occurred",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Vous semblez hors connexion. Rétablissez le réseau, puis réessayez.",
+      "en": "You appear to be offline. Restore your connection, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "Vérifiez votre connexion, puis réessayez. Si le problème persiste, transmettez la référence ci-dessous au support de votre cabinet.",
+      "en": "Check your connection, then try again. If the problem persists, send the reference below to your firm's support.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/MessageErreur.tsx"]
+    },
+    {
+      "fr": "(contient la page courante)",
+      "en": "(contains the current page)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Fermer le menu",
+      "en": "Close menu",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Menu",
+      "en": "Menu",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Navigation principale",
+      "en": "Main navigation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Tout déplier",
+      "en": "Expand all",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Tout replier",
+      "en": "Collapse all",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Toutes les rubriques",
+      "en": "All sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/shell/Navigation.tsx"]
+    },
+    {
+      "fr": "Annulation impossible",
+      "en": "Could not cancel",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Demande annulée.",
+      "en": "Request canceled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Demande envoyée : les signataires sont invités.",
+      "en": "Request sent: the signatories have been invited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Double authentification requise",
+      "en": "Two-factor authentication required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Envoi impossible",
+      "en": "Could not send",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Envoyer aux signataires",
+      "en": "Send to signatories",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Envoyer la demande ? Le document sera partagé avec le client et les signataires seront invités.",
+      "en": "Send the request? The document will be shared with the client and the signatories will be invited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Motif du refus",
+      "en": "Reason for the refusal",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Refus enregistré.",
+      "en": "Refusal recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Refus impossible",
+      "en": "Could not decline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Refuser de signer",
+      "en": "Decline to sign",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Signature enregistrée (simulée, sans valeur juridique).",
+      "en": "Signature saved (simulated, no legal value).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"]
+    },
+    {
+      "fr": "Signature impossible",
+      "en": "Could not sign",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Signer",
+      "en": "Sign",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    }
+  ]
+}

@@ -45,14 +45,16 @@ const STATUT_INITIATIVE_LIBELLES_EN: Record<StatutInitiative, string> = {
 };
 /** Perspective d'un objectif dans la langue demandée. */
 export const libellePerspectiveLangue = (p: unknown, langue: Langue = "fr") =>
-  langue === "en"
-    ? (PERSPECTIVE_LIBELLES_EN[p as PerspectivePlan] ?? "Perspective not specified")
-    : libellePerspective(p);
+  creerTraduire(langue)(
+    libellePerspective(p),
+    PERSPECTIVE_LIBELLES_EN[p as PerspectivePlan] ?? "Perspective not specified",
+  );
 /** Statut d'une initiative dans la langue demandée. */
 export const libelleStatutInitiativeLangue = (s: unknown, langue: Langue = "fr") =>
-  langue === "en"
-    ? (STATUT_INITIATIVE_LIBELLES_EN[s as StatutInitiative] ?? "Status not specified")
-    : libelleStatutInitiative(s);
+  creerTraduire(langue)(
+    libelleStatutInitiative(s),
+    STATUT_INITIATIVE_LIBELLES_EN[s as StatutInitiative] ?? "Status not specified",
+  );
 
 const puces = (titre: string, l: readonly string[], t: Traduire) =>
   `${titre}\n${l.length ? l.map((x) => `• ${x}`).join("\n") : t("(aucun)", "(none)")}`;

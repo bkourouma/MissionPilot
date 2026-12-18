@@ -50,7 +50,11 @@ export async function BarresFamilles({ barres }: BarresFamillesProps) {
                     />
                   )}
                   {SEUILS_CLASSES.map((s) => (
-                    <span key={s} className="mp-notation-barre__repere" style={{ left: `${s}%` }} />
+                    <span
+                      key={s}
+                      className="mp-notation-barre__repere"
+                      style={{ insetInlineStart: `${s}%` }}
+                    />
                   ))}
                 </span>
                 {d.score === null ? (

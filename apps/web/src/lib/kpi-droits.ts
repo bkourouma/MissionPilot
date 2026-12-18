@@ -183,7 +183,7 @@ export function candidatsContributeurs(
         id: a.id,
         nom: a.nom,
         email: a.email,
-        role: langue === "en" ? "Contributor" : "Contributeur",
+        role: creerTraduire(langue)("Contributeur", "Contributor"),
         desactive: false,
       });
     }

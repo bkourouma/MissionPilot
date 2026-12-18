@@ -93,7 +93,11 @@ export async function EcheancierAccord({
             entete: t("Échéance", "Installment"),
             rendu: (e: RedAccordVue["echeances"][number]) => e.rang,
           },
-          { cle: "date", entete: "Date", rendu: (e) => formaterDate(e.date, "UTC", langue) },
+          {
+            cle: "date",
+            entete: t("Date", "Date"),
+            rendu: (e) => formaterDate(e.date, "UTC", langue),
+          },
           {
             cle: "montant",
             entete: t("Montant", "Amount"),
@@ -125,7 +129,7 @@ export async function EcheancierAccord({
           colonnes={[
             {
               cle: "date",
-              entete: "Date",
+              entete: t("Date", "Date"),
               rendu: (p: RedAccordVue["paiements"][number]) => formaterDate(p.date, "UTC", langue),
             },
             {
@@ -146,7 +150,7 @@ export async function EcheancierAccord({
               ? [
                   {
                     cle: "annulation",
-                    entete: "Action",
+                    entete: t("Action", "Action"),
                     rendu: (p: RedAccordVue["paiements"][number]) => {
                       const corps = corpsAnnulationPaiement(p.id, annulation.aujourdhui, langue);
                       return corps.ok ? (

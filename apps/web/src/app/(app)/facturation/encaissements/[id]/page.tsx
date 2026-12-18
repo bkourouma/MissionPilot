@@ -77,7 +77,7 @@ export default async function PageEncaissement({ params }: { params: Promise<{ i
     <div className="mp-page">
       <EnteteDePage
         titre={t(
-          `${e.montant < 0 ? "Contre-passation" : "Encaissement"} du ${formaterDate(e.date_encaissement)}`,
+          `${e.montant < 0 ? "Contre-passation" : "Encaissement"} du ${formaterDate(e.date_encaissement, "UTC", langue)}`,
           `${e.montant < 0 ? "Reversal" : "Payment"} of ${formaterDate(e.date_encaissement, "UTC", langue)}`,
         )}
         retour={retour}
@@ -219,7 +219,7 @@ export default async function PageEncaissement({ params }: { params: Promise<{ i
                     ) : null}
                     <p className="mp-texte-doux mp-texte-petit">
                       {t(
-                        `Demandée le ${formaterDateHeure(d.demandee_le)}${d.decidee_le ? `, décidée le ${formaterDateHeure(d.decidee_le)}` : ""}`,
+                        `Demandée le ${formaterDateHeure(d.demandee_le, undefined, langue)}${d.decidee_le ? `, décidée le ${formaterDateHeure(d.decidee_le, undefined, langue)}` : ""}`,
                         `Requested on ${formaterDateHeure(d.demandee_le, undefined, langue)}${d.decidee_le ? `, decided on ${formaterDateHeure(d.decidee_le, undefined, langue)}` : ""}`,
                       )}
                     </p>

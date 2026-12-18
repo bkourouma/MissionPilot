@@ -29,18 +29,31 @@ import {
 import { chargerGradesActifs } from "../../../lib/referentiels-serveur";
 import { ajouterJoursIso, aujourdhuiIso, libelleDateCourte, lundiDe } from "../../../lib/semaine";
 import { exigerPermission } from "../../../lib/session";
+import { creerTraduire, LOCALES_INTL } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Workload" : "Plan de charge" };
+  return { title: creerTraduire(langue)("Plan de charge", "Workload") };
 }
 
 function Cellule({ c, nom, langue }: { c: CelluleCharge; nom: string; langue: Langue }) {
-  const en = langue === "en";
   const etat = presentationEtatCharge(c.etat, langue);
-  const description = en
-    ? `${nom}, week of ${libelleDateCourte(c.semaine, langue)}: ${formaterJours(c.jours_affectes, langue)} assigned for ${formaterJours(c.capacite, langue)} of capacity, ${c.taux_occupation === null ? "rate cannot be calculated" : `utilization rate ${formaterPourcentage(c.taux_occupation, 0, langue)}`}, ${etat.libelle.toLowerCase()}.`
-    : `${nom}, semaine du ${libelleDateCourte(c.semaine)} : ${formaterJours(c.jours_affectes)} affectés pour ${formaterJours(c.capacite)} de capacité, ${c.taux_occupation === null ? "taux non calculable" : `taux d'occupation ${formaterPourcentage(c.taux_occupation, 0)}`}, ${etat.libelle.toLowerCase()}.`;
+  // Morceaux traduits un à un, puis une phrase à placeholders simples : un gabarit à ternaire
+  // imbriqué n'est pas extractible, et le catalogue le rendait à moitié traduit (recette R3).
+  const tr = creerTraduire(langue);
+  const semaine = libelleDateCourte(c.semaine, langue);
+  const affectes = formaterJours(c.jours_affectes, langue);
+  const capacite = formaterJours(c.capacite, langue);
+  const pct = c.taux_occupation === null ? "" : formaterPourcentage(c.taux_occupation, 0, langue);
+  const taux =
+    c.taux_occupation === null
+      ? tr("taux non calculable", "rate cannot be calculated")
+      : tr(`taux d'occupation ${pct}`, `utilization rate ${pct}`);
+  const etatTexte = etat.libelle.toLocaleLowerCase(LOCALES_INTL[langue]);
+  const description = tr(
+    `${nom}, semaine du ${semaine} : ${affectes} affectés pour ${capacite} de capacité, ${taux}, ${etatTexte}.`,
+    `${nom}, week of ${semaine}: ${affectes} assigned for ${capacite} of capacity, ${taux}, ${etatTexte}.`,
+  );
   return (
     <td className={`mp-charge__cellule mp-charge__cellule--${c.etat}`}>
       <span className="mp-visuellement-cache">{description}</span>
@@ -50,7 +63,7 @@ function Cellule({ c, nom, langue }: { c: CelluleCharge; nom: string; langue: La
           {c.taux_occupation === null ? "—" : formaterPourcentage(c.taux_occupation, 0, langue)}
         </span>
         <span className="mp-charge__detail">
-          {`${formaterNombre(c.jours_affectes, 2, langue)} / ${formaterNombre(c.capacite, 2, langue)} ${en ? "d" : "j"}`}
+          {`${formaterNombre(c.jours_affectes, 2, langue)} / ${formaterNombre(c.capacite, 2, langue)} ${creerTraduire(langue)("j", "d")}`}
         </span>
         <span className="mp-charge__etat">{etat.court}</span>
       </span>
@@ -65,7 +78,7 @@ export default async function PagePlanDeCharge({
 }) {
   const { utilisateur } = await exigerPermission("charge.lire");
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const f = lireFiltresPlan(await searchParams);
   const lundi = lundiDe(aujourdhuiIso());
   const requete = requetePlan(f, lundi);
@@ -171,7 +184,7 @@ export default async function PagePlanDeCharge({
         {plan.ok ? (
           <p className="mp-charge__periode" aria-live="polite">
             {t(
-              `Du ${libelleDateCourte(plan.donnees.debut)} au ${libelleDateCourte(plan.donnees.fin)}`,
+              `Du ${libelleDateCourte(plan.donnees.debut, langue)} au ${libelleDateCourte(plan.donnees.fin, langue)}`,
               `${libelleDateCourte(plan.donnees.debut, langue)} to ${libelleDateCourte(plan.donnees.fin, langue)}`,
             )}
           </p>
@@ -256,14 +269,14 @@ export default async function PagePlanDeCharge({
                   <strong>{s.collaborateur_nom}</strong>
                   <span className="mp-texte-doux">
                     {t(
-                      `Semaine du ${libelleDateCourte(s.semaine)}`,
+                      `Semaine du ${libelleDateCourte(s.semaine, langue)}`,
                       `Week of ${libelleDateCourte(s.semaine, langue)}`,
                     )}
                   </span>
                 </span>
                 <BadgeStatut tonalite="danger">
                   {t(
-                    `${formaterJours(s.jours_affectes)} pour ${formaterJours(s.capacite)}`,
+                    `${formaterJours(s.jours_affectes, langue)} pour ${formaterJours(s.capacite, langue)}`,
                     `${formaterJours(s.jours_affectes, langue)} for ${formaterJours(s.capacite, langue)}`,
                   )}
                 </BadgeStatut>
@@ -278,35 +291,40 @@ export default async function PagePlanDeCharge({
 
 /** Légende : chaque état avec son icône, son texte et, quand on les connaît, son seuil de taux. */
 function Legende({ langue, seuils }: { langue: Langue; seuils: PlanDeCharge["seuils"] | null }) {
-  const en = langue === "en";
   const regle = (e: keyof typeof ETAT_CHARGE): string | null => {
     if (!seuils) return null;
     if (e === "surcharge") {
-      return en
-        ? `strictly above ${seuils.surcharge_pct} %, or days assigned with no capacity`
-        : `au-delà de ${seuils.surcharge_pct} % (strictement), ou jours affectés sur une capacité nulle`;
+      // Sans parenthèse intérieure : la règle est déjà affichée entre parenthèses.
+      return creerTraduire(langue)(
+        `strictement au-delà de ${seuils.surcharge_pct} %, ou jours affectés sur une capacité nulle`,
+        `strictly above ${seuils.surcharge_pct} %, or days assigned with no capacity`,
+      );
     }
     if (e === "sous_occupation") {
-      return en
-        ? `strictly below ${seuils.sous_occupation_pct} %`
-        : `sous ${seuils.sous_occupation_pct} % (strictement)`;
+      return creerTraduire(langue)(
+        `strictement sous ${seuils.sous_occupation_pct} %`,
+        `strictly below ${seuils.sous_occupation_pct} %`,
+      );
     }
     if (e === "indisponible") {
-      return en ? "no capacity, nothing assigned" : "aucune capacité, rien d'affecté";
+      // Le libellé de l'état dit déjà « (aucune capacité) » : la règle ne le répète pas.
+      return creerTraduire(langue)("rien d'affecté", "nothing assigned");
     }
-    return en
-      ? `${seuils.sous_occupation_pct} % to ${seuils.surcharge_pct} %`
-      : `de ${seuils.sous_occupation_pct} % à ${seuils.surcharge_pct} %`;
+    return creerTraduire(langue)(
+      `de ${seuils.sous_occupation_pct} % à ${seuils.surcharge_pct} %`,
+      `${seuils.sous_occupation_pct} % to ${seuils.surcharge_pct} %`,
+    );
   };
   return (
     <section className="mp-charge__aide" aria-labelledby="titre-legende-charge">
       <h2 id="titre-legende-charge" className="mp-charge__titre-legende">
-        {en ? "How to read the rate" : "Lire le taux d'occupation"}
+        {creerTraduire(langue)("Lire le taux d'occupation", "How to read the rate")}
       </h2>
       <p className="mp-texte-doux mp-texte-petit">
-        {en
-          ? "Rate = days assigned ÷ capacity of the week. Each cell shows the rate, the days and the status in words."
-          : "Taux = jours affectés ÷ capacité de la semaine. Chaque cellule indique le taux, les jours et l'état en toutes lettres."}
+        {creerTraduire(langue)(
+          "Taux = jours affectés ÷ capacité de la semaine. Chaque cellule indique le taux, les jours et l'état en toutes lettres.",
+          "Rate = days assigned ÷ capacity of the week. Each cell shows the rate, the days and the status in words.",
+        )}
       </p>
       <ul className="mp-charge__legende">
         {(Object.keys(ETAT_CHARGE) as (keyof typeof ETAT_CHARGE)[]).map((e) => {
@@ -326,28 +344,30 @@ function Legende({ langue, seuils }: { langue: Langue; seuils: PlanDeCharge["seu
 
 /** Grand écran : tableau collaborateurs × semaines, première colonne figée, défilement maîtrisé. */
 function GrillePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
-  const en = langue === "en";
   return (
     <div
       className="mp-charge mp-charge--grille"
       role="region"
-      aria-label={en ? "Workload, table" : "Plan de charge, tableau"}
+      aria-label={creerTraduire(langue)("Plan de charge, tableau", "Workload, table")}
       tabIndex={0}
     >
       <table className="mp-charge__table">
         <caption className="mp-visuellement-cache">
-          {en
-            ? `Workload from ${libelleDateCourte(plan.debut, langue)} to ${libelleDateCourte(plan.fin, langue)}: utilization rate, assigned days and capacity per week`
-            : `Plan de charge du ${libelleDateCourte(plan.debut)} au ${libelleDateCourte(plan.fin)} : taux d'occupation, jours affectés et capacité par semaine`}
+          {creerTraduire(langue)(
+            `Plan de charge du ${libelleDateCourte(plan.debut, langue)} au ${libelleDateCourte(plan.fin, langue)} : taux d'occupation, jours affectés et capacité par semaine`,
+            `Workload from ${libelleDateCourte(plan.debut, langue)} to ${libelleDateCourte(plan.fin, langue)}: utilization rate, assigned days and capacity per week`,
+          )}
         </caption>
         <thead>
           <tr>
             <th scope="col" className="mp-charge__nom">
-              {en ? "Team member" : "Collaborateur"}
+              {creerTraduire(langue)("Collaborateur", "Team member")}
             </th>
             {plan.semaines.map((s) => (
               <th key={s} scope="col">
-                <span className="mp-visuellement-cache">{en ? "Week of " : "Semaine du "}</span>
+                <span className="mp-visuellement-cache">
+                  {creerTraduire(langue)("Semaine du ", "Week of ")}
+                </span>
                 {libelleDateCourte(s, langue)}
               </th>
             ))}
@@ -383,11 +403,13 @@ function GrillePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
 
 /** Téléphone : une fiche par collaborateur, une ligne par semaine (aucun défilement horizontal). */
 function ListePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
-  const en = langue === "en";
   return (
     <ul
       className="mp-charge mp-charge--liste mp-liste-cartes"
-      aria-label={en ? "Workload, by team member" : "Plan de charge, par collaborateur"}
+      aria-label={creerTraduire(langue)(
+        "Plan de charge, par collaborateur",
+        "Workload, by team member",
+      )}
     >
       {plan.elements.map((l) => {
         const surcharges = l.cellules.filter((c) => c.etat === "surcharge").length;
@@ -407,9 +429,15 @@ function ListePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
                 </span>
                 {surcharges > 0 ? (
                   <BadgeStatut tonalite="danger">
-                    {en
-                      ? `${surcharges} week(s) overloaded`
-                      : `${surcharges} semaine(s) en surcharge`}
+                    {surcharges > 1
+                      ? creerTraduire(langue)(
+                          `${surcharges} semaines en surcharge`,
+                          `${surcharges} weeks overloaded`,
+                        )
+                      : creerTraduire(langue)(
+                          `${surcharges} semaine en surcharge`,
+                          `${surcharges} week overloaded`,
+                        )}
                   </BadgeStatut>
                 ) : null}
               </summary>
@@ -420,12 +448,13 @@ function ListePlan({ plan, langue }: { plan: PlanDeCharge; langue: Langue }) {
                     <li key={c.semaine} className="mp-liste-lignes__ligne">
                       <span className="mp-liste-lignes__texte">
                         <strong>
-                          {en
-                            ? `Week of ${libelleDateCourte(c.semaine, langue)}`
-                            : `Semaine du ${libelleDateCourte(c.semaine)}`}
+                          {creerTraduire(langue)(
+                            `Semaine du ${libelleDateCourte(c.semaine, langue)}`,
+                            `Week of ${libelleDateCourte(c.semaine, langue)}`,
+                          )}
                         </strong>
                         <span className="mp-texte-doux mp-charge__chiffres">
-                          {`${formaterJours(c.jours_affectes, langue)} ${en ? "of" : "sur"} ${formaterJours(c.capacite, langue)}${c.taux_occupation === null ? "" : ` · ${formaterPourcentage(c.taux_occupation, 0, langue)}`}`}
+                          {`${formaterJours(c.jours_affectes, langue)} ${creerTraduire(langue)("sur", "of")} ${formaterJours(c.capacite, langue)}${c.taux_occupation === null ? "" : ` · ${formaterPourcentage(c.taux_occupation, 0, langue)}`}`}
                         </span>
                       </span>
                       <BadgeStatut tonalite={etat.tonalite}>{etat.libelle}</BadgeStatut>

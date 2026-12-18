@@ -12,6 +12,7 @@ import {
   type Role,
   type StatutContenu,
   type TypeDocument,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { NomIcone } from "../components/ui/Icone";
@@ -75,22 +76,24 @@ export const STATUT_CONTENU: Record<
   },
 };
 
-/** Libellé et aide d'un statut de contenu dans la langue demandée. */
+/** Libellés anglais de `STATUT_CONTENU` (tonalité et icône ne changent pas avec la langue). */
+const STATUT_CONTENU_EN: Record<StatutContenu, { libelle: string; aide: string }> = {
+  brouillon_ia: {
+    libelle: "AI draft",
+    aide: "Generated content, to be reviewed by a consultant before anything is sent to the client.",
+  },
+  modifie: {
+    libelle: "Edited",
+    aide: "Reviewed and corrected, pending approval by an engagement lead.",
+  },
+  valide: { libelle: "Approved", aide: "Approved: final content." },
+};
+
+/** Libellé et aide d'un statut de contenu dans la langue demandée (es et ar : catalogue). */
 export function statutContenu(statut: StatutContenu, langue: Langue = "fr") {
   const base = STATUT_CONTENU[statut];
-  if (langue !== "en") return base;
-  const en: Record<StatutContenu, { libelle: string; aide: string }> = {
-    brouillon_ia: {
-      libelle: "AI draft",
-      aide: "Generated content, to be reviewed by a consultant before anything is sent to the client.",
-    },
-    modifie: {
-      libelle: "Edited",
-      aide: "Reviewed and corrected, pending approval by an engagement lead.",
-    },
-    valide: { libelle: "Approved", aide: "Approved: final content." },
-  };
-  return { ...base, ...en[statut] };
+  if (langue === "fr") return base;
+  return { ...base, ...traduireValeurs(langue, STATUT_CONTENU, STATUT_CONTENU_EN)[statut] };
 }
 
 // --- Droits ----------------------------------------------------------------------------------

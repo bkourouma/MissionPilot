@@ -64,7 +64,7 @@ export function PlafondIa({ parametres }: { parametres: ParametresIa }) {
         <Champ
           libelle={t("Plafond mensuel (dollars US)", "Monthly ceiling (US dollars)")}
           aide={t(
-            `Actuellement ${formaterMicroUsd(actuel)}. 0 bloque tout appel facturé. Une hausse demande de confirmer votre identité.`,
+            `Actuellement ${formaterMicroUsd(actuel, langue)}. 0 bloque tout appel facturé. Une hausse demande de confirmer votre identité.`,
             `Currently ${formaterMicroUsd(actuel, langue)}. 0 blocks any billed call. An increase requires confirming your identity.`,
           )}
           inputMode="decimal"

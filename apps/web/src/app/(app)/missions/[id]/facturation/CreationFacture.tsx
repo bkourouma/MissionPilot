@@ -88,7 +88,7 @@ export function CreationFacture({ missionId, devise, echeances, debours }: Creat
             name="echeances"
             libelle={`${e.libelle} — ${formaterMontantMineur(e.montant, e.devise, langue)}`}
             aide={t(
-              `Échéance prévue le ${formaterDate(e.date_prevue)}`,
+              `Échéance prévue le ${formaterDate(e.date_prevue, "UTC", langue)}`,
               `Due date planned on ${formaterDate(e.date_prevue, "UTC", langue)}`,
             )}
             checked={echeanceIds.includes(e.id)}

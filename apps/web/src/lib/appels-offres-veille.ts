@@ -88,7 +88,7 @@ export const VEILLE_STATUT_LIBELLES_EN: Record<VeilleStatut, string> = {
 };
 
 export const libelleStatutVeille = (s: VeilleStatut, langue: Langue = "fr") =>
-  (langue === "en" ? VEILLE_STATUT_LIBELLES_EN : VEILLE_STATUT_LIBELLES)[s];
+  creerTraduire(langue)(VEILLE_STATUT_LIBELLES[s], VEILLE_STATUT_LIBELLES_EN[s]);
 
 export function tonaliteStatutVeille(s: VeilleStatut): TonaliteStatut {
   if (s === "fiche_creee") return "succes";
@@ -134,7 +134,7 @@ export function texteErreursImport(
   return erreurs
     .slice(0, 10)
     .map((e) =>
-      langue === "en" ? `Line ${e.ligne}: ${e.message}` : `Ligne ${e.ligne} : ${e.message}`,
+      creerTraduire(langue)(`Ligne ${e.ligne} : ${e.message}`, `Line ${e.ligne}: ${e.message}`),
     );
 }
 
@@ -223,9 +223,10 @@ export function messageVeille(e: unknown, langue: Langue = "fr"): string {
   if (e instanceof ErreurApi) {
     if (e.code.startsWith("AO_VEILLE_") || e.code === "AO_REFERENCE_EXISTANTE") return e.message;
     if (e.statut === 404) {
-      return langue === "en"
-        ? "This monitoring result does not exist or no longer exists."
-        : "Ce résultat de veille n'existe pas ou plus.";
+      return creerTraduire(langue)(
+        "Ce résultat de veille n'existe pas ou plus.",
+        "This monitoring result does not exist or no longer exists.",
+      );
     }
     if (e.statut === 409) return e.message;
   }

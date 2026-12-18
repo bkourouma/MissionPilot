@@ -1,5 +1,6 @@
 "use client";
 
+import type { Langue } from "@missionpilot/shared";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { useLangue, useT } from "../../../components/i18n/FournisseurLangue";
@@ -18,6 +19,7 @@ import {
   type SaisieTache,
   type TacheCollaboration,
 } from "../../../lib/taches-collaboration";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface FormulaireTacheProps {
   initial: SaisieTache;
@@ -33,7 +35,7 @@ export interface FormulaireTacheProps {
 }
 
 /** Message d'une erreur métier : assigné inactif ou sans accès à l'élément lié. */
-function messageTache(e: unknown, langue: "fr" | "en" = "fr"): string | null {
+function messageTache(e: unknown, langue: Langue = "fr"): string | null {
   if (
     e instanceof ErreurApi &&
     e.code === "REQUETE_INVALIDE" &&
@@ -42,9 +44,10 @@ function messageTache(e: unknown, langue: "fr" | "en" = "fr"): string | null {
   )
     return e.message;
   if (e instanceof ErreurApi && e.statut === 404)
-    return langue === "en"
-      ? "The linked item is no longer accessible: remove it or choose another one."
-      : "L'élément lié n'est plus accessible : retirez-le ou choisissez-en un autre.";
+    return creerTraduire(langue)(
+      "L'élément lié n'est plus accessible : retirez-le ou choisissez-en un autre.",
+      "The linked item is no longer accessible: remove it or choose another one.",
+    );
   return null;
 }
 

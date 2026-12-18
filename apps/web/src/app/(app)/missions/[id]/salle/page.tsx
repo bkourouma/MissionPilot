@@ -128,7 +128,7 @@ export default async function PageSalleMission({ params }: { params: Promise<{ i
                 <ul className="mp-salle__meta">
                   <li>
                     {d.echeance
-                      ? `${t("Échéance", "Due date")} : ${formaterDate(d.echeance, "UTC", langue)}`
+                      ? `${t("Échéance", "Due date")}${t(" :", ":")} ${formaterDate(d.echeance, "UTC", langue)}`
                       : t("Pas d'échéance", "No due date")}
                     {echeanceDepassee(d, dateDuJour) ? t(" (dépassée)", " (overdue)") : ""}
                   </li>

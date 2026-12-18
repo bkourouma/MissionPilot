@@ -74,8 +74,10 @@ const ORIGINES_EN: Record<OrigineInitiativeType, string> = {
   cabinet: "Firm-specific",
 };
 export const libelleOrigine = (o: string, langue: Langue = "fr") =>
-  (langue === "en" ? ORIGINES_EN : ORIGINES)[o as OrigineInitiativeType] ??
-  (langue === "en" ? "Unknown origin" : "Origine inconnue");
+  creerTraduire(langue)(
+    ORIGINES[o as OrigineInitiativeType],
+    ORIGINES_EN[o as OrigineInitiativeType],
+  ) ?? creerTraduire(langue)("Origine inconnue", "Unknown origin");
 
 const NIVEAUX_EN: Record<SyntheseContexte["niveau"], string> = {
   secteur_taille_pays: "same sector, size and country",
@@ -96,15 +98,15 @@ export function libelleEfficacite(e: EfficaciteObservee, langue: Langue = "fr"):
   const r = e.retenue;
   if (!r) {
     const total = e.niveaux[e.niveaux.length - 1]?.observations ?? 0;
-    if (langue === "en") {
-      return `Insufficient sample (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} required)`;
-    }
-    return `Échantillon insuffisant (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} requises)`;
+    return creerTraduire(langue)(
+      `Échantillon insuffisant (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} requises)`,
+      `Insufficient sample (${total} observation${total > 1 ? "s" : ""}, ${e.seuil} required)`,
+    );
   }
-  if (langue === "en") {
-    return `${r.moyenne}/100 on average (${r.observations} observations, ${NIVEAUX_EN[r.niveau]})`;
-  }
-  return `${r.moyenne}/100 en moyenne (${r.observations} observations, ${NIVEAUX[r.niveau]})`;
+  return creerTraduire(langue)(
+    `${r.moyenne}/100 en moyenne (${r.observations} observations, ${NIVEAUX[r.niveau]})`,
+    `${r.moyenne}/100 on average (${r.observations} observations, ${NIVEAUX_EN[r.niveau]})`,
+  );
 }
 
 const NIVEAU_RISQUE_EN: Record<NiveauRisque, string> = {
@@ -117,11 +119,14 @@ export const libelleRisque = (
   r: { libelle: string; niveau: NiveauRisque },
   langue: Langue = "fr",
 ) =>
-  `${r.libelle} (${(langue === "en" ? NIVEAU_RISQUE_EN : NIVEAU_RISQUE_INITIATIVE_LIBELLES)[r.niveau] ?? r.niveau})`;
+  `${r.libelle} (${creerTraduire(langue)(NIVEAU_RISQUE_INITIATIVE_LIBELLES[r.niveau], NIVEAU_RISQUE_EN[r.niveau]) ?? r.niveau})`;
 
 /** Durée affichée : « 90 jours ». */
 export const libelleDuree = (jours: number, langue: Langue = "fr") =>
-  langue === "en" ? `${jours} day${jours > 1 ? "s" : ""}` : `${jours} jour${jours > 1 ? "s" : ""}`;
+  creerTraduire(langue)(
+    `${jours} jour${jours > 1 ? "s" : ""}`,
+    `${jours} day${jours > 1 ? "s" : ""}`,
+  );
 
 /* ----- Création d'une initiative du plan depuis la bibliothèque ----- */
 
@@ -368,7 +373,7 @@ export const optionsTaille = (langue: Langue = "fr") =>
       tpe: "TPE",
       pme: "PME",
       eti: "ETI",
-      grande_entreprise: langue === "en" ? "Large enterprise" : "Grande entreprise",
+      grande_entreprise: creerTraduire(langue)("Grande entreprise", "Large enterprise"),
     }[t],
   }));
 

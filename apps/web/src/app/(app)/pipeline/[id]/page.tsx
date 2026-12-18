@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function PageOpportunite({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const tr = await obtenirT();
+  const t = await obtenirT();
   const langue = await obtenirLangue();
   if (!estIdentifiant(id)) notFound();
   const { utilisateur } = await exigerPermission("pipeline.gerer");
@@ -53,11 +53,11 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
     return (
       <div className="mp-page">
         <EnteteDePage
-          titre={tr("Opportunité", "Opportunity")}
-          retour={{ href: "/pipeline", libelle: tr("Pipeline", "Pipeline") }}
+          titre={t("Opportunité", "Opportunity")}
+          retour={{ href: "/pipeline", libelle: t("Pipeline", "Pipeline") }}
         />
         <EtatErreur
-          titre={tr(
+          titre={t(
             "L'opportunité n'a pas pu être chargée.",
             "The opportunity could not be loaded.",
           )}
@@ -72,7 +72,7 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
   const statut = statutOpportunite(o.statut, langue);
   const nomType = (tid: string | null) =>
     tid
-      ? (types.find((t) => t.valeur === tid)?.libelle ?? tr("Type archivé", "Archived type"))
+      ? (types.find((x) => x.valeur === tid)?.libelle ?? t("Type archivé", "Archived type"))
       : "—";
   const listePropositions = propositions.ok ? propositions.donnees.elements : [];
 
@@ -80,14 +80,14 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
     <div className="mp-page">
       <EnteteDePage
         titre={o.intitule}
-        retour={{ href: "/pipeline", libelle: tr("Pipeline", "Pipeline") }}
+        retour={{ href: "/pipeline", libelle: t("Pipeline", "Pipeline") }}
         soustitre={o.client_raison_sociale}
         badges={
           <>
             <BadgeStatut tonalite={statut.tonalite}>{statut.libelle}</BadgeStatut>
             {ouverte ? (
               <BadgeStatut tonalite="neutre" sansIcone>
-                {`${tr("Étape : ", "Stage: ")}${libelleEtape(o.etape, langue)}`}
+                {`${t("Étape : ", "Stage: ")}${libelleEtape(o.etape, langue)}`}
               </BadgeStatut>
             ) : null}
           </>
@@ -96,49 +96,49 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
           ouverte ? (
             <Link href={`/pipeline/${o.id}/modifier`} className={classesBouton("secondaire")}>
               <Icone nom="crayon" />
-              <span>{tr("Modifier", "Edit")}</span>
+              <span>{t("Modifier", "Edit")}</span>
             </Link>
           ) : null
         }
       />
 
-      <Carte titre={tr("Caractéristiques", "Characteristics")}>
+      <Carte titre={t("Caractéristiques", "Characteristics")}>
         <dl className="mp-liste-def">
           <div>
-            <dt>{tr("Client", "Client")}</dt>
+            <dt>{t("Client", "Client")}</dt>
             <dd>
               <Link href={`/clients/${o.client_id}`}>{o.client_raison_sociale}</Link>
             </dd>
           </div>
           <div>
-            <dt>{tr("Type de mission envisagé", "Planned engagement type")}</dt>
+            <dt>{t("Type de mission envisagé", "Planned engagement type")}</dt>
             <dd>{nomType(o.type_mission_id)}</dd>
           </div>
           <div>
-            <dt>{tr("Montant estimé", "Estimated amount")}</dt>
+            <dt>{t("Montant estimé", "Estimated amount")}</dt>
             <dd>{formaterMontantMineur(o.montant_estime, o.devise, langue)}</dd>
           </div>
           <div>
-            <dt>{tr("Probabilité de gain", "Win probability")}</dt>
+            <dt>{t("Probabilité de gain", "Win probability")}</dt>
             <dd>{formaterProbabilite(o.probabilite, langue)}</dd>
           </div>
           <div>
-            <dt>{tr("Responsable", "Owner")}</dt>
+            <dt>{t("Responsable", "Owner")}</dt>
             <dd>{nomPersonne(o.responsable_id, personnes, langue)}</dd>
           </div>
           <div>
-            <dt>{tr("Clôture prévue", "Expected close date")}</dt>
+            <dt>{t("Clôture prévue", "Expected close date")}</dt>
             <dd>{formaterDate(o.date_cloture_prevue, "UTC", langue)}</dd>
           </div>
           {o.cloturee_le ? (
             <div>
-              <dt>{tr("Close le", "Closed on")}</dt>
+              <dt>{t("Close le", "Closed on")}</dt>
               <dd>{formaterDateHeure(o.cloturee_le, "Africa/Abidjan", langue)}</dd>
             </div>
           ) : null}
           {o.motif_perte ? (
             <div>
-              <dt>{tr("Motif de la perte", "Reason for the loss")}</dt>
+              <dt>{t("Motif de la perte", "Reason for the loss")}</dt>
               <dd className="mp-texte-preserve">{o.motif_perte}</dd>
             </div>
           ) : null}
@@ -155,11 +155,11 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
 
       <section aria-labelledby="titre-propositions" className="mp-pile">
         <h2 id="titre-propositions" className="mp-section__titre">
-          {tr("Propositions", "Proposals")}
+          {t("Propositions", "Proposals")}
         </h2>
         {!propositions.ok ? (
           <EtatErreur
-            titre={tr(
+            titre={t(
               "Les propositions n'ont pas pu être chargées.",
               "The proposals could not be loaded.",
             )}
@@ -168,7 +168,7 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
           />
         ) : listePropositions.length === 0 ? (
           <EtatVide
-            titre={tr(
+            titre={t(
               "Aucune proposition pour cette opportunité.",
               "No proposal for this opportunity.",
             )}
@@ -176,7 +176,7 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
           >
             {ouverte ? (
               <p>
-                {tr(
+                {t(
                   "Générez la proposition depuis un type du catalogue : découpage et jours par grade arrivent pré-remplis.",
                   "Generate the proposal from a catalog type: the work breakdown and days per grade come prefilled.",
                 )}
@@ -185,29 +185,29 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
           </EtatVide>
         ) : (
           <Tableau
-            legende={tr("Versions de la proposition", "Proposal versions")}
+            legende={t("Versions de la proposition", "Proposal versions")}
             lignes={listePropositions}
             cleLigne={(p) => p.id}
             colonnes={[
               {
                 cle: "numero",
-                entete: tr("Version", "Version"),
+                entete: t("Version", "Version"),
                 rendu: (p) => (
                   <Link href={`/pipeline/propositions/${p.id}`} className="mp-lien-ligne">
-                    {`${tr("Version", "Version")} ${p.numero}`}
+                    {`${t("Version", "Version")} ${p.numero}`}
                   </Link>
                 ),
               },
-              { cle: "intitule", entete: tr("Intitulé", "Title") },
-              { cle: "type", entete: tr("Type", "Type"), rendu: (p) => nomType(p.type_mission_id) },
+              { cle: "intitule", entete: t("Intitulé", "Title") },
+              { cle: "type", entete: t("Type", "Type"), rendu: (p) => nomType(p.type_mission_id) },
               {
                 cle: "devise",
-                entete: tr("Devise", "Currency"),
+                entete: t("Devise", "Currency"),
                 rendu: (p) => libelleDevise(p.devise),
               },
               {
                 cle: "statut",
-                entete: tr("Statut", "Status"),
+                entete: t("Statut", "Status"),
                 rendu: (p) => (
                   <BadgeStatut tonalite={statutProposition(p.statut, langue).tonalite}>
                     {statutProposition(p.statut, langue).libelle}
@@ -216,7 +216,7 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
               },
               {
                 cle: "cree",
-                entete: tr("Créée le", "Created on"),
+                entete: t("Créée le", "Created on"),
                 rendu: (p) => formaterDateHeure(p.cree_le, "Africa/Abidjan", langue),
               },
             ]}
@@ -234,7 +234,7 @@ export default async function PageOpportunite({ params }: { params: Promise<{ id
         entiteType="opportunite"
         entiteId={o.id}
         utilisateur={utilisateur}
-        nomElement={tr(`l'opportunité ${o.intitule}`, `the opportunity ${o.intitule}`)}
+        nomElement={t(`l'opportunité ${o.intitule}`, `the opportunity ${o.intitule}`)}
       />
     </div>
   );

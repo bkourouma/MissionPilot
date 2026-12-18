@@ -6,7 +6,7 @@
  *
  * La lecture de la réponse (`lireReponseTeleversement`) est pure et testée.
  */
-import { CHAMP_FICHIER } from "@missionpilot/shared";
+import { CHAMP_FICHIER, creerTraduire } from "@missionpilot/shared";
 import {
   ErreurApi,
   erreurDepuisReponse,
@@ -88,7 +88,7 @@ export function televerser<T>(
       rejeter(
         new ErreurApi(
           "ANNULE",
-          langueNavigateur() === "en" ? "Upload cancelled." : "Envoi annulé.",
+          creerTraduire(langueNavigateur())("Envoi annulé.", "Upload cancelled."),
           0,
         ),
       );

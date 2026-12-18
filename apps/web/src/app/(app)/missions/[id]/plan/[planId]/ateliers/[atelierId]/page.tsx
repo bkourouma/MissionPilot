@@ -117,7 +117,7 @@ export default async function PageAtelier({
         <div className="mp-pile">
           {a.consigne ? <p className="mp-coupure">{a.consigne}</p> : null}
           <p className="mp-texte-doux">
-            {`${t("Méthodes", "Methods")} : ${a.methodes.map((m) => libelleMethode(m, langue)).join(", ")}.${
+            {`${t("Méthodes", "Methods")}${t(" :", ":")} ${a.methodes.map((m) => libelleMethode(m, langue)).join(", ")}.${
               a.methodes.includes("vote")
                 ? t(
                     ` Vote : ${a.budget_points} points par personne${a.plafond_par_option === null ? "" : `, ${a.plafond_par_option} au plus par option`}.`,

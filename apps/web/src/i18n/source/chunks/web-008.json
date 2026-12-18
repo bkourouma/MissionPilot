@@ -1,0 +1,2365 @@
+{
+  "morceau": 8,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Calcul…",
+      "en": "Computing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/plan-vivant/FormulaireReprevision.tsx",
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/PointMort.tsx"
+      ]
+    },
+    {
+      "fr": "Clôture impossible",
+      "en": "Could not close",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Clôturer cette revue ? Une revue clôturée ne se rouvre pas.",
+      "en": "Close this review? A closed review cannot be reopened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Clôturer la revue",
+      "en": "Close the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Compte rendu",
+      "en": "Minutes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Créer une action",
+      "en": "Create an action",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Date de la revue",
+      "en": "Review date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Dossier et présentation",
+      "en": "File and presentation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Décisions ({0})",
+      "en": "Decisions ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Décisions de la revue",
+      "en": "Review decisions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Généré à chaque demande depuis les données de la mission (document : PDF ou Word ; présentation : PowerPoint).",
+      "en": "Generated on each request from the engagement's data (document: PDF or Word; presentation: PowerPoint).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "La revue n'a pas pu être chargée.",
+      "en": "The review could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/echantillons/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le dossier examiné est figé : les mesures saisies après la tenue n'y changent rien.",
+      "en": "The file reviewed is frozen: measurements entered after the review changes nothing in it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Ordre du jour",
+      "en": "Agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Ordre du jour de la revue",
+      "en": "Review agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Ordre du jour proposé par le moteur.",
+      "en": "Agenda proposed by the engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Oui, annuler la revue",
+      "en": "Yes, cancel the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Oui, clôturer la revue",
+      "en": "Yes, close the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Oui, régénérer",
+      "en": "Yes, regenerate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Point",
+      "en": "Item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Proposer l'ordre du jour",
+      "en": "Propose the agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Revenir aux revues",
+      "en": "Back to the reviews",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Revue",
+      "en": "Review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx",
+        "apps/web/src/lib/kpi-pilotage-libelles.ts"
+      ]
+    },
+    {
+      "fr": "Revue annulée.",
+      "en": "Review cancelled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Revue clôturée.",
+      "en": "Review closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Revue de performance",
+      "en": "Performance review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Régénérer l'ordre du jour",
+      "en": "Regenerate the agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Régénérer l'ordre du jour ? La liste actuelle sera remplacée.",
+      "en": "Regenerate the agenda? The current list will be replaced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Suivi",
+      "en": "Follow-up",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Suivi en cours",
+      "en": "Follow-up in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Tant que la revue n'est pas tenue, le dossier est un brouillon.",
+      "en": "Until the review is held, the file is a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Tenir la revue fige le dossier tel qu'il est aujourd'hui, l'ordre du jour et le compte rendu, puis ouvre l'enregistrement des décisions. L'ordre du jour doit être établi. Le dossier reste un brouillon confidentiel : il n'est jamais marqué « validé ».",
+      "en": "Holding the review freezes the file as it is today, the agenda and the minutes, then opens the recording of decisions. The agenda must be established. The file remains a confidential draft: it is never marked \"approved\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Tenir ou annuler la revue",
+      "en": "Hold or cancel the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "actions",
+      "en": "actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "durée prévue : {0} minutes.",
+      "en": "planned duration: {0} minutes.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "décisions",
+      "en": "decisions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "{0} décision(s) ou action(s) restent ouvertes : terminez-les, ou abandonnez-les avec un motif, avant de clôturer.",
+      "en": "{0} decision(s) or action(s) remain open: complete them, or abandon them with a reason, before closing.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des revues de performance…",
+      "en": "Loading the performance reviews…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/loading.tsx"]
+    },
+    {
+      "fr": "Arrêté des KPI",
+      "en": "KPI cut-off",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Aucune revue de performance.",
+      "en": "No performance review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Le directeur ou le chef de mission planifie les revues.",
+      "en": "The engagement director or manager schedules the reviews.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Le dossier et la présentation d'une revue sont générés par CabinetPilot à partir des mesures, des alertes et des actions ; les décisions prises sont suivies jusqu'à leur exécution.",
+      "en": "The file and presentation of a review are generated by CabinetPilot from the measurements, alerts and actions; the decisions taken are followed until they are executed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Les revues n'ont pas pu être chargées.",
+      "en": "The reviews could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Planifier une revue",
+      "en": "Schedule a review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Planifiez la première revue ci-dessous.",
+      "en": "Schedule the first review below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Revues de performance de la mission",
+      "en": "The engagement's performance reviews",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/kpi/revues/page.tsx"]
+    },
+    {
+      "fr": "Affectations",
+      "en": "Assignments",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Bilan",
+      "en": "Review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Clôture",
+      "en": "Close-out",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Fiche",
+      "en": "Overview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "La mission n'a pas pu être chargée.",
+      "en": "The engagement could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Notation",
+      "en": "Rating",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/parametres/notation/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "Plan stratégique",
+      "en": "Strategic plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx"
+      ]
+    },
+    {
+      "fr": "Planning",
+      "en": "Schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Preuves",
+      "en": "Evidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Qualité",
+      "en": "Quality",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/qualite/[id]/page.tsx",
+        "apps/web/src/app/(app)/qualite/acceptation/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx",
+        "apps/web/src/components/kpi/QualiteDonneesKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Questionnaires",
+      "en": "Questionnaires",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/generation-ia/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/nouveau/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rapports",
+      "en": "Reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Redressement",
+      "en": "Turnaround",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx"
+      ]
+    },
+    {
+      "fr": "Salle de mission",
+      "en": "Engagement room",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/salle/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sections de la mission",
+      "en": "Engagement sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/layout.tsx"]
+    },
+    {
+      "fr": "Chargement de la mission…",
+      "en": "Loading the engagement…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Modifier la fiche",
+      "en": "Edit the engagement sheet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier la mission",
+      "en": "Edit the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Aucun commentaire n'a encore été généré pour cette version.",
+      "en": "No comment has been generated for this version yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx"]
+    },
+    {
+      "fr": "Brouillon de l'IA : il commente les chiffres du moteur sans en calculer aucun. Il n'est ni transmis au client ni repris dans un rapport tant qu'un consultant ne l'a pas validé.",
+      "en": "AI draft: it comments on the engine's figures without computing any. It is neither sent to the client nor included in a report until a consultant has approved it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx"]
+    },
+    {
+      "fr": "Brouillon généré : à relire et valider avant tout usage.",
+      "en": "Draft generated: review and approve it before any use.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx",
+        "apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx",
+        "apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Commentaire de l'IA (brouillon)",
+      "en": "AI comment (draft)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx",
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"
+      ]
+    },
+    {
+      "fr": "Commentaire non généré",
+      "en": "Comment not generated",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx"]
+    },
+    {
+      "fr": "Génération du brouillon en cours.",
+      "en": "Generating the draft.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx",
+        "apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx",
+        "apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Générer un brouillon de commentaire",
+      "en": "Generate a draft comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx"]
+    },
+    {
+      "fr": "Générer un nouveau brouillon",
+      "en": "Generate a new draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/CommentaireIa.tsx",
+        "apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx",
+        "apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Capacité du client (somme des efforts, 1 à 100)",
+      "en": "Client capacity (sum of efforts, 1 to 100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/EnregistrerPlan.tsx"]
+    },
+    {
+      "fr": "Enregistrer le plan d'action",
+      "en": "Save the action plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/EnregistrerPlan.tsx"]
+    },
+    {
+      "fr": "Plan d'action enregistré : la priorisation du moteur est figée pour cette version.",
+      "en": "Action plan saved: the engine's prioritization is locked for this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/EnregistrerPlan.tsx"]
+    },
+    {
+      "fr": "Plan non enregistré",
+      "en": "Plan not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/EnregistrerPlan.tsx"]
+    },
+    {
+      "fr": "(seuil du cabinet :",
+      "en": "(firm threshold:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "1 (recommandée)",
+      "en": "1 (recommended)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Analyse de la notation",
+      "en": "Rating analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Analyse de la version {0} : fiabilité de la note, écarts de perception, explication de la note et plan d'action.",
+      "en": "Analysis of version {0}: score reliability, perception gaps, score explanation and action plan.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Aucun écart de perception significatif entre répondants (ou questionnaire collectif).",
+      "en": "No significant perception gap between respondents (or collective questionnaire).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Aucune notation pour cette mission.",
+      "en": "No rating for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Aucune version calculée.",
+      "en": "No version computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Chemin le plus court vers la classe {0}",
+      "en": "Shortest path to class {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Classe A atteinte : aucune simulation proposée.",
+      "en": "Class A reached: no simulation offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Combinaisons minimales d'améliorations",
+      "en": "Minimal combinations of improvements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Combinaisons minimales vers la classe {0} (la première est la plus économe en paliers)",
+      "en": "Minimal combinations toward class {0} (the first uses the fewest steps)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Constats de perception",
+      "en": "Perception findings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Constats indisponibles.",
+      "en": "Findings unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Contribution",
+      "en": "Contribution",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/kpi/ContributionsArbre.tsx"
+      ]
+    },
+    {
+      "fr": "Contribution de chaque dimension à la note",
+      "en": "Contribution of each dimension to the score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Couverture des items : {0} (poids {1} %)",
+      "en": "Item coverage: {0} (weight {1}%)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Dimension",
+      "en": "Dimension",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/preuves/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/notation/FormulaireAjustement.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx",
+        "apps/web/src/components/notation/PonderationsGrille.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/preuves/AffichagePreuves.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx"
+      ]
+    },
+    {
+      "fr": "Effort",
+      "en": "Effort",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/lib/plan-ateliers-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Explication de la note",
+      "en": "Score explanation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Gain sur la note",
+      "en": "Gain on the score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Impact observé",
+      "en": "Observed impact",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Indice de confiance",
+      "en": "Confidence index",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/app/(app)/parametres/notation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Indice indisponible.",
+      "en": "Index unavailable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Initiative",
+      "en": "Initiative",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/plan/FeuilleDeRoute.tsx",
+        "apps/web/src/components/plan/RoiInitiatives.tsx"
+      ]
+    },
+    {
+      "fr": "Initiatives priorisées",
+      "en": "Prioritized initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "La bibliothèque d'initiatives du cabinet est vide : ajoutez des initiatives types et leurs impacts observés.",
+      "en": "The firm's initiative library is empty: add standard initiatives and their observed impacts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "La notation n'a pas pu être chargée.",
+      "en": "The rating could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/notation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Lancez d'abord un calcul depuis l'onglet Notation.",
+      "en": "First run a computation from the Rating tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Liste complète des combinaisons de cette taille (dans la limite demandée).",
+      "en": "Complete list of combinations of this size (within the requested limit).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Liste partielle.",
+      "en": "Partial list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Option",
+      "en": "Option",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Oui",
+      "en": "Yes",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/dossier/FormulaireFacteur.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/methodes/ChampsContexte.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx",
+        "apps/web/src/components/portail/questionnaires/ChampQuestion.tsx",
+        "apps/web/src/components/questionnaires/ApercuQuestionnaire.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx",
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx",
+        "apps/web/src/lib/methodes-apercu.ts",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
+    },
+    {
+      "fr": "Paliers",
+      "en": "Steps",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Plan d'action priorisé",
+      "en": "Prioritized action plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Points",
+      "en": "Points",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Pratiques (contribution)",
+      "en": "Practices (contribution)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Pratiques à relever",
+      "en": "Practices to raise",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Priorité",
+      "en": "Priority",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"
+      ]
+    },
+    {
+      "fr": "Priorité = besoin de la note × impact observé dans des contextes semblables ÷ effort ; capacité du client : {0} (utilisée : {1}).",
+      "en": "Priority = score need × impact observed in similar contexts ÷ effort; client capacity: {0} (used: {1}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Projection indicative calculée par le moteur ; elle ne crée aucune note.",
+      "en": "Indicative projection computed by the engine; it creates no score.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Question",
+      "en": "Question",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/notation/EcartsRepondants.tsx"
+      ]
+    },
+    {
+      "fr": "Recherche interrompue",
+      "en": "Search interrupted",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Retenue",
+      "en": "Selected",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Retour à la notation",
+      "en": "Back to the rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Revenir à la notation",
+      "en": "Back to the rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Répondants : {0} pour une cible de {1} (poids {2} %)",
+      "en": "Respondents: {0} for a target of {1} (weight {2}%)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Score",
+      "en": "Score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/qualite/FroideResultat.tsx"
+      ]
+    },
+    {
+      "fr": "Score projeté",
+      "en": "Projected score",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Simuler une autre classe :",
+      "en": "Simulate another class:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Solidité des preuves : {0}, {1} dimension(s) étayée(s) sur {2} (poids {3} %)",
+      "en": "Evidence strength: {0}, {1} dimension(s) supported out of {2} (weight {3}%)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "classe",
+      "en": "class",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "dont ajustement",
+      "en": "of which adjustment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "pour lancer un calcul.",
+      "en": "to run a computation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "pt",
+      "en": "pt",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx"
+      ]
+    },
+    {
+      "fr": "somme des contributions",
+      "en": "sum of contributions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/analyse/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la notation…",
+      "en": "Loading the rating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/loading.tsx"]
+    },
+    {
+      "fr": "Ajustements motivés",
+      "en": "Reasoned adjustments",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Aucune notation calculée pour cette mission.",
+      "en": "No rating computed for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Aucune réponse soumise à noter.",
+      "en": "No submitted answer to rate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Barres par famille",
+      "en": "Bars by family",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Cette version de la notation n'a pas pu être chargée.",
+      "en": "This version of the rating could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Comparaison avec la notation précédente",
+      "en": "Comparison with the previous rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Comparaison indisponible : le rapport n'a pas pu être chargé.",
+      "en": "Comparison unavailable: the report could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Confiance, explication et plan d'action",
+      "en": "Confidence, explanation and action plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Envoyez le questionnaire de notation au client et attendez qu'au moins un répondant soumette ses réponses : le calcul porte uniquement sur des réponses soumises.",
+      "en": "Send the rating questionnaire to the client and wait for at least one respondent to submit answers: the computation only covers submitted answers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Forces et faiblesses",
+      "en": "Strengths and weaknesses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Historique immuable : un ajustement ne se modifie ni ne se supprime. Il n'est pas reporté sur une version calculée ensuite.",
+      "en": "Immutable history: an adjustment can be neither edited nor deleted. It is not carried over to a version computed afterwards.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Indice de confiance, constats de perception, contribution de chaque pratique, simulateur de passage de classe et plan d'action priorisé :",
+      "en": "Confidence index, perception findings, contribution of each practice, class-change simulator and prioritized action plan:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "La version demandée n'existe pas : la plus récente est affichée.",
+      "en": "The requested version does not exist: the most recent one is shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Lancer la notation",
+      "en": "Start the rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Lancez un premier calcul ci-dessus : il apparaîtra ici en brouillon.",
+      "en": "Run a first computation above: it will appear here as a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Le consultant ou le chef de mission n'a pas encore lancé de calcul. Vous pourrez relire et publier la notation une fois qu'elle sera soumise en revue.",
+      "en": "The consultant or the engagement manager has not run a computation yet. You will be able to review and publish the rating once it is submitted for review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Le score est calculé par le moteur de CabinetPilot à partir des réponses soumises par le client et de la grille choisie ; il peut être ajusté avec un motif, puis doit être relu et publié par un expert métier avant toute diffusion.",
+      "en": "The score is computed by the CabinetPilot engine from the answers submitted by the client and the chosen framework; it can be adjusted with a reason, then must be reviewed and published by a business expert before any distribution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Les graphiques n'ont pas pu être chargés.",
+      "en": "The charts could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Les grilles du cabinet n'ont pas pu être chargées ({0}) : seule la grille générique est proposée.",
+      "en": "The firm's frameworks could not be loaded ({0}): only the generic framework is offered.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Les questionnaires de la mission n'ont pas pu être chargés.",
+      "en": "The engagement questionnaires could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Notation de la mission",
+      "en": "Engagement rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Nouveau calcul",
+      "en": "New computation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les questionnaires de la mission",
+      "en": "Open the engagement questionnaires",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Point fort : score de 65 et plus ; point faible : score sous 50. Les dimensions non notables n'apparaissent dans aucune liste.",
+      "en": "Strength: score of 65 and above; weakness: score below 50. Dimensions not rated appear in neither list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Radar de maturité",
+      "en": "Maturity radar",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Rapport de notation",
+      "en": "Rating report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Revue et publication",
+      "en": "Review and publication",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Résultat de la version {0}",
+      "en": "Result of version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Scores par dimension",
+      "en": "Scores by dimension",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Version introuvable",
+      "en": "Version not found",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/notation/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"
+      ]
+    },
+    {
+      "fr": "Versions successives",
+      "en": "Successive versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "ouvrir l'analyse de la version {0}",
+      "en": "open the analysis of version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Écarts entre répondants",
+      "en": "Differences between respondents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/notation/page.tsx"]
+    },
+    {
+      "fr": "Axes analytiques",
+      "en": "Analytical dimensions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Clôturée le",
+      "en": "Closed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Dates",
+      "en": "Dates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Documents",
+      "en": "Documents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/due-diligence/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx",
+        "apps/web/src/lib/due-diligence.ts"
+      ]
+    },
+    {
+      "fr": "Dupliquée de",
+      "en": "Duplicated from",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Fiche mission",
+      "en": "Engagement overview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les documents de la mission (versions, validation) sont dans l'onglet ",
+      "en": "The engagement's documents (versions, approval) are in the ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Lettre de mission signée le",
+      "en": "Engagement letter signed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mission d'origine",
+      "en": "Original engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mission sans modèle",
+      "en": "Engagement without template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Non planifiée",
+      "en": "Not scheduled",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Proposition acceptée",
+      "en": "Accepted proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Taux de change figé",
+      "en": "Locked exchange rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Type archivé ou non visible",
+      "en": "Archived or non-visible type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "la mission {0}",
+      "en": "engagement {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Échanges sur la mission",
+      "en": "Engagement discussion",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chargement de l'atelier…",
+      "en": "Loading the workshop…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/loading.tsx"
+      ]
+    },
+    {
+      "fr": "Agrégats masqués",
+      "en": "Aggregates hidden",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Atelier",
+      "en": "Workshop",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun participant invité.",
+      "en": "No participant invited.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Clos le",
+      "en": "Closed on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Contribution indisponible",
+      "en": "Contribution unavailable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dirigeant du client",
+      "en": "Client executive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/lib/signatures.ts"
+      ]
+    },
+    {
+      "fr": "L'atelier n'a pas pu être chargé.",
+      "en": "The workshop could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ma contribution",
+      "en": "My contribution",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Membre du cabinet",
+      "en": "Firm member",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier le brouillon",
+      "en": "Edit the draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Options",
+      "en": "Options",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Options de l'atelier",
+      "en": "Workshop options",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ouvert le",
+      "en": "Opened on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx",
+        "apps/web/src/app/(app)/redressement/page.tsx"
+      ]
+    },
+    {
+      "fr": "Participants",
+      "en": "Participants",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Participants invités",
+      "en": "Invited participants",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pour préserver l'anonymat, aucun résultat n'est affiché sous ce seuil.",
+      "en": "To preserve anonymity, no result is shown below this threshold.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pour préserver l'indépendance des avis, les résultats ne sont calculés et affichés qu'à la clôture de l'atelier. Seul le taux de participation est visible d'ici là.",
+      "en": "To preserve the independence of opinions, results are only computed and shown when the workshop is closed. Until then, only the participation rate is visible.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Résultats après la clôture",
+      "en": "Results after closing",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Synthèse indisponible",
+      "en": "Summary unavailable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Tous les ateliers",
+      "en": "All workshops",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/[atelierId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement des ateliers…",
+      "en": "Loading workshops…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/loading.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/loading.tsx"
+      ]
+    },
+    {
+      "fr": "Ateliers",
+      "en": "Workshops",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/page.tsx"
+      ]
+    },
+    {
+      "fr": "Ateliers du plan",
+      "en": "Plan workshops",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Aucun atelier pour ce plan.",
+      "en": "No workshop for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Les ateliers n'ont pas pu être chargés.",
+      "en": "Workshops could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Nouvel atelier",
+      "en": "New workshop",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx",
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Seuls les 30 ateliers les plus récents sont affichés.",
+      "en": "Only the 30 most recent workshops are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "Un atelier réunit les membres du cabinet et les dirigeants du client pour voter, classer ou placer des options dans une matrice.",
+      "en": "A workshop brings together firm members and client executives to vote, rank or place options in a matrix.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "clos le",
+      "en": "closed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "créé le",
+      "en": "created on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx"]
+    },
+    {
+      "fr": "ouvert le",
+      "en": "opened on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/ateliers/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/layout.tsx",
+        "apps/web/src/app/(app)/qualite/page.tsx",
+        "apps/web/src/app/portail/(espace)/ateliers/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement de la bancabilité…",
+      "en": "Loading bankability…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/loading.tsx"]
+    },
+    {
+      "fr": "Appréciation indicative",
+      "en": "Indicative assessment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Bancabilité du plan",
+      "en": "Plan bankability",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Dossier bancaire",
+      "en": "Bank file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "La bancabilité n'a pas pu être chargée.",
+      "en": "Bankability could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "La bancabilité se calcule uniquement sur une version validée du modèle financier, sans aucune nouvelle hypothèse.",
+      "en": "Bankability is only computed on an approved version of the financial model, without any new assumption.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Le dossier bancaire part vers une banque : il est généré par un responsable habilité à valider le plan (associé ou chef de mission). Votre rôle permet de consulter l'analyse ci-dessus.",
+      "en": "The bank file goes to a bank: it is generated by a lead authorized to approve the plan (partner or engagement manager). Your role lets you view the analysis above.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Modèle financier à valider",
+      "en": "Financial model to approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir le modèle financier",
+      "en": "Open the financial model",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"
+      ]
+    },
+    {
+      "fr": "Plan de financement",
+      "en": "Financing plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/financement/page.tsx"
+      ]
+    },
+    {
+      "fr": "Plan de financement par exercice",
+      "en": "Financing plan by fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Ratio",
+      "en": "Ratio",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Ratios bancaires",
+      "en": "Banking ratios",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Ratios bancaires par exercice",
+      "en": "Banking ratios by fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Ratios hors seuil",
+      "en": "Ratios out of threshold",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Rubrique",
+      "en": "Line item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Tous les ratios calculables respectent les seuils indicatifs.",
+      "en": "All computable ratios meet the indicative thresholds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "exercice(s)",
+      "en": "fiscal year(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "pour faire valider une version par un responsable de la mission.",
+      "en": "to have a version approved by an engagement lead.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "« Sans objet » : pas de dette ; « Hors seuil » sans valeur : capitaux propres, EBE ou capacité d'autofinancement nuls ou négatifs. Une valeur n'est jamais remplacée par zéro.",
+      "en": "“Not applicable”: no debt; “Out of threshold” with no value: equity, EBITDA or cash flow from operations is zero or negative. A value is never replaced by zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bancabilite/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la bibliothèque d'initiatives…",
+      "en": "Loading the initiative library…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/loading.tsx"]
+    },
+    {
+      "fr": "Aucune initiative type n'est disponible. Un expert métier ou un associé les rédige dans la bibliothèque du cabinet.",
+      "en": "No standard initiatives are available. A subject-matter expert or a partner writes them in the firm's library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Bibliothèque d'initiatives du plan",
+      "en": "Plan initiative library",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Bibliothèque vide.",
+      "en": "Empty library.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Efficacité observée pour le contexte du client : {0}.",
+      "en": "Effectiveness observed for the client's context: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Initiatives types",
+      "en": "Standard initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Initiatives types du cabinet",
+      "en": "Firm standard initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "La bibliothèque d'initiatives n'a pas pu être chargée.",
+      "en": "The initiative library could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Le client n'a ni secteur, ni taille, ni pays renseignés : l'efficacité est celle de tous contextes.",
+      "en": "The client has no sector, size or country set: effectiveness is that of all contexts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Pages de la bibliothèque",
+      "en": "Library pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Risques de « {0} »",
+      "en": "Risks of “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Une moyenne n'est affichée qu'à partir d'un échantillon suffisant.",
+      "en": "An average is shown only from a sufficient sample.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/bibliotheque/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la cascade du plan…",
+      "en": "Loading the plan cascade…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/loading.tsx"]
+    },
+    {
+      "fr": "Ajouter un projet",
+      "en": "Add a project",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Aucun nœud : la cascade est vide.",
+      "en": "No nodes: the cascade is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Aucun écart : chaque nœud a un porteur et la cascade est complète.",
+      "en": "No gaps: every node has an owner and the cascade is complete.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Cascade de la vision aux jalons et aux KPI",
+      "en": "Cascade from the vision to milestones and KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Cascade du plan",
+      "en": "Plan cascade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Couverture de la cascade",
+      "en": "Cascade coverage",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Graphe stratégique",
+      "en": "Strategic graph",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "La cascade du plan n'a pas pu être chargée.",
+      "en": "The plan cascade could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Modifier le jalon",
+      "en": "Edit the milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Modifier le projet",
+      "en": "Edit the project",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Plan sans contenu.",
+      "en": "Plan without content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Porteur",
+      "en": "Owner",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/plan/FormulairePorteur.tsx"
+      ]
+    },
+    {
+      "fr": "Rédigez la vision, les axes et les objectifs dans l'onglet « Contenus ».",
+      "en": "Write the vision, axes and objectives in the “Content” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Sans titre",
+      "en": "Untitled",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Écarts de « {0} »",
+      "en": "Gaps of “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Écarts signalés",
+      "en": "Reported gaps",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/cascade/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la feuille de route…",
+      "en": "Loading the roadmap…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/loading.tsx"
+      ]
+    },
+    {
+      "fr": "Ajoutez des initiatives (avec leur échéance) dans l'onglet « Contenus » ; indiquez pour chacune les initiatives dont elle dépend.",
+      "en": "Add initiatives (with their due date) in the “Content” tab; for each, indicate the initiatives it depends on.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "Aucune initiative active.",
+      "en": "No active initiatives.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "Feuille de route",
+      "en": "Roadmap",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"
+      ]
+    },
+    {
+      "fr": "Feuille de route du plan",
+      "en": "Plan roadmap",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "La feuille de route n'a pas pu être calculée.",
+      "en": "The roadmap could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "Pas de la feuille de route",
+      "en": "Roadmap granularity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "Une initiative ne commence qu'au lendemain de la fin de celles dont elle dépend. Les initiatives à lancer ou suspendues sont recalées automatiquement ; celles en cours ou terminées gardent leurs dates et le conflit est signalé. Le chemin critique est la chaîne d'initiatives qui fixe la fin du plan.",
+      "en": "An initiative only starts the day after those it depends on end. Initiatives to launch or on hold are rescheduled automatically; those in progress or completed keep their dates and the conflict is flagged. The critical path is the chain of initiatives that sets the end of the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/feuille-de-route/page.tsx"]
+    },
+    {
+      "fr": "Chargement des KPI du plan…",
+      "en": "Loading the plan KPIs…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/loading.tsx"]
+    },
+    {
+      "fr": " Créer un KPI est réservé aux responsables de la mission qui gèrent les KPI.",
+      "en": " Creating a KPI is restricted to engagement leads who manage KPIs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Ajoutez des objectifs (onglet « Contenus ») : chacun pourra porter un ou plusieurs KPI suivis dans le module de pilotage.",
+      "en": "Add objectives (“Content” tab): each can carry one or more KPIs tracked in the performance module.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Aucun KPI pour cet objectif.",
+      "en": "No KPIs for this objective.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Aucun objectif dans ce plan.",
+      "en": "No objectives in this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Chaque KPI est créé dans le module de pilotage de la mission, où se suivent ses mesures, ses cibles et ses alertes. Les statuts et taux d'atteinte sont calculés par le moteur KPI.",
+      "en": "Each KPI is created in the engagement's performance module, where its measures, targets and alerts are tracked. Statuses and attainment rates are computed by the KPI engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Indicateur",
+      "en": "Indicator",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx",
+        "apps/web/src/app/portail/(espace)/kpi/[id]/page.tsx",
+        "apps/web/src/components/plan/ComparaisonModeles.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/ResultatModele.tsx",
+        "apps/web/src/components/redressement/ClotureEvolutions.tsx",
+        "apps/web/src/components/redressement/TableauIndicateurs.tsx"
+      ]
+    },
+    {
+      "fr": "KPI du plan",
+      "en": "Plan KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "KPI issus de l'objectif {0}",
+      "en": "KPIs from objective {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "KPI issus des objectifs",
+      "en": "KPIs from objectives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Les KPI du plan n'ont pas pu être chargés.",
+      "en": "The plan KPIs could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Objectif retiré du plan",
+      "en": "Objective removed from the plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas de consulter les KPI.",
+      "en": "Your role does not allow viewing KPIs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/kpi/page.tsx"]
+    },
+    {
+      "fr": "Aucun contenu",
+      "en": "No content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Bancabilité",
+      "en": "Bankability",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Bibliothèque",
+      "en": "Library",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Cascade",
+      "en": "Cascade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Contenus",
+      "en": "Content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Horizon {0} ans · montants en {1}",
+      "en": "Horizon {0} years · amounts in {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Le plan stratégique n'a pas pu être chargé.",
+      "en": "The strategic plan could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Modèle financier",
+      "en": "Financial model",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Plan vivant",
+      "en": "Living plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"
+      ]
+    },
+    {
+      "fr": "Portefeuille",
+      "en": "Portfolio",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Sections du plan stratégique",
+      "en": "Strategic plan sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Simulation",
+      "en": "Simulation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Tous les plans de la mission",
+      "en": "All engagement plans",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du plan stratégique…",
+      "en": "Loading the strategic plan…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/loading.tsx"]
+    },
+    {
+      "fr": "Chargement du modèle financier…",
+      "en": "Loading the financial model…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/loading.tsx"]
+    },
+    {
+      "fr": "Afficher la dernière version",
+      "en": "Show the latest version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Aucune version du modèle financier.",
+      "en": "No financial model version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Cette version du modèle n'a pas pu être chargée.",
+      "en": "This model version could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Comparaison impossible",
+      "en": "Comparison not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Compte de résultat, bilan et tableau des flux prévisionnels au format SYSCOHADA révisé simplifié, indicateurs, scénarios et alertes : tous les chiffres sont calculés par le moteur de CabinetPilot à partir des hypothèses saisies, jamais par l'IA. Impôt sur les sociétés (25 %) et taux d'actualisation (12 %) sont des valeurs de départ, à faire confirmer par un expert.",
+      "en": "Projected income statement, balance sheet and cash flow statement in simplified revised SYSCOHADA format, indicators, scenarios and alerts: all figures are computed by the CabinetPilot engine from the entered assumptions, never by the AI. Corporate income tax (25%) and the discount rate (12%) are starting values, to be confirmed by an expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Hypothèses : simuler ou enregistrer une version",
+      "en": "Assumptions: simulate or save a version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "L'une des deux versions n'existe pas pour ce plan.",
+      "en": "One of the two versions does not exist for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "La version {0} n'existe pas pour ce plan.",
+      "en": "Version {0} does not exist for this plan.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Le ROI des initiatives n'a pas pu être chargé.",
+      "en": "The initiatives' ROI could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Les rédacteurs du plan n'ont pas encore enregistré de version du modèle financier.",
+      "en": "The plan authors have not saved a financial model version yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Les versions du modèle n'ont pas pu être chargées.",
+      "en": "The model versions could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Modèle financier du plan",
+      "en": "Plan financial model",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Plafond de versions atteint",
+      "en": "Version limit reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Retour sur investissement par initiative",
+      "en": "Return on investment by initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Saisissez les hypothèses ci-dessous, simulez, puis enregistrez une première version : elle devra être validée par un responsable de la mission.",
+      "en": "Enter the assumptions below, simulate, then save a first version: it must be approved by an engagement lead.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Version {0} du modèle financier",
+      "en": "Version {0} of the financial model",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Versions enregistrées",
+      "en": "Saved versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"]
+    },
+    {
+      "fr": "Ajouter un axe stratégique",
+      "en": "Add a strategic axis",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Ambition à l'horizon du plan, raison d'être et valeurs de l'entreprise.",
+      "en": "Ambition at the plan horizon, purpose and values of the company.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Analyse SWOT",
+      "en": "SWOT analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Aucun axe stratégique.",
+      "en": "No strategic axis.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Axes stratégiques",
+      "en": "Strategic axes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Axes, objectifs et initiatives",
+      "en": "Axes, objectives and initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Commencez par les axes : chaque axe porte des objectifs (selon les quatre perspectives), et chaque objectif des initiatives avec responsable, dates, budget et gains attendus.",
+      "en": "Start with the axes: each axis carries objectives (across the four perspectives), and each objective carries initiatives with owner, dates, budget and expected gains.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Contenus sans rattachement",
+      "en": "Unattached content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Diagnostic",
+      "en": "Diagnostic",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Forces, faiblesses, opportunités et menaces, une entrée par ligne.",
+      "en": "Strengths, weaknesses, opportunities and threats, one entry per line.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "La notation liée au diagnostic n'a pas pu être chargée : {0}",
+      "en": "The rating linked to the diagnostic could not be loaded: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Le partage est décidé par un responsable de la mission (directeur, chef de mission ou associé).",
+      "en": "Sharing is decided by an engagement lead (director, engagement manager or partner).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Partage au client",
+      "en": "Sharing with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Rapport du plan",
+      "en": "Plan report",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Rédiger l'analyse SWOT",
+      "en": "Write the SWOT analysis",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Rédiger la vision et la mission",
+      "en": "Write the vision and mission",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Rédiger le diagnostic",
+      "en": "Write the diagnostic",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Synthèse des constats sur l'entreprise : situation, marché, organisation, finances.",
+      "en": "Summary of findings about the company: situation, market, organization, finances.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Vision et mission",
+      "en": "Vision and mission",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement du plan vivant…",
+      "en": "Loading the living plan…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/loading.tsx"]
+    },
+    {
+      "fr": "Afficher la plus récente",
+      "en": "Show the most recent",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune re-prévision pour ce plan.",
+      "en": "No re-forecast for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Aucune version du modèle financier.",
+      "en": "No version of the financial model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Aucune version validée du modèle financier.",
+      "en": "No approved version of the financial model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Cette re-prévision n'a pas pu être chargée.",
+      "en": "This re-forecast could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Cette re-prévision n'existe pas pour ce plan.",
+      "en": "This re-forecast does not exist for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Explication de l'IA (brouillon)",
+      "en": "AI explanation (draft)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx",
+        "apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "L'horizon du modèle n'a pas pu être chargé.",
+      "en": "The model horizon could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "La saisie des réalisés et la re-prévision sont réservées aux rédacteurs du plan.",
+      "en": "Entering actuals and re-forecasting are reserved for the plan's editors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Les re-prévisions n'ont pas pu être chargées.",
+      "en": "Re-forecasts could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Les réalisés n'ont pas pu être chargés.",
+      "en": "Actuals could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Les versions du modèle n'ont pas pu être chargées.",
+      "en": "Model versions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    },
+    {
+      "fr": "Re-prévision introuvable",
+      "en": "Re-forecast not found",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/plan/[planId]/plan-vivant/page.tsx"]
+    }
+  ]
+}

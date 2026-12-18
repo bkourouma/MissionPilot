@@ -133,7 +133,7 @@ export default async function PageFeuilleDeTemps({
       <EnteteDePage
         titre={t("Feuille de temps", "Timesheet")}
         soustitre={t(
-          `Saisie en ${nomUnite(s.unite_saisie_temps)}${s.unite_saisie_temps === "heure" ? ` (journée de ${s.heures_par_jour} h)` : ""}. Le brouillon s'enregistre tout seul, même hors connexion.`,
+          `Saisie en ${nomUnite(s.unite_saisie_temps, langue)}${s.unite_saisie_temps === "heure" ? ` (journée de ${s.heures_par_jour} h)` : ""}. Le brouillon s'enregistre tout seul, même hors connexion.`,
           `Entry in ${nomUnite(s.unite_saisie_temps, langue)}${s.unite_saisie_temps === "heure" ? ` (${s.heures_par_jour}-hour day)` : ""}. The draft saves itself, even offline.`,
         )}
         badges={

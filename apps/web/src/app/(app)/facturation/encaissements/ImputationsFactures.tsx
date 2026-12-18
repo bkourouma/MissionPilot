@@ -105,7 +105,7 @@ export function ImputationsFactures({
                     </p>
                     <p className="mp-texte-doux mp-texte-petit">
                       {t(
-                        `Échéance ${formaterDate(c.date_echeance)} · reste à payer `,
+                        `Échéance ${formaterDate(c.date_echeance, "UTC", langue)} · reste à payer `,
                         `Due ${formaterDate(c.date_echeance, "UTC", langue)} · balance due `,
                       )}
                       <span className="mp-montant">

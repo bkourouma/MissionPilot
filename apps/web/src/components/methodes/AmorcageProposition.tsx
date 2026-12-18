@@ -33,6 +33,7 @@ import {
   totalProposition,
   type FamilleProposition,
 } from "../../lib/ingestion-extractions";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface AmorcagePropositionProps {
   api: ApiIngestion;
@@ -169,7 +170,7 @@ export function AmorcageProposition({
           titre={t("Proposition de l'IA à relire", "AI proposal to review")}
           annonce="aucune"
         >
-          <p>{langue === "en" ? BANDEAU_PROPOSITION_EN : BANDEAU_PROPOSITION}</p>
+          <p>{creerTraduire(langue)(BANDEAU_PROPOSITION, BANDEAU_PROPOSITION_EN)}</p>
         </Alerte>
       ) : x.statut === "rejete" ? (
         <Alerte

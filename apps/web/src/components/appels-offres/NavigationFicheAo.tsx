@@ -10,7 +10,7 @@ export async function NavigationFicheAo({ id }: { id: string }) {
   const t = await obtenirT();
   const pages = [
     { id: "fiche", href: hrefFiche(id), libelle: t("Fiche", "Record") },
-    { id: "go-no-go", href: hrefGoNoGo(id), libelle: "Go/no-go" },
+    { id: "go-no-go", href: hrefGoNoGo(id), libelle: t("Go/no-go", "Go/no-go") },
     {
       id: "matrice",
       href: hrefMatrice(id),

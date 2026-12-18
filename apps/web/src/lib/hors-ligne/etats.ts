@@ -1,6 +1,7 @@
 /** États affichés de la saisie hors ligne et de la connexion (textes testés dans `etats.test.ts`). */
 
 import type { Langue } from "@missionpilot/shared";
+import { creerTraduire } from "@missionpilot/shared";
 
 export type EtatSaisie =
   "a_jour" | "modifie" | "enregistrement" | "en_attente" | "session" | "refuse" | "conflit";
@@ -34,7 +35,7 @@ export const MESSAGE_SAISIE_EN: Record<EtatSaisie, string> = {
 
 /** Message annoncé pour un état de la saisie, dans la langue demandée. */
 export const messageSaisie = (e: EtatSaisie, langue: Langue = "fr") =>
-  (langue === "en" ? MESSAGE_SAISIE_EN : MESSAGE_SAISIE)[e];
+  creerTraduire(langue)(MESSAGE_SAISIE[e], MESSAGE_SAISIE_EN[e]);
 
 /** Avertissement quand le navigateur ne permet de garder la saisie qu'en mémoire. */
 export const MESSAGE_MEMOIRE =
@@ -44,7 +45,7 @@ export const MESSAGE_MEMOIRE_EN =
   "This browser cannot keep the entry on the device: do not close this tab before the network returns.";
 
 export const messageMemoire = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_MEMOIRE_EN : MESSAGE_MEMOIRE;
+  creerTraduire(langue)(MESSAGE_MEMOIRE, MESSAGE_MEMOIRE_EN);
 
 /** Classe de style existante (`temps.css`) associée à l'état. */
 export function classeSaisie(e: EtatSaisie): string {
@@ -65,21 +66,20 @@ export function messageReseau(
   vientDeRevenir: boolean,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (!enLigne) {
-      return "Offline. Pages already open remain available; your time entries are kept on this device and will be sent when the network returns.";
-    }
-    return vientDeRevenir ? "Connection restored." : "";
-  }
+  const t = creerTraduire(langue);
   if (!enLigne) {
-    return "Hors connexion. Les pages déjà ouvertes restent consultables ; vos saisies de temps sont gardées sur cet appareil et partiront au retour du réseau.";
+    return t(
+      "Hors connexion. Les pages déjà ouvertes restent consultables ; vos saisies de temps sont gardées sur cet appareil et partiront au retour du réseau.",
+      "Offline. Pages already open remain available; your time entries are kept on this device and will be sent when the network returns.",
+    );
   }
-  return vientDeRevenir ? "Connexion rétablie." : "";
+  return vientDeRevenir ? t("Connexion rétablie.", "Connection restored.") : "";
 }
 
 /** « 1 saisie en attente d'envoi », « 2 saisies en attente d'envoi ». */
 export function libelleNombreEnAttente(n: number, langue: Langue = "fr"): string {
-  if (langue === "en")
-    return n === 1 ? `${n} entry waiting to be sent` : `${n} entries waiting to be sent`;
-  return n <= 1 ? `${n} saisie en attente d'envoi` : `${n} saisies en attente d'envoi`;
+  return creerTraduire(langue)(
+    n <= 1 ? `${n} saisie en attente d'envoi` : `${n} saisies en attente d'envoi`,
+    n === 1 ? `${n} entry waiting to be sent` : `${n} entries waiting to be sent`,
+  );
 }

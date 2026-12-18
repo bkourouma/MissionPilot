@@ -72,7 +72,7 @@ export default async function PageOffresFinancieres({
                 entete: t("Offre", "Bid"),
                 rendu: (o) => <Link href={`${chemin}/${o.id}`}>{o.titre}</Link>,
               },
-              { cle: "version", entete: "Version", alignement: "droite" },
+              { cle: "version", entete: t("Version", "Version"), alignement: "droite" },
               {
                 cle: "total_ht",
                 entete: t("Total HT", "Total excl. tax"),

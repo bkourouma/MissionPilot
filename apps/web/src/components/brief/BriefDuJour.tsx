@@ -31,7 +31,7 @@ export async function BriefDuJour({ brief }: { brief: BriefApi }) {
         <p>{t(DETAIL_BRIEF_VIDE, DETAIL_BRIEF_VIDE_EN)}</p>
         <p className="mp-texte-doux mp-texte-petit">
           {t(
-            `Brief du ${formaterDate(brief.date_reference)}.`,
+            `Brief du ${formaterDate(brief.date_reference, "UTC", langue)}.`,
             `Brief of ${formaterDate(brief.date_reference, "UTC", langue)}.`,
           )}
         </p>
@@ -44,7 +44,7 @@ export async function BriefDuJour({ brief }: { brief: BriefApi }) {
     <div className="mp-pile mp-pile--large">
       <p className="mp-texte-doux">
         {t(
-          `Brief du ${formaterDate(brief.date_reference)} : ${resumeBrief(brief)}.`,
+          `Brief du ${formaterDate(brief.date_reference, "UTC", langue)} : ${resumeBrief(brief, langue)}.`,
           `Brief of ${formaterDate(brief.date_reference, "UTC", langue)}: ${resumeBrief(brief, langue)}.`,
         )}
       </p>

@@ -4,8 +4,8 @@
  */
 /* En tête de page, dans le flux : ne recouvre ni l'en-tête ni la barre d'envoi de la feuille. */
 .mp-reseau {
-  padding: var(--mp-esp-2) max(var(--mp-esp-4), env(safe-area-inset-right)) var(--mp-esp-2)
-    max(var(--mp-esp-4), env(safe-area-inset-left));
+  padding-block: var(--mp-esp-2);
+  padding-inline: max(var(--mp-esp-4), env(safe-area-inset-left), env(safe-area-inset-right));
   padding-top: calc(var(--mp-esp-2) + env(safe-area-inset-top));
   border-bottom: 1px solid var(--mp-bordure);
   font-size: var(--mp-taille-s);

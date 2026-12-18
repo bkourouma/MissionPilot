@@ -81,7 +81,7 @@ export function VersionsPlan({
           },
           {
             cle: "action",
-            entete: "Action",
+            entete: t("Action", "Action"),
             rendu: (v) =>
               v.statut === "brouillon" && peutValider ? (
                 <BoutonActionRed

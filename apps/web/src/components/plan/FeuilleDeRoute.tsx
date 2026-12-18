@@ -68,7 +68,7 @@ export async function FeuilleDeRoute({ feuille }: { feuille: Feuille }) {
                           {i.recalee ? (
                             <BadgeStatut tonalite="attention">
                               {t(
-                                `Recalée ${libelleDecalage(i.decalage_jours)}`,
+                                `Recalée ${libelleDecalage(i.decalage_jours, langue)}`,
                                 `Rescheduled ${libelleDecalage(i.decalage_jours, langue)}`,
                               )}
                             </BadgeStatut>
@@ -132,7 +132,7 @@ async function ExplicationsFeuille({ feuille }: { feuille: Feuille }) {
         {lignes.map(({ i, l }) => (
           <li key={i.id}>
             <strong>{i.titre}</strong>
-            {langue === "en" ? ":" : " :"} {l.join(" ")}
+            {langue !== "fr" ? ":" : " :"} {l.join(" ")}
           </li>
         ))}
       </ul>

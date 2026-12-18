@@ -9,6 +9,7 @@
  */
 import {
   creerTraduire,
+  traduireValeurs,
   MODES_ENCAISSEMENT,
   OPERATEURS_MOBILE_MONEY,
   type Langue,
@@ -165,10 +166,10 @@ export const OPERATEUR_LIBELLES_EN: Record<OperateurMobileMoney, string> = {
 };
 
 export const libelleMode = (m: ModeEncaissement, langue: Langue = "fr") =>
-  (langue === "en" ? MODE_LIBELLES_EN : MODE_LIBELLES)[m];
+  creerTraduire(langue)(MODE_LIBELLES[m], MODE_LIBELLES_EN[m]);
 
 export const libelleOperateur = (o: OperateurMobileMoney, langue: Langue = "fr") =>
-  (langue === "en" ? OPERATEUR_LIBELLES_EN : OPERATEUR_LIBELLES)[o];
+  creerTraduire(langue)(OPERATEUR_LIBELLES[o], OPERATEUR_LIBELLES_EN[o]);
 
 export const optionsModes = (langue: Langue = "fr") =>
   MODES_ENCAISSEMENT.map((m) => ({ valeur: m, libelle: libelleMode(m, langue) }));
@@ -179,13 +180,9 @@ export const optionsDevises = (langue: Langue = "fr") =>
     valeur: d,
     libelle:
       d === "XOF"
-        ? langue === "en"
-          ? "XOF (FCFA WAEMU)"
-          : "XOF (FCFA UEMOA)"
+        ? creerTraduire(langue)("XOF (FCFA UEMOA)", "XOF (FCFA WAEMU)")
         : d === "XAF"
-          ? langue === "en"
-            ? "XAF (FCFA CEMAC)"
-            : "XAF (FCFA CEMAC)"
+          ? creerTraduire(langue)("XAF (FCFA CEMAC)", "XAF (FCFA CEMAC)")
           : d,
   }));
 
@@ -214,16 +211,16 @@ export const STATUT_PAIEMENT: Record<
   annulee: { libelle: "Annulée", tonalite: "neutre" },
 };
 
-export const STATUT_PAIEMENT_LIBELLES_EN: Record<StatutPaiement, string> = {
-  non_payee: "Unpaid",
-  partiellement_payee: "Partially paid",
-  soldee: "Paid in full",
-  en_retard: "Overdue",
-  annulee: "Cancelled",
+export const STATUT_PAIEMENT_LIBELLES_EN: Record<StatutPaiement, { libelle: string }> = {
+  non_payee: { libelle: "Unpaid" },
+  partiellement_payee: { libelle: "Partially paid" },
+  soldee: { libelle: "Paid in full" },
+  en_retard: { libelle: "Overdue" },
+  annulee: { libelle: "Cancelled" },
 };
 
 export const libelleStatutPaiement = (s: StatutPaiement, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_PAIEMENT_LIBELLES_EN[s] : STATUT_PAIEMENT[s].libelle;
+  traduireValeurs(langue, STATUT_PAIEMENT, STATUT_PAIEMENT_LIBELLES_EN)[s].libelle;
 
 export const STATUT_CONTRE_PASSATION: Record<
   StatutContrePassation,
@@ -234,14 +231,17 @@ export const STATUT_CONTRE_PASSATION: Record<
   rejetee: { libelle: "Rejetée", tonalite: "neutre" },
 };
 
-export const STATUT_CONTRE_PASSATION_LIBELLES_EN: Record<StatutContrePassation, string> = {
-  demandee: "Pending approval",
-  validee: "Approved",
-  rejetee: "Rejected",
+export const STATUT_CONTRE_PASSATION_LIBELLES_EN: Record<
+  StatutContrePassation,
+  { libelle: string }
+> = {
+  demandee: { libelle: "Pending approval" },
+  validee: { libelle: "Approved" },
+  rejetee: { libelle: "Rejected" },
 };
 
 export const libelleStatutContrePassation = (s: StatutContrePassation, langue: Langue = "fr") =>
-  langue === "en" ? STATUT_CONTRE_PASSATION_LIBELLES_EN[s] : STATUT_CONTRE_PASSATION[s].libelle;
+  traduireValeurs(langue, STATUT_CONTRE_PASSATION, STATUT_CONTRE_PASSATION_LIBELLES_EN)[s].libelle;
 
 export const ORIGINE_IMPUTATION_EN: Record<ImputationEncaissement["origine"], string> = {
   saisie: "At entry",
@@ -252,7 +252,7 @@ export const ORIGINE_IMPUTATION_EN: Record<ImputationEncaissement["origine"], st
 export const libelleOrigineImputation = (
   o: ImputationEncaissement["origine"],
   langue: Langue = "fr",
-) => (langue === "en" ? ORIGINE_IMPUTATION_EN : ORIGINE_IMPUTATION)[o];
+) => creerTraduire(langue)(ORIGINE_IMPUTATION[o], ORIGINE_IMPUTATION_EN[o]);
 
 export const ORIGINE_IMPUTATION: Record<ImputationEncaissement["origine"], string> = {
   saisie: "À la saisie",

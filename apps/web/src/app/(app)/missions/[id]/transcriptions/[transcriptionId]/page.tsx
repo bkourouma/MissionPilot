@@ -40,8 +40,8 @@ import {
 } from "../../../../../../lib/transcriptions";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const tr = await obtenirT();
-  return { title: tr("Transcription", "Transcription") };
+  const t = await obtenirT();
+  return { title: t("Transcription", "Transcription") };
 }
 
 /**
@@ -55,8 +55,7 @@ export default async function PageDetailTranscription({
   params: Promise<{ id: string; transcriptionId: string }>;
 }) {
   const { id, transcriptionId } = await params;
-  // `t` désigne la transcription dans cette page : le traducteur s'appelle `tr`.
-  const tr = await obtenirT();
+  const t = await obtenirT();
   const langue = await obtenirLangue();
   if (!estIdentifiant(id) || !estIdentifiant(transcriptionId)) notFound();
   const session = await exigerPermission("transcription.lire");
@@ -65,7 +64,7 @@ export default async function PageDetailTranscription({
   if (!r.ok) {
     return (
       <EtatErreur
-        titre={tr(
+        titre={t(
           "La transcription n'a pas pu être chargée.",
           "The transcription could not be loaded.",
         )}
@@ -74,74 +73,79 @@ export default async function PageDetailTranscription({
       />
     );
   }
-  const t = r.donnees;
+  const transcription = r.donnees;
   const droits = actionsTranscription({
-    transcription: t,
-    versions: t.versions,
+    transcription,
+    versions: transcription.versions,
     roles: session.utilisateur.roles,
     utilisateurId: session.utilisateur.id,
     langue,
   });
-  const courante = versionCourante(t.versions);
-  const segments = segmentsDe(t.versions);
-  const niveau = niveauConfiancePm(t.confiance_pm);
+  const courante = versionCourante(transcription.versions);
+  const segments = segmentsDe(transcription.versions);
+  const niveau = niveauConfiancePm(transcription.confiance_pm);
 
   return (
     <div className="mp-pile">
       <Link href={hrefTranscriptions(id)} className="mp-lien-retour">
         <Icone nom="chevronGauche" taille={18} />
-        <span>{tr("Transcriptions de la mission", "Engagement transcriptions")}</span>
+        <span>{t("Transcriptions de la mission", "Engagement transcriptions")}</span>
       </Link>
       <h2 className="mp-section__titre">
-        {tr(
-          `Transcription du ${dateHeureCourte(t.cree_le, "fr")} `,
-          `Transcription of ${dateHeureCourte(t.cree_le, "en")} `,
+        {t(
+          `Transcription du ${dateHeureCourte(transcription.cree_le, "fr")} `,
+          `Transcription of ${dateHeureCourte(transcription.cree_le, "en")} `,
         )}
-        <BadgeStatut tonalite={tonaliteStatutTranscription(t.statut)}>
-          {libelleStatutTranscription(t.statut, langue)}
+        <BadgeStatut tonalite={tonaliteStatutTranscription(transcription.statut)}>
+          {libelleStatutTranscription(transcription.statut, langue)}
         </BadgeStatut>
       </h2>
       <BandeauSimule>
         <p>
-          {tr(
+          {t(
             "Le service de transcription est simulé : il ne décode que des enregistrements de test.",
             "The transcription service is simulated: it only decodes test recordings.",
           )}
         </p>
       </BandeauSimule>
-      {t.statut === "validee" ? null : (
-        <Alerte tonalite="attention" annonce="aucune" titre={tr("Brouillon", "Draft")}>
+      {transcription.statut === "validee" ? null : (
+        <Alerte tonalite="attention" annonce="aucune" titre={t("Brouillon", "Draft")}>
           <p>{avertissementTranscription(langue)}</p>
         </Alerte>
       )}
-      <Carte titre={tr("Enregistrement", "Recording")} niveauTitre={3}>
+      <Carte titre={t("Enregistrement", "Recording")} niveauTitre={3}>
         <dl className="mp-liste-def">
           <div>
-            <dt>{tr("Langue", "Language")}</dt>
-            <dd>{libelleLangue(t.langue_detectee ?? t.langue_demandee, langue)}</dd>
+            <dt>{t("Langue", "Language")}</dt>
+            <dd>
+              {libelleLangue(
+                transcription.langue_detectee ?? transcription.langue_demandee,
+                langue,
+              )}
+            </dd>
           </div>
           <div>
-            <dt>{tr("Durée", "Duration")}</dt>
-            <dd>{formaterDuree(t.duree_audio_ms)}</dd>
+            <dt>{t("Durée", "Duration")}</dt>
+            <dd>{formaterDuree(transcription.duree_audio_ms)}</dd>
           </div>
           <div>
-            <dt>{tr("Confiance globale", "Overall confidence")}</dt>
+            <dt>{t("Confiance globale", "Overall confidence")}</dt>
             <dd>
               <BadgeStatut tonalite={tonaliteConfiance(niveau)}>
-                {`${libelleNiveauConfiance(niveau, langue)} (${formaterConfiance(t.confiance_pm, langue)})`}
+                {`${libelleNiveauConfiance(niveau, langue)} (${formaterConfiance(transcription.confiance_pm, langue)})`}
               </BadgeStatut>
             </dd>
           </div>
-          {t.valide_le ? (
+          {transcription.valide_le ? (
             <div>
-              <dt>{tr("Validée le", "Approved on")}</dt>
-              <dd>{dateHeureCourte(t.valide_le, langue)}</dd>
+              <dt>{t("Validée le", "Approved on")}</dt>
+              <dd>{dateHeureCourte(transcription.valide_le, langue)}</dd>
             </div>
           ) : null}
-          {t.motif_rejet ? (
+          {transcription.motif_rejet ? (
             <div>
-              <dt>{tr("Motif du rejet", "Reason for the rejection")}</dt>
-              <dd>{t.motif_rejet}</dd>
+              <dt>{t("Motif du rejet", "Reason for the rejection")}</dt>
+              <dd>{transcription.motif_rejet}</dd>
             </div>
           ) : null}
         </dl>
@@ -150,17 +154,17 @@ export default async function PageDetailTranscription({
             className="mp-canaux__lecteur"
             controls
             preload="none"
-            src={hrefAudioTranscription(t.id)}
-            aria-label={tr("Écouter l'enregistrement", "Listen to the recording")}
+            src={hrefAudioTranscription(transcription.id)}
+            aria-label={t("Écouter l'enregistrement", "Listen to the recording")}
           />
         ) : (
           <p className="mp-texte-doux">
-            {t.audio_disponible
-              ? tr(
+            {transcription.audio_disponible
+              ? t(
                   "Vous ne pouvez pas écouter cet enregistrement.",
                   "You cannot listen to this recording.",
                 )
-              : tr(
+              : t(
                   "L'enregistrement a été effacé (conservation limitée) : seul le texte reste.",
                   "The recording has been deleted (limited retention): only the text remains.",
                 )}
@@ -168,31 +172,31 @@ export default async function PageDetailTranscription({
         )}
       </Carte>
 
-      {transcriptionEnAttente(t.statut) ? (
+      {transcriptionEnAttente(transcription.statut) ? (
         <Alerte
           tonalite="info"
           annonce="status"
-          titre={tr("Transcription en cours", "Transcription in progress")}
+          titre={t("Transcription en cours", "Transcription in progress")}
         >
           <p>
-            {tr(
+            {t(
               "Le texte n'est pas encore prêt. Actualisez la page dans quelques instants.",
               "The text is not ready yet. Refresh the page in a few moments.",
             )}
           </p>
           <ActualiserPage />
         </Alerte>
-      ) : t.statut === "echec" ? (
+      ) : transcription.statut === "echec" ? (
         <Alerte
           tonalite="danger"
-          titre={tr("La transcription a échoué", "The transcription failed")}
+          titre={t("La transcription a échoué", "The transcription failed")}
         >
-          <p>{libelleErreurTranscription(t.erreur_code, langue)}</p>
+          <p>{libelleErreurTranscription(transcription.erreur_code, langue)}</p>
         </Alerte>
       ) : courante ? (
         <>
           <Carte
-            titre={tr(
+            titre={t(
               `Texte (version ${courante.numero}, ${libelleOrigineVersion(courante.origine).toLowerCase()})`,
               `Text (version ${courante.numero}, ${libelleOrigineVersion(courante.origine, "en").toLowerCase()})`,
             )}
@@ -201,7 +205,7 @@ export default async function PageDetailTranscription({
             <p className="mp-texte-preserve">{courante.texte}</p>
           </Carte>
           {segments.length > 0 ? (
-            <Carte titre={tr("Confiance par passage", "Confidence by passage")} niveauTitre={3}>
+            <Carte titre={t("Confiance par passage", "Confidence by passage")} niveauTitre={3}>
               <ul className="mp-canaux__segments">
                 {segments.map((s) => {
                   const n = niveauConfiancePm(s.confiance);
@@ -223,9 +227,9 @@ export default async function PageDetailTranscription({
               </ul>
             </Carte>
           ) : null}
-          <Carte titre={tr("Relecture", "Review")} niveauTitre={3}>
+          <Carte titre={t("Relecture", "Review")} niveauTitre={3}>
             <ActionsTranscription
-              transcriptionId={t.id}
+              transcriptionId={transcription.id}
               texte={courante.texte}
               versionNumero={courante.numero}
               droits={droits}
@@ -235,24 +239,24 @@ export default async function PageDetailTranscription({
             !droits.rejeter &&
             !droits.motifValidationImpossible ? (
               <p className="mp-texte-doux">
-                {t.statut === "a_relire"
-                  ? tr(
+                {transcription.statut === "a_relire"
+                  ? t(
                       "Vous n'avez pas le droit de corriger ni de valider cette transcription.",
                       "You are not allowed to correct or approve this transcription.",
                     )
-                  : tr(
+                  : t(
                       "Cette transcription est terminée : elle ne se modifie plus.",
                       "This transcription is finished: it can no longer be modified.",
                     )}
               </p>
             ) : null}
           </Carte>
-          {t.versions.length > 1 ? (
-            <Carte titre={tr("Versions", "Versions")} niveauTitre={3}>
+          {transcription.versions.length > 1 ? (
+            <Carte titre={t("Versions", "Versions")} niveauTitre={3}>
               <ul className="mp-canaux__historique">
-                {versionsRecentesDabord(t.versions).map((v) => (
+                {versionsRecentesDabord(transcription.versions).map((v) => (
                   <li key={v.numero}>
-                    <strong>{`${tr("Version", "Version")} ${v.numero}`}</strong>
+                    <strong>{`${t("Version", "Version")} ${v.numero}`}</strong>
                     <span>{libelleOrigineVersion(v.origine, langue)}</span>
                     <span className="mp-texte-doux">{dateHeureCourte(v.cree_le, langue)}</span>
                   </li>

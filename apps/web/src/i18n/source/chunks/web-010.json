@@ -1,0 +1,2308 @@
+{
+  "morceau": 10,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Le catalogue de leviers n'a pas pu être chargé.",
+      "en": "The lever catalog could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/leviers/page.tsx"]
+    },
+    {
+      "fr": "Leviers de redressement",
+      "en": "Turnaround levers",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/leviers/page.tsx"]
+    },
+    {
+      "fr": "Chargement du dossier de redressement…",
+      "en": "Loading the turnaround file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/loading.tsx"]
+    },
+    {
+      "fr": "Aucun dossier de redressement pour cette mission.",
+      "en": "No turnaround file for this engagement.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/page.tsx",
+        "apps/web/src/components/redressement/EtatsContexte.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun motif enregistré.",
+      "en": "No reason recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/page.tsx"]
+    },
+    {
+      "fr": "Dossier clos",
+      "en": "File closed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/page.tsx"]
+    },
+    {
+      "fr": "Le directeur ou le chef de mission ouvre le dossier.",
+      "en": "The engagement director or manager opens the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/page.tsx"]
+    },
+    {
+      "fr": "Modifier le dossier",
+      "en": "Edit the file",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/page.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Redressement de la mission",
+      "en": "Engagement turnaround",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/page.tsx"]
+    },
+    {
+      "fr": "Statut du dossier",
+      "en": "File status",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/page.tsx"]
+    },
+    {
+      "fr": "Ajouter une action",
+      "en": "Add an action",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun responsable possible : la mission n'a ni directeur, ni chef, ni équipe.",
+      "en": "No possible owner: the engagement has no director, manager or team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx"]
+    },
+    {
+      "fr": "Aucune action pour l'instant.",
+      "en": "No action yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx"]
+    },
+    {
+      "fr": "Aucune action pour l'instant. Ajoutez des quick wins (3 à 6 mois) puis, si besoin, des actions de restructuration (6 à 24 mois).",
+      "en": "No action yet. Add quick wins (3 to 6 months) and, if needed, restructuring actions (6 to 24 months).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx"]
+    },
+    {
+      "fr": "Le plan n'a pas pu être chargé.",
+      "en": "The plan could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Plan de redressement",
+      "en": "Turnaround plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx"
+      ]
+    },
+    {
+      "fr": "Résumé",
+      "en": "Summary",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx"
+      ]
+    },
+    {
+      "fr": "Versions du plan",
+      "en": "Plan versions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/plan/page.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun état financier accepté pour ce client.",
+      "en": "No accepted financial statement for this client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Aucune correspondance enregistrée.",
+      "en": "No mapping recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Aucune version enregistrée.",
+      "en": "No version recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Codes de lignes",
+      "en": "Line codes",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx"
+      ]
+    },
+    {
+      "fr": "Correspondance de postes",
+      "en": "Item mapping",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Correspondance de postes courante",
+      "en": "Current item mapping",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Correspondance à renseigner",
+      "en": "Mapping to fill in",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Historique des versions de la correspondance",
+      "en": "Mapping version history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "La correspondance n'a pas pu être chargée.",
+      "en": "The mapping could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Les ratios n'ont pas pu être calculés.",
+      "en": "The ratios could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les finances du client",
+      "en": "Open the client's finances",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Poste",
+      "en": "Item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Ratios",
+      "en": "Ratios",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Ratios du redressement",
+      "en": "Turnaround ratios",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Sans correspondance de postes, aucun ratio ne peut être calculé : renseignez-la ci-dessous.",
+      "en": "Without an item mapping, no ratio can be computed: fill it in below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/ratios/page.tsx"]
+    },
+    {
+      "fr": "Aucun suivi défini.",
+      "en": "No follow-up defined.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx"]
+    },
+    {
+      "fr": "Créer le suivi",
+      "en": "Create the follow-up",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx",
+        "apps/web/src/components/redressement/SuiviCreation.tsx"
+      ]
+    },
+    {
+      "fr": "Le dossier n'est pas clos.",
+      "en": "The file is not closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx"]
+    },
+    {
+      "fr": "Le suivi n'a pas pu être chargé.",
+      "en": "The follow-up could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx"]
+    },
+    {
+      "fr": "Suivi post-mission",
+      "en": "Post-engagement follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx"]
+    },
+    {
+      "fr": "Suivi post-mission du redressement",
+      "en": "Turnaround post-engagement follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/suivi/page.tsx"]
+    },
+    {
+      "fr": "Tableau de bord du redressement",
+      "en": "Turnaround dashboard",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tableau-de-bord/page.tsx",
+        "apps/web/src/app/(app)/redressement/tableau-de-bord/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune prévision de trésorerie.",
+      "en": "No cash forecast.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Aucune prévision de trésorerie. Créez la première version : date de début (un lundi), solde bancaire initial, puis encaissements et décaissements attendus semaine par semaine.",
+      "en": "No cash forecast. Create the first version: start date (a Monday), opening bank balance, then expected receipts and disbursements week by week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Fenêtre de la prévision",
+      "en": "Forecast window",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Grille de 13 semaines",
+      "en": "13-week grid",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Historique des versions de la prévision",
+      "en": "Forecast version history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "La trésorerie n'a pas pu être chargée.",
+      "en": "The cash forecast could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de la prévision",
+      "en": "New forecast version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Point mort",
+      "en": "Break-even point",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/PointMort.tsx"
+      ]
+    },
+    {
+      "fr": "Première semaine de tension",
+      "en": "First tight week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Saisir le réalisé d'une semaine",
+      "en": "Enter a week's actuals",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Seuil de tension",
+      "en": "Tension threshold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/GraphiqueSoldes.tsx"
+      ]
+    },
+    {
+      "fr": "Solde bancaire initial",
+      "en": "Opening bank balance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Solde minimum prévu",
+      "en": "Lowest projected balance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx"
+      ]
+    },
+    {
+      "fr": "Soldes de clôture",
+      "en": "Closing balances",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Trésorerie à 13 semaines",
+      "en": "13-week cash forecast",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx"
+      ]
+    },
+    {
+      "fr": "Version courante",
+      "en": "Current version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Versions de la prévision de trésorerie",
+      "en": "Cash forecast versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "{0} réalisé(s) hors de la fenêtre actuelle sont conservés dans l'historique.",
+      "en": "{0} actual(s) outside the current window are kept in the history.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "{0} semaine(s) en tension sur 13.",
+      "en": "{0} tight week(s) out of 13.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx"]
+    },
+    {
+      "fr": "Questionnaire d'urgence",
+      "en": "Urgency questionnaire",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/components/redressement/QuestionnaireUrgence.tsx"
+      ]
+    },
+    {
+      "fr": "Urgence du redressement",
+      "en": "Turnaround urgency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/redressement/urgence/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la demande de documents…",
+      "en": "Loading the document request…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/loading.tsx"]
+    },
+    {
+      "fr": "Demande de documents",
+      "en": "Document request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
+    },
+    {
+      "fr": "La demande n'a pas pu être chargée.",
+      "en": "The request could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "← Toutes les demandes de la mission",
+      "en": "← All the engagement's requests",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/[demandeId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement de la salle de mission…",
+      "en": "Loading the engagement room…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/loading.tsx"]
+    },
+    {
+      "fr": " (dépassée)",
+      "en": " (overdue)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/salle/page.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun dirigeant ni contributeur de {0} n'est actif sur le portail : une demande ne peut pas encore être envoyée.",
+      "en": "No executive or contributor of {0} is active on the portal: a request cannot be sent yet.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Aucune demande de documents pour cette mission.",
+      "en": "No document request for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Demandez au client les documents de la mission. Il les dépose depuis son portail, même depuis un téléphone ; il reçoit un accusé de réception, puis des relances avant et après l'échéance. Vous acceptez ou rejetez chaque pièce, et versez les pièces acceptées au dossier de la mission.",
+      "en": "Ask the client for the engagement documents. They upload them from their portal, even from a phone; they receive an acknowledgment of receipt, then reminders before and after the due date. You accept or reject each document, and add accepted documents to the engagement file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Inviter sur le portail",
+      "en": "Invite to the portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "La salle de mission n'a pas pu être chargée.",
+      "en": "The engagement room could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Mission clôturée : la salle reste consultable, plus aucune demande n'est possible.",
+      "en": "Engagement closed: the room can still be viewed, but no further requests are possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Pas d'échéance",
+      "en": "No due date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/salle/page.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Préparez une demande depuis un modèle du cabinet ou pièce par pièce, puis envoyez-la au client.",
+      "en": "Prepare a request from a firm template or document by document, then send it to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/salle/page.tsx"]
+    },
+    {
+      "fr": "Avenant à la version de budget",
+      "en": "Amendment to the budget version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Demande",
+      "en": "Request",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Demande de signature",
+      "en": "Signature request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Empreinte du document (SHA-256)",
+      "en": "Document fingerprint (SHA-256)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Les dates viennent de l'horloge de CabinetPilot : ce n'est pas un horodatage qualifié.",
+      "en": "Dates come from the CabinetPilot clock: this is not a qualified timestamp.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Lire le document, nouvel onglet (la lecture est inscrite dans les preuves)",
+      "en": "Read the document, new tab (the reading is recorded in the evidence)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Partie",
+      "en": "Party",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Rang",
+      "en": "Order",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Signataires",
+      "en": "Signatories",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/components/signatures/NouvelleDemandeSignature.tsx"
+      ]
+    },
+    {
+      "fr": "Signataires de la demande",
+      "en": "Request signatories",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Signatures de la mission",
+      "en": "Engagement signatures",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"
+      ]
+    },
+    {
+      "fr": "Télécharger",
+      "en": "Download",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/components/fichiers/FichierJoint.tsx",
+        "apps/web/src/components/portail/ListeLivrables.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Télécharger le document {0}",
+      "en": "Download the document {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Vérification de la chaîne de preuves",
+      "en": "Evidence chain verification",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "n°",
+      "en": "no.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "signatures",
+      "en": "signatures",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune demande de signature pour cette mission.",
+      "en": "No signature request for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Demandes de signature",
+      "en": "Signature requests",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "La liste est partielle : seules les demandes les plus récentes sont affichées.",
+      "en": "The list is partial: only the most recent requests are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Le client n'a aucun dirigeant actif sur le portail : invitez-en un depuis sa fiche, onglet « Portail client ».",
+      "en": "The client has no active executive on the portal: invite one from its record, \"Client portal\" tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Les demandes de signature n'ont pas pu être chargées.",
+      "en": "The signature requests could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Les dirigeants du client n'ont pas pu être chargés.",
+      "en": "The client's executives could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Une demande porte sur un PDF de la mission (lettre de mission, avenant, procès-verbal) et réunit des signataires du cabinet et du client.",
+      "en": "A request covers an engagement PDF (engagement letter, amendment, minutes) and brings together signatories from the firm and the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": "Vous ne pouvez pas lister les personnes du portail du client : demandez à un associé ou au directeur de la mission.",
+      "en": "You cannot list the people on the client's portal: ask a partner or the engagement director.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/signatures/page.tsx"]
+    },
+    {
+      "fr": " (reste estimé)",
+      "en": " (estimated remaining)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Atterrissage = réalisé + reste à faire ; écart = atterrissage − budget. « À surveiller » : réalisé à partir de {0} % du budget, ou atterrissage au-delà de {1} % ; « Dépassement » : atterrissage au-delà de {2} % du budget.",
+      "en": "Landing = actual + remaining; variance = landing − budget. “Watch”: actual at or above {0}% of the budget, or landing beyond {1}%; “Overrun”: landing beyond {2}% of the budget.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Aucun budget par grade.",
+      "en": "No budget by grade.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Aucun jalon ni livrable : l'avancement physique n'est pas mesurable. Ajoutez des jalons ou marquez des tâches livrables dans le découpage.",
+      "en": "No milestone or deliverable: physical progress cannot be measured. Add milestones or mark tasks as deliverables in the work breakdown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Aucun temps ni budget nominatif pour l'instant.",
+      "en": "No named time or budget yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Aucune phase dans le découpage.",
+      "en": "No phase in the work breakdown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Avancement ({0} jalons et livrables)",
+      "en": "Progress ({0} milestones and deliverables)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Avancement physique",
+      "en": "Physical progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Budget, réalisé, reste à faire et atterrissage par phase, lot et tâche",
+      "en": "Budget, actual, remaining work and landing by phase, work package and task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Consommation du budget",
+      "en": "Budget consumption",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Indice de performance",
+      "en": "Performance index",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Le suivi de la mission n'a pas pu être calculé.",
+      "en": "The engagement tracking could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Par grade",
+      "en": "By grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Par personne",
+      "en": "By person",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Par phase, lot et tâche",
+      "en": "By phase, work package and task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Réalisé (validé)",
+      "en": "Actual (approved)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Suivi de la mission",
+      "en": "Engagement tracking",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Suivi par grade",
+      "en": "Tracking by grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Suivi par personne (reste à faire déclaré uniquement)",
+      "en": "Tracking by person (declared remaining work only)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Synthèse de la mission",
+      "en": "Engagement summary",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx"
+      ]
+    },
+    {
+      "fr": "depuis le",
+      "en": "since",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "{0} alerte(s) active(s)",
+      "en": "{0} active alert(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "« Reste estimé » : aucune déclaration sur la tâche, le reste à faire vaut budget moins réalisé.",
+      "en": "“Estimated remaining”: no declaration on the task, the remaining work equals budget minus actual.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Élément",
+      "en": "Item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"]
+    },
+    {
+      "fr": "Aucune transcription pour cette mission.",
+      "en": "No transcription for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "Confiance",
+      "en": "Confidence",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx",
+        "apps/web/src/components/ingestion/VisionneusePages.tsx"
+      ]
+    },
+    {
+      "fr": "Envoyez un enregistrement (entretien, réunion) : le texte proposé est à relire avant validation.",
+      "en": "Upload a recording (interview, meeting): the proposed text must be reviewed before approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "Envoyée le",
+      "en": "Uploaded on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "La liste est partielle : seules les transcriptions les plus récentes sont affichées.",
+      "en": "The list is partial: only the most recent transcriptions are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "Le service de transcription est simulé : il ne décode que des enregistrements de test.",
+      "en": "The transcription service is simulated: it only decodes test recordings.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx",
+        "apps/web/src/components/transcriptions/NouvelleTranscription.tsx"
+      ]
+    },
+    {
+      "fr": "Les transcriptions n'ont pas pu être chargées.",
+      "en": "The transcriptions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "Transcriptions de la mission",
+      "en": "Engagement transcriptions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/transcriptions/page.tsx"]
+    },
+    {
+      "fr": "Chargement des missions…",
+      "en": "Loading engagements…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/loading.tsx"]
+    },
+    {
+      "fr": "Depuis un type du catalogue (découpage pré-rempli) ou vierge. Pour une mission gagnée, partez plutôt de la proposition acceptée dans le Pipeline.",
+      "en": "From a catalog type (pre-filled work breakdown) or blank. For a won engagement, start instead from the accepted proposal in the Pipeline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/nouvelle/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle mission",
+      "en": "New engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune mission ne correspond à ces critères.",
+      "en": "No engagement matches these criteria.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Aucune mission pour l'instant.",
+      "en": "No engagements yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Créer une mission",
+      "en": "Create an engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/components/services-candidats/CarteService.tsx"
+      ]
+    },
+    {
+      "fr": "Directeur",
+      "en": "Director",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/qualite/revue-froide/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Intitulé ou client.",
+      "en": "Title or client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "La liste des missions n'a pas pu être chargée.",
+      "en": "The list of engagements could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/qualite/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les missions que vous dirigez, pilotez ou auxquelles vous participez.",
+      "en": "The engagements you direct, manage or take part in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Liste des missions",
+      "en": "List of engagements",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Rechercher une mission",
+      "en": "Search for an engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Tous les directeurs",
+      "en": "All directors",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Toutes les missions du cabinet : fiche, découpage, planning et budget.",
+      "en": "All the firm's engagements: sheet, work breakdown, schedule and budget.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": "Une mission naît d'une proposition acceptée (Pipeline) ou d'un type du catalogue.",
+      "en": "An engagement comes from an accepted proposal (Pipeline) or from a catalog type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/page.tsx"]
+    },
+    {
+      "fr": " (consulter)",
+      "en": " (view)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/[id]/page.tsx"]
+    },
+    {
+      "fr": " (modifier)",
+      "en": " (edit)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Grille de notation",
+      "en": "Rating framework",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/components/notation/FormulaireCalcul.tsx"
+      ]
+    },
+    {
+      "fr": "Grilles",
+      "en": "Frameworks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Grilles de notation",
+      "en": "Rating frameworks",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La grille n'a pas pu être chargée.",
+      "en": "The framework could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/[id]/page.tsx"]
+    },
+    {
+      "fr": "Un brouillon existe déjà (version {0}) :",
+      "en": "A draft already exists (version {0}):",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "ou faites-le valider par un expert métier.",
+      "en": "or have it approved by a business expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/[id]/page.tsx"]
+    },
+    {
+      "fr": "ouvrez-le pour le modifier",
+      "en": "open it to edit it",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "validée le",
+      "en": "approved on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "(affichée)",
+      "en": "(shown)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "Banque d'items",
+      "en": "Item bank",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/nouveau/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/app/(app)/notation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Contenu de la version",
+      "en": "Version content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "Contenu du brouillon",
+      "en": "Draft content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "Créer une nouvelle version",
+      "en": "Create a new version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/components/notation/ActionsGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Créée",
+      "en": "Created",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Dernière modification",
+      "en": "Last modified",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/components/canaux/CarteCompteCanal.tsx"
+      ]
+    },
+    {
+      "fr": "Elle ne se modifie plus : une correction passe par une nouvelle version, qu'un autre expert métier validera.",
+      "en": "It can no longer be edited: a correction goes through a new version, which another business expert will approve.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "Item de la banque",
+      "en": "Bank item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "L'item n'a pas pu être chargé.",
+      "en": "The item could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "La validation porte sur la version enregistrée et la fige : elle pourra alors servir aux questionnaires adaptatifs.",
+      "en": "Approval applies to the saved version and locks it: it can then be used in adaptive questionnaires.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "La validation revient à un expert métier du cabinet.",
+      "en": "Approval is up to a business expert of the firm.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Si vous enregistrez une modification, vous en deviendrez le dernier modificateur : un autre expert métier devra alors valider cette version.",
+      "en": "If you save a change, you become its last editor: another business expert will then have to approve this version.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/lib/notation-grilles.ts"
+      ]
+    },
+    {
+      "fr": "Statut inconnu",
+      "en": "Unknown status",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx",
+        "apps/web/src/components/plan/BadgeStatutPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Validation par un expert métier",
+      "en": "Approval by a business expert",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Validée",
+      "en": "Approved",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Version validée et figée",
+      "en": "Version approved and locked",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Versions de l'item",
+      "en": "Item versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/[id]/page.tsx"]
+    },
+    {
+      "fr": "Contenu de l'item",
+      "en": "Item content",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Contenu de la nouvelle version",
+      "en": "Content of the new version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "L'item de départ n'a pas pu être chargé.",
+      "en": "The starting item could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "L'item est créé en brouillon. Il ne servira aux questionnaires adaptatifs qu'après validation par un expert métier qui n'en est ni l'auteur ni le dernier modificateur.",
+      "en": "The item is created as a draft. It will be used in adaptive questionnaires only after approval by a business expert who is neither its author nor its last editor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Nouvel item",
+      "en": "New item",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/banque/nouveau/page.tsx",
+        "apps/web/src/app/(app)/notation/banque/page.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvel item de la banque",
+      "en": "New bank item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle version d'un item",
+      "en": "New version of an item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Préremplie depuis la version {0}. La nouvelle version est un brouillon : un autre expert métier devra la valider, la version actuelle reste en service d'ici là.",
+      "en": "Prefilled from version {0}. The new version is a draft: another business expert will have to approve it, and the current version stays in use until then.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/nouveau/page.tsx"]
+    },
+    {
+      "fr": "Aucun item dans la banque.",
+      "en": "No item in the bank.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Aucun item en brouillon.",
+      "en": "No draft item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Aucun item validé.",
+      "en": "No approved item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Banque d'items de notation",
+      "en": "Rating item bank",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Brouillons",
+      "en": "Drafts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "En service",
+      "en": "In use",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Items",
+      "en": "Items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Items de la banque",
+      "en": "Bank items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "La banque n'a pas pu être chargée.",
+      "en": "The bank could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Les items se rédigent en brouillon puis sont validés par un expert métier.",
+      "en": "Items are written as drafts, then approved by a business expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Modifié le",
+      "en": "Modified on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Pagination de la banque",
+      "en": "Bank pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Pratique",
+      "en": "Practice",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Pratiques évaluées, échelles à ancrages comportementaux et formulations par public. Seuls les items validés servent aux questionnaires adaptatifs.",
+      "en": "Practices assessed, behaviorally anchored scales and wordings by audience. Only approved items are used in adaptive questionnaires.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Rédiger un item",
+      "en": "Write an item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Validés",
+      "en": "Approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/banque/page.tsx"]
+    },
+    {
+      "fr": "Calibration des évaluateurs",
+      "en": "Rater calibration",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/page.tsx",
+        "apps/web/src/app/(app)/notation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Cas et cotations",
+      "en": "Cases and ratings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cas à coter",
+      "en": "Cases to rate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"
+      ]
+    },
+    {
+      "fr": "Chaque évaluateur cote seul, une fois par cas, sans voir les autres.",
+      "en": "Each rater rates alone, once per case, without seeing the others.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Close",
+      "en": "Closed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Clôture par un expert métier",
+      "en": "Close-out by a business expert",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Conclusion",
+      "en": "Conclusion",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "La clôture revient à un expert métier du cabinet.",
+      "en": "Closing is up to a business expert of the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "La mesure d'écart apparaît à la clôture de la session. Un expert métier qui a coté un cas voit dès maintenant la mesure partielle de ses cas.",
+      "en": "The gap measure appears when the session is closed. A business expert who has rated a case sees the partial measure of their cases right away.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "La session n'a pas pu être chargée.",
+      "en": "The session could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mesure d'écart (partielle)",
+      "en": "Gap measure (partial)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mesure d'écart entre évaluateurs",
+      "en": "Gap measure between raters",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Ouverte",
+      "en": "Open",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/page.tsx"
+      ]
+    },
+    {
+      "fr": "Session de calibrage",
+      "en": "Calibration session",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Vous avez coté tous les cas.",
+      "en": "You have rated all the cases.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Vous pouvez suivre l'avancement ; votre rôle ne permet pas de coter.",
+      "en": "You can follow progress; your role does not allow rating.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les cas et l'échelle sont figés dès la création. Chaque évaluateur cote seul, à l'aveugle ; un expert métier clôt ensuite la session.",
+      "en": "Cases and scale are locked at creation. Each rater rates alone, blind; a business expert then closes the session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/nouvelle/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle session de calibrage",
+      "en": "New calibration session",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/nouvelle/page.tsx"]
+    },
+    {
+      "fr": "Session",
+      "en": "Session",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/calibrations/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/notation/calibrations/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune session de calibrage.",
+      "en": "No calibration session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Cas",
+      "en": "Cases",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Close le {0}",
+      "en": "Closed on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Créer une session",
+      "en": "Create a session",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Deux consultants qui évaluent la même entreprise doivent arriver au même niveau : la calibration se mesure et se corrige.",
+      "en": "Two consultants assessing the same company should reach the same level: calibration is measured and corrected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Les sessions n'ont pas pu être chargées.",
+      "en": "The sessions could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle session",
+      "en": "New session",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Pagination des sessions",
+      "en": "Session pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Sessions de calibrage",
+      "en": "Calibration sessions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Tolérance (niveaux)",
+      "en": "Tolerance (levels)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/calibrations/page.tsx",
+        "apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"
+      ]
+    },
+    {
+      "fr": "Une session réunit des cas que plusieurs évaluateurs cotent à l'aveugle ; un expert métier la clôt, et l'écart entre évaluateurs est alors mesuré.",
+      "en": "A session gathers cases that several raters rate blind; a business expert closes it, and the gap between raters is then measured.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Évaluateurs",
+      "en": "Raters",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/calibrations/page.tsx"]
+    },
+    {
+      "fr": "Chargement des grilles de notation…",
+      "en": "Loading the rating frameworks…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/loading.tsx"]
+    },
+    {
+      "fr": "Aucune autre grille.",
+      "en": "No other framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Aucune grille propre au cabinet.",
+      "en": "No firm-specific framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Aucune version validée",
+      "en": "No approved version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Créer une grille du cabinet",
+      "en": "Create a firm framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Dimensions, familles et pondérations par secteur qui servent au calcul des notations. Une grille du cabinet ne sert qu'une fois validée par un expert métier.",
+      "en": "Dimensions, families and sector weightings used to compute ratings. A firm framework is used only once approved by a business expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Grille générique CabinetPilot",
+      "en": "CabinetPilot generic framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Grille propre fondée sur des principes publics de gestion : {0} dimensions en {1} familles ({2}) et {3} pondérations par secteur. Elle sert par défaut au calcul ; pour l'affiner, créez-en une copie ci-dessous.",
+      "en": "Proprietary framework based on public management principles: {0} dimensions in {1} families ({2}) and {3} sector weightings. It is used by default for computation; to refine it, create a copy below.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Grilles du cabinet",
+      "en": "Firm frameworks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Le calcul utilise la grille générique. Créez une copie pour adapter les pondérations à vos secteurs, puis faites-la valider par un expert métier.",
+      "en": "The computation uses the generic framework. Create a copy to adapt the weightings to your sectors, then have it approved by a business expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Les grilles n'ont pas pu être chargées.",
+      "en": "The frameworks could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Pages des grilles",
+      "en": "Framework pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Version validée",
+      "en": "Approved version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Voir les pondérations de la grille générique",
+      "en": "View the generic framework weightings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "modifiée le",
+      "en": "modified on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/page.tsx"]
+    },
+    {
+      "fr": "Elle sert au calcul des notations et ne se modifie plus : créez une nouvelle version depuis la page de la grille pour la faire évoluer.",
+      "en": "It is used to compute ratings and can no longer be edited: create a new version from the framework page to evolve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "La validation porte sur la version enregistrée et la fige : elle pourra alors servir au calcul des notations.",
+      "en": "Approval applies to the saved version and locks it: it can then be used to compute ratings.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Pondérations",
+      "en": "Weightings",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx"
+      ]
+    },
+    {
+      "fr": "Version de grille",
+      "en": "Framework version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version de grille de notation",
+      "en": "Rating framework version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Versions de la grille",
+      "en": "Framework versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notation/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Marquer comme lue",
+      "en": "Mark as read",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/Notifications.tsx"]
+    },
+    {
+      "fr": "Non lue",
+      "en": "Unread",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/Notifications.tsx"]
+    },
+    {
+      "fr": "Notification marquée comme lue.",
+      "en": "Notification marked as read.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/Notifications.tsx"]
+    },
+    {
+      "fr": "Ouvrir",
+      "en": "Open",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/notifications/Notifications.tsx",
+        "apps/web/src/components/fichiers/FichierJoint.tsx",
+        "apps/web/src/components/portail/ListeLivrables.tsx"
+      ]
+    },
+    {
+      "fr": "Tout marquer comme lu",
+      "en": "Mark all as read",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/Notifications.tsx"]
+    },
+    {
+      "fr": "{0} notifications marquées comme lues.",
+      "en": "{0} notifications marked as read.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/notifications/Notifications.tsx"]
+    },
+    {
+      "fr": "Chargement des notifications…",
+      "en": "Loading notifications…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/loading.tsx"]
+    },
+    {
+      "fr": "Aucune notification non lue.",
+      "en": "No unread notifications.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Aucune notification pour l'instant.",
+      "en": "No notifications yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les notifications",
+      "en": "Filter notifications",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Les notifications n'ont pas pu être chargées.",
+      "en": "The notifications could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Non lues",
+      "en": "Unread",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Notifications",
+      "en": "Notifications",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Pages des notifications",
+      "en": "Notification pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Validations, rejets, alertes de suivi et changements de planning apparaîtront ici.",
+      "en": "Approvals, rejections, follow-up alerts and schedule changes will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "{0} notification(s) non lue(s), affichées en premier.",
+      "en": "{0} unread notification(s), shown first.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/notifications/page.tsx"]
+    },
+    {
+      "fr": "Chargement de l'observatoire…",
+      "en": "Loading the observatory…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/loading.tsx"]
+    },
+    {
+      "fr": "Adhérer à l'observatoire",
+      "en": "Join the observatory",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/observatoire/page.tsx",
+        "apps/web/src/components/observatoire/FormulairesObservatoire.tsx"
+      ]
+    },
+    {
+      "fr": "Adhésion active depuis le {0}. Les agrégats sont gelés par mois : un versement n'apparaît qu'au mois suivant.",
+      "en": "Membership active since {0}. Aggregates are frozen monthly: a contribution only appears the following month.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Agrégats non disponibles",
+      "en": "Aggregates unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Aucun agrégat n'est consultable tant que le cabinet n'est pas contributeur. Un associé doit décider l'adhésion.",
+      "en": "No aggregate can be viewed until the firm is a contributor. A partner must decide to join.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Comparez vos entreprises clientes à des agrégats anonymes de cabinets contributeurs.",
+      "en": "Compare your client companies with anonymous aggregates from contributing firms.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "L'observatoire n'a pas pu être chargé.",
+      "en": "The observatory could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Le résumé n'a pas pu être chargé.",
+      "en": "The summary could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Les agrégats n'ont pas pu être chargés.",
+      "en": "The aggregates could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Observatoire inter-cabinets",
+      "en": "Cross-firm observatory",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Score global par secteur et taille",
+      "en": "Overall score by sector and size",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/observatoire/page.tsx",
+        "apps/web/src/components/observatoire/VuesObservatoire.tsx"
+      ]
+    },
+    {
+      "fr": "Se retirer de l'observatoire",
+      "en": "Withdraw from the observatory",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Situation à la fin du mois précédant {0}. Valeurs arrondies ; une case n'est publiée qu'à partir de {1} entreprises issues d'au moins {2} cabinets.",
+      "en": "Situation at the end of the month preceding {0}. Rounded values; a cell is only published from {1} companies coming from at least {2} firms.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Vos contributions",
+      "en": "Your contributions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Votre cabinet est contributeur",
+      "en": "Your firm is a contributor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Votre cabinet n'a pas adhéré",
+      "en": "Your firm has not joined",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/observatoire/page.tsx"]
+    },
+    {
+      "fr": "Alertes de dérive",
+      "en": "Variance alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Bonjour {0}.",
+      "en": "Hello {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Changer de période ou de niveau",
+      "en": "Change the period or level",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Le pilotage de la semaine n'a pas pu être chargé.",
+      "en": "This week's overview could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir les indicateurs",
+      "en": "Open the KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir mon brief",
+      "en": "Open my brief",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/components/brief/BriefDuJour.tsx"
+      ]
+    },
+    {
+      "fr": "Pilotage de la semaine",
+      "en": "This week's overview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Tableau de bord",
+      "en": "Dashboard",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx", "apps/web/src/lib/redressement-chemins.ts"]
+    },
+    {
+      "fr": "Votre compte",
+      "en": "Your account",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "À traiter en premier",
+      "en": "To handle first",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/page.tsx"]
+    },
+    {
+      "fr": "Ajout impossible",
+      "en": "Unable to add",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Ajoute les jours fériés civils ; les fêtes lunaires restent à saisir à la main.",
+      "en": "Adds the civil public holidays; lunar holidays must still be entered by hand.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Ajouter le jour férié",
+      "en": "Add the public holiday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Ajouter un jour férié",
+      "en": "Add a public holiday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Décochez pour un jour chômé propre au cabinet (pont, fermeture annuelle).",
+      "en": "Uncheck for a day off specific to the firm (bridge day, annual closure).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Ex. Tabaski, Fête de l'Indépendance.",
+      "en": "E.g. Tabaski, Independence Day.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Fête nationale",
+      "en": "National holiday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Jour férié « {0} » ajouté.",
+      "en": "Public holiday \"{0}\" added.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Jours fériés {0} du pays ajoutés (les dates déjà saisies sont conservées). Vérifiez-les.",
+      "en": "Public holidays {0} for the country added (dates already entered are kept). Please check them.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Nom du jour férié",
+      "en": "Public holiday name",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Pré-remplir les jours fériés {0} du pays",
+      "en": "Pre-fill the public holidays {0} for the country",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Pré-remplissage impossible",
+      "en": "Unable to pre-fill",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Pré-remplissage…",
+      "en": "Pre-filling…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Suppression impossible",
+      "en": "Unable to delete",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/Feries.tsx"]
+    },
+    {
+      "fr": "Validation impossible",
+      "en": "Unable to approve",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/components/portail/LigneJalon.tsx"
+      ]
+    },
+    {
+      "fr": "Devise de base",
+      "en": "Base currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Devise des budgets et des factures, sauf indication contraire.",
+      "en": "Currency of budgets and invoices, unless stated otherwise.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Durée d'une journée de travail, ex. 8 ou 7,5.",
+      "en": "Length of a working day, e.g. 8 or 7.5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Heures par jour",
+      "en": "Hours per day",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Jours travaillés",
+      "en": "Working days",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Nom du cabinet",
+      "en": "Firm name",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/FormulaireCreationCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Paramètres du cabinet enregistrés.",
+      "en": "Firm settings saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Pas de saisie dans la feuille de temps.",
+      "en": "Entry step in the timesheet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Unité de saisie des temps",
+      "en": "Time entry unit",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/FormulaireCabinet.tsx"]
+    },
+    {
+      "fr": "Aperçu de la synthèse hebdomadaire de {0}",
+      "en": "Preview of the weekly summary for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Aucun destinataire pour ce client.",
+      "en": "No recipient for this client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Canal",
+      "en": "Channel",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"
+      ]
+    },
+    {
+      "fr": "Choisir un client",
+      "en": "Choose a client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Choisir un client…",
+      "en": "Choose a client…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Choisissez un client : vous voyez, pour chaque personne de son portail, le numéro (masqué), sa vérification et son consentement. Rien n'est envoyé sans un accord actif et un numéro vérifié.",
+      "en": "Choose a client: for each person in its portal you see the number (masked), its verification and their consent. Nothing is sent without active consent and a verified number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Choisissez un client pour voir ses destinataires.",
+      "en": "Choose a client to see its recipients.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Consentement",
+      "en": "Consent",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Destinataires et consentements",
+      "en": "Recipients and consents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx",
+        "apps/web/src/lib/canaux-onglets.ts"
+      ]
+    },
+    {
+      "fr": "La liste des clients est partielle : seuls les premiers sont proposés.",
+      "en": "The list of clients is partial: only the first ones are offered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Les destinataires sont les personnes du portail de ce client. Invitez-les depuis la fiche du client, onglet « Portail client ».",
+      "en": "Recipients are the people in this client's portal. Invite them from the client record, \"Client portal\" tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Liste partielle",
+      "en": "Partial list",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Seuls les premiers destinataires sont affichés.",
+      "en": "Only the first recipients are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"]
+    },
+    {
+      "fr": "Aucun envoi ne correspond à ces filtres.",
+      "en": "No send matches these filters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Aucun envoi pour le moment.",
+      "en": "No sends yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Chaque message préparé par CabinetPilot, avec son issue. Le journal ne garde ni le texte des messages ni les numéros.",
+      "en": "Each message prepared by CabinetPilot, with its outcome. The log keeps neither the message text nor the numbers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Destinataire",
+      "en": "Recipient",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Filtrer le journal des envois",
+      "en": "Filter the send log",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Journal des envois",
+      "en": "Send log",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/canaux/journal/page.tsx",
+        "apps/web/src/lib/canaux-onglets.ts"
+      ]
+    },
+    {
+      "fr": "Le journal n'a pas pu être chargé.",
+      "en": "The log could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Les envois (vérifications de numéro, relances, synthèses, signatures) apparaissent ici dès que le cabinet active un canal.",
+      "en": "Sends (number verifications, reminders, summaries, signatures) appear here as soon as the firm enables a channel.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Objet lié",
+      "en": "Linked item",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Pages du journal des envois",
+      "en": "Send log pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Tous les objets",
+      "en": "All items",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/journal/page.tsx"]
+    },
+    {
+      "fr": "Sections des canaux",
+      "en": "Channel sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des canaux…",
+      "en": "Loading channels…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/loading.tsx"]
+    },
+    {
+      "fr": "Aucun canal n'est disponible.",
+      "en": "No channel is available.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/page.tsx"]
+    },
+    {
+      "fr": "Aucun fournisseur de canal n'est configuré sur ce serveur : rien ne peut être activé.",
+      "en": "No channel provider is configured on this server: nothing can be enabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/page.tsx"]
+    },
+    {
+      "fr": "Canaux de messagerie",
+      "en": "Messaging channels",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/page.tsx"]
+    },
+    {
+      "fr": "Les comptes de canal n'ont pas pu être chargés.",
+      "en": "The channel accounts could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/page.tsx"]
+    },
+    {
+      "fr": "WhatsApp et SMS de repli pour les rappels, la synthèse hebdomadaire du dirigeant et la saisie de KPI par message. Aucun contenu confidentiel ne part, et seul un destinataire ayant donné son accord est joint.",
+      "en": "WhatsApp and fallback SMS for reminders, the weekly executive summary and KPI entry by message. No confidential content is sent, and only a recipient who has given consent is reached.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/canaux/page.tsx"]
+    }
+  ]
+}

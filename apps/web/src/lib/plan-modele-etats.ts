@@ -3,6 +3,7 @@ import type { Langue } from "@missionpilot/shared";
 import { groupeLigne, type EtatFinancier, type LigneEtat } from "./plan-modele-lignes-base";
 import { LIGNES_BILAN, LIGNES_COMPTE_RESULTAT } from "./plan-modele-lignes-bilan";
 import { LIGNES_FLUX, LIGNES_INDICATEURS } from "./plan-modele-lignes-flux";
+import { creerTraduire } from "@missionpilot/shared";
 
 export const ETATS_FINANCIERS: readonly EtatFinancier[] = [
   {
@@ -52,13 +53,13 @@ export const MENTION_SYSCOHADA_EN =
   "Indicative revised SYSCOHADA line item codes, to be confirmed by a chartered accountant before any normative use. Simplified statements: straight-line depreciation over full years, tax paid in the year, no non-ordinary activities, disposals or provisions.";
 
 export const mentionSyscohada = (langue: Langue = "fr") =>
-  langue === "en" ? MENTION_SYSCOHADA_EN : MENTION_SYSCOHADA;
+  creerTraduire(langue)(MENTION_SYSCOHADA, MENTION_SYSCOHADA_EN);
 
 export const MENTION_RATIOS_EN =
   "“—”: undefined value (for example negative equity, zero cash flow from operations or no debt).";
 
 export const mentionRatios = (langue: Langue = "fr") =>
-  langue === "en" ? MENTION_RATIOS_EN : MENTION_RATIOS;
+  creerTraduire(langue)(MENTION_RATIOS, MENTION_RATIOS_EN);
 
 export const MENTION_RATIOS =
   "« — » : valeur non définie (par exemple capitaux propres négatifs, capacité d'autofinancement nulle ou absence de dette).";

@@ -1,0 +1,2508 @@
+{
+  "morceau": 5,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Pages de la taxonomie",
+      "en": "Taxonomy pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "Standard",
+      "en": "Standard",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "Taxonomie",
+      "en": "Taxonomy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "Taxonomies",
+      "en": "Taxonomies",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "la mission",
+      "en": "the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "le dossier client",
+      "en": "the client file",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "porté par",
+      "en": "carried by",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/dictionnaire/page.tsx"]
+    },
+    {
+      "fr": "Sections du référentiel de méthodes",
+      "en": "Method framework sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du référentiel de méthodes…",
+      "en": "Loading the method framework…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/loading.tsx"]
+    },
+    {
+      "fr": "Adaptation : ",
+      "en": "Adaptation: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucun événement : la liaison, les changements de contexte et les migrations s'inscriront ici.",
+      "en": "No event yet: linking, context changes and migrations will be recorded here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune dérogation : la méthode s'applique telle que modulée par le contexte.",
+      "en": "No waiver: the method applies as modulated by the context.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune méthode liée",
+      "en": "No method linked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune méthode liée à cette mission.",
+      "en": "No method linked to this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Contexte de la mission",
+      "en": "Engagement context",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Contexte pré-rempli depuis le dossier du client ({0}) : relisez-le et complétez-le avant de lier la méthode.",
+      "en": "Context pre-filled from the client file ({0}): review and complete it before linking the method.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Demander une dérogation",
+      "en": "Request a waiver",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Demandée le ",
+      "en": "Requested on ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Fiche de la mission",
+      "en": "Engagement record",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Journal d'application des règles",
+      "en": "Rule application log",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "La mission reste figée sur la version {0} tant que vous ne la migrez pas.",
+      "en": "The engagement stays locked to version {0} until you migrate it.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "La méthode de la mission n'a pas pu être chargée.",
+      "en": "The engagement method could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le catalogue des méthodes n'a pas pu être chargé.",
+      "en": "The method catalog could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le chef ou le directeur de la mission la lie à une version publiée.",
+      "en": "The engagement manager or director links it to a published version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Lier une méthode",
+      "en": "Link a method",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Missions",
+      "en": "Engagements",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/page.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "Motif : ",
+      "en": "Reason: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Méthode de la mission",
+      "en": "Engagement method",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Méthode effective",
+      "en": "Effective method",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Prochaine étape : ",
+      "en": "Next step: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Recommandations candidates : ",
+      "en": "Candidate recommendations: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Réessayer",
+      "en": "Try again",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/DocumentsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/ReponsesEnvoi.tsx",
+        "apps/web/src/app/(app)/page.tsx",
+        "apps/web/src/components/agents/EvaluationOpenRouter.tsx",
+        "apps/web/src/components/collaboration/Commentaires.tsx",
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/kpi/EvolutionKpi.tsx",
+        "apps/web/src/components/plan/HistoriqueElement.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx",
+        "apps/web/src/components/shell/MessageErreur.tsx",
+        "apps/web/src/components/transcriptions/NouvelleTranscription.tsx",
+        "apps/web/src/components/ui/EtatListe.tsx"
+      ]
+    },
+    {
+      "fr": "Version {0} disponible",
+      "en": "Version {0} available",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Voir la version de référence",
+      "en": "See the reference version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "approuvée",
+      "en": "approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "refusée",
+      "en": "refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune mission visible.",
+      "en": "No visible engagement.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/page.tsx",
+        "apps/web/src/app/(app)/qualite/acceptation/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chaque mission est figée sur une version de méthode, modulée par son contexte et ses dérogations.",
+      "en": "Each engagement is locked to a method version, modulated by its context and its waivers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/page.tsx"]
+    },
+    {
+      "fr": "Les missions auxquelles vous avez accès apparaîtront ici, avec la version de méthode à laquelle chacune est figée.",
+      "en": "The engagements you can access will appear here, with the method version each one is locked to.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/page.tsx"]
+    },
+    {
+      "fr": "Les missions n'ont pas pu être chargées.",
+      "en": "The engagements could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/page.tsx",
+        "apps/web/src/app/(app)/qualite/acceptation/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/page.tsx"
+      ]
+    },
+    {
+      "fr": "Méthode des missions",
+      "en": "Engagement methods",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/missions/page.tsx"]
+    },
+    {
+      "fr": "Pages des missions",
+      "en": "Engagement pages",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/missions/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/page.tsx"
+      ]
+    },
+    {
+      "fr": " · aucune version publiée",
+      "en": " · no published version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": " · variante de « {0} »",
+      "en": " · variant of \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": " · version {0} publiée le {1}",
+      "en": " · version {0} published on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Aucune méthode.",
+      "en": "No method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Brouillon en cours",
+      "en": "Draft in progress",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/page.tsx",
+        "apps/web/src/app/(app)/notation/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le catalogue n'a pas pu être chargé.",
+      "en": "The catalog could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Le standard CabinetPilot n'est pas encore installé sur ce serveur.",
+      "en": "The CabinetPilot standard is not yet installed on this server.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Pages du catalogue",
+      "en": "Catalog pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Toutes les missions parlent la même grammaire : méthodes versionnées, étapes, briques, règles de contexte. Le standard CabinetPilot se lit ; le cabinet l'adapte dans ses variantes.",
+      "en": "All engagements speak the same grammar: versioned methods, steps, building blocks, context rules. The CabinetPilot standard is read-only; the firm adapts it in its variants.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/page.tsx"]
+    },
+    {
+      "fr": "Chargement du document d'amorçage…",
+      "en": "Loading the bootstrap document…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/loading.tsx"]
+    },
+    {
+      "fr": "Cette version est publiée : la proposition ne peut plus être relancée.",
+      "en": "This version is published: the proposal can no longer be rerun.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Document d'amorçage",
+      "en": "Bootstrap document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Documents d'amorçage",
+      "en": "Bootstrap documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "L'IA n'a rien trouvé à proposer dans ce document.",
+      "en": "The AI found nothing to propose in this document.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "L'IA n'est pas disponible",
+      "en": "AI is not available",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "La lecture a échoué",
+      "en": "The reading failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Le document est lu en arrière-plan ; cette page se met à jour toute seule.",
+      "en": "The document is being read in the background; this page updates by itself.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le texte du document est lu, mais l'IA n'a pas pu en proposer de standard. Rien n'a été inventé : relancez quand l'IA est de nouveau disponible.",
+      "en": "The document text was read, but the AI could not propose a standard from it. Nothing was made up: rerun when the AI is available again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Lecture du document",
+      "en": "Document reading",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Proposition de l'IA (brouillon)",
+      "en": "AI proposal (draft)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Relancer la proposition",
+      "en": "Rerun the proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Relancer la proposition demande aussi le droit d'utiliser l'IA.",
+      "en": "Rerunning the proposal also requires the right to use AI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx"]
+    },
+    {
+      "fr": "Rien d'exploitable trouvé",
+      "en": "Nothing usable found",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/[docId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/[docId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement de l'amorçage…",
+      "en": "Loading the bootstrap…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/loading.tsx"]
+    },
+    {
+      "fr": "Amorçage depuis des documents",
+      "en": "Bootstrap from documents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Cette version est publiée : on ne peut plus y téléverser de document ni relancer une lecture. Les documents déjà importés restent consultables ; pour amorcer, ouvrez le brouillon de la méthode.",
+      "en": "This version is published: you can no longer upload a document to it or rerun a reading. Documents already imported remain viewable; to bootstrap, open the method's draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "Importer un document historique",
+      "en": "Import a historical document",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "L'amorçage s'applique à une méthode du cabinet. Créez d'abord une variante du standard, puis revenez sur son brouillon.",
+      "en": "Bootstrapping applies to a firm method. First create a variant of the standard, then come back to its draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "La version n'a pas pu être chargée.",
+      "en": "The version could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/notation/versions/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les documents n'ont pas pu être chargés.",
+      "en": "The documents could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/documents/page.tsx",
+        "apps/web/src/app/portail/(espace)/missions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Méthode du standard",
+      "en": "Standard method",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/components/services-candidats/CarteService.tsx"
+      ]
+    },
+    {
+      "fr": "Seuls les 30 documents les plus récents sont affichés.",
+      "en": "Only the 30 most recent documents are shown.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/documents/page.tsx"
+      ]
+    },
+    {
+      "fr": "Version de la méthode",
+      "en": "Method version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "Version publiée",
+      "en": "Published version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "Éditeur de la méthode",
+      "en": "Method editor",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/amorcage/page.tsx"]
+    },
+    {
+      "fr": "Aperçu de la mission",
+      "en": "Engagement preview",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx",
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aperçu de la mission générée",
+      "en": "Preview of the generated engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx"]
+    },
+    {
+      "fr": "L'aperçu n'a pas pu être chargé.",
+      "en": "The preview could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx"]
+    },
+    {
+      "fr": "Voyez la mission que cette version produirait pour un contexte donné : étapes, briques actives, durée type, niveaux de garde et règles déclenchées.",
+      "en": "See the engagement this version would produce for a given context: steps, active building blocks, standard duration, safeguard levels and triggered rules.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/apercu/page.tsx"]
+    },
+    {
+      "fr": "Aucun conflit avec les choix du cabinet.",
+      "en": "No conflict with the firm's choices.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Aucune différence.",
+      "en": "No difference.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Brouillon : seul un expert métier ou un associé le modifie et le publie.",
+      "en": "Draft: only a domain expert or a partner can edit and publish it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Contrôle de cohérence",
+      "en": "Consistency check",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Différences avec la version {0}",
+      "en": "Differences from version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Différences avec le standard (version {0})",
+      "en": "Differences from the standard (version {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le contrôle de cohérence n'a pas pu être chargé.",
+      "en": "The consistency check could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Mise à jour du standard : version {0}",
+      "en": "Standard update: version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Oui, publier",
+      "en": "Yes, publish",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Publier",
+      "en": "Publish",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/page.tsx",
+        "apps/web/src/components/collaboration/CommentairesSaisie.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurNotes.tsx",
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Publier ? Une version publiée ne se modifie plus.",
+      "en": "Publish? A published version can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Publier cette version",
+      "en": "Publish this version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Simuler les règles",
+      "en": "Simulate the rules",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Version de méthode",
+      "en": "Method version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "À arbitrer (modifiés par le cabinet ET par le standard ; le choix du cabinet sera conservé) : ",
+      "en": "To be decided (changed by both the firm AND the standard; the firm's choice will be kept): ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Évolutions du standard :",
+      "en": "Changes to the standard:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le simulateur n'a pas pu être chargé.",
+      "en": "The simulator could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Simulateur",
+      "en": "Simulator",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/leviers/page.tsx"
+      ]
+    },
+    {
+      "fr": "Simulateur de modulation",
+      "en": "Modulation simulator",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx"]
+    },
+    {
+      "fr": "{0} règle(s) de contexte. Renseignez deux contextes : le différentiel montre ce que les règles changent de l'un à l'autre. Rien n'est enregistré.",
+      "en": "{0} context rule(s). Fill in two contexts: the difference shows what the rules change from one to the other. Nothing is saved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/methodes/versions/[id]/simulateur/page.tsx"]
+    },
+    {
+      "fr": "Activité",
+      "en": "Activity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx"
+      ]
+    },
+    {
+      "fr": "Associé ou directeur de mission : il signe la lettre et valide les révisions.",
+      "en": "Partner or engagement director: signs the letter and approves revisions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Aucun client actif disponible",
+      "en": "No active client available",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Axes analytiques (facultatifs)",
+      "en": "Analytical dimensions (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Bureau",
+      "en": "Office",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Celui du type de mission",
+      "en": "The engagement type's mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Chef de mission",
+      "en": "Engagement manager",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Créer la mission",
+      "en": "Create the engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"
+      ]
+    },
+    {
+      "fr": "Date de début",
+      "en": "Start date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Date de fin",
+      "en": "End date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Directeur de mission",
+      "en": "Engagement director",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/qualite/FroideDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Figé à la signature de la lettre de mission.",
+      "en": "Locked once the engagement letter is signed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Figée à la signature de la lettre de mission.",
+      "en": "Locked once the engagement letter is signed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Intitulé",
+      "en": "Title",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx"
+      ]
+    },
+    {
+      "fr": "Le découpage et les jours types du modèle sont recopiés.",
+      "en": "The template's work breakdown and standard days are copied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Mission vierge (sans modèle)",
+      "en": "Blank engagement (no template)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Vous serez chef de la mission créée.",
+      "en": "You will be the manager of the created engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/FormulaireMission.tsx"]
+    },
+    {
+      "fr": "Vous-même",
+      "en": "Yourself",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"
+      ]
+    },
+    {
+      "fr": "À désigner",
+      "en": "To be assigned",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/FormulaireMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/kpi/revues/[revueId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Clôturer définitivement la mission ? Elle ne pourra plus être modifiée.",
+      "en": "Permanently close the engagement? It can no longer be modified.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"
+      ]
+    },
+    {
+      "fr": "Clôturer la mission",
+      "en": "Close the engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"
+      ]
+    },
+    {
+      "fr": "Clôture…",
+      "en": "Closing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/[envoiId]/SuiviEnvoi.tsx",
+        "apps/web/src/app/(app)/parametres/cloture/Cloture.tsx",
+        "apps/web/src/components/notation-augmentee/CloturerCalibration.tsx",
+        "apps/web/src/components/plan-ateliers/ActionsAtelier.tsx",
+        "apps/web/src/components/qualite/FroideClotureCampagne.tsx",
+        "apps/web/src/components/redressement/FormulaireDossier.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Cycle de vie",
+      "en": "Lifecycle",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Désignez d'abord le directeur de mission (bouton « Modifier » de la fiche).",
+      "en": "First assign the engagement director (“Edit” button on the overview).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Enregistrer comme modèle",
+      "en": "Save as template",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Le budget initial est figé (version 1). Consultez-le dans l'onglet Budget.",
+      "en": "The initial budget is locked (version 1). View it in the Budget tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Lettre de mission signée",
+      "en": "Engagement letter signed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Mise à jour de la page…",
+      "en": "Updating the page…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx",
+        "apps/web/src/components/kpi/ActivationKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Mission clôturée.",
+      "en": "Engagement closed.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, clôturer",
+      "en": "Yes, close",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/cloture/ActionsCloture.tsx",
+        "apps/web/src/app/(app)/parametres/cloture/Cloture.tsx"
+      ]
+    },
+    {
+      "fr": "Signature impossible pour l'instant",
+      "en": "Signing not possible yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx"]
+    },
+    {
+      "fr": "Statut mis à jour.",
+      "en": "Status updated.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMission.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Client de la copie",
+      "en": "Client of the copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Code du type",
+      "en": "Type code",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Créer la copie",
+      "en": "Create the copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Duplication impossible",
+      "en": "Duplication not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Dupliquer la mission",
+      "en": "Duplicate the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Enregistrer comme type de mission",
+      "en": "Save as an engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Enregistrer le modèle",
+      "en": "Save the template",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Intitulé de la copie",
+      "en": "Title of the copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "La copie reprend le découpage, les jours budgétés et les dépendances, sans dates ni budget signé.",
+      "en": "The copy keeps the work breakdown, budgeted days and dependencies, without dates or signed budget.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Le découpage et les jours par grade deviennent un nouveau type du catalogue.",
+      "en": "The work breakdown and days by grade become a new catalog type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Libellé du type",
+      "en": "Type label",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": "Même client",
+      "en": "Same client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionCopie.tsx"]
+    },
+    {
+      "fr": " : il ne pourra plus être modifié. Toute évolution passera par une révision motivée, validée par le directeur de mission.",
+      "en": ": it can no longer be modified. Any change will go through a justified revision, approved by the engagement director.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Ajouter une ligne",
+      "en": "Add a line",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Confirmer la signature",
+      "en": "Confirm the signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Confirmer la signature ? Le budget initial sera FIGÉ et ne pourra plus être modifié.",
+      "en": "Confirm the signature? The initial budget will be LOCKED and can no longer be modified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Continuer vers la confirmation",
+      "en": "Continue to confirmation",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Date de signature",
+      "en": "Signature date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Débours",
+      "en": "Expenses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/CreationFacture.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx"
+      ]
+    },
+    {
+      "fr": "Figé à la signature pour toute la mission.",
+      "en": "Locked at signing for the whole engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Le budget initial sera figé",
+      "en": "The initial budget will be locked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Le taux de change {0} est saisi par un associé ou un gestionnaire : demandez-lui de signer.",
+      "en": "The {0} exchange rate is entered by a partner or a manager: ask them to sign.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Libellé (ligne {0})",
+      "en": "Label (line {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Lignes supplémentaires (facultatives)",
+      "en": "Additional lines (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Montant en {0} (ligne {1})",
+      "en": "Amount in {0} (line {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Nature (ligne {0})",
+      "en": "Type (line {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Oui, signer et figer le budget",
+      "en": "Yes, sign and lock the budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Parité légale euro / franc CFA (655,957) appliquée automatiquement.",
+      "en": "Legal euro / CFA franc parity (655.957) applied automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Refacturable au client",
+      "en": "Rebillable to the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Retirer la ligne {0}",
+      "en": "Remove line {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Revenir à la saisie",
+      "en": "Back to editing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Signature de la lettre de mission",
+      "en": "Signing the engagement letter",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Signature impossible",
+      "en": "Signing not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Signature…",
+      "en": "Signing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx",
+        "apps/web/src/components/qualite/GardeEtSignature.tsx",
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx",
+        "apps/web/src/components/signatures/SignaturePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Signer la lettre de mission",
+      "en": "Sign the engagement letter",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Taux de change : 1 {0} = … (devise du cabinet)",
+      "en": "Exchange rate: 1 {0} = … (firm currency)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Taux de change appliqué automatiquement (parité fixe).",
+      "en": "Exchange rate applied automatically (fixed parity).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "figé",
+      "en": "locked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "À la signature, le budget est calculé depuis les jours budgétés du découpage, puis ",
+      "en": "On signing, the budget is computed from the days budgeted in the work breakdown, then ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/ActionsMissionSignature.tsx"]
+    },
+    {
+      "fr": "Ajouter un membre",
+      "en": "Add a member",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Ajouter un membre à l'équipe",
+      "en": "Add a member to the team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Ajout…",
+      "en": "Adding…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+        "apps/web/src/app/(app)/parametres/Feries.tsx",
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/components/appels-offres/VeilleSaisie.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/FormulaireCasType.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx",
+        "apps/web/src/components/plan/CreationDepuisBibliotheque.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx",
+        "apps/web/src/components/qualite/FroidePlanFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun membre en plus du directeur et du chef de mission.",
+      "en": "No members besides the director and the engagement manager.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Aucune personne à ajouter",
+      "en": "No one to add",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Choisir une personne…",
+      "en": "Choose a person…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Choisissez une personne.",
+      "en": "Choose a person.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Membre ajouté.",
+      "en": "Member added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Modification de l'équipe impossible",
+      "en": "Team change not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Oui, retirer",
+      "en": "Yes, remove",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/plan/ElementPlanCarte.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer",
+      "en": "Remove",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx",
+        "apps/web/src/components/fichiers/ChoixFichier.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx",
+        "apps/web/src/components/redressement/CausesEditeur.tsx",
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/SuiviCreation.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx",
+        "apps/web/src/components/transcriptions/ChoixAudio.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer {0} de l'équipe",
+      "en": "Remove {0} from the team",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Retirer {0} de l'équipe ?",
+      "en": "Remove {0} from the team?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Retrait…",
+      "en": "Removing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx",
+        "apps/web/src/app/(app)/parametres/ia/CleApiIa.tsx",
+        "apps/web/src/components/due-diligence/DocumentsLecture.tsx",
+        "apps/web/src/components/due-diligence/EspaceRisques.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/due-diligence/FormulairesPoint.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurComptes.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/methodes/AmorcageProposition.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Équipe",
+      "en": "Team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/EquipeMission.tsx"]
+    },
+    {
+      "fr": "Atterrissage",
+      "en": "Landing",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune phase.",
+      "en": "No phases.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx"]
+    },
+    {
+      "fr": "Budget",
+      "en": "Budget",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx"
+      ]
+    },
+    {
+      "fr": "Budget en jours par phase",
+      "en": "Budget in days by phase",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx"]
+    },
+    {
+      "fr": "Budget, réalisé, reste à faire et atterrissage par phase",
+      "en": "Budget, actual, remaining work and landing by phase",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx"]
+    },
+    {
+      "fr": "Le réalisé provient des feuilles de temps validées ; le détail par tâche, personne et grade, avec le reste à faire déclaré, est dans l'onglet Suivi.",
+      "en": "Actuals come from approved timesheets; the detail by task, person and grade, with the declared remaining work, is in the Tracking tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx"]
+    },
+    {
+      "fr": "Phase",
+      "en": "Phase",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupagePhase.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/Jalons.tsx"
+      ]
+    },
+    {
+      "fr": "Reste à faire",
+      "en": "Remaining",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Réalisé",
+      "en": "Actual",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Total de la mission",
+      "en": "Engagement total",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Écart",
+      "en": "Variance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/SyntheseBudgetJours.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Affectation créée.",
+      "en": "Assignment created.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Affectation enregistrée, budget de la tâche dépassé",
+      "en": "Assignment saved, task budget exceeded",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Affectation modifiée.",
+      "en": "Assignment updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Affecter",
+      "en": "Assign",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/components/qualite/FroideAffectation.tsx"
+      ]
+    },
+    {
+      "fr": "Aperçu : rien n'est encore modifié",
+      "en": "Preview: nothing has been changed yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Aperçu de la re-planification",
+      "en": "Rescheduling preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Application…",
+      "en": "Applying…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Appliquer et prévenir les personnes",
+      "en": "Apply and notify the people",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Appliquer la re-planification ? Les dates changent et {0} personne(s) sont prévenues.",
+      "en": "Apply the rescheduling? The dates change and {0} people are notified.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Au pas de saisie du cabinet (ex. 2,5).",
+      "en": "In the firm's entry increment (e.g. 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Aucun collaborateur actif",
+      "en": "No active team members",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Aucune date ne change",
+      "en": "No date changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Aucune personne à prévenir.",
+      "en": "No one to notify.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Calcul…",
+      "en": "Calculating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/facturation/EcheancierMission.tsx",
+        "apps/web/src/components/plan/PrioritisationPortefeuille.tsx"
+      ]
+    },
+    {
+      "fr": "Choisir la phase…",
+      "en": "Choose the phase…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Choisir la tâche…",
+      "en": "Choose the task…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Choisir le grade…",
+      "en": "Choose the grade…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Choisissez la personne.",
+      "en": "Choose the person.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/lib/planification.ts"
+      ]
+    },
+    {
+      "fr": "Compétence (facultatif)",
+      "en": "Skill (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Décalage en jours ouvrés",
+      "en": "Offset in business days",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Fermer",
+      "en": "Close",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/questionnaires/PreparationEnvoi.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx"
+      ]
+    },
+    {
+      "fr": "Grade recherché",
+      "en": "Grade sought",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Internes, experts externes et sous-traitants actifs.",
+      "en": "Active internal staff, external experts and subcontractors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Jours alloués",
+      "en": "Allocated days",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/planning/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le décalage est absorbé (dépendances ou calendrier) : rien à appliquer.",
+      "en": "The offset is absorbed (dependencies or calendar): nothing to apply.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Modifier l'affectation",
+      "en": "Edit the assignment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Nominative (une personne)",
+      "en": "Named (one person)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Nouvelle affectation",
+      "en": "New assignment",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, appliquer",
+      "en": "Yes, apply",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/components/plan/RecalageFeuilleDeRoute.tsx"
+      ]
+    },
+    {
+      "fr": "Personne",
+      "en": "Person",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/app/(app)/parametres/canaux/destinataires/page.tsx"
+      ]
+    },
+    {
+      "fr": "Phase à décaler",
+      "en": "Phase to shift",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Positif pour retarder, négatif pour avancer (ex. 3 ou -2).",
+      "en": "Positive to delay, negative to advance (e.g. 3 or -2).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Pourvoir",
+      "en": "Fill",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Pourvoir le profil {0}",
+      "en": "Fill the profile {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Profil pourvu.",
+      "en": "Profile filled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Profil à pourvoir (grade)",
+      "en": "Profile to fill (grade)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Prévisualiser",
+      "en": "Preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Re-planification appliquée",
+      "en": "Rescheduling applied",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Re-planification appliquée : les personnes concernées sont prévenues.",
+      "en": "Rescheduling applied: the people concerned have been notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Re-planification impossible",
+      "en": "Rescheduling not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Re-planifier une phase",
+      "en": "Reschedule a phase",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"
+      ]
+    },
+    {
+      "fr": "Réduisez les jours alloués ou demandez une révision du budget.",
+      "en": "Reduce the allocated days or request a budget revision.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Supprimer l'affectation",
+      "en": "Delete the assignment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Type d'affectation",
+      "en": "Assignment type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "Tâche",
+      "en": "Task",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/parametres/ia/RoutageIa.tsx",
+        "apps/web/src/app/(app)/temps/page.tsx",
+        "apps/web/src/components/temps/PreRemplissage.tsx",
+        "apps/web/src/lib/temps.ts"
+      ]
+    },
+    {
+      "fr": "affectation",
+      "en": "assignment",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "profil",
+      "en": "profile",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": "{0} affectation(s) recalée(s). ",
+      "en": "{0} assignment(s) rescheduled. ",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/Affectations.tsx"]
+    },
+    {
+      "fr": ".",
+      "en": " tab.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/simulation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Affectations par tâche",
+      "en": "Assignments by task",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Ajoutez d'abord des tâches dans l'onglet",
+      "en": "First add tasks in the",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Aucune affectation sur cette mission.",
+      "en": "No assignments on this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Collaborateur",
+      "en": "Team member",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/decoupage/ArbreDecoupageTache.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx"
+      ]
+    },
+    {
+      "fr": "Décaler une phase recale ses tâches, les tâches qui en dépendent et leurs affectations, puis prévient chaque personne concernée. Prévisualisez d'abord : rien n'est modifié avant « Appliquer ».",
+      "en": "Shifting a phase reschedules its tasks, the tasks that depend on them and their assignments, then notifies each person concerned. Preview first: nothing is changed before \"Apply\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Découpage",
+      "en": "Work breakdown",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/affectations/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx"
+      ]
+    },
+    {
+      "fr": "Les affectations n'ont pas pu être chargées.",
+      "en": "The assignments could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Mission sans date de début",
+      "en": "Engagement with no start date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Pages des affectations",
+      "en": "Assignment pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Profil à pourvoir : {0}{1}",
+      "en": "Profile to fill: {0}{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Renseignez la date de début de la mission (onglet Fiche) avant d'y affecter quelqu'un.",
+      "en": "Enter the engagement start date (Details tab) before assigning anyone to it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Une affectation attribue des jours d'une tâche à une personne, ou à un profil à pourvoir (grade et compétence) en attendant de choisir la personne.",
+      "en": "An assignment allocates days of a task to a person, or to a profile to fill (grade and skill) until the person is chosen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "À pourvoir",
+      "en": "To be filled",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/affectations/page.tsx"]
+    },
+    {
+      "fr": "Chiffres de la semaine (lecture seule)",
+      "en": "This week's figures (read-only)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx"]
+    },
+    {
+      "fr": "Le rapport n'a pas pu être chargé.",
+      "en": "The report could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rapport d'avancement",
+      "en": "Progress report",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Revenir aux rapports d'avancement",
+      "en": "Back to progress reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx"]
+    },
+    {
+      "fr": "Textes du rapport",
+      "en": "Report texts",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx",
+        "apps/web/src/components/avancement/EditeurRapport.tsx"
+      ]
+    },
+    {
+      "fr": "À relire et compléter",
+      "en": "To review and complete",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/[rapportId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement des rapports d'avancement…",
+      "en": "Loading progress reports…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/loading.tsx"]
+    },
+    {
+      "fr": "Aucun autre rapport.",
+      "en": "No more reports.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/rapports/page.tsx"
+      ]
+    },
+    {
+      "fr": "Avancement",
+      "en": "Progress",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/due-diligence/[dossierId]/plan-100-jours/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/layout.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/[signatureId]/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/signatures/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/[id]/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/page.tsx",
+        "apps/web/src/app/portail/(espace)/signatures/[id]/page.tsx",
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/components/redressement/ClotureAvancement.tsx"
+      ]
+    },
+    {
+      "fr": "Avancement de la mission",
+      "en": "Engagement progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/page.tsx"]
+    },
+    {
+      "fr": "Les rapports n'ont pas pu être chargés.",
+      "en": "The reports could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/rapports/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pages des rapports d'avancement",
+      "en": "Progress report pages",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/portail/(espace)/avancement/page.tsx"
+      ]
+    },
+    {
+      "fr": "Rapports d'avancement hebdomadaires",
+      "en": "Weekly progress reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/page.tsx"]
+    },
+    {
+      "fr": "Rapports d'avancement hebdomadaires, du plus récent au plus ancien",
+      "en": "Weekly progress reports, most recent first",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/page.tsx"]
+    },
+    {
+      "fr": "Semaine",
+      "en": "Week",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/tresorerie/page.tsx",
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx",
+        "apps/web/src/app/(app)/temps/validation/page.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/GraphiqueSoldes.tsx",
+        "apps/web/src/components/redressement/GrilleTresorerie.tsx",
+        "apps/web/src/components/redressement/SaisieRealise.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": "Un point chiffré par semaine pour le client : vous relisez, complétez l'introduction et le commentaire, puis vous validez. Du plus récent au plus ancien.",
+      "en": "A weekly update with figures for the client: you review, complete the introduction and the comment, then approve. Most recent first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/page.tsx"]
+    },
+    {
+      "fr": "Validé le",
+      "en": "Approved on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/avancement/page.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx"
+      ]
+    },
+    {
+      "fr": "Vous avez atteint la fin de la liste.",
+      "en": "You have reached the end of the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/avancement/page.tsx"]
+    },
+    {
+      "fr": "Aucun retour d'expérience n'a été rédigé.",
+      "en": "No lessons learned have been written.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx"]
+    },
+    {
+      "fr": "Ce qui a bien fonctionné, les écarts et leurs causes, ce qu'il faudra refaire ou éviter.",
+      "en": "What worked well, the variances and their causes, what to repeat or avoid.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx"]
+    },
+    {
+      "fr": "Retour d'expérience enregistré.",
+      "en": "Lessons learned saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/RetourExperience.tsx"]
+    },
+    {
+      "fr": "Aucun bilan enregistré pour cette mission.",
+      "en": "No review recorded for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Aucun retour d'expérience structuré n'est ouvert. Il s'ouvre depuis cet écran par le chef, le directeur de la mission ou un associé.",
+      "en": "No structured lessons learned is open. It is opened from this screen by the engagement manager, the director or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Bilan de clôture",
+      "en": "Close-out review",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"
+      ]
+    },
+    {
+      "fr": "Budget de référence",
+      "en": "Reference budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Consommation",
+      "en": "Consumption",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/suivi/page.tsx",
+        "apps/web/src/components/indicateurs/TableauNiveau.tsx"
+      ]
+    },
+    {
+      "fr": "Débours non refacturés",
+      "en": "Non-rebilled expenses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Encours à la clôture : {0} ; facturé d'avance : {1}.",
+      "en": "Work in progress at close-out: {0}; billed in advance: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Honoraires budgétés",
+      "en": "Budgeted fees",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Il s'ouvre automatiquement à la clôture ; cette mission a été clôturée avant cette fonction : ouvrez-le ici.",
+      "en": "It opens automatically at close-out; this engagement was closed before this feature existed: open it here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Jours",
+      "en": "Days",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/components/banque-ao/ResultatFinancier.tsx"
+      ]
+    },
+    {
+      "fr": "Jours vendus",
+      "en": "Days sold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/lib/qualite-froide.ts"
+      ]
+    },
+    {
+      "fr": "La mission a été clôturée avant la mise en place des bilans de clôture.",
+      "en": "The engagement was closed before close-out reviews were introduced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Le bilan de clôture est établi et figé au moment de la clôture de la mission.",
+      "en": "The close-out review is drawn up and locked when the engagement is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Le bilan n'a pas pu être chargé.",
+      "en": "The review could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/redressement/cloture/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le texte libre ci-dessus est la note de clôture de la mission. Le retour d'expérience structuré (contexte, méthode, écarts, leçons) a un brouillon construit depuis les données de la mission, est relu puis validé par le chef ou le directeur de la mission, et alimente la base de connaissances et la base d'estimation.",
+      "en": "The free text above is the engagement's close-out note. The structured lessons learned (context, method, variances, lessons) have a draft built from the engagement data, are reviewed and then approved by the engagement manager or director, and feed the knowledge base and the estimation base.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Les montants, coûts et marges du bilan sont réservés aux associés et gestionnaires.",
+      "en": "The amounts, costs and margins of the review are reserved for partners and managers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Marge réalisée",
+      "en": "Actual margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Montants et marge non affichés",
+      "en": "Amounts and margin not shown",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Pas encore de bilan.",
+      "en": "No review yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Retour d'expérience structuré",
+      "en": "Structured lessons learned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Rédiger et valider le retour d'expérience",
+      "en": "Write and approve the lessons learned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Taux de réalisation",
+      "en": "Realization rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Version d'atterrissage",
+      "en": "Landing version",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Voir le retour d'expérience validé",
+      "en": "View the approved lessons learned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Écart budget / réalisé",
+      "en": "Budget / actual variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Écart de marge",
+      "en": "Margin variance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/bilan/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx"
+      ]
+    },
+    {
+      "fr": "Écart en coûts de production",
+      "en": "Production cost variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/bilan/page.tsx"]
+    },
+    {
+      "fr": "Abandonner cette révision en cours ? Elle sera supprimée ; les versions figées ne changent pas.",
+      "en": "Abandon this revision in progress? It will be deleted; frozen versions do not change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Abandonner la révision",
+      "en": "Abandon the revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Abandon…",
+      "en": "Abandoning…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx"
+      ]
+    },
+    {
+      "fr": "Créer la révision",
+      "en": "Create the revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Demander une révision",
+      "en": "Request a revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Demander une révision du budget",
+      "en": "Request a budget revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Les jours budgétés des tâches remplacent ceux de la référence (prix de la référence conservés). Sinon, la référence est reprise telle quelle.",
+      "en": "The budgeted days of the tasks replace those of the baseline (baseline prices kept). Otherwise, the baseline is carried over as is.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Motif de la révision",
+      "en": "Reason for the revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Nouvelle révision du budget",
+      "en": "New budget revision",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Obligatoire : avenant client, réallocation entre phases, dérive constatée…",
+      "en": "Required: client amendment, reallocation between phases, observed drift…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Oui, abandonner",
+      "en": "Yes, abandon",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Oui, valider et figer",
+      "en": "Yes, approve and freeze",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Recalculer depuis le découpage actuel",
+      "en": "Recalculate from the current work breakdown",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Révision abandonnée.",
+      "en": "Revision abandoned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Révision créée : elle attend la validation du directeur de mission.",
+      "en": "Revision created: it is awaiting approval by the engagement director.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Révision impossible",
+      "en": "Revision not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Révision validée et figée.",
+      "en": "Revision approved and frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": "Valider et figer cette révision ? Elle deviendra le budget de référence ; l'initial reste dans l'historique.",
+      "en": "Approve and freeze this revision? It will become the baseline budget; the initial one stays in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/ActionsBudget.tsx"]
+    },
+    {
+      "fr": " Taux figé à la signature : 1 {0} = {1} {2}.",
+      "en": " Rate frozen at signing: 1 {0} = {1} {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Aucune ligne n'a changé entre ces deux versions.",
+      "en": "No line changed between these two versions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Aucune ligne visible.",
+      "en": "No visible lines.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Budget de la mission",
+      "en": "Engagement budget",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Choisir les versions à comparer",
+      "en": "Choose the versions to compare",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Comparer",
+      "en": "Compare",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/components/plan/ComparaisonModeles.tsx"
+      ]
+    },
+    {
+      "fr": "Comparer deux versions",
+      "en": "Compare two versions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/missions/[id]/plan/[planId]/modele/page.tsx"
+      ]
+    },
+    {
+      "fr": "Confidentiel",
+      "en": "Confidential",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"
+      ]
+    },
+    {
+      "fr": "Coûts internes, sous-traitance et marge sont réservés aux associés et aux gestionnaires.",
+      "en": "Internal costs, subcontracting and margin are restricted to partners and managers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Devise : {0}.",
+      "en": "Currency: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Débours non refacturables",
+      "en": "Non-rebillable expenses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Débours refacturables",
+      "en": "Rebillable expenses",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Figée le",
+      "en": "Frozen on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Forfait",
+      "en": "Fixed fee",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "L'initial signé reste dans l'historique ; chaque révision validée devient la référence.",
+      "en": "The signed initial budget stays in the history; each approved revision becomes the baseline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "La comparaison n'a pas pu être calculée.",
+      "en": "The comparison could not be computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Le budget initial est calculé depuis le découpage et figé à la signature de la lettre de mission (onglet Fiche).",
+      "en": "The initial budget is computed from the work breakdown and frozen when the engagement letter is signed (Profile tab).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Le budget n'a pas pu être chargé.",
+      "en": "The budget could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Ligne",
+      "en": "Line",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/missions/[id]/budget/page.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/GrilleTresorerie.tsx",
+        "apps/web/src/lib/redressement-saisie-tresorerie.ts"
+      ]
+    },
+    {
+      "fr": "Lignes de {0}",
+      "en": "Lines of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Lignes du budget ({0})",
+      "en": "Budget lines ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    },
+    {
+      "fr": "Pas encore de budget signé.",
+      "en": "No signed budget yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/missions/[id]/budget/page.tsx"]
+    }
+  ]
+}

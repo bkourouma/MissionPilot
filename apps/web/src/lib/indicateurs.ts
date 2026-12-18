@@ -13,7 +13,9 @@
 import {
   INDICATEURS_MAX_JOURS,
   NIVEAUX_INDICATEURS,
+  type Langue,
   type NiveauIndicateurs,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { aujourdhui, lirePeriode, type Periode } from "./periode";
 import { ajouterJoursIso, lundiDe } from "./semaine";
@@ -43,7 +45,7 @@ export interface AlerteDerive {
  */
 export function alertesDerive(
   elements: readonly ElementMission[],
-  langue: "fr" | "en" = "fr",
+  langue: Langue = "fr",
 ): AlerteDerive[] {
   return elements
     .filter((m) => m.ecart_terminaison.jours > 0)
@@ -90,10 +92,10 @@ export const OPTIONS_NIVEAUX = NIVEAUX_INDICATEURS.map((n) => ({
 }));
 
 /** Niveaux de lecture proposés, dans la langue demandée. */
-export const optionsNiveaux = (langue: "fr" | "en" = "fr") =>
+export const optionsNiveaux = (langue: Langue = "fr") =>
   NIVEAUX_INDICATEURS.map((n) => ({
     valeur: n,
-    libelle: (langue === "en" ? NIVEAU_LIBELLES_EN : NIVEAU_LIBELLES)[n],
+    libelle: creerTraduire(langue)(NIVEAU_LIBELLES[n], NIVEAU_LIBELLES_EN[n]),
   }));
 
 export interface FiltresIndicateurs extends Periode {

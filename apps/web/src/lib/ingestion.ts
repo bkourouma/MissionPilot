@@ -27,6 +27,7 @@ import {
   type StatutDocumentIngestion,
   type StatutExtraction,
   type UsageIngestion,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { messageErreur as messageErreurApi } from "./api";
@@ -209,7 +210,7 @@ const LIBELLES_CONFUSION_OCR_EN: Record<ConfusionOcr, string> = {
 export const LIBELLES_FORMAT: Record<FormatIngestion, string> = { pdf: "PDF", xlsx: "Excel" };
 
 export function libelleStatutDocument(s: StatutDocumentIngestion, langue: Langue = "fr"): string {
-  return (langue === "en" ? STATUT_DOCUMENT_EN : STATUT_DOCUMENT)[s]?.libelle ?? s;
+  return traduireValeurs(langue, STATUT_DOCUMENT, STATUT_DOCUMENT_EN)[s]?.libelle ?? s;
 }
 
 export function tonaliteStatutDocument(s: StatutDocumentIngestion): TonaliteStatut {
@@ -221,7 +222,7 @@ export function libelleResultat(
   r: ResultatIngestion | null | undefined,
   langue: Langue = "fr",
 ): string {
-  return r ? ((langue === "en" ? LIBELLES_RESULTAT_EN : LIBELLES_RESULTAT)[r] ?? r) : "—";
+  return r ? (creerTraduire(langue)(LIBELLES_RESULTAT[r], LIBELLES_RESULTAT_EN[r]) ?? r) : "—";
 }
 
 /** Le texte des pages de ce document a été purgé (les références de page restent valables). */
@@ -230,18 +231,20 @@ export function textePurge(doc: { texte_purge_le?: string | null } | null | unde
 }
 
 export function libelleUsage(u: UsageIngestion, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_USAGE_EN : LIBELLES_USAGE_INGESTION)[u] ?? u;
+  return creerTraduire(langue)(LIBELLES_USAGE_INGESTION[u], LIBELLES_USAGE_EN[u]) ?? u;
 }
 
 export function libelleMethode(
   m: MethodeExtraction | null | undefined,
   langue: Langue = "fr",
 ): string {
-  return m ? ((langue === "en" ? LIBELLES_METHODE_EN : LIBELLES_METHODE)[m] ?? m) : "—";
+  return m ? (creerTraduire(langue)(LIBELLES_METHODE[m], LIBELLES_METHODE_EN[m]) ?? m) : "—";
 }
 
 export function libelleStatutExtraction(s: StatutExtraction, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_STATUT_EXTRACTION_EN : LIBELLES_STATUT_EXTRACTION)[s] ?? s;
+  return (
+    creerTraduire(langue)(LIBELLES_STATUT_EXTRACTION[s], LIBELLES_STATUT_EXTRACTION_EN[s]) ?? s
+  );
 }
 
 /** Message lisible d'un code d'erreur d'ingestion ; repli sur l'erreur interne pour un code inconnu. */
@@ -265,7 +268,7 @@ export function aideErreurIngestion(
 
 /** Libellé d'une confusion de lecture : « lettre O lue pour le chiffre 0 ». */
 export function libelleConfusionOcr(c: ConfusionOcr, langue: Langue = "fr"): string {
-  return (langue === "en" ? LIBELLES_CONFUSION_OCR_EN : LIBELLES_CONFUSION_OCR)[c] ?? c;
+  return creerTraduire(langue)(LIBELLES_CONFUSION_OCR[c], LIBELLES_CONFUSION_OCR_EN[c]) ?? c;
 }
 
 /** Confusions en clair, séparées par un point-virgule ; « — » s'il n'y en a pas. */
@@ -274,7 +277,7 @@ export function decrireConfusionsOcr(
   langue: Langue = "fr",
 ): string {
   const l = (confusions ?? []).map((c) => libelleConfusionOcr(c, langue));
-  return l.length === 0 ? "—" : l.join(langue === "en" ? "; " : " ; ");
+  return l.length === 0 ? "—" : l.join(langue !== "fr" ? "; " : " ; ");
 }
 
 export function libelleErreurIngestion(
@@ -282,7 +285,7 @@ export function libelleErreurIngestion(
   langue: Langue = "fr",
 ): string | null {
   if (!code) return null;
-  const table = langue === "en" ? LIBELLES_ERREUR_INGESTION_EN : LIBELLES_ERREUR_INGESTION;
+  const table = traduireValeurs(langue, LIBELLES_ERREUR_INGESTION, LIBELLES_ERREUR_INGESTION_EN);
   return table[code as CodeErreurIngestion] ?? table.ERREUR_INTERNE;
 }
 
@@ -318,10 +321,9 @@ export function formaterTaille(octets: number, langue: Langue = "fr"): string {
   if (!Number.isFinite(octets) || octets < 0) return "—";
   const nf = (v: number) =>
     new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 1 }).format(v);
-  const en = langue === "en";
-  if (octets < 1024) return `${Math.round(octets)} ${en ? "B" : "o"}`;
-  if (octets < 1024 * 1024) return `${nf(octets / 1024)} ${en ? "KB" : "Ko"}`;
-  return `${nf(octets / (1024 * 1024))} ${en ? "MB" : "Mo"}`;
+  if (octets < 1024) return `${Math.round(octets)} ${creerTraduire(langue)("o", "B")}`;
+  if (octets < 1024 * 1024) return `${nf(octets / 1024)} ${creerTraduire(langue)("Ko", "KB")}`;
+  return `${nf(octets / (1024 * 1024))} ${creerTraduire(langue)("Mo", "MB")}`;
 }
 
 /** Confiance d'une page lue par reconnaissance de caractères (millièmes, « 87 % »), sinon « — ». */
@@ -333,9 +335,10 @@ export function formaterConfiancePage(pm: number | null | undefined): string {
 /** Taille d'une page pour la liste : « 1 240 caractères ». */
 export function formaterCaracteres(n: number, langue: Langue = "fr"): string {
   const nombre = new Intl.NumberFormat(LOCALES_INTL[langue]).format(n);
-  return langue === "en"
-    ? `${nombre} character${n > 1 ? "s" : ""}`
-    : `${nombre} caractère${n > 1 ? "s" : ""}`;
+  return creerTraduire(langue)(
+    `${nombre} caractère${n > 1 ? "s" : ""}`,
+    `${nombre} character${n > 1 ? "s" : ""}`,
+  );
 }
 
 /** Message d'erreur affichable d'un appel d'ingestion (langue du navigateur si non précisée). */
@@ -400,7 +403,7 @@ export function controlerFichierIngestion(
       message: t(
         `Fichier trop volumineux : ${mo(plafondTaille(format))} Mo au plus pour un ${
           format === "pdf" ? "PDF" : "classeur Excel"
-        } (celui-ci fait ${formaterTaille(fichier.size)}).`,
+        } (celui-ci fait ${formaterTaille(fichier.size, langue)}).`,
         `File too large: ${mo(plafondTaille(format))} MB at most for ${
           format === "pdf" ? "a PDF" : "an Excel workbook"
         } (this one is ${formaterTaille(fichier.size, langue)}).`,
@@ -423,17 +426,13 @@ export const TEXTE_SCAN_OCR_EN =
 
 /** Rappel des limites, affiché près du champ fichier. */
 export function aideLimitesIngestion(langue: Langue = "fr"): string {
-  if (langue === "en") {
-    return (
-      `PDF with text (${mo(PLAFONDS_INGESTION.tailleOctetsPdf)} MB and ${PLAFONDS_INGESTION.pagesMax} pages at most) ` +
-      `or Excel .xlsx workbook (${mo(PLAFONDS_INGESTION.tailleOctetsXlsx)} MB at most). ` +
-      TEXTE_SCAN_OCR_EN
-    );
-  }
-  return (
+  return creerTraduire(langue)(
     `PDF avec texte (${mo(PLAFONDS_INGESTION.tailleOctetsPdf)} Mo et ${PLAFONDS_INGESTION.pagesMax} pages au plus) ` +
-    `ou classeur Excel .xlsx (${mo(PLAFONDS_INGESTION.tailleOctetsXlsx)} Mo au plus). ` +
-    TEXTE_SCAN_OCR
+      `ou classeur Excel .xlsx (${mo(PLAFONDS_INGESTION.tailleOctetsXlsx)} Mo au plus). ` +
+      TEXTE_SCAN_OCR,
+    `PDF with text (${mo(PLAFONDS_INGESTION.tailleOctetsPdf)} MB and ${PLAFONDS_INGESTION.pagesMax} pages at most) ` +
+      `or Excel .xlsx workbook (${mo(PLAFONDS_INGESTION.tailleOctetsXlsx)} MB at most). ` +
+      TEXTE_SCAN_OCR_EN,
   );
 }
 

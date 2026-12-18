@@ -135,7 +135,7 @@ export function ElementNotification({ n }: { n: Notification }) {
           <Link
             href={lien}
             className={classesBouton("secondaire")}
-            aria-label={`${t("Ouvrir", "Open")} : ${n.titre}`}
+            aria-label={`${t("Ouvrir", "Open")}${t(" :", ":")} ${n.titre}`}
             onClick={() => {
               void marquer();
             }}
@@ -147,7 +147,7 @@ export function ElementNotification({ n }: { n: Notification }) {
           <Bouton
             variante="discret"
             icone="succes"
-            aria-label={`${t("Marquer comme lue", "Mark as read")} : ${n.titre}`}
+            aria-label={`${t("Marquer comme lue", "Mark as read")}${t(" :", ":")} ${n.titre}`}
             onClick={async () => {
               if (await marquer()) rafraichir();
             }}

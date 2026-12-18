@@ -9,6 +9,7 @@ import {
   LOCALES_INTL,
   type Langue,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { lireNombre, texteOuNull, type Resultat } from "./saisie";
@@ -35,7 +36,7 @@ export const CONTROLE_LIBELLES_EN: Record<ParametresTemps["controle_capacite"], 
 };
 
 export const libelleControle = (c: ParametresTemps["controle_capacite"], langue: Langue = "fr") =>
-  (langue === "en" ? CONTROLE_LIBELLES_EN : CONTROLE_LIBELLES)[c];
+  creerTraduire(langue)(CONTROLE_LIBELLES[c], CONTROLE_LIBELLES_EN[c]);
 
 export function validerParametresTemps(
   s: {
@@ -109,17 +110,18 @@ export interface PeriodeTemps {
   motif_reouverture?: string | null;
 }
 
-const NOMS_MOIS = {
-  fr: new Intl.DateTimeFormat(LOCALES_INTL.fr, {
+const nomsMoisDe = (langue: Langue) =>
+  new Intl.DateTimeFormat(LOCALES_INTL[langue], {
     month: "long",
     year: "numeric",
     timeZone: "UTC",
-  }),
-  en: new Intl.DateTimeFormat(LOCALES_INTL.en, {
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  }),
+  });
+// Chaque langue a ses noms de mois (ar : chiffres latins, `LOCALES_INTL`), ADR-015.
+const NOMS_MOIS: Record<Langue, Intl.DateTimeFormat> = {
+  fr: nomsMoisDe("fr"),
+  en: nomsMoisDe("en"),
+  es: nomsMoisDe("es"),
+  ar: nomsMoisDe("ar"),
 };
 
 /** « 2026-09 » → « Septembre 2026 ». */
@@ -153,7 +155,7 @@ export const STATUT_PERIODE_EN: Record<
 };
 
 export const statutPeriode = (s: PeriodeTemps["statut"], langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_PERIODE_EN : STATUT_PERIODE)[s];
+  traduireValeurs(langue, STATUT_PERIODE, STATUT_PERIODE_EN)[s];
 
 /**
  * Actions sur un mois : clôturer un mois terminé et ouvert (temps.cloturer) ; rouvrir un mois
@@ -195,7 +197,7 @@ export const STATUT_CORRECTION_EN: Record<
 };
 
 export const statutCorrection = (s: StatutCorrection, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CORRECTION_EN : STATUT_CORRECTION)[s];
+  traduireValeurs(langue, STATUT_CORRECTION, STATUT_CORRECTION_EN)[s];
 
 export interface Correction {
   id: string;

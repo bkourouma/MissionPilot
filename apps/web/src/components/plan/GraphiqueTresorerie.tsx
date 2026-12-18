@@ -129,7 +129,7 @@ export function GraphiqueTresorerie({
             {s.marqueurs.map((m) => (
               <g key={m.exercice}>
                 <Marqueur scenario={s.scenario} x={m.x} y={m.y} />
-                <title>{`${s.libelle}, ${m.exercice}${langue === "en" ? ":" : " :"} ${formaterMontantMineur(m.valeur, devise, langue)}`}</title>
+                <title>{`${s.libelle}, ${m.exercice}${langue !== "fr" ? ":" : " :"} ${formaterMontantMineur(m.valeur, devise, langue)}`}</title>
               </g>
             ))}
           </g>

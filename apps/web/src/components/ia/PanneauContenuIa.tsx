@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { api, ErreurApi } from "../../lib/api";
 import { formaterDateHeure, formaterNombre } from "../../lib/format";
 import { contreAnalysePossible } from "../../lib/contradicteur";
@@ -143,8 +143,8 @@ export function PanneauContenuIa({
         </div>
         <p className="mp-contenu-ia__meta">
           {t(
-            `Prompt « ${g.prompt.nom} » (version ${g.prompt.version}) · ${libelleTache(g.tache)} · demandé par ${g.demandeur.nom} le ${formaterDateHeure(g.cree_le)}`,
-            `Prompt "${g.prompt.nom}" (version ${g.prompt.version}) · ${libelleTache(g.tache, "en")} · requested by ${g.demandeur.nom} on ${formaterDateHeure(g.cree_le, undefined, "en")}`,
+            `Prompt « ${g.prompt.nom} » (version ${g.prompt.version}) · ${libelleTache(g.tache, langue)} · demandé par ${g.demandeur.nom} le ${formaterDateHeure(g.cree_le, undefined, langue)}`,
+            `Prompt "${g.prompt.nom}" (version ${g.prompt.version}) · ${libelleTache(g.tache, langue)} · requested by ${g.demandeur.nom} on ${formaterDateHeure(g.cree_le, undefined, langue)}`,
           )}
         </p>
       </header>
@@ -589,7 +589,7 @@ function TracabiliteIa({ g }: { g: GenerationIa }) {
               <ul className="mp-liste-simple">
                 {g.sources.map((s) => (
                   <li key={`${s.type}-${s.id}`}>
-                    {`${(langue === "en" ? TYPE_SOURCE_IA_LIBELLES_EN : TYPE_SOURCE_LIBELLES)[s.type] ?? s.type}${t(" : ", ": ")}${s.libelle}`}
+                    {`${traduireValeurs(langue, TYPE_SOURCE_LIBELLES, TYPE_SOURCE_IA_LIBELLES_EN)[s.type] ?? s.type}${t(" : ", ": ")}${s.libelle}`}
                   </li>
                 ))}
               </ul>

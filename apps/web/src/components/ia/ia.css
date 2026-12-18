@@ -143,7 +143,7 @@
 }
 
 .mp-versions-ia__ligne .mp-bouton {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .mp-diff-ia {
@@ -253,7 +253,7 @@
 
 .mp-contre-analyse__liste {
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
   overflow-wrap: anywhere;
 }
 

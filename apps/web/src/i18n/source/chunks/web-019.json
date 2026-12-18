@@ -1,0 +1,2209 @@
+{
+  "morceau": 19,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Marquer comme exécutée",
+      "en": "Mark as executed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Ordre du jour refusé",
+      "en": "Agenda refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Ordre du jour remplacé.",
+      "en": "Agenda replaced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Oui, tenir la revue",
+      "en": "Yes, hold the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Passer en cours",
+      "en": "Mark as in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Planification impossible",
+      "en": "Could not schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Planification…",
+      "en": "Scheduling…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Planifier la revue",
+      "en": "Schedule the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Planifier une revue de performance",
+      "en": "Schedule a performance review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Remplacer l'ordre du jour",
+      "en": "Replace the agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Revue planifiée.",
+      "en": "Review scheduled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Revue tenue : le dossier et le compte rendu sont figés.",
+      "en": "Review held: the file and the minutes are frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Saisir l'ordre du jour",
+      "en": "Enter the agenda",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Saisir l'ordre du jour à la main",
+      "en": "Enter the agenda manually",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Tenir cette revue ? Le dossier, l'ordre du jour et le compte rendu seront figés.",
+      "en": "Hold this review? The file, the agenda and the minutes will be frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Tenir la revue",
+      "en": "Hold the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Tenue impossible",
+      "en": "Could not hold the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Titre de la revue",
+      "en": "Review title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Un point par ligne, « Libellé » ou « Libellé | durée en minutes » ({0} minutes par défaut) ; {1} points au plus. Remplace l'ordre du jour actuel.",
+      "en": "One item per line, \"Label\" or \"Label | duration in minutes\" ({0} minutes by default); {1} items at most. Replaces the current agenda.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": "Vide : la date de la revue. Les mesures postérieures sont ignorées dans le dossier.",
+      "en": "Empty: the review date. Later measurements are ignored in the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/FormulairesRevueKpi.tsx"]
+    },
+    {
+      "fr": " (en cours)",
+      "en": " (current)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Aucune période évaluée à cette date.",
+      "en": "No period assessed at this date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Aucune valeur ni cible à tracer sur ces périodes : le tableau ci-dessous les liste.",
+      "en": "No value or target to plot over these periods: the table below lists them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Mesures",
+      "en": "Measurements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Repères : rond = vert, carré = orange, triangle = rouge, anneau = sans cible ;",
+      "en": "Markers: circle = green, square = orange, triangle = red, ring = no target;",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Tableau des valeurs par période",
+      "en": "Table of values by period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Valeurs de « {0} » par période",
+      "en": "Values of \"{0}\" by period",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "contour pointillé = période en cours.",
+      "en": "dotted outline = current period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Évolution de « {0} » par période ({1})",
+      "en": "Trend of \"{0}\" by period ({1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/GraphiqueSerieKpi.tsx"]
+    },
+    {
+      "fr": "Aucune cible définie : le KPI reste « Sans cible » et n'entre pas dans le score.",
+      "en": "No target defined: the KPI stays \"No target\" and is not part of the score.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueCibles.tsx"]
+    },
+    {
+      "fr": "Sans cible",
+      "en": "No target",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueCibles.tsx"]
+    },
+    {
+      "fr": "Versions de la cible",
+      "en": "Target versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueCibles.tsx"]
+    },
+    {
+      "fr": "À partir du",
+      "en": "Effective from",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueCibles.tsx"]
+    },
+    {
+      "fr": "Annulation de la mesure",
+      "en": "Measurement cancellation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Annulation refusée",
+      "en": "Cancellation refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Annuler la mesure",
+      "en": "Cancel the measurement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Annuler la mesure du {0}",
+      "en": "Cancel the measurement of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Confirmer l'annulation",
+      "en": "Confirm the cancellation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Correction d'une mesure précédente",
+      "en": "Correction of a previous measurement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Correction enregistrée pour le {0} : l'ancienne valeur reste dans l'historique.",
+      "en": "Correction saved for {0}: the old value stays in the history.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger",
+      "en": "Correct",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Corriger la mesure du {0}",
+      "en": "Correct the measurement of {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "L'annulation ajoute une ligne sans valeur ; la mesure annulée reste visible et la date peut ensuite être saisie à nouveau.",
+      "en": "The cancellation adds a line without a value; the cancelled measurement stays visible and the date can then be entered again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Mesure du {0} annulée : la date peut être saisie à nouveau.",
+      "en": "Measurement of {0} cancelled: the date can be entered again.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Motif de l'annulation",
+      "en": "Reason for the cancellation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Obligatoire : il reste dans l'historique (ex. « Saisie en double »).",
+      "en": "Required: it stays in the history (e.g. \"Duplicate entry\").",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Obligatoire : il reste dans l'historique.",
+      "en": "Required: it stays in the history.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie",
+      "en": "Entry",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Saisie depuis le portail : seul un responsable de la mission peut l'annuler.",
+      "en": "Entered from the portal: only an engagement lead can cancel it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Valeur corrigée",
+      "en": "Corrected value",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"
+      ]
+    },
+    {
+      "fr": "un utilisateur",
+      "en": "a user",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/HistoriqueMesures.tsx"]
+    },
+    {
+      "fr": "Alerte : ",
+      "en": "Alert: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ListeAlertesKpi.tsx"]
+    },
+    {
+      "fr": "Cohérence",
+      "en": "Consistency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/QualiteDonneesKpi.tsx"]
+    },
+    {
+      "fr": "Complétude",
+      "en": "Completeness",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/QualiteDonneesKpi.tsx",
+        "apps/web/src/components/redressement/ChecklistCarte.tsx"
+      ]
+    },
+    {
+      "fr": "Fraîcheur",
+      "en": "Freshness",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/QualiteDonneesKpi.tsx"]
+    },
+    {
+      "fr": "Qualité des données par KPI",
+      "en": "Data quality by KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/QualiteDonneesKpi.tsx"]
+    },
+    {
+      "fr": "Rien à signaler",
+      "en": "Nothing to report",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/QualiteDonneesKpi.tsx"]
+    },
+    {
+      "fr": "À corriger",
+      "en": "To fix",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/QualiteDonneesKpi.tsx"]
+    },
+    {
+      "fr": "15 chiffres significatifs et 6 décimales au plus (ex. 1 250,5).",
+      "en": "15 significant digits and 6 decimals at most (e.g. 1250.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/SaisieMesure.tsx"]
+    },
+    {
+      "fr": "Du {0} au {1}.",
+      "en": "From {0} to {1}.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer la mesure",
+      "en": "Save the measurement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Le suivi commence le {0} : aucune mesure ne peut encore être datée.",
+      "en": "Tracking starts on {0}: no measurement can be dated yet.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/SaisieMesure.tsx"]
+    },
+    {
+      "fr": "Mesure enregistrée : le statut et les alertes du KPI ont été réévalués.",
+      "en": "Measurement saved: the KPI's status and alerts have been reassessed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/SaisieMesure.tsx"]
+    },
+    {
+      "fr": "Mesure refusée",
+      "en": "Measurement refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Référence de la pièce (ex. « Balance générale au 31/01 »).",
+      "en": "Reference of the document (e.g. \"General ledger balance at 31/01\").",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun KPI mesuré avec une cible : le score n'est pas encore calculable.",
+      "en": "No KPI measured with a target: the score cannot be computed yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ScoreKpi.tsx"]
+    },
+    {
+      "fr": "Repose sur {0} du poids total.",
+      "en": "Based on {0} of the total weight.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/kpi/ScoreKpi.tsx"]
+    },
+    {
+      "fr": "Score composite : ",
+      "en": "Composite score: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ScoreKpi.tsx"]
+    },
+    {
+      "fr": "Score non calculable : aucun KPI de cette sélection n'a de pondération.",
+      "en": "Score cannot be computed: no KPI in this selection has a weighting.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ScoreKpi.tsx"]
+    },
+    {
+      "fr": "Statut du score : ",
+      "en": "Score status: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/kpi/ScoreKpi.tsx"]
+    },
+    {
+      "fr": "Ajouter un cas type",
+      "en": "Add a test case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AjoutsVersion.tsx"]
+    },
+    {
+      "fr": "Ajouter un livrable, un item, un KPI type…",
+      "en": "Add a deliverable, an item, a KPI type…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AjoutsVersion.tsx"]
+    },
+    {
+      "fr": "Ajouter une brique",
+      "en": "Add a building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AjoutsVersion.tsx"]
+    },
+    {
+      "fr": "Ajouter une rubrique à ancrages",
+      "en": "Add an anchored rubric",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AjoutsVersion.tsx"]
+    },
+    {
+      "fr": "Ajouter une règle de contexte",
+      "en": "Add a context rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AjoutsVersion.tsx"]
+    },
+    {
+      "fr": "Aucun document importé pour cette version.",
+      "en": "No document imported for this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageDocuments.tsx"]
+    },
+    {
+      "fr": "Documents historiques de l'amorçage",
+      "en": "Historical documents for bootstrapping",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageDocuments.tsx"]
+    },
+    {
+      "fr": "Le document est lu en arrière-plan : l'IA en tire une proposition d'étapes, de briques, d'éléments et de rubriques. Rien n'est appliqué ni publié tant que vous n'avez pas validé la proposition ; la validation l'ajoute au brouillon de la méthode, jamais à une version publiée.",
+      "en": "The document is read in the background: the AI draws a proposal of steps, building blocks, elements and rubrics from it. Nothing is applied or published until you approve the proposal; approval adds it to the method's draft, never to a published version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageDocuments.tsx"]
+    },
+    {
+      "fr": "Aucun élément dans cette famille.",
+      "en": "No element in this category.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Aucun élément ignoré.",
+      "en": "No element skipped.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Cette version de méthode est publiée : la proposition ne peut plus lui être ajoutée. Vous pouvez la rejeter.",
+      "en": "This method version is published: the proposal can no longer be added to it. You can reject it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Cinq niveaux de la rubrique {0}",
+      "en": "Five levels of the rubric {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Code {0} · étape {1}",
+      "en": "Code {0} · step {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "La proposition est vide.",
+      "en": "The proposal is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "La validation ajoute les éléments retenus au brouillon ; la publication de la méthode reste une étape séparée de l'éditeur.",
+      "en": "Approval adds the selected elements to the draft; publishing the method remains a separate step in the editor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Les briques ajoutées sont inactives, en risque R3 et en autonomie N1 : ajustez-les dans l'éditeur, puis publiez la méthode depuis l'éditeur.",
+      "en": "The added building blocks are inactive, at risk R3 and autonomy N1: adjust them in the editor, then publish the method from the editor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Niveau {0} : {1}",
+      "en": "Level {0}: {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Ouvrir l'éditeur de la méthode",
+      "en": "Open the method editor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Page {0}",
+      "en": "Page {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Proposition appliquée au brouillon de la méthode",
+      "en": "Proposal applied to the method's draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Proposition de l'IA à relire",
+      "en": "AI proposal to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Proposition rejetée",
+      "en": "Proposal rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Retirer de la proposition",
+      "en": "Remove from the proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Retrait refusé",
+      "en": "Removal refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Seul un expert autorisé à gérer le standard peut valider ou rejeter cette proposition.",
+      "en": "Only an expert authorized to manage the standard can approve or reject this proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Valider et ajouter au brouillon de la méthode",
+      "en": "Approve and add to the method's draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "brique",
+      "en": "building block",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/AmorcageProposition.tsx",
+        "apps/web/src/components/methodes/SectionsMethode.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx"
+      ]
+    },
+    {
+      "fr": "{0} élément(s) ajouté(s) : {1} étape(s), {2} brique(s), {3} élément(s), {4} rubrique(s).",
+      "en": "{0} element(s) added: {1} step(s), {2} building block(s), {3} element(s), {4} rubric(s).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "{0} élément(s) ignoré(s) :",
+      "en": "{0} element(s) skipped:",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Élément retiré de la proposition.",
+      "en": "Element removed from the proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Éléments ignorés",
+      "en": "Skipped elements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/AmorcageProposition.tsx"]
+    },
+    {
+      "fr": "Aperçu impossible",
+      "en": "Preview not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ApercuMission.tsx"]
+    },
+    {
+      "fr": "Contexte de la mission type",
+      "en": "Context of the sample engagement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/ApercuMission.tsx",
+        "apps/web/src/components/methodes/FormulaireCasType.tsx"
+      ]
+    },
+    {
+      "fr": "Générer l'aperçu",
+      "en": "Generate the preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ApercuMission.tsx"]
+    },
+    {
+      "fr": "Renseignez ce que vous savez du client : un champ laissé vide est « non renseigné », et une règle ne se déclenche jamais sur une donnée inconnue.",
+      "en": "Fill in what you know about the client: a blank field is \"not provided\", and a rule never triggers on unknown data.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ApercuMission.tsx"]
+    },
+    {
+      "fr": "Non renseigné",
+      "en": "Not provided",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/ChampsContexte.tsx",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
+    },
+    {
+      "fr": " Les avertissements ci-dessous n'empêchent pas la publication.",
+      "en": " The warnings below do not prevent publication.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": " · règle « {0} »",
+      "en": " · rule \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "Cas types : {0} réussi(s), {1} échoué(s).",
+      "en": "Test cases: {0} passed, {1} failed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "Synthèse par catégorie",
+      "en": "Summary by category",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "Une erreur bloque la publication : corrigez-la avant de publier.",
+      "en": "One error blocks publication: fix it before publishing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "Version cohérente : elle peut être publiée.",
+      "en": "Consistent version: it can be published.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "Version incohérente",
+      "en": "Inconsistent version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": "{0} erreurs bloquent la publication : corrigez-les avant de publier.",
+      "en": "{0} errors block publication: fix them before publishing.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/ControleCoherence.tsx"]
+    },
+    {
+      "fr": ", inactive",
+      "en": ", inactive",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Adaptation demandée",
+      "en": "Requested adaptation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Choisir la brique.",
+      "en": "Choose the building block.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Demander la dérogation",
+      "en": "Request the waiver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Décrire l'adaptation.",
+      "en": "Describe the adaptation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Dérogation demandée.",
+      "en": "Waiver requested.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Dérogation refusée.",
+      "en": "Waiver refused.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Facultatif pour approuver ; obligatoire pour refuser.",
+      "en": "Optional to approve; required to refuse.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Motif de 10 caractères au moins.",
+      "en": "Reason of at least 10 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Motiver le refus.",
+      "en": "Give a reason for the refusal.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx",
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Obligatoire : il sera relu par les approbateurs et analysé par le comité méthode.",
+      "en": "Required: it will be read by the approvers and analyzed by the method committee.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Étape approuvée.",
+      "en": "Step approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DerogationsFormulaires.tsx"]
+    },
+    {
+      "fr": "Ajouter le facteur",
+      "en": "Add the factor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Avis du relecteur",
+      "en": "Reviewer's opinion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Choisir la version.",
+      "en": "Choose the version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Description et justification",
+      "en": "Description and rationale",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Décrire l'évolution proposée.",
+      "en": "Describe the proposed change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Facteur ajouté au dictionnaire du cabinet.",
+      "en": "Factor added to the firm's dictionary.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Facultatif pour accepter ; obligatoire pour refuser.",
+      "en": "Optional to accept; required to refuse.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Identifiant stable : minuscules, chiffres, « _ », « . » ou « - ».",
+      "en": "Stable identifier: lowercase letters, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "La mission",
+      "en": "The engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Le dossier client",
+      "en": "The client file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Marquer publiée",
+      "en": "Mark as published",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Maximum",
+      "en": "Maximum",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx",
+        "apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Minimum",
+      "en": "Minimum",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx",
+        "apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Méthode visée",
+      "en": "Target method",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Porté par",
+      "en": "Carried by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Proposition acceptée.",
+      "en": "Proposal accepted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Proposition publiée.",
+      "en": "Proposal published.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Proposition refusée.",
+      "en": "Proposal refused.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Titre obligatoire.",
+      "en": "Title required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Une par ligne : « code : libellé », ex. « bio : Certifiée bio ».",
+      "en": "One per line: \"code: label\", e.g. \"bio: Certified organic\".",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"
+      ]
+    },
+    {
+      "fr": "Valeurs permises",
+      "en": "Allowed values",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Version publiée qui porte l'évolution",
+      "en": "Published version carrying the change",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/DictionnaireComiteFormulaires.tsx"]
+    },
+    {
+      "fr": "Active par défaut",
+      "en": "Active by default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Agent IA autorisé (code)",
+      "en": "Authorized AI agent (code)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Ajouter la brique",
+      "en": "Add the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Aucun (jugement de l'expert)",
+      "en": "None (expert judgment)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Autonomie de l'IA au plus",
+      "en": "AI autonomy at most",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Brique ajoutée.",
+      "en": "Building block added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Brique modifiée.",
+      "en": "Building block updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Choisir l'étape…",
+      "en": "Choose the step…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Code du registre des agents, ex. redacteur ; vide : aucun agent.",
+      "en": "Code from the agent registry, e.g. redacteur; empty: no agent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Décochée : la brique ne s'active que par une règle de contexte ou une dérogation.",
+      "en": "Unchecked: the building block is only activated by a context rule or a waiver.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Enregistrer la brique",
+      "en": "Save the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Entrées (contrat de données)",
+      "en": "Inputs (data contract)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Ex. consultant senior.",
+      "en": "E.g. senior consultant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Le code ne change pas.",
+      "en": "The code does not change.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/FormulaireCasType.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/methodes/FormulaireRubrique.tsx"
+      ]
+    },
+    {
+      "fr": "Moteur de calcul",
+      "en": "Calculation engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Objet",
+      "en": "Purpose",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Par quart de jour, ex. 0,5.",
+      "en": "In quarter-day steps, e.g. 0.5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Sortie",
+      "en": "Output",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Temps type (jours)",
+      "en": "Standard time (days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireBrique.tsx"]
+    },
+    {
+      "fr": "Ajouter le cas type",
+      "en": "Add the test case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Cas type ajouté : vérifiez la cohérence avant publication.",
+      "en": "Test case added: check consistency before publishing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Cas type modifié : vérifiez la cohérence avant publication.",
+      "en": "Test case updated: check consistency before publishing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Cette version n'a pas encore de règle de contexte : ajoutez-en une pour attendre son déclenchement.",
+      "en": "This version has no context rule yet: add one to expect it to trigger.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Conflits non résolus attendus (facultatif)",
+      "en": "Expected unresolved conflicts (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Enregistrer le cas type",
+      "en": "Save the test case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Ex. PME agricole familiale de moins de 20 salariés.",
+      "en": "E.g. family-run agricultural SME with fewer than 20 employees.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Le contrôle de cohérence échoue si l'une d'elles ne se déclenche pas.",
+      "en": "The consistency check fails if one of them does not trigger.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Les effets attendus déjà enregistrés pour ce cas type sont conservés tels quels.",
+      "en": "The expected effects already saved for this test case are kept as they are.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Libellé du cas type",
+      "en": "Test case label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Nombre de conflits entre règles que ce contexte doit laisser sans arbitrage ; 0 pour exiger qu'il n'y en ait aucun. Vide : non vérifié.",
+      "en": "Number of conflicts between rules that this context must leave unresolved; 0 to require none. Empty: not checked.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Règles qui doivent se déclencher dans ce contexte",
+      "en": "Rules that must trigger in this context",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireCasType.tsx"]
+    },
+    {
+      "fr": "Actif par défaut",
+      "en": "Active by default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Ajouter l'élément",
+      "en": "Add the element",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Conservé par le questionnaire réduit.",
+      "en": "Kept by the short questionnaire.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'élément",
+      "en": "Save the element",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Item essentiel",
+      "en": "Essential item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Le type ne change pas.",
+      "en": "The type does not change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Élément ajouté.",
+      "en": "Element added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Élément modifié.",
+      "en": "Element updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'étape",
+      "en": "Save the step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Libellé de l'étape",
+      "en": "Step label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Étape modifiée.",
+      "en": "Step updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireEtape.tsx"]
+    },
+    {
+      "fr": "Enregistrer le facteur",
+      "en": "Save the factor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Facteur modifié.",
+      "en": "Factor updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Le code, le type et le porteur du facteur ne changent pas.",
+      "en": "The factor's code, type and owner do not change.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Pas de borne maximale.",
+      "en": "No maximum bound.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Pas de borne minimale.",
+      "en": "No minimum bound.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Peut augmenter ou être vidé, jamais baisser.",
+      "en": "Can be raised or cleared, never lowered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Peut baisser ou être vidé, jamais augmenter.",
+      "en": "Can be lowered or cleared, never raised.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Une valeur existante ne se retire pas : des règles, des cas types ou des missions peuvent s'y référer.",
+      "en": "An existing value cannot be removed: rules, test cases or engagements may refer to it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Valeurs existantes",
+      "en": "Existing values",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Valeurs à ajouter",
+      "en": "Values to add",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireModificationFacteur.tsx"]
+    },
+    {
+      "fr": "Ajouter la règle",
+      "en": "Add the rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Ajouter un effet",
+      "en": "Add an effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Ajouter une condition",
+      "en": "Add a condition",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx"
+      ]
+    },
+    {
+      "fr": "Au moins une condition",
+      "en": "At least one condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Choix (code)",
+      "en": "Choice (code)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Cible (code)",
+      "en": "Target (code)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Classe",
+      "en": "Class",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/FormulaireRegle.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx",
+        "apps/web/src/components/redressement/TableauRatios.tsx"
+      ]
+    },
+    {
+      "fr": "Code de la règle",
+      "en": "Rule code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Codes séparés par des virgules : {0}",
+      "en": "Codes separated by commas: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Combinaison",
+      "en": "Combination",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Comparaison",
+      "en": "Comparison",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "De 0 à 1 000 : la plus haute l'emporte en cas de conflit.",
+      "en": "From 0 to 1,000: the highest wins in case of conflict.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Décochée : la règle est conservée mais ne se déclenche plus.",
+      "en": "Unchecked: the rule is kept but no longer triggers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Effet {0}",
+      "en": "Effect {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Enregistrer la règle",
+      "en": "Save the rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Facteur {0}",
+      "en": "Factor {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Retirer l'effet",
+      "en": "Remove the effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Retirer la condition",
+      "en": "Remove the condition",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Règle active",
+      "en": "Active rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Règle ajoutée : vérifiez la cohérence avant publication.",
+      "en": "Rule added: check consistency before publishing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Règle modifiée : vérifiez la cohérence avant publication.",
+      "en": "Rule updated: check consistency before publishing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Si le contexte vérifie…",
+      "en": "If the context satisfies…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Toutes les conditions",
+      "en": "All conditions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "…alors ajuster",
+      "en": "…then adjust",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRegle.tsx"]
+    },
+    {
+      "fr": "Ajouter la rubrique",
+      "en": "Add the rubric",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Ajouter un exemple au niveau {0}",
+      "en": "Add an example at level {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Brique (facultatif)",
+      "en": "Building block (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Code de la dimension évaluée, ex. gouvernance.",
+      "en": "Code of the dimension being rated, e.g. gouvernance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Comportement observable au niveau {0}",
+      "en": "Observable behavior at level {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Contexte de l'exemple {0}",
+      "en": "Context of example {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Dimension (facultatif)",
+      "en": "Dimension (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Enregistrer la rubrique",
+      "en": "Save the rubric",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Ex. PME agricole, grand groupe.",
+      "en": "E.g. agricultural SME, large group.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Libellé de la rubrique",
+      "en": "Rubric label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Niveau {0} sur 5",
+      "en": "Level {0} of 5",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Retirer l'exemple",
+      "en": "Remove the example",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Rubrique ajoutée.",
+      "en": "Rubric added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Rubrique modifiée.",
+      "en": "Rubric updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Une rubrique rattachée à aucune brique n'est jamais utilisée.",
+      "en": "A rubric attached to no building block is never used.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/FormulaireRubrique.tsx"]
+    },
+    {
+      "fr": "Analyser l'impact de la migration",
+      "en": "Analyze the impact of the migration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Choisir la méthode.",
+      "en": "Choose the method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Contexte enregistré, règles réappliquées.",
+      "en": "Context saved, rules reapplied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Dérogations sans objet après migration",
+      "en": "Waivers void after migration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Enregistrer le contexte",
+      "en": "Save the context",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Liaison impossible",
+      "en": "Link not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Liaison…",
+      "en": "Linking…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/MethodeMissionFormulaires.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Lier la méthode",
+      "en": "Link the method",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Migration impossible",
+      "en": "Migration not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Migration…",
+      "en": "Migrating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Migrer vers la version {0}",
+      "en": "Migrate to version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Motif (obligatoire si le contexte active ou retire une brique de classe R2 ou R3)",
+      "en": "Reason (required if the context activates or removes a class R2 or R3 building block)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Motif de la migration",
+      "en": "Reason for the migration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Motif du changement (obligatoire si une brique de classe R2 ou R3 est activée ou retirée)",
+      "en": "Reason for the change (required if a class R2 or R3 building block is activated or removed)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Méthode et version",
+      "en": "Method and version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Méthode liée : la mission est figée sur cette version.",
+      "en": "Method linked: the engagement is locked to this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Notes de version :",
+      "en": "Version notes:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/MethodeMissionFormulaires.tsx"]
+    },
+    {
+      "fr": "Ce qui change et pourquoi : lues par le cabinet avant d'adopter la version.",
+      "en": "What changes and why: read by the firm before adopting the version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/NotesVersion.tsx"]
+    },
+    {
+      "fr": "Enregistrer les notes",
+      "en": "Save the notes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/NotesVersion.tsx"]
+    },
+    {
+      "fr": "Notes de version",
+      "en": "Version notes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/NotesVersion.tsx"]
+    },
+    {
+      "fr": "Notes de version enregistrées.",
+      "en": "Version notes saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/NotesVersion.tsx"]
+    },
+    {
+      "fr": " ; ",
+      "en": "; ",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/ResultatModulation.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx",
+        "apps/web/src/lib/methodes.ts"
+      ]
+    },
+    {
+      "fr": "Ajouté",
+      "en": "Added",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Aucune différence : les deux contextes donnent la même méthode.",
+      "en": "No difference: both contexts give the same method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Aucune règle de modulation dans cette méthode.",
+      "en": "No modulation rule in this method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Conflits non résolus : ",
+      "en": "Unresolved conflicts: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Modifié",
+      "en": "Modified",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Règles qui ne se déclenchent plus :",
+      "en": "Rules that no longer trigger:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "Règles qui se déclenchent :",
+      "en": "Rules that trigger:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "déclenchée",
+      "en": "triggered",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "désactivée",
+      "en": "disabled",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "lu :",
+      "en": "read:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "non déclenchée",
+      "en": "not triggered",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": "{0} effet(s) retenu(s), {1} écarté(s)",
+      "en": "{0} effect(s) kept, {1} discarded",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/ResultatModulation.tsx"]
+    },
+    {
+      "fr": " Conflits non résolus attendus : {0}.",
+      "en": " Expected unresolved conflicts: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": " · aucune brique",
+      "en": " · no building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": " · essentiel",
+      "en": " · essential",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/SectionsMethode.tsx",
+        "apps/web/src/components/methodes/VueApercu.tsx"
+      ]
+    },
+    {
+      "fr": " · inactif par défaut",
+      "en": " · inactive by default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Aucune règle précisée.",
+      "en": "No rule specified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Cas types ({0})",
+      "en": "Test cases ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Cette règle utilise des conditions que l'éditeur ne sait pas rouvrir (négation, conditions imbriquées ou test d'une brique). Supprimez-la puis recréez-la.",
+      "en": "This rule uses conditions the editor cannot reopen (negation, nested conditions or a building block test). Delete it and create it again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Livrables, items, KPI, initiatives, risques, gabarits ({0})",
+      "en": "Deliverables, items, KPIs, initiatives, risks, templates ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier l'élément",
+      "en": "Edit the element",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier l'étape",
+      "en": "Edit the step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier la brique",
+      "en": "Edit the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier la rubrique",
+      "en": "Edit the rubric",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier la règle",
+      "en": "Edit the rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Modifier le cas type",
+      "en": "Edit the test case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Niveau {0} :",
+      "en": "Level {0}:",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Rubriques à ancrages ({0})",
+      "en": "Anchored rubrics ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Règles attendues : {0}.",
+      "en": "Expected rules: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer l'élément",
+      "en": "Delete the element",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer l'élément « {0} » du brouillon ?",
+      "en": "Delete the element \"{0}\" from the draft?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer la rubrique",
+      "en": "Delete the rubric",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer la rubrique « {0} » du brouillon ?",
+      "en": "Delete the rubric \"{0}\" from the draft?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer le cas type",
+      "en": "Delete the test case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer le cas type « {0} » ?",
+      "en": "Delete the test case \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/SectionsMethode.tsx"]
+    },
+    {
+      "fr": "Comparer les deux contextes",
+      "en": "Compare the two contexts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Contexte A",
+      "en": "Context A",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Contexte B",
+      "en": "Context B",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Différentiel de A à B",
+      "en": "Difference from A to B",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Journal du contexte A",
+      "en": "Log of context A",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Journal du contexte B",
+      "en": "Log of context B",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/Simulateur.tsx"]
+    },
+    {
+      "fr": "Simulation impossible",
+      "en": "Simulation not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/Simulateur.tsx",
+        "apps/web/src/components/redressement/SimulateurLevier.tsx",
+        "apps/web/src/lib/import-temps-erreurs.ts"
+      ]
+    },
+    {
+      "fr": "Adaptation",
+      "en": "Adaptation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Ajustements décidés par les règles",
+      "en": "Adjustments decided by the rules",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Aucun élément actif.",
+      "en": "No active element.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Aucune brique active",
+      "en": "No active building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Aucune règle de contexte ne se déclenche : la méthode s'applique telle quelle.",
+      "en": "No context rule triggers: the method applies as is.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Briques actives",
+      "en": "Active building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Briques actives par classe de risque",
+      "en": "Active building blocks by risk class",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Briques inactives",
+      "en": "Inactive building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Briques à quatre yeux",
+      "en": "Four-eyes building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Briques à signature",
+      "en": "Building blocks requiring signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Classe de risque la plus haute",
+      "en": "Highest risk class",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Classe de risque relevée par une règle de contexte : {0} par défaut, {1} dans ce contexte.",
+      "en": "Risk class raised by a context rule: {0} by default, {1} in this context.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Conflits entre règles",
+      "en": "Conflicts between rules",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Durée type par étape",
+      "en": "Standard duration by step",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Durée type totale",
+      "en": "Total standard duration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Garde requise",
+      "en": "Required safeguard",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Inactive",
+      "en": "Inactive",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Recommandation proposée : ",
+      "en": "Suggested recommendation: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Règles de contexte déclenchées",
+      "en": "Context rules triggered",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Règles déclenchées ({0}) : {1}.",
+      "en": "Rules triggered ({0}): {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Sans temps estimé :",
+      "en": "No estimated time:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Temps type",
+      "en": "Standard time",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/VueApercu.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "arbitré en faveur de la règle {0}",
+      "en": "resolved in favor of the rule {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "non résolu : deux règles de même priorité se contredisent, à trancher",
+      "en": "unresolved: two rules of the same priority contradict each other, to be decided",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Éléments actifs ({0})",
+      "en": "Active elements ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Éléments actifs par type",
+      "en": "Active elements by type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Éléments et ajustements",
+      "en": "Elements and adjustments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Étapes et briques",
+      "en": "Steps and building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VueApercu.tsx"]
+    },
+    {
+      "fr": "Adaptation par dérogation",
+      "en": "Adaptation by waiver",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Agent IA autorisé",
+      "en": "Authorized AI agent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Alors : ",
+      "en": "Then: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Aucune brique dans cette étape.",
+      "en": "No building block in this step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Aucune règle : la méthode s'applique telle quelle.",
+      "en": "No rule: the method applies as is.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Automatique, journalisée",
+      "en": "Automatic, logged",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/methodes/VuesMethode.tsx",
+        "apps/web/src/lib/methodes-apercu.ts"
+      ]
+    },
+    {
+      "fr": "Garde",
+      "en": "Safeguard",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Inactive par défaut",
+      "en": "Inactive by default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Moteur",
+      "en": "Engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Règles de modulation ({0})",
+      "en": "Modulation rules ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Si",
+      "en": "If",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer l'étape et ses briques",
+      "en": "Delete the step and its building blocks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer l'étape « {0} » et toutes ses briques ?",
+      "en": "Delete the step \"{0}\" and all its building blocks?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer la brique",
+      "en": "Delete the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer la brique « {0} » du brouillon ?",
+      "en": "Delete the building block \"{0}\" from the draft?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Supprimer la règle",
+      "en": "Delete the rule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    }
+  ]
+}

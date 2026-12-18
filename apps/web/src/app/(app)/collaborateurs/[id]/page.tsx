@@ -19,17 +19,18 @@ import { estIdentifiant } from "../../../../lib/identifiant";
 import { exigerPermission } from "../../../../lib/session";
 import { ArchivageCollaborateur } from "./ArchivageCollaborateur";
 import { SectionCouts } from "./SectionCouts";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Team member profile" : "Fiche collaborateur" };
+  return { title: creerTraduire(langue)("Fiche collaborateur", "Team member profile") };
 }
 
 const liste = (l: string[]) => (l.length ? l.join(", ") : "—");
 
 export default async function PageCollaborateur({ params }: { params: Promise<{ id: string }> }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const { id } = await params;
   if (!estIdentifiant(id)) notFound();
   const { utilisateur } = await exigerPermission("collaborateurs.lire");
@@ -101,7 +102,7 @@ export default async function PageCollaborateur({ params }: { params: Promise<{ 
             <dt>{t("Capacité", "Capacity")}</dt>
             <dd>
               {t(
-                `${formaterPourcentage(c.capacite_pct / 100)} du temps disponible pour les missions`,
+                `${formaterPourcentage(c.capacite_pct / 100, 1, langue)} du temps disponible pour les missions`,
                 `${formaterPourcentage(c.capacite_pct / 100, 1, langue)} of time available for engagements`,
               )}
             </dd>

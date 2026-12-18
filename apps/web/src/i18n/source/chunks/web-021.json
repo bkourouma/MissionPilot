@@ -1,0 +1,2194 @@
+{
+  "morceau": 21,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Simulation en cours…",
+      "en": "Simulation in progress…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Simulation refusée",
+      "en": "Simulation rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Valeur la plus probable",
+      "en": "Most likely value",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Version du modèle financier",
+      "en": "Financial model version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Vide : le serveur en tire une et la conserve avec la simulation, pour la rejouer.",
+      "en": "Empty: the server picks one and keeps it with the simulation, so it can be replayed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Écart-type",
+      "en": "Standard deviation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Aucune classe à représenter.",
+      "en": "No class to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Classe de VAN",
+      "en": "NPV class",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Distribution de la valeur actuelle nette (VAN)",
+      "en": "Distribution of the net present value (NPV)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Légende du graphique",
+      "en": "Chart legend",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx",
+        "apps/web/src/components/plan/GraphiqueTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Nombre de tirages par classe de VAN (valeurs du graphique)",
+      "en": "Number of draws per NPV class (chart values)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Tableau des classes de VAN",
+      "en": "NPV classes table",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Tirages",
+      "en": "Draws",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx",
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"
+      ]
+    },
+    {
+      "fr": "VAN nulle",
+      "en": "Zero NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "VAN négative (hachurée)",
+      "en": "Negative NPV (hatched)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "VAN positive",
+      "en": "Positive NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Voir le tableau des classes de VAN",
+      "en": "View the NPV classes table",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "tirage(s)",
+      "en": "draw(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/HistogrammeVan.tsx"]
+    },
+    {
+      "fr": "Afficher la simulation du",
+      "en": "Show the simulation of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Affichée",
+      "en": "Shown",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/ListeSimulations.tsx",
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Aucune simulation enregistrée pour ce plan.",
+      "en": "No simulation saved for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Pagination des simulations",
+      "en": "Simulations pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Simulations enregistrées",
+      "en": "Saved simulations",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Tension de trésorerie",
+      "en": "Cash strain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "VAN négative",
+      "en": "Negative NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Version du modèle",
+      "en": "Model version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ListeSimulations.tsx"]
+    },
+    {
+      "fr": "Identique",
+      "en": "Identical",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Rejeu en cours…",
+      "en": "Replay in progress…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Rejeu impossible",
+      "en": "Replay failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Rejouer à l'identique",
+      "en": "Replay identically",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Écart constaté",
+      "en": "Difference found",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/RejeuSimulation.tsx"]
+    },
+    {
+      "fr": "Année",
+      "en": "Year",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/plan/ChampParAnnee.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/RoiInitiatives.tsx",
+        "apps/web/src/components/plan/SaisiesListes.tsx",
+        "apps/web/src/lib/plan-hypotheses.ts"
+      ]
+    },
+    {
+      "fr": "Cas défavorable (5 % des tirages en dessous)",
+      "en": "Unfavorable case (5% of draws below)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Cas favorable (95 % des tirages en dessous)",
+      "en": "Favorable case (95% of draws below)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Distribution de la VAN",
+      "en": "NPV distribution",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Lois utilisées",
+      "en": "Distributions used",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Part des tirages en dessous",
+      "en": "Share of draws below",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Percentiles de la VAN",
+      "en": "NPV percentiles",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Probabilité d'une VAN négative",
+      "en": "Probability of a negative NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Probabilité de tension de trésorerie",
+      "en": "Probability of cash strain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Probabilité de tension de trésorerie, par année",
+      "en": "Probability of cash strain, by year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Repère",
+      "en": "Benchmark",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Tension de trésorerie : trésorerie nette de clôture négative au moins une fois sur l'horizon du plan.",
+      "en": "Cash strain: negative net closing cash at least once over the plan horizon.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Tirages valides",
+      "en": "Valid draws",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Trésorerie de clôture négative",
+      "en": "Negative closing cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Trésorerie minimale",
+      "en": "Minimum cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Trésorerie nette minimale sur l'horizon",
+      "en": "Minimum net cash over the horizon",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "VAN",
+      "en": "NPV",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/plan/RoiInitiatives.tsx"
+      ]
+    },
+    {
+      "fr": "VAN du scénario de base",
+      "en": "NPV of the base scenario",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "VAN moyenne simulée",
+      "en": "Simulated mean NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "du modèle financier · simulée le",
+      "en": "of the financial model · simulated on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "graine",
+      "en": "seed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "sur",
+      "en": "out of",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/lib/redressement-formes.ts"
+      ]
+    },
+    {
+      "fr": "tirage(s) écarté(s) car une hypothèse sortait de ses bornes de validité : ils sont exclus des statistiques.",
+      "en": "draw(s) discarded because an assumption went outside its validity bounds: they are excluded from the statistics.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "tirages",
+      "en": "draws",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Écart-type de la VAN",
+      "en": "Standard deviation of the NPV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/ResultatSimulation.tsx"]
+    },
+    {
+      "fr": "Aucune explication n'a encore été générée pour cette re-prévision.",
+      "en": "No explanation has been generated for this re-forecast yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"]
+    },
+    {
+      "fr": "Brouillon de l'IA : il commente les chiffres du moteur sans en calculer aucun. Il n'est ni transmis au client ni repris dans un rapport tant qu'un consultant ne l'a pas validé.",
+      "en": "AI draft: it comments on the engine figures without computing any. It is neither sent to the client nor included in a report until a consultant has approved it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"]
+    },
+    {
+      "fr": "Explication non générée",
+      "en": "Explanation not generated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"]
+    },
+    {
+      "fr": "Générer un brouillon d'explication",
+      "en": "Generate an explanation draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ExplicationReprevision.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires réalisé",
+      "en": "Actual revenue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Contexte utile à la lecture des écarts. Texte libre, 1 000 caractères au plus.",
+      "en": "Context useful for reading the variances. Free text, 1,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Corriger le",
+      "en": "Correct",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "EBE réalisé",
+      "en": "Actual EBITDA",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Enregistrer le",
+      "en": "Save",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Enregistrer une correction crée une nouvelle version.",
+      "en": "Saving a correction creates a new version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Négatif en cas de perte d'exploitation.",
+      "en": "Negative in case of an operating loss.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Réalisé du",
+      "en": "Actuals for",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Réalisé refusé",
+      "en": "Actuals rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Résultat net réalisé",
+      "en": "Actual net income",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Saisissez les montants réalisés de chaque trimestre dans l'ordre. Le résultat net et la trésorerie de fin de trimestre sont facultatifs : sans eux, les projections qui en dépendent ne sont pas calculées.",
+      "en": "Enter the actual amounts for each quarter in order. Net income and quarter-end cash are optional: without them, the projections that depend on them are not computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "Trésorerie de fin de trimestre",
+      "en": "Quarter-end cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "chiffre d'affaires",
+      "en": "revenue",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "facultatif",
+      "en": "optional",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/qualite/DefinitionTermine.tsx"
+      ]
+    },
+    {
+      "fr": "résultat net",
+      "en": "net income",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "saisie par",
+      "en": "entered by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireRealises.tsx"]
+    },
+    {
+      "fr": "trésorerie",
+      "en": "cash",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/FormulaireRealises.tsx",
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Lancer une re-prévision",
+      "en": "Run a re-forecast",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Méthode de re-prévision",
+      "en": "Re-forecast method",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Re-prévision refusée",
+      "en": "Re-forecast rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Re-prévoir l'exercice",
+      "en": "Re-forecast fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Saisissez au moins le premier trimestre réalisé pour pouvoir re-prévoir l'exercice.",
+      "en": "Enter at least the first actual quarter to be able to re-forecast the fiscal year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Seuil d'un écart significatif (%)",
+      "en": "Significant variance threshold (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Un écart relatif au moins égal à ce seuil est marqué « significatif ».",
+      "en": "A relative variance at least equal to this threshold is marked “significant”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": "Version validée du modèle financier",
+      "en": "Approved financial model version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/FormulaireReprevision.tsx"]
+    },
+    {
+      "fr": " — significatif",
+      "en": " — significant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Afficher la re-prévision {0} de l'exercice {1}",
+      "en": "Show re-forecast {0} for fiscal year {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Aucune re-prévision enregistrée pour ce plan.",
+      "en": "No re-forecast saved for this plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires re-prévu",
+      "en": "Re-forecast revenue",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/ListeReprevisions.tsx",
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx"
+      ]
+    },
+    {
+      "fr": "Pagination des re-prévisions",
+      "en": "Re-forecasts pagination",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Re-prévisions enregistrées",
+      "en": "Saved re-forecasts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Trimestres réalisés",
+      "en": "Actual quarters",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "re-prévision",
+      "en": "re-forecast",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Écart annuel de chiffre d'affaires",
+      "en": "Annual revenue variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ListeReprevisions.tsx"]
+    },
+    {
+      "fr": "Aucun écart annuel significatif.",
+      "en": "No significant annual variance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "EBE re-prévu",
+      "en": "Re-forecast EBITDA",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Exercice : re-prévision annuelle comparée au plan",
+      "en": "Fiscal year: annual re-forecast compared with the plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Explication de l'écart d'EBE",
+      "en": "Explanation of the EBITDA variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Mesure",
+      "en": "Measure",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Plan",
+      "en": "Plan",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Re-prévision annuelle comparée au plan",
+      "en": "Annual re-forecast compared with the plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Réalisés utilisés par cette re-prévision",
+      "en": "Actuals used by this re-forecast",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Réel",
+      "en": "Actual",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Résultat net re-prévu",
+      "en": "Re-forecast net income",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Seuil",
+      "en": "Threshold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-vivant/ResultatReprevision.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/lib/methodes-apercu.ts"
+      ]
+    },
+    {
+      "fr": "Trésorerie de clôture re-prévue (projection simplifiée)",
+      "en": "Re-forecast closing cash (simplified projection)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "dont effet de marge",
+      "en": "of which margin effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "dont effet volume",
+      "en": "of which volume effect",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "du réalisé",
+      "en": "of the actuals",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "plan et réel",
+      "en": "plan and actual",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "{0} écart(s) annuel(s) significatif(s).",
+      "en": "{0} significant annual variance(s).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Écart d'EBE cumulé",
+      "en": "Cumulative EBITDA variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Écart relatif",
+      "en": "Relative variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Écarts cumulés",
+      "en": "Cumulative variances",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Écarts par trimestre",
+      "en": "Variances by quarter",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-vivant/ResultatReprevision.tsx"]
+    },
+    {
+      "fr": "Cette modification retirera le partage",
+      "en": "This change will withdraw sharing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/AvertissementPartage.tsx"]
+    },
+    {
+      "fr": "Non partagé",
+      "en": "Not shared",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/BadgeStatutPlan.tsx"]
+    },
+    {
+      "fr": "Partagé au client",
+      "en": "Shared with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/BadgeStatutPlan.tsx"]
+    },
+    {
+      "fr": "Retiré du plan : conservé dans l'historique.",
+      "en": "Removed from the plan: kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/BadgeStatutPlan.tsx"]
+    },
+    {
+      "fr": "Chaque année",
+      "en": "Every year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ChampParAnnee.tsx"]
+    },
+    {
+      "fr": "Une valeur par année",
+      "en": "One value per year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ChampParAnnee.tsx"]
+    },
+    {
+      "fr": "(scénario de base)",
+      "en": "(base scenario)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Aucune : mêmes hypothèses dans les deux versions.",
+      "en": "None: same assumptions in both versions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Exercice",
+      "en": "Year",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ComparaisonModeles.tsx",
+        "apps/web/src/components/plan/GraphiqueTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Hypothèses modifiées",
+      "en": "Modified assumptions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Version d'arrivée",
+      "en": "End version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Version de départ",
+      "en": "Start version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Écart = valeur de la version d'arrivée moins celle de la version de départ ; écart relatif rapporté à la valeur de départ. Tous calculés par le moteur, sur les résultats figés des deux versions.",
+      "en": "Difference = end version value minus start version value; relative difference expressed against the start value. All computed by the engine, on the frozen results of the two versions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Écart relatif",
+      "en": "Relative difference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Écarts de scénario modifiés",
+      "en": "Modified scenario deviations",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ComparaisonModeles.tsx"]
+    },
+    {
+      "fr": "Aucun constat.",
+      "en": "No findings.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ContenuElement.tsx"]
+    },
+    {
+      "fr": "Du {0} au ",
+      "en": "From {0} to ",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/ContenuElement.tsx"]
+    },
+    {
+      "fr": "Dépend de",
+      "en": "Depends on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Faiblesses",
+      "en": "Weaknesses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Forces",
+      "en": "Strengths",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Gains nets annuels",
+      "en": "Annual net gains",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/RoiInitiatives.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Jusqu'au ",
+      "en": "Until ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ContenuElement.tsx"]
+    },
+    {
+      "fr": "Menaces",
+      "en": "Threats",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Mission",
+      "en": "Mission",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx"
+      ]
+    },
+    {
+      "fr": "Non estimés : le ROI de l'initiative n'est pas calculé.",
+      "en": "Not estimated: the initiative's ROI is not computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ContenuElement.tsx"]
+    },
+    {
+      "fr": "Valeurs",
+      "en": "Values",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Vision",
+      "en": "Vision",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx"
+      ]
+    },
+    {
+      "fr": "Ajout refusé",
+      "en": "Add refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Ajouter au plan",
+      "en": "Add to plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Ajouter « {0} » au plan",
+      "en": "Add “{0}” to the plan",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Choisir un axe ou un objectif",
+      "en": "Choose an axis or an objective",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Initiative ajoutée au plan (brouillon à valider).",
+      "en": "Initiative added to the plan (draft to be approved).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Rattacher à",
+      "en": "Attach to",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Rédigez d'abord un axe ou un objectif dans l'onglet « Contenus ».",
+      "en": "First write an axis or an objective in the “Content” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Vide : coût type.",
+      "en": "Empty: standard cost.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Vide : début + durée type, calculée par le moteur.",
+      "en": "Empty: start + standard duration, computed by the engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Vide : titre de l'initiative type.",
+      "en": "Empty: title of the standard initiative.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/CreationDepuisBibliotheque.tsx"]
+    },
+    {
+      "fr": "Oui, rétablir",
+      "en": "Yes, restore",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ElementPlanCarte.tsx"]
+    },
+    {
+      "fr": "Retirer du plan",
+      "en": "Remove from plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ElementPlanCarte.tsx"]
+    },
+    {
+      "fr": "Rétablir",
+      "en": "Restore",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ElementPlanCarte.tsx"]
+    },
+    {
+      "fr": "Rétablir ce contenu dans le plan ? Une nouvelle version sera créée, à faire valider.",
+      "en": "Restore this content to the plan? A new version will be created, to be approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ElementPlanCarte.tsx"]
+    },
+    {
+      "fr": "Valider la version {0} de ce contenu ? Elle deviendra la version de référence, partageable au client.",
+      "en": "Approve version {0} of this content? It will become the reference version, shareable with the client.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/ElementPlanCarte.tsx"]
+    },
+    {
+      "fr": "Charge (jours-homme)",
+      "en": "Workload (person-days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Effort (5 = lourd)",
+      "en": "Effort (5 = heavy)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Risque (5 = élevé)",
+      "en": "Risk (5 = high)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Réévaluer",
+      "en": "Reassess",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Valeur (5 = forte)",
+      "en": "Value (5 = high)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Évaluation enregistrée.",
+      "en": "Assessment saved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/redressement/QuestionnaireUrgence.tsx"
+      ]
+    },
+    {
+      "fr": "Évaluation refusée",
+      "en": "Assessment refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/qualite/FormulaireAcceptation.tsx"
+      ]
+    },
+    {
+      "fr": "Évaluer",
+      "en": "Assess",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/EvaluationInitiative.tsx",
+        "apps/web/src/components/redressement/QuestionnaireUrgence.tsx"
+      ]
+    },
+    {
+      "fr": "Évaluer l'initiative {0}",
+      "en": "Assess initiative {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/EvaluationInitiative.tsx"]
+    },
+    {
+      "fr": "Chemin critique",
+      "en": "Critical path",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Conflit de dates",
+      "en": "Date conflict",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Initiatives par semestre (dates recalées)",
+      "en": "Initiatives by half-year (rescheduled dates)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Initiatives par trimestre (dates recalées)",
+      "en": "Initiatives by quarter (rescheduled dates)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Recalages et points d'attention",
+      "en": "Rescheduling and points of attention",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "active",
+      "en": "active",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Créer le plan",
+      "en": "Create plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Devise du modèle financier",
+      "en": "Financial model currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Exemple : « Plan stratégique 2027-2031 ».",
+      "en": "Example: “Strategic plan 2027-2031”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Nombre d'exercices du modèle financier. Il ne se modifie plus après la création.",
+      "en": "Number of years in the financial model. It cannot be changed after creation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Plan créé : ouverture de sa page…",
+      "en": "Plan created: opening its page…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Titre du plan",
+      "en": "Plan title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "Tous les montants du plan seront saisis et affichés dans cette devise.",
+      "en": "All plan amounts will be entered and displayed in this currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireCreationPlan.tsx"]
+    },
+    {
+      "fr": "20 valeurs de 200 caractères au plus.",
+      "en": "20 values of 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "30 lignes de 500 caractères au plus.",
+      "en": "30 lines of 500 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Cible (facultatif)",
+      "en": "Target (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Constats clés de l'entreprise (20 000 caractères au plus).",
+      "en": "Key findings about the company (20,000 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Description (facultatif)",
+      "en": "Description (optional)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Début (facultatif)",
+      "en": "Start (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Dépend de (facultatif)",
+      "en": "Depends on (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Enregistrement refusé",
+      "en": "Save refused",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx"
+      ]
+    },
+    {
+      "fr": "Gains nets annuels ({0}, facultatif)",
+      "en": "Annual net gains ({0}, optional)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Indicateur (facultatif)",
+      "en": "Indicator (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Initiatives qui doivent être terminées avant que celle-ci commence. Si l'une d'elles glisse, la feuille de route recale automatiquement cette initiative (si elle est à lancer ou suspendue).",
+      "en": "Initiatives that must be completed before this one starts. If one of them slips, the roadmap automatically reschedules this initiative (if it is to launch or on hold).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Investissement initial du calcul de ROI.",
+      "en": "Initial investment of the ROI calculation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Perspective du tableau de bord prospectif.",
+      "en": "Balanced scorecard perspective.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Synthèse du diagnostic",
+      "en": "Diagnostic summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Une entrée par ligne.",
+      "en": "One entry per line.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Une valeur par année d'horizon ({0} ans), signe moins pour une perte. Laissez toutes les années vides si les gains ne sont pas encore estimés : le ROI ne sera pas calculé. La VAN et le TRI sont calculés par le moteur.",
+      "en": "One value per horizon year ({0} years), minus sign for a loss. Leave all years empty if gains are not yet estimated: ROI will not be computed. NPV and IRR are computed by the engine.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Valeur visée, en texte (ex. « x2 », « 30 % du CA »).",
+      "en": "Target value, as text (e.g. “x2”, “30% of revenue”).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Valeurs (facultatif)",
+      "en": "Values (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "Échéance (facultatif)",
+      "en": "Due date (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireElement.tsx"]
+    },
+    {
+      "fr": "(Chiffre d'affaires − achats consommés) / chiffre d'affaires, de 0 à 100.",
+      "en": "(Revenue − purchases consumed) / revenue, from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "12 % : valeur de départ du moteur pour la VAN, à confirmer par un expert.",
+      "en": "12%: the engine's starting value for NPV, to be confirmed by an expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "25 % : taux de droit commun en Côte d'Ivoire, valeur de départ à faire confirmer par un expert-comptable.",
+      "en": "25%: standard rate in Côte d'Ivoire, a starting value to be confirmed by a chartered accountant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Besoin en fonds de roulement",
+      "en": "Working capital requirement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Bilan d'ouverture (facultatif)",
+      "en": "Opening balance sheet (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Calcul",
+      "en": "Calculation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Calcul en cours…",
+      "en": "Calculating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Calcul refusé",
+      "en": "Calculation refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Charges externes fixes annuelles ({0}, facultatif)",
+      "en": "Annual fixed external expenses ({0}, optional)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Charges externes variables (% du chiffre d'affaires, facultatif)",
+      "en": "Variable external expenses (% of revenue, optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires de référence ({0})",
+      "en": "Reference revenue ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Commentaire de version (facultatif)",
+      "en": "Version comment (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Croissance annuelle du chiffre d'affaires (%)",
+      "en": "Annual revenue growth (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Dernier bilan réel (année 0) ; tout est nul par défaut (création d'entreprise). Il doit être équilibré : immobilisations + stocks + créances + trésorerie = capital + réserves + emprunts en cours (année 0) + dettes fournisseurs. Le moteur refuse un bilan déséquilibré.",
+      "en": "Last actual balance sheet (year 0); everything is zero by default (new business). It must balance: fixed assets + inventory + receivables + cash = capital + reserves + outstanding loans (year 0) + trade payables. The engine rejects an unbalanced balance sheet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Distribution de dividendes (% du résultat, facultatif)",
+      "en": "Dividend payout (% of income, optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Délai de paiement des clients (jours de chiffre d'affaires)",
+      "en": "Customer payment terms (days of revenue)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Délai de paiement des fournisseurs (jours d'achats et charges externes)",
+      "en": "Supplier payment terms (days of purchases and external expenses)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Délais en jours d'une année commerciale de 360 jours, de 0 à 720 (facultatifs).",
+      "en": "Terms in days of a 360-day commercial year, from 0 to 720 (optional).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "En points, dès l'année 1 (ex. 10 pour +10 %, -5 pour un recul).",
+      "en": "In points, from year 1 (e.g. 10 for +10%, -5 for a decline).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Ex. « Hypothèses validées avec le dirigeant le 12 mars ». Conservé avec la version.",
+      "en": "E.g. “Assumptions approved with the CEO on March 12”. Kept with the version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Financement",
+      "en": "Financing",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireHypotheses.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Fiscalité, dividendes et actualisation",
+      "en": "Tax, dividends and discounting",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Hors taxes, dernier exercice réel.",
+      "en": "Excluding tax, last actual year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Hypothèses reprises de la version {0} : modifiez-les puis simulez, ou enregistrez une nouvelle version.",
+      "en": "Assumptions taken from version {0}: edit them then simulate, or save a new version.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Hypothèses à corriger",
+      "en": "Assumptions to correct",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Impôt sur les sociétés (%)",
+      "en": "Corporate income tax (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Investissements",
+      "en": "Investments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "La simulation est recalculée par le moteur de CabinetPilot et n'est pas conservée ; une version enregistrée est figée et horodatée, puis doit être validée par un responsable de la mission.",
+      "en": "The simulation is recomputed by the CabinetPilot engine and is not kept; a saved version is frozen and timestamped, then must be approved by an engagement lead.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Loyers, services, impôts et taxes.",
+      "en": "Rent, services, taxes and duties.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Millésime de l'année 1 (ex. 2027).",
+      "en": "Calendar year of year 1 (e.g. 2027).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Part du résultat positif de l'année N versée en N+1.",
+      "en": "Share of year N positive income paid out in year N+1.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Personnel",
+      "en": "Staff",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Premier exercice prévisionnel",
+      "en": "First forecast year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Rotation des stocks (jours d'achats consommés)",
+      "en": "Inventory turnover (days of purchases consumed)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Résultat de la simulation (non enregistrée)",
+      "en": "Simulation result (not saved)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Saisissez les hypothèses, simulez autant de fois que nécessaire, puis enregistrez une version.",
+      "en": "Enter the assumptions, simulate as often as needed, then save a version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Scénario optimiste",
+      "en": "Optimistic scenario",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Scénario pessimiste",
+      "en": "Pessimistic scenario",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Scénarios optimiste et pessimiste",
+      "en": "Optimistic and pessimistic scenarios",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Signe moins admis.",
+      "en": "Minus sign allowed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Simulation non enregistrée : ces chiffres disparaissent si vous quittez la page. Enregistrez une version pour les conserver et les faire valider.",
+      "en": "Simulation not saved: these figures disappear if you leave the page. Save a version to keep them and have them approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Simulation terminée, non enregistrée.",
+      "en": "Simulation completed, not saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Simuler sans enregistrer",
+      "en": "Simulate without saving",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Taux d'actualisation (%)",
+      "en": "Discount rate (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Taux de marge brute (%)",
+      "en": "Gross margin rate (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Taux en points (25 pour 25 %), montants en {0}. Horizon : {1} ans, fixé à la création du plan.",
+      "en": "Rates in points (25 for 25%), amounts in {0}. Horizon: {1} years, fixed when the plan was created.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "{0} champ{1} à corriger : chaque erreur est indiquée sous son champ.",
+      "en": "{0} field{1} to correct: each error is shown under its field.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Écarts appliqués aux hypothèses de base, chaque année (vide = aucun écart). Valeurs de départ du moteur, à ajuster mission par mission.",
+      "en": "Deviations applied to the base assumptions, each year (empty = no deviation). Engine starting values, to be adjusted engagement by engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireHypotheses.tsx"]
+    },
+    {
+      "fr": "Cible initiale (facultatif)",
+      "en": "Initial target (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Créer le KPI",
+      "en": "Create KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Créer un KPI pour cet objectif",
+      "en": "Create a KPI for this objective",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Créer un KPI pour l'objectif {0}",
+      "en": "Create a KPI for objective {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Ex. FCFA, %, jours, clients.",
+      "en": "E.g. FCFA, %, days, clients.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "KPI créé dans le module de pilotage : il apparaît dans l'onglet KPI de la mission.",
+      "en": "KPI created in the performance module: it appears in the engagement's KPI tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Libellé du KPI",
+      "en": "KPI label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Ramené au début de sa période par le module de pilotage.",
+      "en": "Moved back to the start of its period by the performance module.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Valeur chiffrée saisie par vous ; la cible de l'objectif est rappelée dans la description.",
+      "en": "Figure entered by you; the objective's target is recalled in the description.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireKpiObjectif.tsx"]
+    },
+    {
+      "fr": "Enregistré.",
+      "en": "Saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireNoeudCascade.tsx"]
+    },
+    {
+      "fr": "Prévu (par défaut)",
+      "en": "Planned (default)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireNoeudCascade.tsx"]
+    },
+    {
+      "fr": "Retirer : {0}",
+      "en": "Remove: {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/questionnaires/EditeurCondition.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer ce contenu de la cascade ? Il reste dans l'historique des versions.",
+      "en": "Remove this item from the cascade? It stays in the version history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireNoeudCascade.tsx"]
+    },
+    {
+      "fr": "Retiré de la cascade.",
+      "en": "Removed from the cascade.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireNoeudCascade.tsx"]
+    },
+    {
+      "fr": "À lancer (par défaut)",
+      "en": "To launch (default)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulaireNoeudCascade.tsx"]
+    },
+    {
+      "fr": "Choisissez un autre porteur.",
+      "en": "Choose a different owner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulairePorteur.tsx"]
+    },
+    {
+      "fr": "Désignation refusée",
+      "en": "Assignment refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulairePorteur.tsx"]
+    },
+    {
+      "fr": "Désigner",
+      "en": "Assign",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulairePorteur.tsx"]
+    },
+    {
+      "fr": "Porteur de « {0} »",
+      "en": "Owner of “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/FormulairePorteur.tsx"]
+    },
+    {
+      "fr": "Porteur enregistré.",
+      "en": "Owner saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/FormulairePorteur.tsx"]
+    },
+    {
+      "fr": "Aucun exercice à représenter.",
+      "en": "No year to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/GraphiqueTresorerie.tsx"]
+    },
+    {
+      "fr": "Trait horizontal épais : trésorerie nulle. Valeurs exactes dans le tableau ci-dessous.",
+      "en": "Thick horizontal line: zero cash. Exact values are in the table below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/GraphiqueTresorerie.tsx"]
+    },
+    {
+      "fr": "Trésorerie nette de clôture par scénario (valeurs du graphique)",
+      "en": "Closing net cash by scenario (chart values)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/GraphiqueTresorerie.tsx"]
+    },
+    {
+      "fr": "Trésorerie nette de clôture, de {0} à {1}",
+      "en": "Closing net cash, from {0} to {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/GraphiqueTresorerie.tsx"]
+    },
+    {
+      "fr": "Afficher le contenu",
+      "en": "Show content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Afficher les versions plus anciennes",
+      "en": "Show older versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Aucune version à afficher.",
+      "en": "No versions to show.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Historique complet : les versions ne se modifient ni ne se suppriment.",
+      "en": "Complete history: versions can be neither edited nor deleted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Masquer le contenu",
+      "en": "Hide content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Retiré du plan.",
+      "en": "Removed from the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/HistoriqueElement.tsx"]
+    },
+    {
+      "fr": "Aucune notation liée : le diagnostic peut s'appuyer sur une notation publiée de l'entreprise (score et points forts et faibles calculés par le moteur).",
+      "en": "No rating linked: the diagnostic can rely on a published rating of the company (score and strengths and weaknesses computed by the engine).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Aucune notation publiée de ce client ne vous est accessible pour l'instant.",
+      "en": "No published rating for this client is accessible to you for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Choisir une version publiée",
+      "en": "Choose a published version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Choisissez une notation publiée.",
+      "en": "Choose a published rating.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Le partage au client a été retiré.",
+      "en": "Sharing with the client was withdrawn.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Lien vers la notation retiré.",
+      "en": "Link to the rating removed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Lier au diagnostic",
+      "en": "Link to diagnostic",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Lier une notation publiée",
+      "en": "Link a published rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Notation de référence",
+      "en": "Reference rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Notation liée au diagnostic.",
+      "en": "Rating linked to the diagnostic.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Remplacer par une autre notation publiée",
+      "en": "Replace with another published rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Retirer le lien",
+      "en": "Remove the link",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/NotationDiagnostic.tsx"]
+    },
+    {
+      "fr": "Le partage autorise la diffusion au client du contenu validé et du modèle financier validé de ce plan.",
+      "en": "Sharing allows the approved content and approved financial model of this plan to be distributed to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Oui, partager",
+      "en": "Yes, share",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partage impossible pour l'instant",
+      "en": "Sharing not possible yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partage refusé",
+      "en": "Sharing refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partage retiré : le plan n'est plus diffusable au client.",
+      "en": "Sharing withdrawn: the plan can no longer be distributed to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partager au client",
+      "en": "Share with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partager ce plan au client ? Le contenu validé et le modèle financier validé lui deviennent diffusables. Toute modification ultérieure retirera ce partage.",
+      "en": "Share this plan with the client? The approved content and approved financial model become distributable to them. Any later change will withdraw this sharing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Partage…",
+      "en": "Sharing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Plan partagé au client",
+      "en": "Plan shared with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Plan partagé au client : sa diffusion au client est désormais autorisée.",
+      "en": "Plan shared with the client: it may now be distributed to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Prêt pour le client",
+      "en": "Ready for the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Retirer le partage",
+      "en": "Withdraw sharing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Retirer le partage ? Le plan ne sera plus diffusable au client.",
+      "en": "Withdraw sharing? The plan will no longer be distributable to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Rien n'est partagé au client par défaut. Avant tout partage, chaque contenu doit être validé par un responsable de la mission. Il manque :",
+      "en": "Nothing is shared with the client by default. Before any sharing, each item must be approved by an engagement lead. Missing:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": "Tout le contenu est validé : le plan peut être partagé au client. Rien n'est partagé tant qu'un responsable ne l'a pas décidé.",
+      "en": "All content is approved: the plan can be shared with the client. Nothing is shared until a lead decides to.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PartagePlan.tsx"]
+    },
+    {
+      "fr": " · recherche interrompue : meilleure solution trouvée",
+      "en": " · search interrupted: best solution found",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Arbitrage enregistré : proposition du moteur, décision et motifs sont tracés.",
+      "en": "Prioritization saved: the engine proposal, decision and reasons are recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Budget maximal ({0})",
+      "en": "Maximum budget ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Calculer la proposition",
+      "en": "Compute the proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Capacité maximale (jours-homme)",
+      "en": "Maximum capacity (person-days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Commentaire de l'arbitrage",
+      "en": "Prioritization comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'arbitrage",
+      "en": "Save the prioritization",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Initiatives exclues",
+      "en": "Excluded initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Initiatives obligatoires",
+      "en": "Mandatory initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "L'arbitrage est réservé aux responsables de la mission qui valident le plan.",
+      "en": "Prioritization is restricted to engagement leads who approve the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Les initiatives en cours sont retenues d'office.",
+      "en": "Initiatives in progress are selected by default.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Les initiatives obligatoires dépassent une contrainte ou dépendent d'une initiative exclue.",
+      "en": "Mandatory initiatives exceed a constraint or depend on an excluded initiative.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Motif de l'écart pour « {0} »",
+      "en": "Reason for the deviation for “{0}”",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Motif à saisir pour : {0}.",
+      "en": "Reason required for: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Non évaluées, donc hors proposition : {0}.",
+      "en": "Not assessed, so excluded from the proposal: {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Opération refusée",
+      "en": "Operation refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Poids de l'effort (0 à 10)",
+      "en": "Effort weight (0 to 10)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Poids de la valeur (0 à 10)",
+      "en": "Value weight (0 to 10)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Poids du risque (0 à 10)",
+      "en": "Risk weight (0 to 10)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Proposition du moteur",
+      "en": "Engine proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Vide : sans limite.",
+      "en": "Empty: no limit.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "retenue",
+      "en": "selected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "écartée",
+      "en": "dropped",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/PrioritisationPortefeuille.tsx"]
+    },
+    {
+      "fr": "Appliquer le recalage ({0})",
+      "en": "Apply rescheduling ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/RecalageFeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Recalage refusé",
+      "en": "Rescheduling refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RecalageFeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Recalage…",
+      "en": "Rescheduling…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RecalageFeuilleDeRoute.tsx"]
+    },
+    {
+      "fr": "Aucune alerte",
+      "en": "No alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Contrôle du moteur : le bilan est équilibré (actif égal au passif) à chaque clôture.",
+      "en": "Engine check: the balance sheet balances (assets equal liabilities) at each closing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Hypothèses saisies",
+      "en": "Entered assumptions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Indicateurs clés (scénario de base)",
+      "en": "Key indicators (base scenario)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Indicateurs clés du scénario de base",
+      "en": "Key indicators of the base scenario",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Scénarios base, optimiste et pessimiste",
+      "en": "Base, optimistic and pessimistic scenarios",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Trois scénarios côte à côte",
+      "en": "Three scenarios side by side",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Trésorerie",
+      "en": "Cash",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/ResultatModele.tsx",
+        "apps/web/src/components/redressement/CarteSynthese.tsx",
+        "apps/web/src/lib/redressement-chemins.ts"
+      ]
+    },
+    {
+      "fr": "Trésorerie, capitaux propres et équilibre du bilan restent dans les seuils pour les trois scénarios.",
+      "en": "Cash, equity and balance sheet balance stay within thresholds in all three scenarios.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Écarts appliqués aux hypothèses",
+      "en": "Deviations applied to the assumptions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "États financiers prévisionnels (scénario de base)",
+      "en": "Projected financial statements (base scenario)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ResultatModele.tsx"]
+    },
+    {
+      "fr": "Aucune initiative active dans le plan : ajoutez-en depuis l'onglet « Contenus ».",
+      "en": "No active initiatives in the plan: add some from the “Content” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Budget (année 0)",
+      "en": "Budget (year 0)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Non calculé",
+      "en": "Not computed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Non calculée",
+      "en": "Not computed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Non défini",
+      "en": "Undefined",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/RoiInitiatives.tsx",
+        "apps/web/src/lib/plan-modele-scenarios.ts"
+      ]
+    },
+    {
+      "fr": "Non estimés",
+      "en": "Not estimated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Retour sur investissement des initiatives",
+      "en": "Return on investment of initiatives",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    }
+  ]
+}

@@ -111,7 +111,7 @@ export default async function PageContribution({
                     </strong>
                     <span className="mp-texte-doux mp-texte-petit">
                       {t(
-                        `${c.mots_brouillon} mots proposés, ${c.mots_valides} validés · revue ${formaterDureeRevue(c.temps_revue_secondes)} · ${formaterDate(c.cree_le)}`,
+                        `${c.mots_brouillon} mots proposés, ${c.mots_valides} validés · revue ${formaterDureeRevue(c.temps_revue_secondes)} · ${formaterDate(c.cree_le, "UTC", langue)}`,
                         `${c.mots_brouillon} words proposed, ${c.mots_valides} approved · review ${formaterDureeRevue(c.temps_revue_secondes)} · ${formaterDate(c.cree_le, "UTC", langue)}`,
                       )}
                     </span>

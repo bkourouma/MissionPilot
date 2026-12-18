@@ -118,7 +118,7 @@ export default async function PageCv({ searchParams }: { searchParams: Parametre
                 alignement: "droite",
                 rendu: (c) => t(`${c.annees_experience} an(s)`, `${c.annees_experience} yr(s)`),
               },
-              { cle: "version", entete: "Version", alignement: "droite" },
+              { cle: "version", entete: t("Version", "Version"), alignement: "droite" },
             ]}
           />
           <PaginationCurseur

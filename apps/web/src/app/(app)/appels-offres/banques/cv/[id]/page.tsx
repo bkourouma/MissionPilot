@@ -60,7 +60,7 @@ export default async function PageDetailCv({ params }: { params: Promise<{ id: s
       <EnteteDePage
         titre={cv.nom}
         soustitre={t(
-          `${c.titre} — ${cv.annees_experience} an(s) d'expérience au ${moisAffiche(cv.reference)} (version ${cv.courante.version}).`,
+          `${c.titre} — ${cv.annees_experience} an(s) d'expérience au ${moisAffiche(cv.reference, langue)} (version ${cv.courante.version}).`,
           `${c.titre} — ${cv.annees_experience} year(s) of experience as of ${moisAffiche(cv.reference, langue)} (version ${cv.courante.version}).`,
         )}
         retour={retour}
@@ -167,7 +167,7 @@ export default async function PageDetailCv({ params }: { params: Promise<{ id: s
           {cv.versions.map((v) => (
             <li key={v.id}>
               {t(
-                `Version ${v.version} du ${formaterDate(v.cree_le)}`,
+                `Version ${v.version} du ${formaterDate(v.cree_le, "UTC", langue)}`,
                 `Version ${v.version} of ${formaterDate(v.cree_le, "UTC", langue)}`,
               )}
               {v.motif ? ` : ${v.motif}` : t(" (création)", " (creation)")}

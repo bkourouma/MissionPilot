@@ -190,6 +190,8 @@ export {
   formaterVariationPoints,
   libelleSourceSeuils,
   libelleScore,
+  libelleNombreCreanciers,
+  libelleActionsEnRetard,
   uniteCritere,
   libelleSensCritere,
   libellePremiereTension,

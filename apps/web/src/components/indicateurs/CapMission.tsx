@@ -15,16 +15,16 @@ import "./missions-en-vol.css";
  * calcul échoue, la carte n'apparaît pas : la fiche reste complète sans elle.
  */
 export async function CapMission({ missionId }: { missionId: string }) {
-  const tt = await obtenirT();
+  const t = await obtenirT();
   const langue = await obtenirLangue();
   const r = await chargerServeur<SuiviMission>(`/api/missions/${missionId}/suivi`);
   if (!r.ok) return null;
-  const t = r.donnees.arbre;
-  if (t.budget <= 0 && t.realise <= 0) return null;
-  const statut = statutEcart(t.ecart_relatif, t.ecart, langue);
+  const arbre = r.donnees.arbre;
+  if (arbre.budget <= 0 && arbre.realise <= 0) return null;
+  const statut = statutEcart(arbre.ecart_relatif, arbre.ecart, langue);
   return (
     <Carte
-      titre={tt("Cap de la mission", "Engagement course")}
+      titre={t("Cap de la mission", "Engagement course")}
       niveauTitre={2}
       actions={
         <span className="mp-cap__marques">
@@ -36,41 +36,41 @@ export async function CapMission({ missionId }: { missionId: string }) {
       <div className="mp-cap">
         <div className="mp-cap__trajectoire">
           <Trajectoire
-            budget={t.budget}
-            realises={t.realise}
-            atterrissage={t.atterrissage}
+            budget={arbre.budget}
+            realises={arbre.realise}
+            atterrissage={arbre.atterrissage}
             largeur={720}
             hauteur={36}
           />
         </div>
         <dl className="mp-cap__chiffres">
           <div>
-            <dt>{tt("Réalisé", "Worked")}</dt>
+            <dt>{t("Réalisé", "Worked")}</dt>
             <dd>
-              {formaterJours(t.realise, langue)}
+              {formaterJours(arbre.realise, langue)}
               <span className="mp-cap__sur">
                 {" "}
-                / {formaterJours(t.budget, langue)} {tt("budgétés", "budgeted")}
+                / {formaterJours(arbre.budget, langue)} {t("budgétés", "budgeted")}
               </span>
             </dd>
           </div>
           <div>
-            <dt>{tt("Reste à faire", "Remaining")}</dt>
-            <dd>{formaterJours(t.reste_a_faire, langue)}</dd>
+            <dt>{t("Reste à faire", "Remaining")}</dt>
+            <dd>{formaterJours(arbre.reste_a_faire, langue)}</dd>
           </div>
           <div>
-            <dt>{tt("Atterrissage estimé", "Estimated landing")}</dt>
-            <dd>{formaterJours(t.atterrissage, langue)}</dd>
+            <dt>{t("Atterrissage estimé", "Estimated landing")}</dt>
+            <dd>{formaterJours(arbre.atterrissage, langue)}</dd>
           </div>
           <div>
-            <dt>{tt("Écart de cap", "Course variance")}</dt>
+            <dt>{t("Écart de cap", "Course variance")}</dt>
             <dd>
-              {t.ecart > 0 ? "+" : ""}
-              {formaterJours(t.ecart, langue)}
-              {t.ecart_relatif !== null ? (
+              {arbre.ecart > 0 ? "+" : ""}
+              {formaterJours(arbre.ecart, langue)}
+              {arbre.ecart_relatif !== null ? (
                 <span className="mp-cap__sur">
                   {" "}
-                  ({formaterPourcentage(t.ecart_relatif, 1, langue)})
+                  ({formaterPourcentage(arbre.ecart_relatif, 1, langue)})
                 </span>
               ) : null}
             </dd>

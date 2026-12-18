@@ -62,7 +62,7 @@ export default async function LayoutMission({
     { id: "decoupage", libelle: t("Découpage", "Work breakdown"), href: `${base}/decoupage` },
     { id: "planning", libelle: t("Planning", "Schedule"), href: `${base}/planning` },
     { id: "affectations", libelle: t("Affectations", "Assignments"), href: `${base}/affectations` },
-    { id: "documents", libelle: "Documents", href: `${base}/documents` },
+    { id: "documents", libelle: t("Documents", "Documents"), href: `${base}/documents` },
     { id: "rapports", libelle: t("Rapports", "Reports"), href: `${base}/rapports` },
     ...(aPermission(utilisateur.roles, "salle.lire")
       ? [{ id: "salle", libelle: t("Salle de mission", "Engagement room"), href: `${base}/salle` }]
@@ -84,10 +84,16 @@ export default async function LayoutMission({
       ? [{ id: "plan", libelle: t("Plan stratégique", "Strategic plan"), href: `${base}/plan` }]
       : []),
     ...(aPermission(utilisateur.roles, "dd.lire")
-      ? [{ id: "due-diligence", libelle: "Due diligence", href: `${base}/due-diligence` }]
+      ? [
+          {
+            id: "due-diligence",
+            libelle: t("Due diligence", "Due diligence"),
+            href: `${base}/due-diligence`,
+          },
+        ]
       : []),
     ...(aPermission(utilisateur.roles, "kpi.lire")
-      ? [{ id: "kpi", libelle: "KPI", href: `${base}/kpi` }]
+      ? [{ id: "kpi", libelle: t("KPI", "KPI"), href: `${base}/kpi` }]
       : []),
     ...(aPermission(utilisateur.roles, "avancement.lire")
       ? [{ id: "avancement", libelle: t("Avancement", "Progress"), href: `${base}/avancement` }]
@@ -112,7 +118,7 @@ export default async function LayoutMission({
     ...(aPermission(utilisateur.roles, "budget.lire_jours")
       ? [
           { id: "suivi", libelle: t("Suivi", "Tracking"), href: `${base}/suivi` },
-          { id: "budget", libelle: "Budget", href: `${base}/budget` },
+          { id: "budget", libelle: t("Budget", "Budget"), href: `${base}/budget` },
         ]
       : []),
     ...(aPermission(utilisateur.roles, "debours.saisir")

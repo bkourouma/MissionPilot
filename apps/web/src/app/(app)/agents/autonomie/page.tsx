@@ -86,7 +86,7 @@ export default async function PageAutonomie({
             {r.donnees.coupe_circuit.motif ? (
               <p className="mp-texte-petit mp-texte-doux">
                 {t(
-                  `Dernier changement le ${formaterDate(r.donnees.coupe_circuit.modifie_le)} : ${r.donnees.coupe_circuit.motif}`,
+                  `Dernier changement le ${formaterDate(r.donnees.coupe_circuit.modifie_le, "UTC", langue)} : ${r.donnees.coupe_circuit.motif}`,
                   `Last change on ${formaterDate(r.donnees.coupe_circuit.modifie_le, "UTC", langue)}: ${r.donnees.coupe_circuit.motif}`,
                 )}
               </p>
@@ -142,8 +142,8 @@ export default async function PageAutonomie({
                     {b.niveau_max}
                     {b.autonomie && b.autonomie.raisons.length > 0
                       ? t(
-                          ` · limité par : ${libelleRaisonsNiveau(b.autonomie.raisons)}`,
-                          ` · limited by: ${libelleRaisonsNiveau(b.autonomie.raisons, "en")}`,
+                          ` · limité par : ${libelleRaisonsNiveau(b.autonomie.raisons, langue)}`,
+                          ` · limited by: ${libelleRaisonsNiveau(b.autonomie.raisons, langue)}`,
                         )
                       : ""}
                   </span>

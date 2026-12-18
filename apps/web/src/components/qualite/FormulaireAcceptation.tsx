@@ -92,8 +92,8 @@ export function FormulaireAcceptation({
           <CaseACocher
             key={x.code}
             libelle={t(
-              `${libelleFacteurRisque(x.code)} (niveau ${libelleNiveauRisque(x.niveau).toLowerCase()})`,
-              `${libelleFacteurRisque(x.code, "en")} (${libelleNiveauRisque(x.niveau, "en").toLowerCase()} level)`,
+              `${libelleFacteurRisque(x.code, langue)} (niveau ${libelleNiveauRisque(x.niveau, langue).toLowerCase()})`,
+              `${libelleFacteurRisque(x.code, langue)} (${libelleNiveauRisque(x.niveau, langue).toLowerCase()} level)`,
             )}
             checked={saisie.facteurs.includes(x.code)}
             onChange={(e) => bascule(x.code, e.target.checked)}

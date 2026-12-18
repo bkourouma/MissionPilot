@@ -106,8 +106,8 @@ export default async function PageDerogations({
             <li key={g.cle}>
               <Carte
                 titre={t(
-                  `${libelleNature(g.nature)} de la brique « ${g.brique_code} »`,
-                  `${libelleNature(g.nature, "en")} of building block "${g.brique_code}"`,
+                  `${libelleNature(g.nature, langue)} de la brique « ${g.brique_code} »`,
+                  `${libelleNature(g.nature, langue)} of building block "${g.brique_code}"`,
                 )}
                 niveauTitre={2}
                 actions={

@@ -21,7 +21,7 @@ export function personnesPlan(
   moi: { id: string; nom: string },
   langue: Langue = "fr",
 ): PersonnePlan[] {
-  const vous = langue === "en" ? "(you)" : "(vous)";
+  const vous = creerTraduire(langue)("(vous)", "(you)");
   const source = cabinet.length ? cabinet : equipe;
   const vus = new Set<string>();
   const liste: PersonnePlan[] = [];
@@ -114,7 +114,7 @@ export function optionsDependances(
   choisies: readonly string[],
   langue: Langue = "fr",
 ): { valeur: string; libelle: string }[] {
-  const retiree = langue === "en" ? "(removed)" : "(retirée)";
+  const retiree = creerTraduire(langue)("(retirée)", "(removed)");
   return initiatives
     .filter((i) => i.id !== soi && (!i.retire || choisies.includes(i.id)))
     .map((i) => ({ valeur: i.id, libelle: i.retire ? `${i.titre} ${retiree}` : i.titre }))
@@ -128,6 +128,6 @@ export function nomInitiative(
   langue: Langue = "fr",
 ): string {
   const i = initiatives.find((x) => x.id === id);
-  if (!i) return langue === "en" ? "Unknown initiative" : "Initiative inconnue";
-  return i.retire ? `${i.titre} ${langue === "en" ? "(removed)" : "(retirée)"}` : i.titre;
+  if (!i) return creerTraduire(langue)("Initiative inconnue", "Unknown initiative");
+  return i.retire ? `${i.titre} ${creerTraduire(langue)("(retirée)", "(removed)")}` : i.titre;
 }

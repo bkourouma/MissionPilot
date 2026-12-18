@@ -12,7 +12,7 @@ import { Alerte } from "../../components/ui/Alerte";
 import { classesBouton } from "../../components/ui/Bouton";
 import { Calcule } from "../../components/ui/Calcule";
 import { Carte } from "../../components/ui/Carte";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { chargerServeur } from "../../lib/api-serveur";
 import {
   CHEMIN_BRIEF,
@@ -39,12 +39,12 @@ import { obtenirSession } from "../../lib/session";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Dashboard" : "Tableau de bord" };
+  return { title: creerTraduire(langue)("Tableau de bord", "Dashboard") };
 }
 
 export default async function TableauDeBord() {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const { utilisateur } = await obtenirSession();
   const repartition = repartirModules(entreesAutorisees(utilisateur.roles), langue);
   // Semaine en cours (lundi au dimanche) ; jalons et feuilles évalués au plus tard aujourd'hui.
@@ -149,7 +149,7 @@ export default async function TableauDeBord() {
             <>
               <p className="mp-texte-doux">
                 {t(
-                  `Du ${formaterDate(pilotage.donnees.du)} au ${formaterDate(pilotage.donnees.au)}, montants en ${libelleDevise(pilotage.donnees.devise)}.`,
+                  `Du ${formaterDate(pilotage.donnees.du, "UTC", langue)} au ${formaterDate(pilotage.donnees.au, "UTC", langue)}, montants en ${libelleDevise(pilotage.donnees.devise)}.`,
                   `From ${formaterDate(pilotage.donnees.du, "UTC", langue)} to ${formaterDate(pilotage.donnees.au, "UTC", langue)}, amounts in ${libelleDevise(pilotage.donnees.devise)}.`,
                 )}
               </p>

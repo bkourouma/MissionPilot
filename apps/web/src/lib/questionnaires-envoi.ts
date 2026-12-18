@@ -7,6 +7,7 @@ import {
   type GabaritQuestionnaire,
   type ModeEnvoiQuestionnaire,
   type ModeleQuestionnaireCreation,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { definitionVierge } from "./questionnaires-definition";
 import type { Resultat } from "./saisie";
@@ -51,16 +52,17 @@ export function erreurDateLimite(
   aujourdhui: string,
   langue: Langue = "fr",
 ): string | null {
-  const en = langue === "en";
   if (v.trim() === "") return null;
   if (!dateIsoSchema.safeParse(v).success)
-    return en
-      ? "Invalid date: choose a date from the calendar."
-      : "Date invalide : choisissez une date du calendrier.";
+    return creerTraduire(langue)(
+      "Date invalide : choisissez une date du calendrier.",
+      "Invalid date: choose a date from the calendar.",
+    );
   if (v < aujourdhui) {
-    return en
-      ? "The due date cannot already be in the past."
-      : "La date limite ne peut pas être déjà passée.";
+    return creerTraduire(langue)(
+      "La date limite ne peut pas être déjà passée.",
+      "The due date cannot already be in the past.",
+    );
   }
   return null;
 }
@@ -71,36 +73,43 @@ export function validerEnvoi(
   aujourdhui: string,
   langue: Langue = "fr",
 ): Resultat<ChargeEnvoi, ChampEnvoi> {
-  const en = langue === "en";
   const erreurs: Partial<Record<ChampEnvoi, string>> = {};
   if (s.version_id === "") {
-    erreurs.version_id = en
-      ? "Choose the questionnaire to send."
-      : "Choisissez le questionnaire à envoyer.";
+    erreurs.version_id = creerTraduire(langue)(
+      "Choisissez le questionnaire à envoyer.",
+      "Choose the questionnaire to send.",
+    );
   }
   if (s.mode === "") {
-    erreurs.mode = en ? "Choose the response mode." : "Choisissez le mode de réponse.";
+    erreurs.mode = creerTraduire(langue)(
+      "Choisissez le mode de réponse.",
+      "Choose the response mode.",
+    );
   }
   const choisis = Object.entries(s.repondants).filter(([, r]) => r.choisi);
   if (choisis.length === 0) {
-    erreurs.repondants = en
-      ? "Choose at least one respondent."
-      : "Choisissez au moins un répondant.";
+    erreurs.repondants = creerTraduire(langue)(
+      "Choisissez au moins un répondant.",
+      "Choose at least one respondent.",
+    );
   } else if (choisis.length > REPONDANTS_MAX) {
-    erreurs.repondants = en
-      ? `${REPONDANTS_MAX} respondents at most per sending.`
-      : `${REPONDANTS_MAX} répondants au plus par envoi.`;
+    erreurs.repondants = creerTraduire(langue)(
+      `${REPONDANTS_MAX} répondants au plus par envoi.`,
+      `${REPONDANTS_MAX} respondents at most per sending.`,
+    );
   }
   for (const [id, r] of choisis) {
     const f = r.fonction.trim();
     if (s.mode === "par_fonction" && f === "") {
-      erreurs[`fonction.${id}`] = en
-        ? 'Enter this respondent\'s role (required in "by role" mode).'
-        : "Indiquez la fonction de ce répondant (obligatoire en mode « par fonction »).";
+      erreurs[`fonction.${id}`] = creerTraduire(langue)(
+        "Indiquez la fonction de ce répondant (obligatoire en mode « par fonction »).",
+        'Enter this respondent\'s role (required in "by role" mode).',
+      );
     } else if (f.length > FONCTION_MAX) {
-      erreurs[`fonction.${id}`] = en
-        ? `${FONCTION_MAX} characters at most.`
-        : `${FONCTION_MAX} caractères au plus.`;
+      erreurs[`fonction.${id}`] = creerTraduire(langue)(
+        `${FONCTION_MAX} caractères au plus.`,
+        `${FONCTION_MAX} characters at most.`,
+      );
     }
   }
   const date = erreurDateLimite(s.date_limite, aujourdhui, langue);
@@ -157,8 +166,10 @@ export function validerReglages(
     return {
       ok: false,
       erreurs: {
-        relances_auto:
-          langue === "en" ? "No changes to save." : "Aucune modification à enregistrer.",
+        relances_auto: creerTraduire(langue)(
+          "Aucune modification à enregistrer.",
+          "No changes to save.",
+        ),
       },
     };
   }
@@ -188,27 +199,34 @@ export function validerModele(
   s: SaisieModele,
   langue: Langue = "fr",
 ): Resultat<ModeleQuestionnaireCreation, ChampModele> {
-  const en = langue === "en";
   const erreurs: Partial<Record<ChampModele, string>> = {};
   const code = s.code.trim();
   const titre = s.titre.trim();
-  if (code === "") erreurs.code = en ? "The code is required." : "Le code est obligatoire.";
+  if (code === "")
+    erreurs.code = creerTraduire(langue)("Le code est obligatoire.", "The code is required.");
   else if (!identifiantGrilleSchema.safeParse(code).success) {
-    erreurs.code = en
-      ? 'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).'
-      : "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).";
+    erreurs.code = creerTraduire(langue)(
+      "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).",
+      'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).',
+    );
   }
   if (s.source === "vierge" && titre === "") {
-    erreurs.titre = en ? "The title is required." : "Le titre est obligatoire.";
+    erreurs.titre = creerTraduire(langue)("Le titre est obligatoire.", "The title is required.");
   }
   if (titre.length > TITRE_MAX) {
-    erreurs.titre = en ? `${TITRE_MAX} characters at most.` : `${TITRE_MAX} caractères au plus.`;
+    erreurs.titre = creerTraduire(langue)(
+      `${TITRE_MAX} caractères au plus.`,
+      `${TITRE_MAX} characters at most.`,
+    );
   }
   if (s.source === "gabarit" && !estGabarit(s.gabarit)) {
-    erreurs.gabarit = en ? "Choose a template." : "Choisissez un gabarit.";
+    erreurs.gabarit = creerTraduire(langue)("Choisissez un gabarit.", "Choose a template.");
   }
   if (s.source === "copie" && s.modele_id === "") {
-    erreurs.modele_id = en ? "Choose the questionnaire to copy." : "Choisissez le modèle à copier.";
+    erreurs.modele_id = creerTraduire(langue)(
+      "Choisissez le modèle à copier.",
+      "Choose the questionnaire to copy.",
+    );
   }
   if (Object.keys(erreurs).length > 0) return { ok: false, erreurs };
   const source: ModeleQuestionnaireCreation["source"] =

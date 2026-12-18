@@ -173,7 +173,7 @@ export function ParametresRelances({ parametres: p }: { parametres: Parametres }
               "Reminder delays (days after the due date)",
             )}
             aide={t(
-              `Un délai par niveau, de 1 à 3, strictement croissants (ex. ${DELAIS_DEPART_TEXTE}). Niveaux : ${[1, 2, 3].map((n) => libelleNiveau(n)).join(", ")}.`,
+              `Un délai par niveau, de 1 à 3, strictement croissants (ex. ${DELAIS_DEPART_TEXTE}). Niveaux : ${[1, 2, 3].map((n) => libelleNiveau(n, langue)).join(", ")}.`,
               `One delay per level, from 1 to 3, strictly increasing (e.g. ${DELAIS_DEPART_TEXTE}). Levels: ${[1, 2, 3].map((n) => libelleNiveau(n, langue)).join(", ")}.`,
             )}
             required

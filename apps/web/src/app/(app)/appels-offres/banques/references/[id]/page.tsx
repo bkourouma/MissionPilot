@@ -122,7 +122,7 @@ export default async function PageDetailReference({ params }: { params: Promise<
           {ref.versions.map((v) => (
             <li key={v.version}>
               {t(
-                `Version ${v.version} du ${formaterDate(v.cree_le)}`,
+                `Version ${v.version} du ${formaterDate(v.cree_le, "UTC", langue)}`,
                 `Version ${v.version} of ${formaterDate(v.cree_le, "UTC", langue)}`,
               )}
               {v.motif ? ` : ${v.motif}` : t(" (création)", " (creation)")}

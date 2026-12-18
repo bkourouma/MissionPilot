@@ -7,6 +7,7 @@ import {
   lignesHistogramme,
   type ResultatMonteCarlo,
 } from "../../lib/plan-montecarlo";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Histogramme de la VAN (classes du moteur) : SVG étiqueté, suivi de son tableau équivalent.
@@ -23,7 +24,7 @@ export async function HistogrammeVan({
   idPrefixe: string;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const histo = resultat.van.histogramme;
   const g = geometrieHistogramme(histo);
   if (!g)

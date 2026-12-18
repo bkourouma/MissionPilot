@@ -57,6 +57,27 @@
   align-items: start;
 }
 
+/* Un item de grille a min-width:auto : sans ceci une carte ne rétrécit jamais sous son contenu. */
+.mp-red-cartes > * {
+  min-width: 0;
+}
+
+/*
+ * Cause de la troncature des montants (ar, es : libellés plus longs) : `.mp-liste-def > div` (cadre.css)
+ * est une grille `12rem 1fr` dès 640 px ; la piste `1fr` vaut minmax(auto, 1fr), donc ne descend pas sous
+ * la largeur minimale du montant (espaces insécables : aucune coupe possible, `break-word` ne réduit pas
+ * cette largeur). La piste débordait de la carte, d’où un montant rogné. Dans une carte de synthèse,
+ * libellé au-dessus de la valeur, piste minmax(0, 1fr) : le montant garde sa largeur entière.
+ */
+.mp-red-carte-corps .mp-liste-def > div,
+.mp-liste-def > div:has(> dd.mp-red-valeur) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+}
+.mp-red-carte-corps .mp-liste-def dd {
+  min-width: 0;
+  text-align: start;
+}
 .mp-red-carte-corps {
   display: flex;
   flex-direction: column;
@@ -117,8 +138,12 @@
 
 /* ---------- Tableaux et définitions ---------- */
 .mp-red-valeur {
+  min-width: 0;
   font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
+  /* break-word (et non anywhere) : la largeur minimale n'est pas réduite, un montant n'est donc
+     coupé au milieu des chiffres que s'il déborde vraiment ; isolate garde l'ordre en RTL. */
+  overflow-wrap: break-word;
+  unicode-bidi: isolate;
 }
 
 .mp-red-formule {
@@ -233,7 +258,7 @@
 .mp-red-grille__table th,
 .mp-red-grille__table td {
   padding: var(--mp-esp-2);
-  text-align: right;
+  text-align: end;
   white-space: nowrap;
   border-bottom: 1px solid var(--mp-bordure);
 }
@@ -241,8 +266,8 @@
 .mp-red-grille__table th[scope="row"],
 .mp-red-grille__table thead th:first-child {
   position: sticky;
-  left: 0;
-  text-align: left;
+  inset-inline-start: 0;
+  text-align: start;
   background: var(--mp-surface);
   white-space: normal;
   min-width: 11rem;
@@ -327,7 +352,7 @@
 .mp-red-semaine dd {
   margin: 0;
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  text-align: end;
   overflow-wrap: anywhere;
 }
 
@@ -421,7 +446,7 @@
   display: inline-block;
   width: 1.5rem;
   height: 0;
-  margin-right: var(--mp-esp-1);
+  margin-inline-end: var(--mp-esp-1);
   vertical-align: middle;
   border-top: 3px solid var(--mp-primaire);
 }
@@ -619,7 +644,7 @@
 .mp-red-ouverture {
   width: 100%;
   max-width: 36rem;
-  text-align: left;
+  text-align: start;
 }
 
 .mp-red-ouverture .mp-grille-champs {

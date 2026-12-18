@@ -6,6 +6,7 @@ import { EtatVide } from "../ui/EtatListe";
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { aplatirStructure, formaterPart, type GroupeApi } from "../../lib/dossier-groupes";
 import "./groupe.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 /**
  * Structure de détention du groupe (DOS-05) en listes lisibles, indentées selon le niveau. Un
@@ -14,7 +15,7 @@ import "./groupe.css";
  */
 export async function ArbreGroupe({ groupe }: { groupe: GroupeApi }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const blocs = aplatirStructure(groupe, langue);
   const seul =
     groupe.structure.detenteurs.length === 0 &&

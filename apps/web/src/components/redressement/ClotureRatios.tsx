@@ -35,7 +35,7 @@ export async function ClotureRatios({ contenu }: { contenu: RedClotureContenu })
   const t = await obtenirT();
   const langue = await obtenirLangue();
   const colonnes: ColonneTableau<RedClotureLigneRatio>[] = [
-    { cle: "cle", entete: "Ratio", rendu: (l) => libelleRatioCloture(l.cle, langue) },
+    { cle: "cle", entete: t("Ratio", "Ratio"), rendu: (l) => libelleRatioCloture(l.cle, langue) },
     {
       cle: "ouverture",
       entete: t("Ouverture", "Opening"),

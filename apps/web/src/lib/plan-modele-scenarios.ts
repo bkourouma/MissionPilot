@@ -1,5 +1,5 @@
 /** Modèle financier du plan : synthèse, scénarios et alertes. */
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import {
   formaterMontantMineur,
   formaterNombre,
@@ -100,14 +100,15 @@ const LIBELLES_ECARTS: Record<keyof EcartsScenario, (v: string) => string> = {
 
 /** « croissance du chiffre d'affaires +5 pts ; marge brute +2 pts ; charges fixes −5 % ». */
 export function descriptionEcarts(e: EcartsScenario | undefined, langue: Langue = "fr"): string {
-  const table = langue === "en" ? LIBELLES_ECARTS_EN : LIBELLES_ECARTS;
+  const table = traduireValeurs(langue, LIBELLES_ECARTS, LIBELLES_ECARTS_EN);
   const parties = (Object.keys(LIBELLES_ECARTS) as (keyof EcartsScenario)[])
     .filter((k) => typeof e?.[k] === "number" && e[k] !== 0)
     .map((k) => table[k](formaterSigne(e?.[k] as number, langue)));
   return parties.length === 0
-    ? langue === "en"
-      ? "No deviation: identical to the base scenario."
-      : "Aucun écart : identique au scénario de base."
+    ? creerTraduire(langue)(
+        "Aucun écart : identique au scénario de base.",
+        "No deviation: identical to the base scenario.",
+      )
     : parties.join(" ; ");
 }
 
@@ -194,7 +195,7 @@ export const ALERTES_PLAN_EN: Record<CodeAlertePlan, { libelle: string; explicat
 };
 
 export const alertePlan = (code: CodeAlertePlan, langue: Langue = "fr") =>
-  (langue === "en" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code];
+  traduireValeurs(langue, ALERTES_PLAN, ALERTES_PLAN_EN)[code];
 
 export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
   critique: "Critical",
@@ -202,7 +203,7 @@ export const GRAVITE_LIBELLES_EN: Record<AlertePlan["gravite"], string> = {
 };
 
 export const libelleGravite = (g: AlertePlan["gravite"], langue: Langue = "fr") =>
-  (langue === "en" ? GRAVITE_LIBELLES_EN : GRAVITE_LIBELLES)[g];
+  creerTraduire(langue)(GRAVITE_LIBELLES[g], GRAVITE_LIBELLES_EN[g]);
 
 export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
   critique: "Critique",
@@ -211,19 +212,24 @@ export const GRAVITE_LIBELLES: Record<AlertePlan["gravite"], string> = {
 
 export function libelleAlerte(code: string, langue: Langue = "fr"): string {
   return (
-    (langue === "en" ? ALERTES_PLAN_EN : ALERTES_PLAN)[code as CodeAlertePlan]?.libelle ??
-    (langue === "en" ? "Model alert" : "Alerte du modèle")
+    traduireValeurs(langue, ALERTES_PLAN, ALERTES_PLAN_EN)[code as CodeAlertePlan]?.libelle ??
+    creerTraduire(langue)("Alerte du modèle", "Model alert")
   );
 }
 
 /** « Critique — Trésorerie négative en 2028 (année 2) : −1 200 000 FCFA, seuil 0 FCFA. » */
 export function texteAlerte(a: AlertePlan, devise: Devise, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    const graviteEn = GRAVITE_LIBELLES_EN[a.gravite] ?? "Alert";
-    return `${graviteEn} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${formaterMontantMineur(a.montant, devise, langue)}, threshold ${formaterMontantMineur(a.seuil, devise, langue)}.`;
-  }
-  const gravite = GRAVITE_LIBELLES[a.gravite] ?? "Alerte";
-  return `${gravite} — ${libelleAlerte(a.code)} en ${a.exercice} (année ${a.annee}) : ${formaterMontantMineur(a.montant, devise)}, seuil ${formaterMontantMineur(a.seuil, devise)}.`;
+  const t = creerTraduire(langue);
+  const gravite = t(
+    GRAVITE_LIBELLES[a.gravite] ?? "Alerte",
+    GRAVITE_LIBELLES_EN[a.gravite] ?? "Alert",
+  );
+  const montant = formaterMontantMineur(a.montant, devise, langue);
+  const seuil = formaterMontantMineur(a.seuil, devise, langue);
+  return t(
+    `${gravite} — ${libelleAlerte(a.code, langue)} en ${a.exercice} (année ${a.annee}) : ${montant}, seuil ${seuil}.`,
+    `${gravite} — ${libelleAlerte(a.code, langue)} in ${a.exercice} (year ${a.annee}): ${montant}, threshold ${seuil}.`,
+  );
 }
 
 /** Alertes de chaque scénario, base d'abord (les scénarios sans alerte sont omis). */
@@ -243,10 +249,10 @@ export function titreAlertesScenario(
 ): string {
   const n = alertes.length;
   const critique = alertes.some((a) => a.gravite === "critique");
-  if (langue === "en") {
-    return `${libelleScenario(scenario, langue)} scenario: ${n} alert${n > 1 ? "s" : ""}${critique ? ", including critical alerts" : ""}`;
-  }
-  return `Scénario ${libelleScenario(scenario).toLowerCase()} : ${n} alerte${n > 1 ? "s" : ""}${critique ? ", dont des alertes critiques" : ""}`;
+  return creerTraduire(langue)(
+    `Scénario ${libelleScenario(scenario, langue).toLowerCase()} : ${n} alerte${n > 1 ? "s" : ""}${critique ? ", dont des alertes critiques" : ""}`,
+    `${libelleScenario(scenario, langue)} scenario: ${n} alert${n > 1 ? "s" : ""}${critique ? ", including critical alerts" : ""}`,
+  );
 }
 
 /** Années de trésorerie négative d'un scénario (d'après ses alertes, pas d'un calcul). */
@@ -261,11 +267,18 @@ export function resumeAlertes(
 ): string {
   const base = r.base.alertes.length;
   const critiques = r.base.alertes.filter((a) => a.gravite === "critique").length;
-  if (langue === "en") {
-    if (base === 0) return "No alerts in the base scenario.";
-    return `${base} alert${base > 1 ? "s" : ""} in the base scenario, including ${critiques} critical.`;
-  }
-  if (base === 0) return "Aucune alerte dans le scénario de base.";
+  const t = creerTraduire(langue);
+  if (base === 0)
+    return t("Aucune alerte dans le scénario de base.", "No alerts in the base scenario.");
   const s = base > 1 ? "s" : "";
-  return `${base} alerte${s} dans le scénario de base, dont ${critiques} critique${critiques > 1 ? "s" : ""}.`;
+  // Plus d'une alerte critique implique plus d'une alerte.
+  return critiques > 1
+    ? t(
+        `${base} alertes dans le scénario de base, dont ${critiques} critiques.`,
+        `${base} alerts in the base scenario, including ${critiques} critical.`,
+      )
+    : t(
+        `${base} alerte${s} dans le scénario de base, dont ${critiques} critique.`,
+        `${base} alert${s} in the base scenario, including ${critiques} critical.`,
+      );
 }

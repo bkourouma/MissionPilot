@@ -81,51 +81,64 @@ export const libelleOutil = (
   outil: IdentifiantOutilCopilote | null,
   langue: Langue = "fr",
 ): string | null =>
-  outil ? (langue === "en" ? LIBELLES_OUTILS_EN : LIBELLES_OUTILS)[outil] : null;
+  outil ? creerTraduire(langue)(LIBELLES_OUTILS[outil], LIBELLES_OUTILS_EN[outil]) : null;
 
 /* ----- Suggestions ----- */
 
 export interface SuggestionCopilote {
   texte: string;
+  /** Version anglaise (repli de es et ar hors catalogue). */
+  texteEn: string;
   /** Droit qui rend la question utile ; null : tout utilisateur du copilote. */
   permission: Permission | readonly Permission[] | null;
 }
 
 export const SUGGESTIONS: readonly SuggestionCopilote[] = [
-  { texte: "Quelles sont mes tâches en retard ?", permission: null },
-  { texte: "Quelles feuilles de temps dois-je soumettre ?", permission: "temps.saisir" },
-  { texte: "Quels KPI sont au rouge sur mes missions ?", permission: "kpi.lire" },
-  { texte: "Quelles sont mes missions en retard ?", permission: "mission.lire" },
-  { texte: "Où en est la mission…", permission: "mission.lire" },
+  {
+    texte: "Quelles sont mes tâches en retard ?",
+    texteEn: "Which of my tasks are overdue?",
+    permission: null,
+  },
+  {
+    texte: "Quelles feuilles de temps dois-je soumettre ?",
+    texteEn: "Which timesheets do I need to submit?",
+    permission: "temps.saisir",
+  },
+  {
+    texte: "Quels KPI sont au rouge sur mes missions ?",
+    texteEn: "Which KPIs are red on my engagements?",
+    permission: "kpi.lire",
+  },
+  {
+    texte: "Quelles sont mes missions en retard ?",
+    texteEn: "Which of my engagements are late?",
+    permission: "mission.lire",
+  },
+  {
+    texte: "Où en est la mission…",
+    texteEn: "Where does the engagement stand…",
+    permission: "mission.lire",
+  },
   // Comme l'outil du serveur : `facture.lire` ET (`encaissement.gerer` OU `indicateurs.cabinet`).
   {
     texte: "Quelles factures sont échues ?",
+    texteEn: "Which invoices are overdue?",
     permission: ["encaissement.gerer", "indicateurs.cabinet"],
   },
-  { texte: "Cherche ", permission: "connaissance.lire" },
+  { texte: "Cherche ", texteEn: "Search ", permission: "connaissance.lire" },
   // Aucune action (créer une tâche, commenter, relancer) n'est proposée en dur : les exemples
   // d'actions dépendent du niveau d'autonomie du cabinet et viennent de l'aide du serveur, qui
   // n'en cite aucun quand les actions sont désactivées.
 ];
 
-const SUGGESTIONS_EN: readonly string[] = [
-  "Which of my tasks are overdue?",
-  "Which timesheets do I need to submit?",
-  "Which KPIs are red on my engagements?",
-  "Which of my engagements are late?",
-  "Where does the engagement stand…",
-  "Which invoices are overdue?",
-  "Search ",
-];
-
 /** Suggestions utiles à ces rôles (le serveur reste la source de vérité des droits). */
 export function suggestionsPour(roles: readonly Role[], langue: Langue = "fr"): string[] {
-  return SUGGESTIONS.flatMap((s, i) => {
+  return SUGGESTIONS.flatMap((s) => {
     if (s.permission !== null) {
       const liste = typeof s.permission === "string" ? [s.permission] : s.permission;
       if (!liste.some((p) => aPermission(roles, p))) return [];
     }
-    return [langue === "en" ? (SUGGESTIONS_EN[i] ?? s.texte) : s.texte];
+    return [creerTraduire(langue)(s.texte, s.texteEn)];
   });
 }
 

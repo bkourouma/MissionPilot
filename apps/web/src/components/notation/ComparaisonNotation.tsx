@@ -7,7 +7,7 @@ import {
   libelleEvolution,
   type ComparaisonNotation as Comparaison,
 } from "../../lib/notation";
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, flecheFin } from "@missionpilot/shared";
 import { Tableau, type ColonneTableau } from "../ui/Tableau";
 import { BadgeClasse } from "./BadgeClasse";
 
@@ -80,7 +80,7 @@ export async function ComparaisonNotation({ comparaison }: ComparaisonNotationPr
         <div>
           <dt>{t("Score global", "Overall score")}</dt>
           <dd>
-            {g.avant === null ? nonNotable : formaterScore(g.avant, langue)} →{" "}
+            {g.avant === null ? nonNotable : formaterScore(g.avant, langue)} {flecheFin(langue)}{" "}
             {g.apres === null ? nonNotable : formaterScore(g.apres, langue)}
             {g.ecart === null
               ? ""
@@ -91,7 +91,7 @@ export async function ComparaisonNotation({ comparaison }: ComparaisonNotationPr
         <div>
           <dt>{t("Classe", "Class")}</dt>
           <dd>
-            <BadgeClasse classe={comparaison.classeAvant} /> →{" "}
+            <BadgeClasse classe={comparaison.classeAvant} /> {flecheFin(langue)}{" "}
             <BadgeClasse classe={comparaison.classeApres} />{" "}
             {comparaison.ecartClasses === null
               ? ""

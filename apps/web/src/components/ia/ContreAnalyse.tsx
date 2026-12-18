@@ -22,6 +22,7 @@ import { useLangue, useT } from "../i18n/FournisseurLangue";
 import { Alerte } from "../ui/Alerte";
 import { Bouton } from "../ui/Bouton";
 import "./ia.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface ContreAnalyseProps {
   /** Identifiant du brouillon IA à relire (génération « brouillon IA » ou « modifié »). */
@@ -91,8 +92,8 @@ export function ContreAnalyse({ generationId }: ContreAnalyseProps) {
         tonalite: "succes",
         texte: revue
           ? t(
-              `Contre-analyse terminée : ${resumeRevue(revue.contenu).toLowerCase()}.`,
-              `Counter-analysis completed: ${resumeRevue(revue.contenu, "en").toLowerCase()}.`,
+              `Contre-analyse terminée : ${resumeRevue(revue.contenu, langue).toLowerCase()}.`,
+              `Counter-analysis completed: ${resumeRevue(revue.contenu, langue).toLowerCase()}.`,
             )
           : t("Contre-analyse demandée.", "Counter-analysis requested."),
       });
@@ -206,7 +207,7 @@ function ResultatRevue({ revue }: { revue: RevueContradictoire }) {
           const items = c[s.cle];
           return (
             <div key={s.cle} className="mp-contre-analyse__section">
-              <h5>{`${langue === "en" ? SECTIONS_REVUE_EN[s.cle].titre : s.titre} (${items.length})`}</h5>
+              <h5>{`${creerTraduire(langue)(s.titre, SECTIONS_REVUE_EN[s.cle].titre)} (${items.length})`}</h5>
               {items.length === 0 ? (
                 <p className="mp-texte-petit mp-texte-doux">{t("Aucune.", "None.")}</p>
               ) : (

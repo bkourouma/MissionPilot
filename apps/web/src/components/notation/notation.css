@@ -64,7 +64,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--mp-esp-2);
-  padding: var(--mp-esp-1) var(--mp-esp-3) var(--mp-esp-1) var(--mp-esp-1);
+  padding-block: var(--mp-esp-1);
+  padding-inline: var(--mp-esp-1) var(--mp-esp-3);
   border: 1px solid currentColor;
   border-radius: 999px;
   font-weight: 650;
@@ -321,7 +322,8 @@
   height: 100%;
   max-width: 100%;
   background: var(--mp-primaire);
-  border-radius: 0 var(--mp-rayon) var(--mp-rayon) 0;
+  border-start-end-radius: var(--mp-rayon);
+  border-end-end-radius: var(--mp-rayon);
 }
 
 .mp-notation-barre__repere {
@@ -433,7 +435,7 @@
 }
 
 .mp-notation-poids__ligne .mp-champ__controle {
-  text-align: right;
+  text-align: end;
   font-variant-numeric: tabular-nums;
 }
 

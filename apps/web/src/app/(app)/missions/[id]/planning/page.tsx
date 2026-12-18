@@ -18,21 +18,22 @@ import { droitsMission } from "../../../../../lib/missions";
 import { chargerMission } from "../../../../../lib/missions-serveur";
 import { exigerPermission } from "../../../../../lib/session";
 import { Dependances } from "./Dependances";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Engagement schedule" : "Planning de la mission" };
+  return { title: creerTraduire(langue)("Planning de la mission", "Engagement schedule") };
 }
 
 export default async function PagePlanning({ params }: { params: Promise<{ id: string }> }) {
   const langue = await obtenirLangue();
-  const en = langue === "en";
-  const tr = (fr: string, e: string) => (en ? e : fr);
+  const tr = creerTraduire(langue);
   const { id } = await params;
   const { utilisateur } = await exigerPermission("mission.lire");
   const r = await chargerMission(id);
   if (!r.ok) return null;
   const m = r.donnees;
+  const debutMission = formaterDate(m.date_debut, "UTC", langue);
   const droits = droitsMission(m, utilisateur.roles, utilisateur.id, langue);
   const [planning, decoupage] = await Promise.all([
     chargerServeur<Planning>(`/api/missions/${m.id}/planning`),
@@ -79,15 +80,22 @@ export default async function PagePlanning({ params }: { params: Promise<{ id: s
         ) : (
           <div className="mp-pile">
             <p className="mp-texte-doux">
-              {en
-                ? `Earliest dates in firm business days, calculated from ${formaterDate(m.date_debut, "UTC", langue) === "—" ? "the same day (engagement with no start date)" : formaterDate(m.date_debut, "UTC", langue)} and the dependencies.`
-                : `Dates au plus tôt en jours ouvrés du cabinet, calculées depuis le ${formaterDate(m.date_debut) === "—" ? "jour même (mission sans date de début)" : formaterDate(m.date_debut)} et les dépendances.`}
+              {/* Deux phrases entières : un gabarit à ternaire imbriqué n'est pas extractible (ADR-015). */}
+              {debutMission === "—"
+                ? tr(
+                    "Dates au plus tôt en jours ouvrés du cabinet, calculées depuis le jour même (mission sans date de début) et les dépendances.",
+                    "Earliest dates in firm business days, calculated from the same day (engagement with no start date) and the dependencies.",
+                  )
+                : tr(
+                    `Dates au plus tôt en jours ouvrés du cabinet, calculées depuis le ${debutMission} et les dépendances.`,
+                    `Earliest dates in firm business days, calculated from ${debutMission} and the dependencies.`,
+                  )}
             </p>
             {gantt ? (
               <figure className="mp-gantt" aria-labelledby="legende-gantt">
                 <figcaption id="legende-gantt" className="mp-gantt__legende">
                   {tr(
-                    `Diagramme de Gantt du ${formaterDate(gantt.debut)} au ${formaterDate(gantt.fin)} — le détail figure dans le tableau ci-dessous.`,
+                    `Diagramme de Gantt du ${formaterDate(gantt.debut, "UTC", langue)} au ${formaterDate(gantt.fin, "UTC", langue)} — le détail figure dans le tableau ci-dessous.`,
                     `Gantt chart from ${formaterDate(gantt.debut, "UTC", langue)} to ${formaterDate(gantt.fin, "UTC", langue)} — details are in the table below.`,
                   )}
                 </figcaption>
@@ -112,7 +120,7 @@ export default async function PagePlanning({ params }: { params: Promise<{ id: s
                     .filter((j) => gantt.jalons.has(j.id))
                     .map((j) => (
                       <li key={j.id} className="mp-gantt__ligne mp-gantt__ligne--jalon">
-                        <span className="mp-gantt__libelle">{`${tr("Jalon", "Milestone")} : ${j.libelle}`}</span>
+                        <span className="mp-gantt__libelle">{`${tr("Jalon", "Milestone")}${tr(" :", ":")} ${j.libelle}`}</span>
                         <span className="mp-gantt__piste">
                           <span
                             className="mp-gantt__jalon"
@@ -158,7 +166,7 @@ export default async function PagePlanning({ params }: { params: Promise<{ id: s
                   alignement: "droite",
                   rendu: (t) =>
                     tr(
-                      `${formaterNombre(t.duree_jours_ouvres, 0)} j ouvré(s)`,
+                      `${formaterNombre(t.duree_jours_ouvres, 0, langue)} j ouvré(s)`,
                       `${formaterNombre(t.duree_jours_ouvres, 0, langue)} business d`,
                     ),
                 },
@@ -197,7 +205,7 @@ export default async function PagePlanning({ params }: { params: Promise<{ id: s
                   <span className="mp-texte-doux">
                     {j.date_prevue
                       ? tr(
-                          `Prévu le ${formaterDate(j.date_prevue)}`,
+                          `Prévu le ${formaterDate(j.date_prevue, "UTC", langue)}`,
                           `Planned for ${formaterDate(j.date_prevue, "UTC", langue)}`,
                         )
                       : tr("Date à fixer", "Date to be set")}

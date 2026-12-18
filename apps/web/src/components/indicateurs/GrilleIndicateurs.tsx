@@ -47,7 +47,7 @@ export function CarteIndicateur({
           <span>{messageReserve(langue)}</span>
         </p>
       )}
-      <p className="mp-indicateur__meta">{`${t("Lecture", "Level")} : ${d.niveaux} · ${d.frequence}`}</p>
+      <p className="mp-indicateur__meta">{`${t("Lecture", "Level")}${t(" :", ":")} ${d.niveaux} · ${d.frequence}`}</p>
     </article>
   );
 }
@@ -62,7 +62,7 @@ export function GrilleIndicateurs({
   return (
     <ul
       className="mp-grille-indicateurs"
-      aria-label={langue === "en" ? "Indicators" : "Indicateurs"}
+      aria-label={creerTraduire(langue)("Indicateurs", "Indicators")}
     >
       {indicateurs.map((i) => (
         <li key={i.definition.id}>

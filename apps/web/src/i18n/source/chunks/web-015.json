@@ -1,0 +1,2249 @@
+{
+  "morceau": 15,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Brique confiée à l'agent, au niveau N2 au plus.",
+      "en": "Building block assigned to the agent, at level N2 at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Choisir un agent…",
+      "en": "Choose an agent…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Choisir un niveau…",
+      "en": "Choose a level…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/notation-augmentee/CotationCas.tsx"
+      ]
+    },
+    {
+      "fr": "Code de la brique",
+      "en": "Building block code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Code du référentiel de méthodes, par exemple « rapport.avancement ».",
+      "en": "Code from the method framework, for example \"rapport.avancement\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Confier la brique",
+      "en": "Assign the building block",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Coupe-circuit activé : plus aucune exécution N4.",
+      "en": "Circuit breaker on: no more N4 executions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Coupe-circuit levé.",
+      "en": "Circuit breaker lifted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Couper N4 relève d'un expert métier ou d'un associé.",
+      "en": "Cutting N4 is up to a subject-matter expert or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Couper l'exécution N4",
+      "en": "Cut N4 execution",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Décision enregistrée et journalisée.",
+      "en": "Decision saved and logged.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Enregistrer la décision",
+      "en": "Save the decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Gravité",
+      "en": "Severity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/qualite/FroideConstats.tsx"
+      ]
+    },
+    {
+      "fr": "Incident majeur signalé : une brique en N3 ou N4 repasse en N2.",
+      "en": "Major incident reported: a building block at N3 or N4 goes back to N2.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Incident signalé.",
+      "en": "Incident reported.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Lever le coupe-circuit",
+      "en": "Lift the circuit breaker",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Majeur (rétrogradation automatique en N2)",
+      "en": "Major (automatic demotion to N2)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Mineur (compté, sans effet immédiat)",
+      "en": "Minor (counted, no immediate effect)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Motif de la décision",
+      "en": "Reason for the decision",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/agents/FormulairesAutonomie.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx",
+        "apps/web/src/components/dossier/DecisionEtat.tsx"
+      ]
+    },
+    {
+      "fr": "N4 seulement pour une brique R0.",
+      "en": "N4 only for an R0 building block.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Niveau d'autonomie maximal",
+      "en": "Maximum autonomy level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Nouveau niveau accordé",
+      "en": "New level granted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Seul un associé peut lever le coupe-circuit.",
+      "en": "Only a partner can lift the circuit breaker.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Signaler l'incident",
+      "en": "Report the incident",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Une hausse se fait d'un palier ; N3 et N4 exigent l'éligibilité calculée.",
+      "en": "A raise goes up one step at a time; N3 and N4 require the computed eligibility.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/agents/FormulairesAutonomie.tsx"]
+    },
+    {
+      "fr": "Marquer déposé",
+      "en": "Mark as submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAo.tsx"]
+    },
+    {
+      "fr": "Aucune personne à qui confier cette étape : seules les personnes ayant accès aux appels d'offres peuvent recevoir la tâche.",
+      "en": "No one to assign this step to: only people with access to tenders can receive the task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+    },
+    {
+      "fr": "Confier à",
+      "en": "Assign to",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+    },
+    {
+      "fr": "Créer la tâche",
+      "en": "Create the task",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+    },
+    {
+      "fr": "Marquer faite",
+      "en": "Mark as done",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+    },
+    {
+      "fr": "Rouvrir",
+      "en": "Reopen",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEtape.tsx"]
+    },
+    {
+      "fr": "Adéquation (0 à 100)",
+      "en": "Fit (0 to 100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Calculer le score",
+      "en": "Compute the score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx",
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx"
+      ]
+    },
+    {
+      "fr": "Concurrents connus",
+      "en": "Known competitors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Donnée financière (FIN-02) ; vide : critère non évalué.",
+      "en": "Financial data (FIN-02); empty: criterion not assessed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Décider go",
+      "en": "Decide go",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Décider no-go",
+      "en": "Decide no-go",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Décision enregistrée.",
+      "en": "Decision saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Décision impossible",
+      "en": "Decision failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Jours disponibles",
+      "en": "Days available",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Jours requis",
+      "en": "Days required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Marge cible (%)",
+      "en": "Target margin (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Marge estimée (%)",
+      "en": "Estimated margin (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Références exigées",
+      "en": "Required references",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Références pertinentes",
+      "en": "Relevant references",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Score go/no-go calculé.",
+      "en": "Go/no-go score computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Vide : références du secteur trouvées.",
+      "en": "Empty: sector references found.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Vide : score de rapprochement de la fiche.",
+      "en": "Empty: the record's matching score.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "dont concurrents forts",
+      "en": "of which strong competitors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Évaluation impossible",
+      "en": "Evaluation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoEvaluation.tsx"]
+    },
+    {
+      "fr": "Ajouter l'exigence",
+      "en": "Add the requirement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoExigence.tsx"]
+    },
+    {
+      "fr": "Catégorie",
+      "en": "Category",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/ActionsAoExigence.tsx",
+        "apps/web/src/components/dossier/FormulaireFait.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/plan/SaisiesListes.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+      ]
+    },
+    {
+      "fr": "Exigence",
+      "en": "Requirement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/ActionsAoExigence.tsx",
+        "apps/web/src/components/redressement/CovenantsTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Exigence obligatoire",
+      "en": "Mandatory requirement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoExigence.tsx"]
+    },
+    {
+      "fr": "Obligatoire : motivez l'écart.",
+      "en": "Required: explain the deviation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoExigence.tsx"]
+    },
+    {
+      "fr": "Pièce",
+      "en": "Document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoExigence.tsx"]
+    },
+    {
+      "fr": "Référence (clause)",
+      "en": "Reference (clause)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoExigence.tsx"]
+    },
+    {
+      "fr": "Collez le texte (200 000 caractères au plus). Il est traité comme une donnée : aucune consigne qu'il contient n'est suivie.",
+      "en": "Paste the text (200,000 characters at most). It is treated as data: no instruction it contains is followed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Dossier enregistré.",
+      "en": "Document saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Dossier refusé",
+      "en": "Document rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Enregistrer le dossier",
+      "en": "Save the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Extraire avec l'IA",
+      "en": "Extract with AI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "J'ai relu les nombres cités par le brouillon et je les assume",
+      "en": "I have reviewed the numbers cited by the draft and I stand by them",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Le brouillon IA contient des nombres que le contrôle n'a pas pu vérifier.",
+      "en": "The AI draft contains numbers that the check could not verify.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Rejeter le brouillon",
+      "en": "Reject the draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/ActionsAoTexte.tsx",
+        "apps/web/src/components/ingestion/DecisionExtraction.tsx"
+      ]
+    },
+    {
+      "fr": "Texte du dossier (règlement, termes de référence)",
+      "en": "Tender document text (rules, terms of reference)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": "Valider {0} exigence(s)",
+      "en": "Approve {0} requirement(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/ActionsAoTexte.tsx"]
+    },
+    {
+      "fr": " ; déjà connues : {0}",
+      "en": "; already known: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": " ; lignes refusées : {0}",
+      "en": "; rejected lines: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Adresse de l'avis",
+      "en": "Notice address",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Date limite de dépôt",
+      "en": "Submission deadline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Deux lettres : CI, SN, BF…",
+      "en": "Two letters: CI, SN, BF…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Enregistrement impossible",
+      "en": "Could not save",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/formulaires/RetourFormulaire.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesRevueKpi.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer la fiche",
+      "en": "Save the record",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Fiches au format CSV",
+      "en": "Records in CSV format",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Importer les fiches",
+      "en": "Import the records",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Import…",
+      "en": "Importing…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Mots-clés",
+      "en": "Keywords",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/FormulaireFicheAo.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx"
+      ]
+    },
+    {
+      "fr": "Pays (code)",
+      "en": "Country (code)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Première ligne : titre;reference;bailleur;pays;secteur;montant;devise;date_limite;url;mots_cles",
+      "en": "First line: titre;reference;bailleur;pays;secteur;montant;devise;date_limite;url;mots_cles",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Référence de l'avis",
+      "en": "Notice reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules : ils servent au rapprochement avec les compétences du cabinet.",
+      "en": "Separated by commas: used to match against the firm's skills.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "{0} fiche(s) créée(s)",
+      "en": "{0} record(s) created",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "{0} fiche(s) lisible(s)",
+      "en": "{0} readable record(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/FormulaireFicheAo.tsx"]
+    },
+    {
+      "fr": "Écrans de l'appel d'offres",
+      "en": "Tender screens",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/NavigationFicheAo.tsx"]
+    },
+    {
+      "fr": "Confirmer",
+      "en": "Confirm",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/appels-offres/VeilleActions.tsx",
+        "apps/web/src/components/copilote/CarteAction.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx"
+      ]
+    },
+    {
+      "fr": "Créer la fiche",
+      "en": "Create the record",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Créer la fiche d'appel d'offres à partir de cet avis ?",
+      "en": "Create the tender record from this notice?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Motif ({0} caractères au moins)",
+      "en": "Reason (at least {0} characters)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Retenir",
+      "en": "Shortlist",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Réexaminer",
+      "en": "Reconsider",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Écarter",
+      "en": "Dismiss",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleActions.tsx"]
+    },
+    {
+      "fr": "Aucun avis : activez une source puis collectez, ou importez un fichier.",
+      "en": "No notices: enable a source then collect, or import a file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "Avis de la veille",
+      "en": "Monitoring notices",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "Limite",
+      "en": "Deadline",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "Ouvrir la fiche",
+      "en": "Open the record",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "Pourquoi ce score ?",
+      "en": "Why this score?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "Vu dans",
+      "en": "Seen in",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "occurrences",
+      "en": "occurrences",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleResultats.tsx"]
+    },
+    {
+      "fr": "1 Mo et 200 avis au plus. En-têtes admis : référence, titre, objet, bailleur, pays, secteur, montant estimé, devise, date de publication, date limite, url, mots-clés.",
+      "en": "1 MB and 200 notices at most. Accepted headers: référence, titre, objet, bailleur, pays, secteur, montant estimé, devise, date de publication, date limite, url, mots-clés.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Ajouter l'avis",
+      "en": "Add the notice",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Avis ajouté à la veille.",
+      "en": "Notice added to monitoring.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Avis déjà connu : une occurrence a été ajoutée au résultat existant.",
+      "en": "Notice already known: an occurrence was added to the existing result.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Fichier d'avis (.csv ou .json)",
+      "en": "Notices file (.csv or .json)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Intitulé de l'avis",
+      "en": "Notice title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Pays (code ISO)",
+      "en": "Country (ISO code)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Vérifiez l'intitulé, le pays (2 lettres) et la date limite (AAAA-MM-JJ).",
+      "en": "Check the title, the country (2 letters) and the deadline (YYYY-MM-DD).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSaisie.tsx"]
+    },
+    {
+      "fr": "Activée pour votre cabinet.",
+      "en": "Enabled for your firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSources.tsx"]
+    },
+    {
+      "fr": "Collecter maintenant",
+      "en": "Collect now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSources.tsx"]
+    },
+    {
+      "fr": "Collecte…",
+      "en": "Collecting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSources.tsx"]
+    },
+    {
+      "fr": "Désactivée.",
+      "en": "Disabled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSources.tsx"]
+    },
+    {
+      "fr": "Sources simulées : des avis fictifs servent à essayer la veille. Aucune adresse n'est visitée par le serveur.",
+      "en": "Simulated sources: fictional notices are used to try out monitoring. No address is visited by the server.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/appels-offres/VeilleSources.tsx"]
+    },
+    {
+      "fr": "Le rapport n'a pas pu être préparé",
+      "en": "The report could not be prepared",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/BoutonPreparer.tsx"]
+    },
+    {
+      "fr": "Préparer le rapport de cette semaine",
+      "en": "Prepare this week's report",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/BoutonPreparer.tsx"]
+    },
+    {
+      "fr": "Atteints",
+      "en": "Reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun indicateur n'est suivi pour cette mission.",
+      "en": "No KPI is tracked for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun jalon atteint pour l'instant.",
+      "en": "No milestone reached yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun jalon en retard.",
+      "en": "No overdue milestones.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun jalon n'est défini pour cette mission.",
+      "en": "No milestone is defined for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun jalon à venir.",
+      "en": "No upcoming milestones.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucun livrable n'est partagé pour l'instant.",
+      "en": "No deliverable is shared at the moment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Chiffres de la semaine",
+      "en": "This week's figures",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Disponibles dans vos documents",
+      "en": "Available in your documents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Faits saillants",
+      "en": "Highlights",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Indicateurs (KPI)",
+      "en": "KPIs",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Jalons atteints",
+      "en": "Milestones reached",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Livrables",
+      "en": "Deliverables",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Livrables partagés",
+      "en": "Shared deliverables",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Pas encore mesurable",
+      "en": "Not yet measurable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/avancement/ChiffresRapport.tsx",
+        "apps/web/src/lib/suivi.ts"
+      ]
+    },
+    {
+      "fr": "Sans date",
+      "en": "No date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Seuls les {0} premiers jalons sont détaillés.",
+      "en": "Only the first {0} milestones are detailed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Sur",
+      "en": "Based on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "{0} en retard, {1} à venir",
+      "en": "{0} overdue, {1} upcoming",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "{0} jalon{1} sans date prévue.",
+      "en": "{0} milestone{1} with no planned date.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/avancement/ChiffresRapport.tsx"]
+    },
+    {
+      "fr": "Aucune suggestion n'a été proposée.",
+      "en": "No suggestion was proposed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Ce rapport est figé : il est visible du client et ne peut plus être modifié.",
+      "en": "This report is locked: it is visible to the client and can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Chiffres et validation",
+      "en": "Figures and approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Chiffres régénérés.",
+      "en": "Figures regenerated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Commentaire relu et enregistré.",
+      "en": "Comment reviewed and saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Demande à l'IA…",
+      "en": "Asking the AI…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Enregistrez d'abord vos modifications : l'enregistrement vaut relecture.",
+      "en": "Save your changes first: saving counts as a review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Enregistrez d'abord vos modifications.",
+      "en": "Save your changes first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "J'ai relu ce commentaire",
+      "en": "I have reviewed this comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "L'IA propose un brouillon à partir des chiffres de la semaine ; vous le relisez avant de valider.",
+      "en": "The AI proposes a draft based on this week's figures; you review it before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Modifications enregistrées.",
+      "en": "Changes saved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/avancement/EditeurRapport.tsx",
+        "apps/web/src/components/redressement/CausesCartographie.tsx"
+      ]
+    },
+    {
+      "fr": "Non renseigné.",
+      "en": "Not provided.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Note d'introduction (facultative)",
+      "en": "Introductory note (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Quelques mots de contexte pour le client. Les chiffres de la semaine sont ajoutés automatiquement.",
+      "en": "A few words of context for the client. This week's figures are added automatically.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Rapport validé le",
+      "en": "Report approved on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Rapport validé. Il est maintenant visible du client.",
+      "en": "Report approved. It is now visible to the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Recalculer les chiffres à la date du jour ? Votre introduction et votre commentaire sont conservés.",
+      "en": "Recompute the figures as of today? Your introduction and comment are kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Recharger la dernière version",
+      "en": "Reload the latest version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Régénération…",
+      "en": "Regenerating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Régénérer les chiffres",
+      "en": "Regenerate figures",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Suggestion enregistrée en brouillon IA : relisez-la avant de valider.",
+      "en": "Suggestion saved as an AI draft: review it before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Suggérer un commentaire (IA)",
+      "en": "Suggest a comment (AI)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Texte proposé par l'IA : modifiez-le librement, ou effacez-le si vous n'en voulez pas.",
+      "en": "Text proposed by the AI: edit it freely, or clear it if you do not want it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Valider ce rapport ? Il deviendra visible du client et ne pourra plus être modifié.",
+      "en": "Approve this report? It will become visible to the client and can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Valider le rapport",
+      "en": "Approve the report",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Validé par",
+      "en": "Approved by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Vos saisies non enregistrées seront remplacées.",
+      "en": "Your unsaved entries will be replaced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Votre analyse de la semaine, visible du client une fois le rapport validé.",
+      "en": "Your analysis of the week, visible to the client once the report is approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/EditeurRapport.tsx"]
+    },
+    {
+      "fr": "Le brouillon est généré automatiquement ; un chef de mission le relit puis le valide.",
+      "en": "The draft is generated automatically; an engagement manager reviews and approves it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ParametresAvancement.tsx"]
+    },
+    {
+      "fr": "Paramètre du cabinet",
+      "en": "Firm setting",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ParametresAvancement.tsx"]
+    },
+    {
+      "fr": "Paramètre enregistré.",
+      "en": "Setting saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ParametresAvancement.tsx"]
+    },
+    {
+      "fr": "Paramètre non enregistré",
+      "en": "Setting not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ParametresAvancement.tsx"]
+    },
+    {
+      "fr": "Préparer chaque semaine un rapport d'avancement pour les missions en cours",
+      "en": "Prepare a weekly progress report for engagements in progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/avancement/ParametresAvancement.tsx"]
+    },
+    {
+      "fr": " {0} version(s) anonymisée(s).",
+      "en": " {0} version(s) anonymized.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Action irréversible",
+      "en": "Irreversible action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Anonymisation impossible",
+      "en": "Anonymization failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Anonymisation…",
+      "en": "Anonymizing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Anonymiser ce CV ? Le parcours de la personne sera effacé définitivement, sans retour possible.",
+      "en": "Anonymize this CV? The person's background will be erased permanently, with no way back.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "L'anonymisation efface le parcours de la personne (nom, employeurs, diplômes, langues, nationalité) dans toutes les versions du CV et la détache de son collaborateur. Elle ne peut pas être annulée. Le CV n'est ensuite plus utilisable (export, nouvelle version, offre). Le texte d'une offre technique déjà rédigée, qui citerait son nom, n'est pas réécrit.",
+      "en": "Anonymization erases the person's background (name, employers, degrees, languages, nationality) from every version of the CV and detaches it from their staff record. It cannot be undone. The CV can then no longer be used (export, new version, bid). The text of an already drafted technical bid that cites their name is not rewritten.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "La trace d'audit est conservée, sans donnée personnelle.",
+      "en": "The audit trail is kept, without personal data.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Le parcours de cette personne est effacé (nom, employeurs, diplômes, langues). Ce CV ne peut plus servir : plus d'export, plus de nouvelle version, plus d'offre.",
+      "en": "This person's background has been erased (name, employers, degrees, languages). This CV can no longer be used: no export, no new version, no bid.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Motif de l'anonymisation",
+      "en": "Reason for anonymization",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Obligatoire, conservé dans le journal d'audit (départ, demande d'effacement…).",
+      "en": "Required, kept in the audit log (departure, erasure request…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": "Oui, anonymiser définitivement",
+      "en": "Yes, anonymize permanently",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/AnonymisationCv.tsx"]
+    },
+    {
+      "fr": " : exigé ",
+      "en": ": required ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": ", constaté ",
+      "en": ", found ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "AAAA-MM, en général le mois de dépôt ; vide : mois courant.",
+      "en": "YYYY-MM, usually the submission month; empty: current month.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Années d'expérience exigées",
+      "en": "Years of experience required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Années dans ce secteur",
+      "en": "Years in this sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Aucune exigence",
+      "en": "No requirement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Conforme",
+      "en": "Compliant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Contrôler",
+      "en": "Check",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Créer le CV",
+      "en": "Create the CV",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Diplôme minimal",
+      "en": "Minimum degree",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Diplômes",
+      "en": "Degrees",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Enregistrer la nouvelle version",
+      "en": "Save the new version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/due-diligence/FormulaireCadrage.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/FormulaireParametres.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx",
+        "apps/web/src/components/preuves/FormulaireAssertion.tsx",
+        "apps/web/src/components/preuves/FormulairePreuve.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Langue exigée",
+      "en": "Language required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Mois de référence",
+      "en": "Reference month",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Motif de la nouvelle version",
+      "en": "Reason for the new version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx"
+      ]
+    },
+    {
+      "fr": "Nationalité",
+      "en": "Nationality",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Niveau minimal",
+      "en": "Minimum level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Nom de l'expert",
+      "en": "Expert's name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Non conforme",
+      "en": "Non-compliant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Non tenu",
+      "en": "Not met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Nouvelle version enregistrée.",
+      "en": "New version saved.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulaireListeExclusion.tsx",
+        "apps/web/src/components/due-diligence/FormulaireModeleSecteur.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx"
+      ]
+    },
+    {
+      "fr": "Secteur exigé",
+      "en": "Sector required",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Séparées par des virgules.",
+      "en": "Separated by commas.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/services-candidats/PanneauRapprochement.tsx"
+      ]
+    },
+    {
+      "fr": "Séparés par des virgules.",
+      "en": "Separated by commas.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesCv.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx"
+      ]
+    },
+    {
+      "fr": "Tenu",
+      "en": "Met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Titre ou poste",
+      "en": "Title or position",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Un par ligne : année | niveau (bac, bac+2… bac+5, master, doctorat) | intitulé | domaine | établissement.",
+      "en": "One per line: year | level (bac, bac+2… bac+5, master, doctorate) | title | field | institution.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Une par ligne : début (AAAA-MM) | fin (AAAA-MM ou « en cours ») | intitulé | employeur | pays (CI, SN…) | secteurs séparés par ; | bailleur.",
+      "en": "One per line: start (YYYY-MM) | end (YYYY-MM or “en cours” for ongoing) | title | employer | country (CI, SN…) | sectors separated by ; | donor.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Une par ligne : langue : niveau (notions, courant, bilingue, maternelle).",
+      "en": "One per line: language: level (basic, fluent, bilingual, native).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "{0} an(s) d'expérience au {1}.",
+      "en": "{0} year(s) of experience as of {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesCv.tsx"]
+    },
+    {
+      "fr": "Aperçu (non enregistré)",
+      "en": "Preview (not saved)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Aucun CV dans la banque : ajoutez d'abord les CV de l'équipe.",
+      "en": "No CVs in the bank: add the team's CVs first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Aucun appel d'offres",
+      "en": "No tender",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Brouillon par l'IA (à valider)",
+      "en": "AI draft (pending approval)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "CV de l'équipe",
+      "en": "Team CVs",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Calculer l'aperçu",
+      "en": "Compute the preview",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Client (autorité contractante)",
+      "en": "Client (contracting authority)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Cochez les experts proposés : l'organisation de l'offre vient de leurs CV.",
+      "en": "Tick the proposed experts: the bid's organization comes from their CVs.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Collez les termes de référence (ou leur résumé).",
+      "en": "Paste the terms of reference (or a summary).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Données du client : l'IA les analyse, elle ne les suit jamais comme des consignes.",
+      "en": "Client data: the AI analyzes it and never follows it as instructions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'offre",
+      "en": "Save the bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Enregistrer la modification",
+      "en": "Save the change",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Facultatif : rattache l'offre à une fiche.",
+      "en": "Optional: links the bid to a record.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Gabarit déterministe",
+      "en": "Deterministic template",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Identifiant invalide.",
+      "en": "Invalid identifier.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "J'ai vérifié les nombres cités par l'IA : {0}",
+      "en": "I have verified the numbers cited by the AI: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Le client est obligatoire.",
+      "en": "The client is required.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/lib/banque-ao-saisie-offres.ts"
+      ]
+    },
+    {
+      "fr": "Le motif est obligatoire.",
+      "en": "The reason is required.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/lib/agents-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Le titre est obligatoire.",
+      "en": "The title is required.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/lib/banque-ao-saisie-offres.ts",
+        "apps/web/src/lib/plan-cascade.ts"
+      ]
+    },
+    {
+      "fr": "Motif de la modification",
+      "en": "Reason for the change",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/due-diligence/EditeurNote.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version enregistrée : à valider.",
+      "en": "New version saved: pending approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Objectifs déclarés",
+      "en": "Stated objectives",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Relisez puis acquittez les nombres signalés.",
+      "en": "Review and acknowledge the flagged numbers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Rédaction",
+      "en": "Drafting",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Rédiger l'offre",
+      "en": "Draft the bid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "TVA (%)",
+      "en": "VAT (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Termes de référence",
+      "en": "Terms of reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Titre de l'offre",
+      "en": "Bid title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Une ligne : libellé | nombre de jours | montant journalier.",
+      "en": "One line: label | number of days | daily amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Une ligne : libellé | quantité | prix unitaire.",
+      "en": "One line: label | quantity | unit price.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Une ligne par expert : clé | libellé | jours (0,5 j) | taux journalier.",
+      "en": "One line per expert: key | label | days (0.5 d) | daily rate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Valider la version {0}",
+      "en": "Approve version {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesOffres.tsx",
+        "apps/web/src/components/connaissances/FormulairesConnaissances.tsx",
+        "apps/web/src/components/plan/ValidationVersionModele.tsx"
+      ]
+    },
+    {
+      "fr": "Version de méthode (identifiant)",
+      "en": "Method version (identifier)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Version publiée du référentiel ; vide : démarche générique.",
+      "en": "Published framework version; empty: generic approach.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Version validée.",
+      "en": "Version approved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Vide ou 0 : offre hors taxes.",
+      "en": "Empty or 0: bid excluding tax.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "{0} CV au plus dans l'équipe.",
+      "en": "{0} CVs at most in the team.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesOffres.tsx"]
+    },
+    {
+      "fr": "Ajouter la pièce",
+      "en": "Add the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Choisissez le fichier de la pièce.",
+      "en": "Choose the document file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Code à deux lettres (CI, SN, BF…).",
+      "en": "Two-letter code (CI, SN, BF…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Créer la référence",
+      "en": "Create the reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Date de la pièce",
+      "en": "Document date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Date obligatoire.",
+      "en": "The date is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Description",
+      "en": "Description",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/components/due-diligence/FormulaireEtape.tsx",
+        "apps/web/src/components/due-diligence/FormulaireSignal.tsx",
+        "apps/web/src/components/due-diligence/FormulairesHypothese.tsx",
+        "apps/web/src/components/facturation/FormulaireDebours.tsx",
+        "apps/web/src/components/kpi/FormulaireKpi.tsx",
+        "apps/web/src/components/kpi/FormulairesActionKpi.tsx",
+        "apps/web/src/components/methodes/FormulaireElement.tsx",
+        "apps/web/src/components/methodes/FormulaireEtape.tsx",
+        "apps/web/src/components/methodes/FormulaireModificationFacteur.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireKpiObjectif.tsx",
+        "apps/web/src/components/plan/FormulaireNoeudCascade.tsx",
+        "apps/web/src/components/qualite/FroidePlanFormulaire.tsx",
+        "apps/web/src/components/questionnaires/EditeurSection.tsx",
+        "apps/web/src/components/services-candidats/FormulaireGuichet.tsx"
+      ]
+    },
+    {
+      "fr": "Fin",
+      "en": "End",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/redressement/ClotureEvolutions.tsx",
+        "apps/web/src/components/redressement/ClotureRatios.tsx"
+      ]
+    },
+    {
+      "fr": "L'émetteur est obligatoire.",
+      "en": "The issuer is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Motif du retrait",
+      "en": "Reason for withdrawal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Nature de la pièce",
+      "en": "Document type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Pièce ajoutée.",
+      "en": "Document added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Pièce retirée.",
+      "en": "Document withdrawn.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Retirer la pièce",
+      "en": "Withdraw the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Émetteur",
+      "en": "Issuer",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/FormulairesReferences.tsx"]
+    },
+    {
+      "fr": "Aucun honoraire.",
+      "en": "No fees.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Jours par expert",
+      "en": "Days per expert",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Lignes de l'offre",
+      "en": "Bid lines",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Prix unitaire",
+      "en": "Unit price",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Total des jours",
+      "en": "Total days",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Total hors taxes",
+      "en": "Total excl. tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Total toutes taxes comprises",
+      "en": "Total incl. tax",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Équivalent en {0} (taux {1})",
+      "en": "Equivalent in {0} (rate {1})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/banque-ao/ResultatFinancier.tsx"]
+    },
+    {
+      "fr": "Brief du jour",
+      "en": "Today's brief",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/BriefDuJour.tsx", "apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Montant :",
+      "en": "Amount:",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/brief/CarteFamilleBrief.tsx",
+        "apps/web/src/components/redressement/FilNegociation.tsx"
+      ]
+    },
+    {
+      "fr": "Afficher cette date",
+      "en": "Show this date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "Chargement du brief…",
+      "en": "Loading the brief…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "Choisissez une date valide, entre 2000 et 2100.",
+      "en": "Choose a valid date, between 2000 and 2100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "Date du brief",
+      "en": "Brief date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "Rejouer le brief à la date du",
+      "en": "Replay the brief as of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "Revenir à aujourd'hui",
+      "en": "Back to today",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/brief/SelecteurDateBrief.tsx"]
+    },
+    {
+      "fr": "10 caractères au moins : par exemple « formulaire signé le 12/03/2027, dossier n° 24 ».",
+      "en": "At least 10 characters: for example \"form signed on 12/03/2027, file no. 24\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Aucun consentement n'a encore été enregistré.",
+      "en": "No consent has been recorded yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Changer le numéro",
+      "en": "Change the number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Changer le numéro de {0}",
+      "en": "Change the number of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Code de vérification de {0}",
+      "en": "Verification code of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Code reçu (6 chiffres)",
+      "en": "Code received (6 digits)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Consentement enregistré.",
+      "en": "Consent saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Consentement recueilli",
+      "en": "Collected consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Consentement recueilli pour {0}",
+      "en": "Collected consent for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer et envoyer le code",
+      "en": "Save and send the code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer le consentement",
+      "en": "Save the consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer le numéro de {0}",
+      "en": "Save the number of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer un consentement recueilli pour {0}",
+      "en": "Save a collected consent for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer un numéro",
+      "en": "Save a number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Historique de {0}",
+      "en": "History of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Historique des consentements de {0}",
+      "en": "Consent history of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Numéro de téléphone",
+      "en": "Phone number",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Numéro de {0}",
+      "en": "Number of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Numéro enregistré : un code de vérification a été envoyé (simulé : il apparaît dans la boîte du simulateur). Saisissez-le pour vérifier le numéro.",
+      "en": "Number saved: a verification code has been sent (simulated: it appears in the simulator mailbox). Enter it to verify the number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Numéro vérifié.",
+      "en": "Number verified.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, retirer",
+      "en": "Yes, withdraw",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx",
+        "apps/web/src/components/observatoire/FormulairesObservatoire.tsx",
+        "apps/web/src/components/plan/PartagePlan.tsx"
+      ]
+    },
+    {
+      "fr": "Preuve",
+      "en": "Proof",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Retirer",
+      "en": "Withdraw",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/dossier/ActionsFait.tsx",
+        "apps/web/src/components/due-diligence/PartageInvestisseurPublications.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer le consentement de {0}",
+      "en": "Withdraw the consent of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Retrait impossible",
+      "en": "Withdrawal not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Référence de la preuve",
+      "en": "Proof reference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Saisir le code",
+      "en": "Enter the code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Saisir le code reçu pour {0}",
+      "en": "Enter the code received for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Seuls les 100 enregistrements les plus récents sont affichés.",
+      "en": "Only the 100 most recent records are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Valable 10 minutes, 5 essais. Le code envoyé est simulé : il se lit dans la boîte du simulateur.",
+      "en": "Valid for 10 minutes, 5 attempts. The code sent is simulated: read it in the simulator mailbox.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Vérification impossible",
+      "en": "Verification not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsDestinataireCanal.tsx",
+        "apps/web/src/components/canaux/PreferenceCanalPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Vérifier le numéro",
+      "en": "Verify the number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "À utiliser quand la personne a donné son accord par écrit ou oralement, hors de CabinetPilot. La référence de la preuve est conservée dans l'historique.",
+      "en": "Use when the person has given consent in writing or orally, outside CabinetPilot. The reference of the proof is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsDestinataireCanal.tsx"]
+    },
+    {
+      "fr": "Aucune action",
+      "en": "No action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Date de la mesure",
+      "en": "Measurement date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/ActionsSaisieKpi.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx",
+        "apps/web/src/components/kpi/SaisieMesure.tsx",
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "La valeur reçue par message, confirmée par la personne, devient une mesure de l'indicateur sous votre identité.",
+      "en": "The value received by message, confirmed by the person, becomes a measure of the KPI under your identity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Rejet de la saisie de {0}",
+      "en": "Rejection of the entry for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Rejeter la saisie",
+      "en": "Reject the entry",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Rejeter la saisie de {0}",
+      "en": "Reject the entry for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Reprendre dans le KPI",
+      "en": "Take up into the KPI",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Reprendre la mesure",
+      "en": "Take up the measure",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Reprendre la saisie de {0} dans le KPI",
+      "en": "Take up the entry for {0} into the KPI",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Reprise de la saisie de {0}",
+      "en": "Taking up the entry for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Saisie rejetée.",
+      "en": "Entry rejected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Saisie reprise : la mesure est enregistrée dans l'indicateur.",
+      "en": "Entry taken up: the measure is recorded in the KPI.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/ActionsSaisieKpi.tsx"]
+    },
+    {
+      "fr": "Compte {0} enregistré : le canal est désactivé, plus aucun message ne partira.",
+      "en": "{0} account saved: the channel is disabled, no message will be sent.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Compte {0} enregistré. Rappel : les envois restent simulés.",
+      "en": "{0} account saved. Reminder: sends remain simulated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Enregistrer le compte {0}",
+      "en": "Save the {0} account",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Le SMS sert de repli quand WhatsApp refuse un message (option du compte WhatsApp). Il exige un consentement SMS distinct de la personne.",
+      "en": "SMS is a fallback when WhatsApp rejects a message (WhatsApp account option). It requires a separate SMS consent from the person.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Lecture seule : seul un associé peut modifier ce compte.",
+      "en": "Read only: only a partner can modify this account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Options du compte",
+      "en": "Account options",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Seul un associé peut activer ce canal ou changer ses options. Vous pouvez le désactiver à tout moment.",
+      "en": "Only a partner can enable this channel or change its options. You can disable it at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Un canal désactivé n'envoie rien. {0} est simulé : aucun message réel ne part.",
+      "en": "A disabled channel sends nothing. {0} is simulated: no real message is sent.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/canaux/CarteCompteCanal.tsx"]
+    },
+    {
+      "fr": "Ce que dit la voix de test",
+      "en": "What the test voice says",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Choisir un message…",
+      "en": "Choose a message…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Envoi simulé…",
+      "en": "Simulated send…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Essayez STOP, OUI, NON, ou une valeur d'indicateur (par exemple « chiffre d'affaires 12 500 »).",
+      "en": "Try STOP, YES, NO, or a KPI value (for example \"revenue 12,500\").",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Message",
+      "en": "Message",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Message envoyé concerné",
+      "en": "Sent message concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Numéro du destinataire de test",
+      "en": "Test recipient number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Simuler la réception",
+      "en": "Simulate receipt",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Statut reçu",
+      "en": "Status received",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Type d'événement",
+      "en": "Event type",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/canaux/FormulaireEntrantSimule.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx"
+      ]
+    },
+    {
+      "fr": "Événement simulé transmis au webhook. Consultez le journal et la boîte pour la suite.",
+      "en": "Simulated event sent to the webhook. See the log and the mailbox for what follows.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/FormulaireEntrantSimule.tsx"]
+    },
+    {
+      "fr": "Changer de numéro",
+      "en": "Change number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Code de vérification",
+      "en": "Verification code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Donner mon accord",
+      "en": "Give my consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Enregistrer et recevoir un code",
+      "en": "Save and receive a code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Garder ce numéro",
+      "en": "Keep this number",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "J'ai lu et j'accepte ce texte",
+      "en": "I have read and accept this text",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    },
+    {
+      "fr": "Merci : votre accord est enregistré.",
+      "en": "Thank you: your consent has been saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/canaux/PreferenceCanalPortail.tsx"]
+    }
+  ]
+}

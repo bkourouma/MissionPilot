@@ -9,6 +9,7 @@ import {
   type StatutAppelOffres,
   type StatutConformiteAo,
   type Role,
+  creerTraduire,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import type { AlerteFiche, Recommandation } from "./appels-offres-types";
@@ -74,7 +75,7 @@ export const CATEGORIE_EXIGENCE_AO_LIBELLES_EN: Record<CategorieExigenceAo, stri
 };
 
 export const libelleStatutAo = (s: StatutAppelOffres, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_APPEL_OFFRES_LIBELLES_EN : STATUT_APPEL_OFFRES_LIBELLES)[s] ?? s;
+  creerTraduire(langue)(STATUT_APPEL_OFFRES_LIBELLES[s], STATUT_APPEL_OFFRES_LIBELLES_EN[s]) ?? s;
 
 export function tonaliteStatutAo(s: StatutAppelOffres): TonaliteStatut {
   if (s === "gagne") return "succes";
@@ -84,14 +85,17 @@ export function tonaliteStatutAo(s: StatutAppelOffres): TonaliteStatut {
 }
 
 export const libelleRecommandation = (r: Recommandation, langue: Langue = "fr") =>
-  (langue === "en" ? RECOMMANDATION_GO_NO_GO_LIBELLES_EN : RECOMMANDATION_GO_NO_GO_LIBELLES)[r];
+  creerTraduire(langue)(
+    RECOMMANDATION_GO_NO_GO_LIBELLES[r],
+    RECOMMANDATION_GO_NO_GO_LIBELLES_EN[r],
+  );
 
 export function tonaliteRecommandation(r: Recommandation): TonaliteStatut {
   return r === "go" ? "succes" : r === "no_go" ? "danger" : "attention";
 }
 
 export const libelleConformite = (s: StatutConformiteAo, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CONFORMITE_AO_LIBELLES_EN : STATUT_CONFORMITE_AO_LIBELLES)[s];
+  creerTraduire(langue)(STATUT_CONFORMITE_AO_LIBELLES[s], STATUT_CONFORMITE_AO_LIBELLES_EN[s]);
 
 export function tonaliteConformite(s: StatutConformiteAo): TonaliteStatut {
   if (s === "conforme") return "succes";
@@ -101,7 +105,7 @@ export function tonaliteConformite(s: StatutConformiteAo): TonaliteStatut {
 }
 
 export const libelleCategorie = (c: CategorieExigenceAo, langue: Langue = "fr") =>
-  (langue === "en" ? CATEGORIE_EXIGENCE_AO_LIBELLES_EN : CATEGORIE_EXIGENCE_AO_LIBELLES)[c];
+  creerTraduire(langue)(CATEGORIE_EXIGENCE_AO_LIBELLES[c], CATEGORIE_EXIGENCE_AO_LIBELLES_EN[c]);
 
 export const LIBELLES_CRITERES: Record<string, string> = {
   adequation: "Adéquation",
@@ -154,18 +158,14 @@ export const texteJoursRestants = (n: number): string => texteJoursRestantsLangu
 
 /** Même texte dans la langue demandée (fonction à part : `texteJoursRestants` est passée à `.map`). */
 export function texteJoursRestantsLangue(n: number, langue: Langue): string {
-  if (langue === "en") {
-    if (n === 0) return "today";
-    if (n === 1) return "tomorrow";
-    if (n > 1) return `in ${n} days`;
-    if (n === -1) return "overdue by 1 day";
-    return `overdue by ${-n} days`;
-  }
-  if (n === 0) return "aujourd'hui";
-  if (n === 1) return "demain";
-  if (n > 1) return `dans ${n} jours`;
-  if (n === -1) return "dépassée d'un jour";
-  return `dépassée de ${-n} jours`;
+  // `t(fr, en)` : es et ar passent par le catalogue (une branche « non français » les figeait en anglais).
+  const t = creerTraduire(langue);
+  if (n === 0) return t("aujourd'hui", "today");
+  if (n === 1) return t("demain", "tomorrow");
+  if (n > 1) return t(`dans ${n} jours`, `in ${n} days`);
+  if (n === -1) return t("dépassée d'un jour", "overdue by 1 day");
+  const retard = -n;
+  return t(`dépassée de ${retard} jours`, `overdue by ${retard} days`);
 }
 
 /** Texte d'une alerte (fiche ou cabinet). */
@@ -177,14 +177,14 @@ export function texteAlerte(
   },
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
   const jours = texteJoursRestantsLangue(a.joursRestants, langue);
-  if (a.type === "date_limite") return en ? `Deadline ${jours}` : `Date limite ${jours}`;
-  const etape = a.etapeLibelle ?? (en ? "Step" : "Étape");
+  if (a.type === "date_limite")
+    return creerTraduire(langue)(`Date limite ${jours}`, `Deadline ${jours}`);
+  const etape = a.etapeLibelle ?? creerTraduire(langue)("Étape", "Step");
   if (a.type === "etape_du_jour") {
-    return en ? `${etape}: due today` : `${etape} : prévue aujourd'hui`;
+    return creerTraduire(langue)(`${etape} : prévue aujourd'hui`, `${etape}: due today`);
   }
-  return en ? `${etape}: late (${jours})` : `${etape} : en retard (${jours})`;
+  return creerTraduire(langue)(`${etape} : en retard (${jours})`, `${etape}: late (${jours})`);
 }
 
 export function tonaliteAlerte(joursRestants: number): TonaliteStatut {

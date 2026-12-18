@@ -34,7 +34,7 @@ export function HistoriqueUrgences({
         colonnes={[
           {
             cle: "date",
-            entete: "Date",
+            entete: t("Date", "Date"),
             rendu: (u: RedUrgenceVue) => formaterDateHeure(u.cree_le, undefined, langue),
           },
           {

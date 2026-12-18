@@ -166,7 +166,7 @@ export function ParcoursRevueGuidee({
                           ? t("Obligatoire", "Mandatory")
                           : t("Facultatif", "Optional")}
                         {e.source
-                          ? ` · ${t("Source", "Source")} : ${e.source}`
+                          ? ` · ${t("Source", "Source")}${t(" :", ":")} ${e.source}`
                           : kind === "chiffre"
                             ? ` · ${t("Source non indiquée", "Source not specified")}`
                             : ""}

@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { libelleSousPage, sousPageActive, type SousPage } from "../../lib/navigation";
-import { useLangue } from "../i18n/FournisseurLangue";
+import { sousPageActive, type SousPage } from "../../lib/navigation";
 
 export interface OngletsProps {
-  /** Sous-pages déjà filtrées par les permissions (côté serveur). */
+  /**
+   * Sous-pages déjà filtrées par les permissions (côté serveur), libellés DÉJÀ traduits
+   * (`sousPagesTraduites`, `t(…)`) : le composant les affiche tels quels. Les traduire ici une
+   * seconde fois faisait échouer la recherche du catalogue (anglais affiché en es et en ar).
+   */
   pages: readonly Pick<SousPage, "id" | "libelle" | "href">[];
   libelle: string;
 }
@@ -15,20 +18,18 @@ export interface OngletsProps {
 /** Navigation entre les sous-pages d'une rubrique (liens, pas un widget d'onglets ARIA). */
 export function Onglets({ pages, libelle }: OngletsProps) {
   const chemin = usePathname();
-  const langue = useLangue();
   const nav = useRef<HTMLElement>(null);
   // Téléphone : la barre d'onglets défile ; l'onglet actif est ramené dans la zone visible.
   useEffect(() => {
-    const lien = nav.current?.querySelector<HTMLElement>('[aria-current="page"]');
     const barre = nav.current;
-    if (!lien || !barre) return;
-    const gauche =
-      lien.getBoundingClientRect().left - barre.getBoundingClientRect().left + barre.scrollLeft;
-    if (
-      gauche < barre.scrollLeft ||
-      gauche + lien.offsetWidth > barre.scrollLeft + barre.clientWidth
-    )
-      barre.scrollLeft = Math.max(0, gauche - 16);
+    const lien = barre?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (!barre || !lien) return;
+    // Calcul sur les rectangles écran : valable en LTR comme en RTL (où `scrollLeft` est négatif),
+    // et ne fait défiler que la barre (`scrollIntoView` ferait aussi défiler la page).
+    const l = lien.getBoundingClientRect();
+    const b = barre.getBoundingClientRect();
+    if (l.left < b.left) barre.scrollLeft += l.left - b.left - 16;
+    else if (l.right > b.right) barre.scrollLeft += l.right - b.right + 16;
   }, [chemin]);
   if (pages.length < 2) return null;
   const active = sousPageActive(pages, chemin);
@@ -42,7 +43,7 @@ export function Onglets({ pages, libelle }: OngletsProps) {
               className="mp-onglets__lien"
               aria-current={p.id === active ? "page" : undefined}
             >
-              {libelleSousPage(p, langue)}
+              {p.libelle}
             </Link>
           </li>
         ))}

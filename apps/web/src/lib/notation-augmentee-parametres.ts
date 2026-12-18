@@ -64,7 +64,7 @@ export function validerParametres(
     );
   } else if (seuil < SEUIL_CONFIANCE_PLANCHER) {
     e.seuil_confiance = t(
-      `Seuil de confiance : ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER)} au moins (plancher qui garde la publication exigeante).`,
+      `Seuil de confiance : ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} au moins (plancher qui garde la publication exigeante).`,
       `Confidence threshold: at least ${formaterSeuil(SEUIL_CONFIANCE_PLANCHER, langue)} (floor that keeps publication demanding).`,
     );
   } else if (seuil > 1) {
@@ -129,9 +129,7 @@ export function droitsParametres(
   return {
     modifier: true,
     avertissement: roles.includes("expert_metier")
-      ? langue === "en"
-        ? MESSAGE_SEPARATION_PARAMETRES_EN
-        : MESSAGE_SEPARATION_PARAMETRES
+      ? creerTraduire(langue)(MESSAGE_SEPARATION_PARAMETRES, MESSAGE_SEPARATION_PARAMETRES_EN)
       : null,
     explication: null,
   };

@@ -38,7 +38,7 @@ export async function CovenantsTableau({ vue }: { vue: RedCovenantsVue }) {
   const colonnes: ColonneTableau<RedCovenantVue>[] = [
     {
       cle: "ratio",
-      entete: "Ratio",
+      entete: t("Ratio", "Ratio"),
       rendu: (c) => (
         <>
           <strong>{libelleRatioCovenant(c.ratio, langue)}</strong>
@@ -103,7 +103,7 @@ export async function CovenantsTableau({ vue }: { vue: RedCovenantsVue }) {
         )}
         {exercice
           ? t(
-              ` Exercice évalué : ${exercice.exercice} (clôture du ${formaterDate(exercice.date_cloture)})${exercice.accepte_sous_reserve ? ", accepté sous réserve" : ""}.`,
+              ` Exercice évalué : ${exercice.exercice} (clôture du ${formaterDate(exercice.date_cloture, "UTC", langue)})${exercice.accepte_sous_reserve ? ", accepté sous réserve" : ""}.`,
               ` Fiscal year assessed: ${exercice.exercice} (closing on ${formaterDate(exercice.date_cloture, "UTC", langue)})${exercice.accepte_sous_reserve ? ", accepted with reservations" : ""}.`,
             )
           : ""}

@@ -25,6 +25,7 @@ import {
 import { obtenirLangue, obtenirT } from "../../lib/i18n/serveur";
 import { Tableau, type ColonneTableau } from "../ui/Tableau";
 import "./tableau-de-bord.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 /** Valeur absente : le tiret reste visuel, les lecteurs d'écran lisent « Non disponible ». */
 function tiret(t: Traduire) {
@@ -152,7 +153,7 @@ export async function TableauNiveau({ reponse: r }: { reponse: ReponseIndicateur
 }
 
 function tableauParNiveau(r: ReponseIndicateurs, t: Traduire, langue: Langue) {
-  const nomNiveau = (langue === "en" ? NIVEAU_LIBELLES_EN : NIVEAU_LIBELLES)[r.niveau];
+  const nomNiveau = creerTraduire(langue)(NIVEAU_LIBELLES[r.niveau], NIVEAU_LIBELLES_EN[r.niveau]);
   const legende = t(
     `Indicateurs par ${nomNiveau.toLowerCase()}`,
     `Indicators by ${nomNiveau.toLowerCase()}`,

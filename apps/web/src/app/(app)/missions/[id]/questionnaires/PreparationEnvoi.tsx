@@ -48,6 +48,7 @@ import {
   type SaisieEnvoi,
 } from "../../../../../lib/questionnaires";
 import "../../../../../components/questionnaires/questionnaires.css";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface PreparationEnvoiProps {
   missionId: string;
@@ -323,7 +324,7 @@ function FormulaireEnvoi({
               <label htmlFor={`envoi-mode-${o.valeur}`} className="mp-case__libelle">
                 {o.libelle}
                 <span id={`envoi-mode-${o.valeur}-aide`} className="mp-case__aide">
-                  {(langue === "en" ? AIDE_MODE_EN : AIDE_MODE)[o.valeur]}
+                  {creerTraduire(langue)(AIDE_MODE[o.valeur], AIDE_MODE_EN[o.valeur])}
                 </span>
               </label>
             </div>
@@ -463,7 +464,7 @@ function ChoixRepondants({
     return (
       <Alerte
         tonalite="attention"
-        titre={langue === "en" ? TITRE_AUCUN_REPONDANT_EN : TITRE_AUCUN_REPONDANT}
+        titre={creerTraduire(langue)(TITRE_AUCUN_REPONDANT, TITRE_AUCUN_REPONDANT_EN)}
       >
         <p>{aideAucunRepondant(hrefPortail !== null, langue)}</p>
         <div className="mp-barre-actions mp-barre-actions--compacte">

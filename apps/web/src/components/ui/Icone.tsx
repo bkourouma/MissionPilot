@@ -63,10 +63,21 @@ export interface IconeProps {
   className?: string;
 }
 
+/** Icônes qui indiquent un sens : miroitées en écriture de droite à gauche (CSS `.mp-icone--sens`). */
+const ICONES_DIRECTIONNELLES: ReadonlySet<NomIcone> = new Set<NomIcone>([
+  "chevronGauche",
+  "chevronDroit",
+  "deconnexion",
+  "envoyer",
+]);
+
 export function Icone({ nom, taille = 20, libelle, className }: IconeProps) {
+  const classes = ["mp-icone", ICONES_DIRECTIONNELLES.has(nom) ? "mp-icone--sens" : "", className]
+    .filter(Boolean)
+    .join(" ");
   return (
     <svg
-      className={className ? `mp-icone ${className}` : "mp-icone"}
+      className={classes}
       width={taille}
       height={taille}
       viewBox="0 0 24 24"

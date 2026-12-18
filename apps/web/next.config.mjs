@@ -22,6 +22,21 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Catalogues de traduction (es, ar) appelés avec `?v=<empreinte>` (balise script du layout
+        // racine) : l'URL change avec le contenu, donc une version périmée n'est jamais resservie
+        // après un déploiement et le cache peut être définitif.
+        source: "/i18n/:langue.js",
+        has: [{ type: "query", key: "v", value: "[0-9a-f]{6,}" }],
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
+        // Sans empreinte (appel manuel, ancien lien) : l'URL ne change pas avec le contenu, donc
+        // cache court et revalidé, jamais « immutable ».
+        source: "/i18n/:langue.js",
+        missing: [{ type: "query", key: "v", value: "[0-9a-f]{6,}" }],
+        headers: [{ key: "Cache-Control", value: "public, max-age=0, must-revalidate" }],
+      },
+      {
         source: "/:path*",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },

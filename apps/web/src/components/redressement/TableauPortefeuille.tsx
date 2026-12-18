@@ -4,6 +4,7 @@ import {
   type Langue,
   type RedTableauPortefeuilleElementVue,
   type RedTableauPortefeuilleVue,
+  creerTraduire,
 } from "@missionpilot/shared";
 import {
   hrefRedressement,
@@ -40,7 +41,7 @@ export async function TableauSynthesePage({
           <span className="mp-visuellement-cache">
             {" "}
             {t(
-              `dossier(s) au voyant ${libelleVoyantPilotage(v)}`,
+              `dossier(s) au voyant ${libelleVoyantPilotage(v, langue)}`,
               `file(s) with steering light ${libelleVoyantPilotage(v, langue)}`,
             )}
           </span>
@@ -58,15 +59,15 @@ function IndicateursLigne({
   i: RedTableauPortefeuilleElementVue["indicateurs"];
   langue: Langue;
 }) {
-  const en = langue === "en";
+  const en = langue !== "fr";
   const nb = (v: number) => libelleNombre(v, langue);
   const parties = [
-    `${en ? "Urgency" : "Urgence"}${en ? ": " : " : "}${i.dernier_voyant_urgence ? libelleVoyant(i.dernier_voyant_urgence, langue) : VALEUR_ABSENTE}`,
-    `${en ? "Alert" : "Alerte"}${en ? ": " : " : "}${i.dernier_niveau_alerte ? libelleNiveauAlerte(i.dernier_niveau_alerte, langue) : VALEUR_ABSENTE}`,
-    `${en ? "Score: " : "Score : "}${i.dernier_score === null ? VALEUR_ABSENTE : nb(i.dernier_score)}`,
-    `${en ? "Strain weeks: " : "Semaines de tension : "}${i.semaines_tension === null ? VALEUR_ABSENTE : nb(i.semaines_tension)}`,
-    `${en ? "Covenants not met: " : "Covenants non respectés : "}${i.covenants_en_defaut === null ? VALEUR_ABSENTE : nb(i.covenants_en_defaut)}`,
-    `${en ? "Overdue actions: " : "Actions en retard : "}${nb(i.actions_en_retard)}`,
+    `${creerTraduire(langue)("Urgence", "Urgency")}${en ? ": " : " : "}${i.dernier_voyant_urgence ? libelleVoyant(i.dernier_voyant_urgence, langue) : VALEUR_ABSENTE}`,
+    `${creerTraduire(langue)("Alerte", "Alert")}${en ? ": " : " : "}${i.dernier_niveau_alerte ? libelleNiveauAlerte(i.dernier_niveau_alerte, langue) : VALEUR_ABSENTE}`,
+    `${creerTraduire(langue)("Score : ", "Score: ")}${i.dernier_score === null ? VALEUR_ABSENTE : nb(i.dernier_score)}`,
+    `${creerTraduire(langue)("Semaines de tension : ", "Strain weeks: ")}${i.semaines_tension === null ? VALEUR_ABSENTE : nb(i.semaines_tension)}`,
+    `${creerTraduire(langue)("Covenants non respectés : ", "Covenants not met: ")}${i.covenants_en_defaut === null ? VALEUR_ABSENTE : nb(i.covenants_en_defaut)}`,
+    `${creerTraduire(langue)("Actions en retard : ", "Overdue actions: ")}${nb(i.actions_en_retard)}`,
   ];
   return (
     <ul className="mp-tdb-indic">

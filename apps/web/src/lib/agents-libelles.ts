@@ -5,6 +5,8 @@ import {
   type ClasseRisque,
   type Langue,
   type NiveauAutonomie,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { formaterPourcentage } from "./format";
 import type { EligibiliteIa, EvenementAutonomieIa, ExecutionIa } from "./agents-types";
@@ -28,9 +30,9 @@ const CLASSE_RISQUE_LIBELLES_EN: Record<ClasseRisque, string> = {
 };
 
 export const libelleNiveau = (n: NiveauAutonomie, langue: Langue = "fr") =>
-  `${n} — ${(langue === "en" ? NIVEAU_AUTONOMIE_LIBELLES_EN : NIVEAU_AUTONOMIE_LIBELLES)[n]}`;
+  `${n} — ${creerTraduire(langue)(NIVEAU_AUTONOMIE_LIBELLES[n], NIVEAU_AUTONOMIE_LIBELLES_EN[n])}`;
 export const libelleClasse = (c: ClasseRisque, langue: Langue = "fr") =>
-  `${c} — ${(langue === "en" ? CLASSE_RISQUE_LIBELLES_EN : CLASSE_RISQUE_LIBELLES)[c]}`;
+  `${c} — ${creerTraduire(langue)(CLASSE_RISQUE_LIBELLES[c], CLASSE_RISQUE_LIBELLES_EN[c])}`;
 
 /** Tonalité d'un niveau : plus l'IA agit seule, plus le badge attire l'attention. */
 export function tonaliteNiveau(n: NiveauAutonomie): "succes" | "attention" | "danger" | "neutre" {
@@ -53,7 +55,7 @@ const RAISONS_NIVEAU_EN: Record<string, string> = {
 };
 
 export function libelleRaisonsNiveau(raisons: readonly string[], langue: Langue = "fr"): string {
-  const table = langue === "en" ? RAISONS_NIVEAU_EN : RAISONS_NIVEAU;
+  const table = traduireValeurs(langue, RAISONS_NIVEAU, RAISONS_NIVEAU_EN);
   return raisons.map((r) => table[r] ?? r).join(", ");
 }
 
@@ -74,7 +76,7 @@ const RAISONS_PROMOTION_EN: Record<string, string> = {
 };
 
 export const libelleRaisonPromotion = (r: string, langue: Langue = "fr") =>
-  (langue === "en" ? RAISONS_PROMOTION_EN : RAISONS_PROMOTION)[r] ?? r;
+  traduireValeurs(langue, RAISONS_PROMOTION, RAISONS_PROMOTION_EN)[r] ?? r;
 
 export const LIBELLES_EVENEMENT: Record<EvenementAutonomieIa["type"], string> = {
   initial: "Niveau initial",
@@ -91,7 +93,7 @@ export const LIBELLES_EVENEMENT_EN: Record<EvenementAutonomieIa["type"], string>
 };
 
 export const libelleEvenement = (type: EvenementAutonomieIa["type"], langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_EVENEMENT_EN : LIBELLES_EVENEMENT)[type];
+  creerTraduire(langue)(LIBELLES_EVENEMENT[type], LIBELLES_EVENEMENT_EN[type]);
 
 export const LIBELLES_DECISION: Record<NonNullable<ExecutionIa["decision"]>["decision"], string> = {
   acceptee: "Acceptée",
@@ -111,7 +113,7 @@ export const LIBELLES_DECISION_EN: Record<
 export const libelleDecision = (
   decision: NonNullable<ExecutionIa["decision"]>["decision"],
   langue: Langue = "fr",
-) => (langue === "en" ? LIBELLES_DECISION_EN : LIBELLES_DECISION)[decision];
+) => creerTraduire(langue)(LIBELLES_DECISION[decision], LIBELLES_DECISION_EN[decision]);
 
 const LIBELLES_OUTIL: Record<string, string> = {
   lire_mission: "Lire la mission",
@@ -154,7 +156,7 @@ const LIBELLES_OUTIL_EN: Record<string, string> = {
 };
 
 export const libelleOutil = (o: string, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_OUTIL_EN : LIBELLES_OUTIL)[o] ?? o;
+  traduireValeurs(langue, LIBELLES_OUTIL, LIBELLES_OUTIL_EN)[o] ?? o;
 
 const SIGNAUX: Record<string, string> = {
   ignorer_consignes: "demande d'ignorer les consignes",
@@ -175,7 +177,7 @@ const SIGNAUX_EN: Record<string, string> = {
 };
 
 export const libelleSignal = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? SIGNAUX_EN : SIGNAUX)[s] ?? s;
+  traduireValeurs(langue, SIGNAUX, SIGNAUX_EN)[s] ?? s;
 
 const RAISONS_CAS: Record<string, string> = {
   VARIABLES_MANQUANTES: "variables manquantes",
@@ -200,7 +202,7 @@ const RAISONS_CAS_EN: Record<string, string> = {
 };
 
 export const libelleRaisonCas = (r: string, langue: Langue = "fr") =>
-  (langue === "en" ? RAISONS_CAS_EN : RAISONS_CAS)[r] ?? r;
+  traduireValeurs(langue, RAISONS_CAS, RAISONS_CAS_EN)[r] ?? r;
 
 /** Durée de revue lisible : « 45 s », « 12 min », « 2 h 05 ». */
 export function formaterDureeRevue(secondes: number): string {
@@ -228,20 +230,20 @@ export function presentationEligibilite(
   e: EligibiliteIa,
   langue: Langue = "fr",
 ): PresentationEligibilite {
-  const en = langue === "en";
   if (e.niveau_suivant === null) {
     return {
       tonalite: "neutre",
-      titre: en ? "Maximum level reached." : "Niveau maximal atteint.",
+      titre: creerTraduire(langue)("Niveau maximal atteint.", "Maximum level reached."),
       details: [],
     };
   }
   if (!e.criteres_requis) {
     return {
       tonalite: "neutre",
-      titre: en
-        ? `Move to ${e.niveau_suivant} on a simple decision: the content is still approved by a human.`
-        : `Passage en ${e.niveau_suivant} sur simple décision : le contenu reste validé par un humain.`,
+      titre: creerTraduire(langue)(
+        `Passage en ${e.niveau_suivant} sur simple décision : le contenu reste validé par un humain.`,
+        `Move to ${e.niveau_suivant} on a simple decision: the content is still approved by a human.`,
+      ),
       details: [],
     };
   }
@@ -249,17 +251,19 @@ export function presentationEligibilite(
     const cible = e.evaluation.niveauPropose ?? e.niveau_suivant;
     return {
       tonalite: "succes",
-      titre: en
-        ? `Eligible for ${cible}: the decision rests with a partner.`
-        : `Éligible à ${cible} : la décision revient à un associé.`,
+      titre: creerTraduire(langue)(
+        `Éligible à ${cible} : la décision revient à un associé.`,
+        `Eligible for ${cible}: the decision rests with a partner.`,
+      ),
       details: [],
     };
   }
   return {
     tonalite: "attention",
-    titre: en
-      ? `Not yet eligible for ${e.niveau_suivant}.`
-      : `Pas encore éligible à ${e.niveau_suivant}.`,
+    titre: creerTraduire(langue)(
+      `Pas encore éligible à ${e.niveau_suivant}.`,
+      `Not yet eligible for ${e.niveau_suivant}.`,
+    ),
     details: e.evaluation.raisons.map((r) => libelleRaisonPromotion(r, langue)),
   };
 }

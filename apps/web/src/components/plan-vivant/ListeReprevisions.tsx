@@ -11,6 +11,7 @@ import {
 import { obtenirLangue } from "../../lib/i18n/serveur";
 import { PaginationCurseur } from "../ui/EtatListe";
 import { Tableau } from "../ui/Tableau";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface ListeReprevisionsProps {
   missionId: string;
@@ -33,7 +34,7 @@ export async function ListeReprevisions({
   curseurSuivant,
 }: ListeReprevisionsProps) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   return (
     <>
       <Tableau

@@ -1,0 +1,57 @@
+[
+  {
+    "fichier": "apps/web/src/app/(app)/charge/page.tsx",
+    "ligne": 265,
+    "raison": "gabarit trop générique ({0} pour {1}) : risque de faux positifs"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/missions/[id]/planning/Dependances.tsx",
+    "ligne": 76,
+    "raison": "deux placeholders accolés ({0}{1}) : signe et nombre"
+  },
+  {
+    "fichier": "apps/web/src/app/(app)/parametres/facturation/page.tsx",
+    "ligne": 144,
+    "raison": "gabarit trop générique ({0} : {1} sur {2})"
+  },
+  {
+    "fichier": "apps/web/src/components/due-diligence/ResultatMarche.tsx",
+    "ligne": 103,
+    "raison": "gabarit trop générique ({0} à {1})"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/GraphiqueSerieKpi.tsx",
+    "ligne": 108,
+    "raison": "trop de variantes (pluriels et période facultative : 8 combinaisons)"
+  },
+  {
+    "fichier": "apps/web/src/components/kpi/HistoriqueCibles.tsx",
+    "ligne": 49,
+    "raison": "gabarit trop générique ({0} par {1})"
+  },
+  {
+    "fichier": "apps/web/src/components/ui/Pagination.tsx",
+    "ligne": 52,
+    "raison": "gabarit trop générique ({0} sur {1}) ; à traiter dans le code (libellePlage avec la langue)"
+  },
+  {
+    "fichier": "apps/web/src/lib/brief.ts",
+    "ligne": 294,
+    "raison": "gabarit fait uniquement de placeholders ({0} {1})"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 267,
+    "raison": "deux placeholders accolés (${valeur}${u})"
+  },
+  {
+    "fichier": "apps/web/src/lib/kpi-pilotage-libelles.ts",
+    "ligne": 403,
+    "raison": "gabarit trop générique ({0}, le {1}) et segment facultatif"
+  },
+  {
+    "fichier": "apps/web/src/lib/plan-hypotheses-lecture.ts",
+    "ligne": 65,
+    "raison": "valeur capturée = liste jointe par \" et \" (séparateur français) et liste possiblement vide"
+  }
+]

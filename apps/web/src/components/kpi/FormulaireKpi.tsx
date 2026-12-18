@@ -8,6 +8,7 @@ import {
   NATURES_KPI,
   PERSPECTIVES_KPI,
   SENS_LECTURE_KPI,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { api } from "../../lib/api";
 import { formaterDate } from "../../lib/format";
@@ -189,7 +190,7 @@ export function FormulaireKpi({
             invite={t("Sans perspective", "No perspective")}
             options={options(
               PERSPECTIVES_KPI,
-              langue === "en" ? PERSPECTIVE_LIBELLES_EN : PERSPECTIVE_LIBELLES,
+              traduireValeurs(langue, PERSPECTIVE_LIBELLES, PERSPECTIVE_LIBELLES_EN),
             )}
             aide={t(
               "Regroupement du tableau de bord prospectif.",
@@ -228,7 +229,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   SENS_LECTURE_KPI,
-                  langue === "en" ? SENS_LIBELLES_EN : SENS_LIBELLES,
+                  traduireValeurs(langue, SENS_LIBELLES, SENS_LIBELLES_EN),
                 )}
                 {...texte("sens")}
               />
@@ -237,7 +238,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   NATURES_KPI,
-                  langue === "en" ? NATURE_LIBELLES_EN : NATURE_LIBELLES,
+                  traduireValeurs(langue, NATURE_LIBELLES, NATURE_LIBELLES_EN),
                 )}
                 {...texte("nature")}
               />
@@ -246,7 +247,7 @@ export function FormulaireKpi({
                 required
                 options={options(
                   FREQUENCES_KPI,
-                  langue === "en" ? FREQUENCE_LIBELLES_EN : FREQUENCE_LIBELLES,
+                  traduireValeurs(langue, FREQUENCE_LIBELLES, FREQUENCE_LIBELLES_EN),
                 )}
                 {...texte("frequence")}
               />

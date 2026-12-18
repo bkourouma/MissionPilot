@@ -1,5 +1,5 @@
 /** Questionnaires du portail : libellés, états affichés, progression et phrase de soumission. */
-import type { Langue, ModeEnvoiQuestionnaire } from "@missionpilot/shared";
+import { creerTraduire, type Langue, type ModeEnvoiQuestionnaire } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterDateHeure } from "./format";
 import {
@@ -33,12 +33,12 @@ export function libelleMode(
   fonction: string | null = null,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (mode === "par_fonction" && fonction) return `Response as ${fonction}`;
-    return MODES_EN[mode as ModeEnvoiQuestionnaire] ?? "Individual response";
+  const t = creerTraduire(langue);
+  if (mode === "par_fonction" && fonction) {
+    return t(`Réponse en tant que ${fonction}`, `Response as ${fonction}`);
   }
-  if (mode === "par_fonction" && fonction) return `Réponse en tant que ${fonction}`;
-  return MODES[mode as ModeEnvoiQuestionnaire] ?? "Réponse individuelle";
+  const m = mode as ModeEnvoiQuestionnaire;
+  return t(MODES[m] ?? "Réponse individuelle", MODES_EN[m] ?? "Individual response");
 }
 
 /**
@@ -60,49 +60,56 @@ export function etatQuestionnaire(
   aujourdhui: string,
   langue: Langue = "fr",
 ): Libelle {
-  if (langue === "en") {
-    if (q.reponse.statut === "soumise") {
-      const partage = q.mode === "collectif" && q.reponse.soumission?.par_moi === false;
-      return { libelle: partage ? "Sent by your company" : "Sent", tonalite: "succes" };
-    }
-    if (q.statut === "clos") return { libelle: "Closed, no more responses", tonalite: "neutre" };
-    const depasseeEn = echeance(q.date_limite, aujourdhui)?.depassee === true;
-    if (q.reponse.statut === "brouillon") {
-      return depasseeEn
-        ? { libelle: "In progress, due date passed", tonalite: "danger" }
-        : { libelle: "In progress", tonalite: "attention" };
-    }
-    return depasseeEn
-      ? { libelle: "To start, due date passed", tonalite: "danger" }
-      : { libelle: "To start", tonalite: "neutre" };
-  }
+  const t = creerTraduire(langue);
   if (q.reponse.statut === "soumise") {
     const partage = q.mode === "collectif" && q.reponse.soumission?.par_moi === false;
-    return { libelle: partage ? "Envoyé par votre entreprise" : "Envoyé", tonalite: "succes" };
+    return {
+      libelle: partage
+        ? t("Envoyé par votre entreprise", "Sent by your company")
+        : t("Envoyé", "Sent"),
+      tonalite: "succes",
+    };
   }
-  if (q.statut === "clos") return { libelle: "Clos, plus de réponse possible", tonalite: "neutre" };
+  if (q.statut === "clos") {
+    return {
+      libelle: t("Clos, plus de réponse possible", "Closed, no more responses"),
+      tonalite: "neutre",
+    };
+  }
   const depassee = echeance(q.date_limite, aujourdhui)?.depassee === true;
   if (q.reponse.statut === "brouillon") {
     return depassee
-      ? { libelle: "En cours, date limite dépassée", tonalite: "danger" }
-      : { libelle: "En cours", tonalite: "attention" };
+      ? {
+          libelle: t("En cours, date limite dépassée", "In progress, due date passed"),
+          tonalite: "danger",
+        }
+      : { libelle: t("En cours", "In progress"), tonalite: "attention" };
   }
   return depassee
-    ? { libelle: "À commencer, date limite dépassée", tonalite: "danger" }
-    : { libelle: "À commencer", tonalite: "neutre" };
+    ? {
+        libelle: t("À commencer, date limite dépassée", "To start, due date passed"),
+        tonalite: "danger",
+      }
+    : { libelle: t("À commencer", "To start"), tonalite: "neutre" };
 }
 
 /** « 4 questions obligatoires sur 10 renseignées », d'après la progression calculée par l'API. */
 export function texteProgression(p: ProgressionPortail, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    if (p.obligatoires_visibles === 0) return "No required question to answer";
-    return `${p.obligatoires_repondues} of ${p.obligatoires_visibles} required questions answered`;
+  const t = creerTraduire(langue);
+  if (p.obligatoires_visibles === 0) {
+    return t("Aucune question obligatoire à renseigner", "No required question to answer");
   }
-  if (p.obligatoires_visibles === 0) return "Aucune question obligatoire à renseigner";
   const n = p.obligatoires_visibles;
-  return `${p.obligatoires_repondues} question${p.obligatoires_repondues > 1 ? "s" : ""} obligatoire${
-    p.obligatoires_repondues > 1 ? "s" : ""
-  } sur ${n} renseignée${p.obligatoires_repondues > 1 ? "s" : ""}`;
+  const r = p.obligatoires_repondues;
+  return r > 1
+    ? t(
+        `${r} questions obligatoires sur ${n} renseignées`,
+        `${r} of ${n} required questions answered`,
+      )
+    : t(
+        `${r} question obligatoire sur ${n} renseignée`,
+        `${r} of ${n} required questions answered`,
+      );
 }
 
 /** Pourcentage borné 0..100 pour la barre de progression (valeur de l'API, jamais recalculée). */
@@ -120,18 +127,17 @@ export function texteSoumission(
   const s = q.reponse.soumission;
   if (q.reponse.statut !== "soumise" || !s) return null;
   const quand = formaterDateHeure(s.le, fuseau, langue);
-  if (langue === "en") {
-    if (q.mode === "collectif") {
-      return s.par_moi
-        ? `You sent your company's response on ${quand}.`
-        : `A colleague sent your company's response on ${quand}.`;
-    }
-    return `Your responses were sent on ${quand}.`;
-  }
+  const t = creerTraduire(langue);
   if (q.mode === "collectif") {
     return s.par_moi
-      ? `Vous avez envoyé la réponse de votre entreprise le ${quand}.`
-      : `Un collègue a envoyé la réponse de votre entreprise le ${quand}.`;
+      ? t(
+          `Vous avez envoyé la réponse de votre entreprise le ${quand}.`,
+          `You sent your company's response on ${quand}.`,
+        )
+      : t(
+          `Un collègue a envoyé la réponse de votre entreprise le ${quand}.`,
+          `A colleague sent your company's response on ${quand}.`,
+        );
   }
-  return `Vos réponses ont été envoyées le ${quand}.`;
+  return t(`Vos réponses ont été envoyées le ${quand}.`, `Your responses were sent on ${quand}.`);
 }

@@ -84,7 +84,7 @@ export default async function DetailDueDiligencePortail({
       <Alerte tonalite="info" annonce="aucune" titre={mentionValidation(d.valide_le, langue)}>
         <p>
           {t(
-            `${mentionPublication(d.publie_le)}. Cette note est en lecture seule : elle reflète la version ${d.version} validée par le cabinet.`,
+            `${mentionPublication(d.publie_le, langue)}. Cette note est en lecture seule : elle reflète la version ${d.version} validée par le cabinet.`,
             `${mentionPublication(d.publie_le, langue)}. This note is read-only: it reflects version ${d.version} approved by the firm.`,
           )}
         </p>
@@ -114,7 +114,7 @@ export default async function DetailDueDiligencePortail({
                   <Icone nom="telechargement" taille={18} />
                   <span>
                     {t(
-                      `Télécharger : ${libellePieceDdPortail(p)}`,
+                      `Télécharger : ${libellePieceDdPortail(p, langue)}`,
                       `Download: ${libellePieceDdPortail(p, langue)}`,
                     )}
                   </span>

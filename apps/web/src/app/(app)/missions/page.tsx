@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, flecheFin } from "@missionpilot/shared";
 import { BadgeStatut } from "../../../components/ui/BadgeStatut";
 import { classesBouton } from "../../../components/ui/Bouton";
 import { Champ } from "../../../components/ui/Champ";
@@ -91,7 +91,7 @@ export default async function PageMissions({
       entete: t("Période", "Period"),
       rendu: (m) =>
         m.date_debut || m.date_fin
-          ? `${formaterDate(m.date_debut, "UTC", langue)} → ${formaterDate(m.date_fin, "UTC", langue)}`
+          ? `${formaterDate(m.date_debut, "UTC", langue)} ${flecheFin(langue)} ${formaterDate(m.date_fin, "UTC", langue)}`
           : t("Non planifiée", "Not scheduled"),
     },
     {

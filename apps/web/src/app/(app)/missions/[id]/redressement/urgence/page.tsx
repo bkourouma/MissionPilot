@@ -82,7 +82,7 @@ export default async function PageUrgence({ params }: { params: Promise<{ id: st
             {derniere ? (
               <Carte
                 titre={t(
-                  `Dernière évaluation, le ${formaterDateHeure(derniere.cree_le)}`,
+                  `Dernière évaluation, le ${formaterDateHeure(derniere.cree_le, undefined, langue)}`,
                   `Latest assessment, on ${formaterDateHeure(derniere.cree_le, undefined, langue)}`,
                 )}
               >

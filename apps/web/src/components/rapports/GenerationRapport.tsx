@@ -246,8 +246,8 @@ export function GenerationRapport({
         >
           <p>
             {t(
-              `${libelleModele(cree.rapport.modele)} au format ${libelleFormatRapport(cree.rapport.format)}, au statut « Brouillon » : relisez-le avant toute diffusion. Il figure aussi dans la liste ci-dessous.`,
-              `${libelleModele(cree.rapport.modele, "en")} in ${libelleFormatRapport(cree.rapport.format, "en")} format, with the “Draft” status: review it before any distribution. It also appears in the list below.`,
+              `${libelleModele(cree.rapport.modele, langue)} au format ${libelleFormatRapport(cree.rapport.format, langue)}, au statut « Brouillon » : relisez-le avant toute diffusion. Il figure aussi dans la liste ci-dessous.`,
+              `${libelleModele(cree.rapport.modele, langue)} in ${libelleFormatRapport(cree.rapport.format, langue)} format, with the “Draft” status: review it before any distribution. It also appears in the list below.`,
             )}
           </p>
           <FichierJoint

@@ -116,7 +116,7 @@ export default async function PageDetailOffreTechnique({
               {x.motif ? ` : ${x.motif}` : ""}
               {x.validation
                 ? t(
-                    ` — validée le ${formaterDate(x.validation.valide_le)}`,
+                    ` — validée le ${formaterDate(x.validation.valide_le, "UTC", langue)}`,
                     ` — approved on ${formaterDate(x.validation.valide_le, "UTC", langue)}`,
                   )
                 : ""}

@@ -77,12 +77,12 @@ export function CarteChaine({ missionId, dossierId, etapes }: CarteChaineProps) 
               <span className="mp-chaine__nom">{e.libelle}</span>
               {e.acteurs.length > 0 ? (
                 <span className="mp-texte-doux mp-texte-petit">
-                  {`${t("Acteurs", "Actors")} : ${e.acteurs.join(", ")}`}
+                  {`${t("Acteurs", "Actors")}${t(" :", ":")} ${e.acteurs.join(", ")}`}
                 </span>
               ) : null}
               <span className="mp-chaine__parts">
-                <span>{`${t("Coût", "Cost")} : ${e.partCoutAffichee}`}</span>
-                <span>{`${t("Marge", "Margin")} : ${e.partMargeAffichee}`}</span>
+                <span>{`${t("Coût", "Cost")}${t(" :", ":")} ${e.partCoutAffichee}`}</span>
+                <span>{`${t("Marge", "Margin")}${t(" :", ":")} ${e.partMargeAffichee}`}</span>
               </span>
               <span className="mp-dd-meta">
                 <BadgeStatut tonalite={e.risques.length > 0 ? "attention" : "neutre"} sansIcone>
@@ -131,7 +131,7 @@ export function CarteChaine({ missionId, dossierId, etapes }: CarteChaineProps) 
           </p>
         ) : (
           <>
-            <h3 className="mp-carte__titre">{`${t("Risques", "Risks")} : ${choisie.libelle}`}</h3>
+            <h3 className="mp-carte__titre">{`${t("Risques", "Risks")}${t(" :", ":")} ${choisie.libelle}`}</h3>
             {choisie.risques.length === 0 ? (
               <p className="mp-texte-doux">
                 {t(

@@ -196,18 +196,18 @@ function LigneEcheance({
           {[
             libelleTypeEcheance(x.type, langue),
             t(
-              `prévue le ${formaterDate(x.date_prevue)}`,
+              `prévue le ${formaterDate(x.date_prevue, "UTC", langue)}`,
               `planned on ${formaterDate(x.date_prevue, "UTC", langue)}`,
             ),
             x.pourcentage !== null
               ? t(
-                  `${formaterNombre(x.pourcentage, 4)} % du budget`,
+                  `${formaterNombre(x.pourcentage, 4, langue)} % du budget`,
                   `${formaterNombre(x.pourcentage, 4, langue)}% of the budget`,
                 )
               : null,
             x.periode_debut && x.periode_fin
               ? t(
-                  `temps du ${formaterDate(x.periode_debut)} au ${formaterDate(x.periode_fin)}`,
+                  `temps du ${formaterDate(x.periode_debut, "UTC", langue)} au ${formaterDate(x.periode_fin, "UTC", langue)}`,
                   `time from ${formaterDate(x.periode_debut, "UTC", langue)} to ${formaterDate(x.periode_fin, "UTC", langue)}`,
                 )
               : null,

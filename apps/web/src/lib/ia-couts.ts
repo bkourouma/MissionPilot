@@ -69,10 +69,10 @@ export const moisDe = (d: Date) =>
 export function libelleServiesCache(n: number | null | undefined, langue: Langue = "fr"): string {
   const v = typeof n === "number" && Number.isInteger(n) && n > 0 ? n : 0;
   const nombre = new Intl.NumberFormat(LOCALES_INTL[langue]).format(v).replace(/\p{Zs}/gu, NBSP);
-  if (langue === "en") {
-    return `${nombre}${NBSP}${v === 1 ? "generation" : "generations"} served from the cache, at no cost`;
-  }
-  return `${nombre}${NBSP}${v > 1 ? "générations reprises" : "génération reprise"} du cache, sans coût`;
+  return creerTraduire(langue)(
+    `${nombre}${NBSP}${v > 1 ? "générations reprises" : "génération reprise"} du cache, sans coût`,
+    `${nombre}${NBSP}${v === 1 ? "generation" : "generations"} served from the cache, at no cost`,
+  );
 }
 
 /** Mois lu dans l'URL, sinon le mois en cours (UTC, comme l'API). */

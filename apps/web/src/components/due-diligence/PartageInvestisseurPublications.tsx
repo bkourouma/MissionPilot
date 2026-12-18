@@ -59,7 +59,7 @@ export function PartageInvestisseurPublications({
               </span>
               <p className="mp-texte-doux mp-texte-petit">
                 {t(
-                  `Version ${pub.version} · validée le ${formaterDate(pub.valide_le)} · publiée le ${formaterDate(pub.publie_le)}`,
+                  `Version ${pub.version} · validée le ${formaterDate(pub.valide_le, "UTC", langue)} · publiée le ${formaterDate(pub.publie_le, "UTC", langue)}`,
                   `Version ${pub.version} · approved on ${formaterDate(pub.valide_le, "UTC", langue)} · published on ${formaterDate(pub.publie_le, "UTC", langue)}`,
                 )}
               </p>
@@ -81,7 +81,7 @@ export function PartageInvestisseurPublications({
                 {pub.pieces.length === 0
                   ? t("Aucun rapport joint.", "No report attached.")
                   : t(
-                      `Rapports joints : ${pub.pieces.map((r) => libelleRapport(r)).join(", ")}.`,
+                      `Rapports joints : ${pub.pieces.map((r) => libelleRapport(r, langue)).join(", ")}.`,
                       `Attached reports: ${pub.pieces.map((r) => libelleRapport(r, langue)).join(", ")}.`,
                     )}
               </p>

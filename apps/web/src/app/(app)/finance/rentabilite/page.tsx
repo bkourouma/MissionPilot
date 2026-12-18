@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { creerTraduire, type Langue } from "@missionpilot/shared";
+import { creerTraduire, type Langue, traduireValeurs } from "@missionpilot/shared";
 import { Alerte } from "../../../../components/ui/Alerte";
 import { BadgeStatut } from "../../../../components/ui/BadgeStatut";
 import { classesBouton } from "../../../../components/ui/Bouton";
@@ -125,13 +125,13 @@ function Resultats({ r, langue }: { r: ReponseRentabilite; langue: Langue }) {
   const m = (v: number) => formaterMontantMineur(v, r.devise, langue);
   const statutTotal = statutMarge(r.total.taux_marge, r.total.marge, langue);
   const niveau = libelleNiveauRentabilite(r.niveau, langue);
-  const raison = (langue === "en" ? RAISON_EXCLUSION_EN : RAISON_EXCLUSION).TAUX_CHANGE_ABSENT;
+  const raison = traduireValeurs(langue, RAISON_EXCLUSION, RAISON_EXCLUSION_EN).TAUX_CHANGE_ABSENT;
   return (
     <>
       <Carte
         actions={<Calcule />}
         titre={t(
-          `Total du ${formaterDate(r.du)} au ${formaterDate(r.au)}`,
+          `Total du ${formaterDate(r.du, "UTC", langue)} au ${formaterDate(r.au, "UTC", langue)}`,
           `Total from ${formaterDate(r.du, "UTC", langue)} to ${formaterDate(r.au, "UTC", langue)}`,
         )}
       >

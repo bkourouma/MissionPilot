@@ -346,7 +346,7 @@ export function ActionsAffectation({
           <Bouton
             variante="discret"
             icone="crayon"
-            aria-label={`${t("Modifier l'affectation", "Edit the assignment")} : ${nom}`}
+            aria-label={`${t("Modifier l'affectation", "Edit the assignment")}${t(" :", ":")} ${nom}`}
             onClick={() => setMode("modifier")}
           >
             {t("Modifier", "Edit")}
@@ -355,7 +355,7 @@ export function ActionsAffectation({
             <Bouton
               variante="discret"
               icone="personnes"
-              aria-label={`${t("Pourvoir", "Fill")} : ${nom}`}
+              aria-label={`${t("Pourvoir", "Fill")}${t(" :", ":")} ${nom}`}
               onClick={() => setMode("pourvoir")}
             >
               {t("Pourvoir", "Fill")}
@@ -365,9 +365,9 @@ export function ActionsAffectation({
             libelle={t("Supprimer", "Delete")}
             variante="discret"
             icone="corbeille"
-            ariaLabel={`${t("Supprimer l'affectation", "Delete the assignment")} : ${nom}`}
+            ariaLabel={`${t("Supprimer l'affectation", "Delete the assignment")}${t(" :", ":")} ${nom}`}
             question={t(
-              `Supprimer l'affectation (${nom}, ${formaterDate(a.date_debut)} → ${formaterDate(a.date_fin)}) ?`,
+              `Supprimer l'affectation (${nom}, ${formaterDate(a.date_debut, "UTC", langue)} → ${formaterDate(a.date_fin, "UTC", langue)}) ?`,
               `Delete the assignment (${nom}, ${formaterDate(a.date_debut, "UTC", langue)} → ${formaterDate(a.date_fin, "UTC", langue)})?`,
             )}
             libelleConfirmation={t("Oui, supprimer", "Yes, delete")}
@@ -537,7 +537,7 @@ function ResultatReplanif({ r }: { r: ResultatReplanification }) {
               <strong>{x.libelle ?? t("Tâche", "Task")}</strong>
               <span className="mp-texte-doux">
                 {t(
-                  `${formaterDate(x.avant.debut)} → ${formaterDate(x.avant.fin)} devient ${formaterDate(x.apres.debut)} → ${formaterDate(x.apres.fin)}`,
+                  `${formaterDate(x.avant.debut, "UTC", langue)} → ${formaterDate(x.avant.fin, "UTC", langue)} devient ${formaterDate(x.apres.debut, "UTC", langue)} → ${formaterDate(x.apres.fin, "UTC", langue)}`,
                   `${formaterDate(x.avant.debut, "UTC", langue)} → ${formaterDate(x.avant.fin, "UTC", langue)} becomes ${formaterDate(x.apres.debut, "UTC", langue)} → ${formaterDate(x.apres.fin, "UTC", langue)}`,
                 )}
               </span>

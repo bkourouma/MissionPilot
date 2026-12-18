@@ -19,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function PageGrades() {
-  const tr = await obtenirT();
+  const t = await obtenirT();
   const { utilisateur } = await exigerPermission("catalogue.lire");
   const droits = droitsReferentiel(utilisateur.roles);
   const grades = await chargerServeur<{ elements: Grade[] }>("/api/grades");
@@ -36,8 +36,8 @@ export default async function PageGrades() {
   return (
     <div className="mp-page">
       <EnteteDePage
-        titre={tr("Grades", "Grades")}
-        soustitre={tr(
+        titre={t("Grades", "Grades")}
+        soustitre={t(
           "Niveaux de séniorité utilisés pour les équipes types, les jours par grade et les taux de vente.",
           "Seniority levels used for typical teams, days per grade and selling rates.",
         )}
@@ -45,7 +45,7 @@ export default async function PageGrades() {
 
       {taux && !taux.ok ? (
         <EtatErreur
-          titre={tr(
+          titre={t(
             "Les taux de vente n'ont pas pu être chargés.",
             "The selling rates could not be loaded.",
           )}
@@ -56,7 +56,7 @@ export default async function PageGrades() {
 
       {!grades.ok ? (
         <EtatErreur
-          titre={tr(
+          titre={t(
             "La liste des grades n'a pas pu être chargée.",
             "The list of grades could not be loaded.",
           )}
@@ -64,14 +64,14 @@ export default async function PageGrades() {
           hrefReessayer="/catalogue/grades"
         />
       ) : grades.donnees.elements.length === 0 ? (
-        <EtatVide titre={tr("Aucun grade défini.", "No grade defined.")} icone="personnes">
+        <EtatVide titre={t("Aucun grade défini.", "No grade defined.")} icone="personnes">
           <p>
             {droits.gererGrades
-              ? tr(
+              ? t(
                   "Créez vos grades ci-dessous, ou installez le catalogue de conseil depuis l'onglet Types de mission.",
                   "Create your grades below, or install the consulting catalog from the Engagement types tab.",
                 )
-              : tr(
+              : t(
                   "Un associé doit d'abord définir les grades du cabinet.",
                   "A partner must first define the firm's grades.",
                 )}
@@ -80,13 +80,15 @@ export default async function PageGrades() {
       ) : (
         <ul className="mp-liste-cartes">
           {grades.donnees.elements.map((g) => {
-            const t = tauxParGrade?.get(g.id);
+            const taux = tauxParGrade?.get(g.id);
             return (
               <li key={g.id}>
                 <CarteGrade
                   grade={g}
                   taux={
-                    t ? { taux_vente_standard: t.taux_vente_standard, devise: t.devise } : undefined
+                    taux
+                      ? { taux_vente_standard: taux.taux_vente_standard, devise: taux.devise }
+                      : undefined
                   }
                   peutGerer={droits.gererGrades}
                   peutGererTaux={droits.gererTaux}
@@ -98,7 +100,7 @@ export default async function PageGrades() {
       )}
 
       {droits.gererGrades ? (
-        <Carte titre={tr("Nouveau grade", "New grade")}>
+        <Carte titre={t("Nouveau grade", "New grade")}>
           <CreationGrade />
         </Carte>
       ) : null}

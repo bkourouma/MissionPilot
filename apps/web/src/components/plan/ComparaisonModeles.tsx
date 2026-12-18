@@ -16,6 +16,7 @@ import {
   type ComparaisonModeles as Comparaison,
 } from "../../lib/plan-modele";
 import { classesBouton } from "../ui/Bouton";
+import { creerTraduire, flecheFin } from "@missionpilot/shared";
 
 export interface FormulaireComparaisonProps {
   /** Page du modèle (sans paramètres), cible du formulaire GET. */
@@ -176,7 +177,7 @@ export async function ResultatComparaison({
               {hypotheses.map((h) => (
                 <li key={h.chemin}>
                   {h.de !== null && h.a !== null
-                    ? `${h.libelle}${langue === "en" ? ":" : " :"} ${h.de} → ${h.a}`
+                    ? `${h.libelle}${langue !== "fr" ? ":" : " :"} ${h.de} ${flecheFin(langue)} ${h.a}`
                     : h.libelle}
                 </li>
               ))}
@@ -211,7 +212,7 @@ export async function ResultatComparaison({
             <TableauEcarts
               key={tab.scenario}
               id={`comparaison-synthese-${tab.scenario}`}
-              titre={`${tab.titre}${langue === "en" ? ": summary" : " : synthèse"}`}
+              titre={`${tab.titre}${creerTraduire(langue)(" : synthèse", ": summary")}`}
               premiereColonne={t("Indicateur", "Indicator")}
               v1={v1}
               v2={v2}

@@ -199,7 +199,7 @@ function ApercuQuestion({
         <NoteCondition
           id={idCondition}
           texte={t(
-            `Affichée seulement si ${decrireCondition(q.condition, questions)}.`,
+            `Affichée seulement si ${decrireCondition(q.condition, questions, langue)}.`,
             `Displayed only if ${decrireCondition(q.condition, questions, langue)}.`,
           )}
         />
@@ -269,7 +269,7 @@ export function ApercuQuestionnaire({
           {s.condition ? (
             <NoteCondition
               texte={t(
-                `Section affichée seulement si ${decrireCondition(s.condition, questions)}.`,
+                `Section affichée seulement si ${decrireCondition(s.condition, questions, langue)}.`,
                 `Section displayed only if ${decrireCondition(s.condition, questions, langue)}.`,
               )}
             />

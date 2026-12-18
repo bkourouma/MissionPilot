@@ -56,7 +56,7 @@
   background: var(--mp-surface);
   border: 1px solid var(--mp-bordure);
   border-radius: var(--mp-rayon);
-  margin-left: calc(var(--mp-profondeur, 0) * var(--mp-esp-4));
+  margin-inline-start: calc(var(--mp-profondeur, 0) * var(--mp-esp-4));
 }
 
 .mp-groupe-noeud--dossier {
@@ -86,7 +86,7 @@
 
 .mp-groupe-regles {
   margin: 0;
-  padding-left: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-4);
   font-size: var(--mp-taille-s);
 }
 

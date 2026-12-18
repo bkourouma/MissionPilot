@@ -1,8 +1,14 @@
-import { LOCALES_INTL, type Langue } from "@missionpilot/shared";
+import { LOCALES_INTL, type Langue, creerTraduire } from "@missionpilot/shared";
 
 /**
- * Formatage d'affichage, en fr-FR par défaut (en-GB si `langue` vaut "en"). Ces fonctions mettent en forme des valeurs déjà calculées
+ * Formatage d'affichage, en fr-FR par défaut ; selon `langue` : en-GB (en), es-ES (es), ar-u-nu-latn
+ * (ar, chiffres latins), voir `LOCALES_INTL`. Ces fonctions mettent en forme des valeurs déjà calculées
  * (par l'API et ses moteurs) : elles ne calculent aucun chiffre métier.
+ *
+ * Nombres et dates suivent la convention de la langue de l'utilisateur ; les petits mots (« j » / « d »,
+ * « à » / « at ») sont ceux du français ou, pour toute autre langue (es, ar), de l'anglais.
+ * Particularité d'es-ES : le séparateur de milliers n'est pas posé sur 4 chiffres (« 1234,5 » mais
+ * « 12.345,5 », point comme séparateur de milliers) ; en, fr et ar groupent dès 4 chiffres.
  *
  * Les séparateurs sont insécables : espace fine insécable (U+202F) entre les milliers,
  * espace insécable (U+00A0) avant l'unité, pour qu'un montant ne soit jamais coupé en fin de ligne.
@@ -71,7 +77,7 @@ export function formaterMontantMineur(
 /** Durées en jours de travail : 2.5 → « 2,5 j », 1 → « 1 j ». */
 export function formaterJours(valeur: number | null | undefined, langue: Langue = "fr"): string {
   if (!nombreValide(valeur)) return VALEUR_ABSENTE;
-  return `${formaterNombre(valeur, 2, langue)}${NBSP}${langue === "en" ? "d" : "j"}`;
+  return `${formaterNombre(valeur, 2, langue)}${NBSP}${creerTraduire(langue)("j", "d")}`;
 }
 
 /** Ratio 0..1 → « 12,5 % ». */
@@ -133,5 +139,5 @@ export function formaterDateHeure(
     minute: "2-digit",
     timeZone: fuseau,
   }).format(date);
-  return `${jour} ${langue === "en" ? "at" : "à"} ${heure}`;
+  return `${jour} ${creerTraduire(langue)("à", "at")} ${heure}`;
 }

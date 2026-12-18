@@ -159,7 +159,7 @@ export function FormulaireEvenement({
             options={(accord?.restantes ?? []).map((r) => ({
               valeur: String(r.rang),
               libelle: t(
-                `Échéance ${r.rang} du ${formaterDate(r.date)} : ${formaterMontantMineur(r.montant_restant, devise)} restant`,
+                `Échéance ${r.rang} du ${formaterDate(r.date, "UTC", langue)} : ${formaterMontantMineur(r.montant_restant, devise, langue)} restant`,
                 `Installment ${r.rang} of ${formaterDate(r.date, "UTC", langue)}: ${formaterMontantMineur(r.montant_restant, devise, langue)} remaining`,
               ),
             }))}

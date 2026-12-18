@@ -121,6 +121,30 @@
 
   --mp-duree: 150ms;
   --mp-sortie: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Sens d'écriture (RTL, ADR-015) : valeurs pour les rares cas où une propriété logique n'existe
+     pas (translation, ombre interne, dégradé). Inversées sous `[dir="rtl"]` ci-dessous. */
+  --mp-sens: 1;
+  --mp-vers-fin: to right;
+}
+
+:root[dir="rtl"] {
+  --mp-sens: -1;
+  --mp-vers-fin: to left;
+}
+
+/* Arabe : police arabe en tête (Noto Sans Arabic Variable, @fontsource-variable : fichiers découpés
+   par `unicode-range`, donc le navigateur ne télécharge le sous-ensemble arabe que si la page en
+   contient ; secours système), interlignage plus généreux. Les chiffres restent latins (locale
+   ar-u-nu-latn). */
+html[lang="ar"] {
+  --mp-police:
+    "Noto Sans Arabic Variable", "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", system-ui,
+    -apple-system, Arial, sans-serif;
+  --mp-police-titre: var(--mp-police);
+  --mp-police-chiffres: var(--mp-police);
+  --mp-interligne: 1.7;
+  --mp-interligne-titre: 1.4;
 }
 
 :root[data-theme="dark"] {

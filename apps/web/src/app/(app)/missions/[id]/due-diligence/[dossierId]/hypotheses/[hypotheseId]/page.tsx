@@ -115,7 +115,7 @@ export default async function PageHypotheseDd({
           </BadgeStatut>
         </div>
         {h.critere ? (
-          <p className="mp-dd-texte">{`${t("Critère de décision", "Decision criterion")} : ${h.critere}`}</p>
+          <p className="mp-dd-texte">{`${t("Critère de décision", "Decision criterion")}${t(" :", ":")} ${h.critere}`}</p>
         ) : null}
         {h.description ? <p className="mp-dd-texte mp-texte-doux">{h.description}</p> : null}
         <p className="mp-texte-petit">{libelleRaisonVerdict(h.indication.raison, langue)}</p>
@@ -140,8 +140,8 @@ export default async function PageHypotheseDd({
             "Count of linked statements by reading",
           )}
         >
-          <li>{`${t("Soutiens", "Support")} : ${lecturesTexte(h.indication.soutien)}`}</li>
-          <li>{`${t("Contre", "Against")} : ${lecturesTexte(h.indication.contre)}`}</li>
+          <li>{`${t("Soutiens", "Support")}${t(" :", ":")} ${lecturesTexte(h.indication.soutien)}`}</li>
+          <li>{`${t("Contre", "Against")}${t(" :", ":")} ${lecturesTexte(h.indication.contre)}`}</li>
         </ul>
       </section>
 
@@ -203,7 +203,7 @@ export default async function PageHypotheseDd({
                           : "attention"
                     }
                   >
-                    {`${t("Verdict proposé", "Proposed verdict")} : ${L.VERDICT[v.verdict].toLowerCase()}`}
+                    {`${t("Verdict proposé", "Proposed verdict")}${t(" :", ":")} ${L.VERDICT[v.verdict].toLowerCase()}`}
                   </BadgeStatut>
                   <BadgeStatut tonalite="neutre" sansIcone>
                     {`${indic} : ${L.VERDICT[v.indication_moteur].toLowerCase()}`}
@@ -231,7 +231,7 @@ export default async function PageHypotheseDd({
                   </BadgeStatut>
                 )}
                 {v.decision?.motif ? (
-                  <p className="mp-dd-texte">{`${t("Motif", "Reason")} : ${v.decision.motif}`}</p>
+                  <p className="mp-dd-texte">{`${t("Motif", "Reason")}${t(" :", ":")} ${v.decision.motif}`}</p>
                 ) : null}
                 {!v.decision &&
                 droits.valider &&

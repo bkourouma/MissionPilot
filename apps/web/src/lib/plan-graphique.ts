@@ -10,6 +10,7 @@
 import type { Langue } from "@missionpilot/shared";
 import type { NomScenario, ResultatScenarios } from "./plan-modele";
 import { exercicesTresorerieNegative, libelleScenario, SCENARIOS } from "./plan-modele";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface PointTresorerie {
   exercice: number;
@@ -138,30 +139,48 @@ export const TRAITS_EN: Record<NomScenario, string> = {
 };
 
 export const libelleTrait = (s: NomScenario, langue: Langue = "fr") =>
-  (langue === "en" ? TRAITS_EN : TRAITS)[s];
+  creerTraduire(langue)(TRAITS[s], TRAITS_EN[s]);
 
 export function descriptionGraphique(
   r: Pick<ResultatScenarios, NomScenario>,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    const negatifsEn = SCENARIOS.map((s) => ({ s, annees: exercicesTresorerieNegative(r[s]) }))
-      .filter((x) => x.annees.length > 0)
-      .map((x) => `${libelleScenario(x.s, langue).toLowerCase()} in ${x.annees.join(", ")}`);
-    const traitsEn = SCENARIOS.map(
-      (s) => `${libelleScenario(s, langue).toLowerCase()} as ${TRAITS_EN[s]}`,
-    );
-    const tresorerieEn = negatifsEn.length
-      ? `Negative cash: ${negatifsEn.join("; ")}.`
-      : "Cash stays positive or zero in all three scenarios.";
-    return `Scenarios: ${traitsEn.join("; ")}. ${tresorerieEn} Exact values are in the table that follows.`;
-  }
+  const t = creerTraduire(langue);
+  // Espace avant le point-virgule en français seulement (typographie).
+  const sep = langue === "fr" ? " ; " : "; ";
+  // Phrases écrites en entier par scénario (noms « base », « optimiste », « pessimiste » de
+  // SCENARIO_LIBELLES, en minuscules) : un gabarit « {0} en {1} » serait trop générique pour le
+  // catalogue es / ar. plan-graphique.test.ts vérifie l'accord avec SCENARIO_LIBELLES et TRAITS.
+  const phraseNegative = (s: NomScenario, annees: string): string => {
+    switch (s) {
+      case "base":
+        return t(`base en ${annees}`, `base in ${annees}`);
+      case "optimiste":
+        return t(`optimiste en ${annees}`, `optimistic in ${annees}`);
+      case "pessimiste":
+        return t(`pessimiste en ${annees}`, `pessimistic in ${annees}`);
+    }
+  };
+  const phrasesTraits: Record<NomScenario, string> = {
+    base: t("base en trait plein et points ronds", "base as solid line and round points"),
+    optimiste: t("optimiste en tirets et points carrés", "optimistic as dashes and square points"),
+    pessimiste: t(
+      "pessimiste en pointillés et points triangulaires",
+      "pessimistic as dotted line and triangular points",
+    ),
+  };
   const negatifs = SCENARIOS.map((s) => ({ s, annees: exercicesTresorerieNegative(r[s]) }))
     .filter((x) => x.annees.length > 0)
-    .map((x) => `${libelleScenario(x.s).toLowerCase()} en ${x.annees.join(", ")}`);
-  const traits = SCENARIOS.map((s) => `${libelleScenario(s).toLowerCase()} en ${TRAITS[s]}`);
+    .map((x) => phraseNegative(x.s, x.annees.join(", ")));
+  const traits = SCENARIOS.map((s) => phrasesTraits[s]);
   const tresorerie = negatifs.length
-    ? `Trésorerie négative : ${negatifs.join(" ; ")}.`
-    : "La trésorerie reste positive ou nulle dans les trois scénarios.";
-  return `Scénarios : ${traits.join(" ; ")}. ${tresorerie} Les valeurs exactes figurent dans le tableau qui suit.`;
+    ? t(`Trésorerie négative : ${negatifs.join(sep)}.`, `Negative cash: ${negatifs.join(sep)}.`)
+    : t(
+        "La trésorerie reste positive ou nulle dans les trois scénarios.",
+        "Cash stays positive or zero in all three scenarios.",
+      );
+  return t(
+    `Scénarios : ${traits.join(sep)}. ${tresorerie} Les valeurs exactes figurent dans le tableau qui suit.`,
+    `Scenarios: ${traits.join(sep)}. ${tresorerie} Exact values are in the table that follows.`,
+  );
 }

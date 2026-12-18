@@ -9,6 +9,7 @@ import {
   type ItemBanqueDonnees,
   type PublicItemNotation,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { estExpertPublieur, type TonaliteNotation } from "./notation";
 import { lireNombre, type Resultat } from "./saisie";
@@ -93,7 +94,7 @@ const PUBLIC_ITEM_LIBELLES_EN: Record<PublicItemNotation, string> = {
 
 /** Libellé d'un public visé par une formulation, dans la langue demandée. */
 export const libellePublicItem = (p: PublicItemNotation, langue: Langue = "fr") =>
-  langue === "en" ? PUBLIC_ITEM_LIBELLES_EN[p] : PUBLIC_ITEM_LIBELLES[p];
+  creerTraduire(langue)(PUBLIC_ITEM_LIBELLES[p], PUBLIC_ITEM_LIBELLES_EN[p]);
 
 export const STATUTS_ITEM_EN: Record<
   ItemBanqueDetail["statut"],
@@ -104,11 +105,11 @@ export const STATUTS_ITEM_EN: Record<
 };
 
 export const detailStatutItem = (statut: ItemBanqueDetail["statut"], langue: Langue = "fr") =>
-  (langue === "en" ? STATUTS_ITEM_EN : STATUTS_ITEM)[statut];
+  traduireValeurs(langue, STATUTS_ITEM, STATUTS_ITEM_EN)[statut];
 
 /** Compteur affiché sous un champ à longueur limitée (« 120 / 500 caractères »). */
 export const compteurCaracteres = (saisie: string, max: number, langue: Langue = "fr") =>
-  `${saisie.trim().length} / ${max} ${langue === "en" ? "characters" : "caractères"}`;
+  `${saisie.trim().length} / ${max} ${creerTraduire(langue)("caractères", "characters")}`;
 
 /** Texte d'aide d'une question : ancrages par niveau croissant, comme le moteur les réunit. */
 export function aideDepuisAncrages(
@@ -210,7 +211,7 @@ export function validerSaisieItem(
     ["pratique", pratique],
   ] as const) {
     if (!FORMAT_IDENTIFIANT.test(v))
-      e[cle] = langue === "en" ? MESSAGE_IDENTIFIANT_EN : MESSAGE_IDENTIFIANT;
+      e[cle] = creerTraduire(langue)(MESSAGE_IDENTIFIANT, MESSAGE_IDENTIFIANT_EN);
   }
   const intitule = s.intitule.trim();
   if (intitule === "") {

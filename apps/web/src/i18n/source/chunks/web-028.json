@@ -1,0 +1,2117 @@
+{
+  "morceau": 28,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Nombre attendu.",
+      "en": "Number expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-facteurs.ts", "apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Une liste compte {0} valeurs au plus.",
+      "en": "A list holds at most {0} values.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes-facteurs.ts"]
+    },
+    {
+      "fr": "Une valeur par ligne, « code : libellé », code en minuscules.",
+      "en": "One value per line, \"code: label\", code in lowercase.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-facteurs.ts", "apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Décrire le comportement observable de ce niveau.",
+      "en": "Describe the observable behavior at this level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-rubriques.ts"]
+    },
+    {
+      "fr": "Un exemple se compose d'un contexte ET d'un texte.",
+      "en": "An example consists of a context AND a text.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes-rubriques.ts"]
+    },
+    {
+      "fr": " ou ",
+      "en": " or ",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Au moins une condition.",
+      "en": "At least one condition.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Brique refusée : vérifier les champs.",
+      "en": "Building block rejected: check the fields.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Ce facteur est figé : son code, son type et son porteur ne changent pas, et les facteurs du standard sont en lecture seule.",
+      "en": "This factor is locked: its code, type and owner cannot change, and standard factors are read-only.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Cette version est publiée : créez une nouvelle version pour la modifier.",
+      "en": "This version is published: create a new version to edit it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Choisir l'étape.",
+      "en": "Choose the step.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Choisir oui ou non.",
+      "en": "Choose yes or no.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Classe {0} : {1} au plus.",
+      "en": "Class {0}: {1} at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Code : minuscules, chiffres, « _ », « . » ou « - ».",
+      "en": "Code: lowercase letters, digits, \"_\", \".\" or \"-\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Code invalide.",
+      "en": "Invalid code.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Compléter chaque condition : facteur, comparaison et valeur.",
+      "en": "Complete each condition: factor, comparison and value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Compléter chaque effet (cible et valeur).",
+      "en": "Complete each effect (target and value).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Contexte invalide.",
+      "en": "Invalid context.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Dictionnaire",
+      "en": "Dictionary",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Décrire l'objet de la brique.",
+      "en": "Describe the purpose of the building block.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Facteur refusé : vérifier les valeurs et les bornes.",
+      "en": "Factor rejected: check the values and bounds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Jours, par quart de jour (ex. 0,25 ou 1,5).",
+      "en": "Days, in quarter-day steps (e.g. 0.25 or 1.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "La mission a déjà une méthode : changez son contexte ou migrez-la.",
+      "en": "The engagement already has a method: change its context or migrate it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Le cabinet a déjà une variante de cette méthode.",
+      "en": "The firm already has a variant of this method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Le standard CabinetPilot ne se modifie pas : créez la variante du cabinet.",
+      "en": "The CabinetPilot standard cannot be edited: create the firm's variant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Priorité entière de 0 à 1 000.",
+      "en": "Whole-number priority from 0 to 1,000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Règle refusée : vérifier les valeurs.",
+      "en": "Rule rejected: check the values.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Un facteur s'enrichit sans rien retirer : gardez toutes les valeurs existantes et n'élargissez que les bornes.",
+      "en": "A factor can only be extended, never reduced: keep all existing values and only widen the bounds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Valeur hors des bornes du facteur.",
+      "en": "Value outside the factor's bounds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Valeur inconnue.",
+      "en": "Unknown value.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "ajoutés",
+      "en": "added",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "au",
+      "en": "as of",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "la brique « {0} » est active",
+      "en": "the building block \"{0}\" is active",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "modifiés",
+      "en": "modified",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "non",
+      "en": "not",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "retirés",
+      "en": "removed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/methodes.ts"]
+    },
+    {
+      "fr": "Démarrer la mission",
+      "en": "Start the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-droits.ts"]
+    },
+    {
+      "fr": "Passer au stade de la proposition",
+      "en": "Move to the proposal stage",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-droits.ts"]
+    },
+    {
+      "fr": "Passer « à clôturer »",
+      "en": "Mark as “to close”",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-droits.ts"]
+    },
+    {
+      "fr": "Rouvrir (retour en cours)",
+      "en": "Reopen (back to in progress)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-droits.ts"]
+    },
+    {
+      "fr": "Choisissez dans la liste.",
+      "en": "Choose from the list.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/missions-saisie.ts",
+        "apps/web/src/lib/missions.ts",
+        "apps/web/src/lib/services-candidats-rapprochement.ts"
+      ]
+    },
+    {
+      "fr": "Choisissez le client.",
+      "en": "Choose the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-saisie.ts", "apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Choisissez un type dans la liste.",
+      "en": "Choose a type from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-saisie.ts", "apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "La date de fin précède la date de début.",
+      "en": "The end date is before the start date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-saisie.ts", "apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Saisissez l'intitulé de la mission.",
+      "en": "Enter the engagement title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-saisie.ts"]
+    },
+    {
+      "fr": "Sans type de mission, choisissez le mode de facturation.",
+      "en": "Without an engagement type, choose the billing mode.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-saisie.ts"]
+    },
+    {
+      "fr": "50 lignes au plus.",
+      "en": "50 lines at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Indiquez la date de signature.",
+      "en": "Enter the signing date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Indiquez le taux de change de la devise {0}.",
+      "en": "Enter the exchange rate for currency {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Montant positif dans la devise de la mission.",
+      "en": "Positive amount in the engagement currency.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Nature non autorisée pour votre rôle.",
+      "en": "Type not allowed for your role.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Nombre positif entre 0,000001 et 1 000 000 (ex. 605,25).",
+      "en": "Positive number between 0.000001 and 1,000,000 (e.g. 605.25).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions-signature.ts"]
+    },
+    {
+      "fr": "Chemin relatif uniquement (ex. livrables/rapport-v2.pdf), sans « .. », barre oblique inverse ni adresse web.",
+      "en": "Relative path only (e.g. livrables/rapport-v2.pdf), with no “..”, backslash or web address.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "Minuscules, chiffres et tiret bas, 40 caractères au plus (ex. audit_agences).",
+      "en": "Lowercase letters, digits and underscores, 40 characters at most (e.g. audit_agences).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "Saisissez l'intitulé de la copie.",
+      "en": "Enter the title of the copy.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/missions.ts"]
+    },
+    {
+      "fr": "Aucune combinaison de pratiques déjà répondues ne permet d'atteindre la classe {0}.",
+      "en": "No combination of practices already answered can reach class {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "Aucune combinaison n'a été trouvée vers la classe {0} dans les limites de la recherche : cela ne prouve pas que c'est impossible.",
+      "en": "No combination was found toward class {0} within the search limits: this does not prove it is impossible.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "Il suffit d'améliorer {0} pratique{1} pour passer de {2} à {3} (seuil {4}, {5} point{6} à gagner).",
+      "en": "Improving {0} practice{1} is enough to go from {2} to {3} (threshold {4}, {5} point{6} to gain).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "La classe {0} est déjà atteinte.",
+      "en": "Class {0} is already reached.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "La classe {0} n'est pas atteignable en relevant les seules pratiques répondues : score projeté {1}.",
+      "en": "Class {0} cannot be reached by raising only the practices already answered: projected score {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "La simulation a été interrompue (trop de paliers à relever) avant la classe {0} : score projeté {1}, résultat partiel.",
+      "en": "The simulation was interrupted (too many steps to raise) before class {0}: projected score {1}, partial result.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "Pour passer de {0} à {1} (seuil {2}), relever {3} pratique{4} : score projeté {5} (classe {6}).",
+      "en": "To go from {0} to {1} (threshold {2}), raise {3} practice{4}: projected score {5} (class {6}).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-analyse.ts"]
+    },
+    {
+      "fr": "Ancrages trop longs : {0} caractères au plus une fois réunis (« niveau : comportement »), {1} saisis.",
+      "en": "Anchors too long: {0} characters at most once combined (\"level: behavior\"), {1} entered.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Au moins une formulation est obligatoire (idéalement « Tous publics »).",
+      "en": "At least one wording is required (ideally \"All audiences\").",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Comportement de {0} caractères au plus.",
+      "en": "Behavior of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Durée de réponse : entier de {0} à {1} secondes.",
+      "en": "Answer time: integer from {0} to {1} seconds.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Formulation de {0} caractères au plus.",
+      "en": "Wording of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Intitulé de {0} caractères au plus.",
+      "en": "Title of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "L'intitulé de la pratique évaluée est obligatoire.",
+      "en": "The title of the practice being assessed is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "La validation d'un item revient à un expert métier du cabinet : votre rôle permet de le rédiger, pas de le valider.",
+      "en": "Approving an item is up to a business expert of the firm: your role allows you to write it, not to approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Libellé de {0} caractères au plus.",
+      "en": "Label of {0} characters at most.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/lib/notation-augmentee-banque.ts",
+        "apps/web/src/lib/notation-augmentee-calibration.ts"
+      ]
+    },
+    {
+      "fr": "Libellé du niveau obligatoire.",
+      "en": "Level label is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Nombre de niveaux : entier de {0} à {1}.",
+      "en": "Number of levels: integer from {0} to {1}.",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/lib/notation-augmentee-banque.ts",
+        "apps/web/src/lib/notation-augmentee-calibration.ts"
+      ]
+    },
+    {
+      "fr": "Poids : nombre supérieur à 0 et au plus {0}.",
+      "en": "Weight: number greater than 0 and at most {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Priorité : entier de 1 (cœur de la dimension) à {0}.",
+      "en": "Priority: integer from 1 (core of the dimension) to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Un comportement observable est obligatoire pour chaque niveau.",
+      "en": "An observable behavior is required for each level.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-banque.ts"]
+    },
+    {
+      "fr": "Vous avez rédigé ou modifié ce brouillon : un autre expert métier doit le relire et le valider (séparation des tâches).",
+      "en": "You wrote or edited this draft: another business expert must review and approve it (separation of duties).",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/notation-augmentee-banque.ts",
+        "apps/web/src/lib/notation-grilles.ts"
+      ]
+    },
+    {
+      "fr": "Aligné sur ses pairs",
+      "en": "Aligned with peers",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Au moins un cas à coter est obligatoire.",
+      "en": "At least one case to rate is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Ce code est déjà utilisé par un autre cas.",
+      "en": "This code is already used by another case.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Choisissez un niveau de 1 à {0}.",
+      "en": "Choose a level from 1 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Conclusion de {0} caractères au plus.",
+      "en": "Conclusion of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "En accord",
+      "en": "In agreement",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "La conclusion de la session est obligatoire.",
+      "en": "The session conclusion is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "La tolérance est inférieure au nombre de niveaux.",
+      "en": "The tolerance must be lower than the number of levels.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Le libellé du cas est obligatoire.",
+      "en": "The case label is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Le titre de la session est obligatoire.",
+      "en": "The session title is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Motif de {0} caractères au plus.",
+      "en": "Reason of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Plus généreux que ses pairs ({0} niveau)",
+      "en": "More generous than peers ({0} level)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Plus sévère que ses pairs ({0} niveau)",
+      "en": "Stricter than peers ({0} level)",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Titre de {0} caractères au plus.",
+      "en": "Title of {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Tolérance : entier de 0 à {0}.",
+      "en": "Tolerance: integer from 0 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Un seul évaluateur",
+      "en": "Single rater",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "{0} cas au plus par session.",
+      "en": "{0} cases at most per session.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "À discuter",
+      "en": "To discuss",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-calibration.ts"]
+    },
+    {
+      "fr": "Ancrage du niveau {0}",
+      "en": "Anchor of level {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
+      "fr": "Formulation n° {0}",
+      "en": "Wording no. {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
+      "fr": "Étalonnage",
+      "en": "Calibration",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-erreurs.ts"]
+    },
+    {
+      "fr": "Cible de répondants : {0} au moins (plancher).",
+      "en": "Respondent target: at least {0} (floor).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Cible de répondants : {0} au plus.",
+      "en": "Respondent target: at most {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Quatre décimales au plus.",
+      "en": "Four decimals at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre entier de répondants.",
+      "en": "Enter a whole number of respondents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Saisissez un nombre entre 0,3 et 1 (ex. 0,5).",
+      "en": "Enter a number between 0.3 and 1 (e.g. 0.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Seuil de confiance : 1 au plus.",
+      "en": "Confidence threshold: 1 at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-augmentee-parametres.ts"]
+    },
+    {
+      "fr": "Calcul terminé : version {0} en brouillon, {1}.",
+      "en": "Computation complete: version {0} in draft, {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-choix.ts"]
+    },
+    {
+      "fr": "score global non notable (réponses insuffisantes)",
+      "en": "overall score not rated (insufficient answers)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-choix.ts"]
+    },
+    {
+      "fr": "score global {0} sur 100, {1}",
+      "en": "overall score {0} out of 100, {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-choix.ts"]
+    },
+    {
+      "fr": "Aucune dimension notable à ajuster : complétez les réponses puis relancez un calcul.",
+      "en": "No rated dimension to adjust: complete the answers, then run a new computation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "L'ajustement revient au consultant ou au chef de mission.",
+      "en": "Adjustment is up to the consultant or the engagement manager.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "La dernière version est en revue : un expert métier doit la publier ou la renvoyer en brouillon avant un nouveau calcul.",
+      "en": "The latest version is in review: a business expert must publish it or send it back to draft before a new computation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : aucun nouveau calcul ni ajustement n'est possible. Les versions existantes restent consultables.",
+      "en": "The engagement is closed: no new computation or adjustment is possible. Existing versions remain viewable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : plus aucun ajustement n'est possible.",
+      "en": "The engagement is closed: no further adjustment is possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Le calcul d'une notation revient au consultant ou au chef de mission.",
+      "en": "Computing a rating is up to the consultant or the engagement manager.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Le score global n'est pas notable : complétez les réponses (ou relancez un calcul) avant de soumettre la version en revue.",
+      "en": "The overall score is not rated: complete the answers (or run a new computation) before submitting the version for review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Seule une version en brouillon s'ajuste : elle doit être renvoyée en brouillon, ou un nouveau calcul lancé.",
+      "en": "Only a draft version can be adjusted: it must be sent back to draft, or a new computation run.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Version antérieure : elle ne s'ajuste plus.",
+      "en": "Earlier version: it can no longer be adjusted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Vous ne pouvez pas publier cette version : {0}. Un autre expert métier doit la relire et la publier (séparation des tâches).",
+      "en": "You cannot publish this version: {0}. Another business expert must review and publish it (separation of duties).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "vous avez ajusté une dimension",
+      "en": "you adjusted a dimension",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "vous avez lancé ce calcul",
+      "en": "you ran this computation",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "vous avez soumis cette version en revue",
+      "en": "you submitted this version for review",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-droits.ts"]
+    },
+    {
+      "fr": "Au moins une dimension doit avoir un poids positif.",
+      "en": "At least one dimension must have a positive weight.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Ce code de secteur est déjà utilisé.",
+      "en": "This sector code is already used.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Ce code de secteur existe déjà dans la grille.",
+      "en": "This sector code already exists in the framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Choisissez la grille du cabinet à copier.",
+      "en": "Choose the firm framework to copy.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "La validation d'une version de grille revient à un expert métier du cabinet : votre rôle permet de la préparer, pas de la valider.",
+      "en": "Approving a framework version is up to a business expert of the firm: your role allows you to prepare it, not to approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Le code de la grille est obligatoire.",
+      "en": "The framework code is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Le contenu de la grille est incomplet ou invalide : vérifiez les poids saisis.",
+      "en": "The framework content is incomplete or invalid: check the weights entered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Le libellé ne doit pas dépasser 200 caractères.",
+      "en": "The label must not exceed 200 characters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Le titre de la grille est obligatoire.",
+      "en": "The framework title is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Le titre ne doit pas dépasser 200 caractères.",
+      "en": "The title must not exceed 200 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/notation-grilles.ts",
+        "apps/web/src/lib/qualite-froide-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Poids obligatoire (0 si la dimension ne compte pas).",
+      "en": "Weight required (0 if the dimension does not count).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Sous-total « {0} » : incalculable, corrigez les poids signalés.",
+      "en": "Subtotal \"{0}\": cannot be computed, fix the flagged weights.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Une grille compte 50 secteurs au plus.",
+      "en": "A framework has 50 sectors at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "un membre du cabinet",
+      "en": "a firm member",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "{0} : somme incalculable, corrigez les poids signalés.",
+      "en": "{0}: sum cannot be computed, fix the flagged weights.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "{0} : somme {1} au lieu de 100. Le moteur ramènera ces poids à 100 en proportion ; visez 100 pour une lecture directe.",
+      "en": "{0}: sum {1} instead of 100. The engine will scale these weights to 100 proportionally; aim for 100 for a direct reading.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "{0} : somme {1} sur 100, conforme.",
+      "en": "{0}: sum {1} out of 100, compliant.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-grilles.ts"]
+    },
+    {
+      "fr": "Ce questionnaire n'a encore aucune réponse soumise.",
+      "en": "This questionnaire has no submitted answers yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez le questionnaire dont les réponses seront notées.",
+      "en": "Choose the questionnaire whose answers will be rated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez le traitement des réponses manquantes.",
+      "en": "Choose how missing answers are handled.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Choisissez une dimension notable à ajuster.",
+      "en": "Choose a rated dimension to adjust.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Indiquez l'écart en points (ex. -4,5 ou 3).",
+      "en": "Enter the difference in points (e.g. -4.5 or 3).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "L'écart doit être non nul et compris entre −100 et 100 points.",
+      "en": "The difference must be non-zero and between −100 and 100 points.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Le motif du renvoi est obligatoire : indiquez ce qui doit être revu.",
+      "en": "The reason for sending back is required: state what needs to be reviewed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Le motif est obligatoire : citez la note terrain ou l'entretien qui le justifie.",
+      "en": "The reason is required: cite the field note or interview that supports it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Le motif ne doit pas dépasser {0} caractères.",
+      "en": "The reason must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts", "apps/web/src/lib/qualite-validation.ts"]
+    },
+    {
+      "fr": "Écart illisible : un nombre avec une décimale au plus (ex. -4,5 ou 3).",
+      "en": "Unreadable difference: a number with at most one decimal (e.g. -4.5 or 3).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/notation-saisies.ts"]
+    },
+    {
+      "fr": "Cochez la case pour confirmer l'adhésion de votre cabinet.",
+      "en": "Tick the box to confirm your firm's membership.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/observatoire.ts"]
+    },
+    {
+      "fr": "Le motif ne dépasse pas {0} caractères.",
+      "en": "The reason must not exceed {0} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/observatoire.ts"]
+    },
+    {
+      "fr": "Adresse e-mail invalide. Exemple : facturation@cabinet.ci",
+      "en": "Invalid email address. Example: facturation@cabinet.ci",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Choisissez l'assiette de la retenue.",
+      "en": "Choose the withholding base.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "De 1 à 10 taux entre 0 et 100, séparés par « ; » (ex. 0 ; 18).",
+      "en": "1 to 10 rates between 0 and 100, separated by \";\" (e.g. 0 ; 18).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "IBAN invalide : 2 lettres puis 10 à 32 lettres ou chiffres (ex. CI93 CI00 …).",
+      "en": "Invalid IBAN: 2 letters then 10 to 32 letters or digits (e.g. CI93 CI00 …).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Le préfixe des avoirs doit différer de celui des factures.",
+      "en": "The credit note prefix must differ from the invoice prefix.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Le taux des débours doit figurer parmi les taux autorisés.",
+      "en": "The expenses rate must be among the allowed rates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Le taux par défaut doit figurer parmi les taux autorisés.",
+      "en": "The default rate must be among the allowed rates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Majuscules et chiffres, 10 caractères au plus.",
+      "en": "Capital letters and digits, 10 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Nombre entier de 3 à 8.",
+      "en": "Whole number from 3 to 8.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Saisissez le libellé de la retenue.",
+      "en": "Enter the withholding label.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Taux entre 0 et 100, deux décimales au plus.",
+      "en": "Rate between 0 and 100, two decimal places at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Taux entre 0 et 100, quatre décimales au plus.",
+      "en": "Rate between 0 and 100, four decimal places at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "Une seule ligne attendue.",
+      "en": "A single line is expected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "adresse",
+      "en": "address",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "compte contribuable",
+      "en": "taxpayer account number",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "numéro RCCM",
+      "en": "RCCM number",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/parametres-facturation.ts"]
+    },
+    {
+      "fr": "1000 caractères au plus.",
+      "en": "1000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Choisissez une personne dans la liste.",
+      "en": "Choose a person from the list.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Choisissez une étape.",
+      "en": "Choose a stage.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Date au format JJ/MM/AAAA.",
+      "en": "Date in DD/MM/YYYY format.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Gagnées",
+      "en": "Won",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Indiquez le motif de la perte.",
+      "en": "Enter the reason for the loss.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Montant entier positif, sans décimale (ex. 15 000 000).",
+      "en": "Positive whole amount, no decimals (e.g. 15,000,000).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Montant positif, deux décimales au plus (ex. 25 000,50).",
+      "en": "Positive amount, two decimals at most (e.g. 25,000.50).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Nombre entier entre 0 et 100.",
+      "en": "Whole number between 0 and 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Perdues",
+      "en": "Lost",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Saisissez l'intitulé de l'opportunité.",
+      "en": "Enter the opportunity title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/pipeline.ts"]
+    },
+    {
+      "fr": "Ajoutez au moins deux options.",
+      "en": "Add at least two options.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "Invitez au moins un participant.",
+      "en": "Invite at least one participant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "Seul un atelier en brouillon s'ouvre.",
+      "en": "Only a draft workshop can be opened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-presentation.ts"]
+    },
+    {
+      "fr": "4 000 caractères au plus.",
+      "en": "4,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez au moins une méthode.",
+      "en": "Choose at least one method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "De {0} à {1} options, chacune avec un libellé (200 caractères au plus) et une description facultative (500 au plus).",
+      "en": "{0} to {1} options, each with a label (200 characters at most) and an optional description (500 at most).",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Entier de 0 à 100.",
+      "en": "Whole number from 0 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Entier de 1 au budget de points.",
+      "en": "Whole number from 1 up to the points budget.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Entier de 1 à 100.",
+      "en": "Whole number from 1 to 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Les deux notes, de 1 à 5.",
+      "en": "Both scores, from 1 to 5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Libellé obligatoire, 60 caractères au plus.",
+      "en": "Label required, 60 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Placez au moins une option.",
+      "en": "Place at least one option.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Répartissez au moins un point.",
+      "en": "Allocate at least one point.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Titre obligatoire, 200 caractères au plus.",
+      "en": "Title required, 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Valeur / impact",
+      "en": "Value / impact",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Vous répartissez {0} points ; le budget est de {1}.",
+      "en": "You are allocating {0} points; the budget is {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "{0} points au plus sur une option.",
+      "en": "{0} points at most on one option.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-ateliers-saisie.ts"]
+    },
+    {
+      "fr": "Cet atelier est introuvable ou ne vous est plus accessible.",
+      "en": "This workshop cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Cette personne ne peut pas être invitée à cet atelier.",
+      "en": "This person cannot be invited to this workshop.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Contribution refusée : vérifiez le budget de points, les options et les notes.",
+      "en": "Contribution rejected: check the points budget, the options and the scores.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "L'atelier n'est plus dans l'état attendu : rechargez la page.",
+      "en": "The workshop is no longer in the expected state: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Plafond atteint (100 ateliers par plan, 50 options, 100 participants, 20 versions d'une contribution).",
+      "en": "Limit reached (100 workshops per plan, 50 options, 100 participants, 20 versions of a contribution).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Pour ouvrir l'atelier : au moins deux options et un participant.",
+      "en": "To open the workshop: at least two options and one participant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Une option n'existe plus dans cet atelier : rechargez la page.",
+      "en": "An option no longer exists in this workshop: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas cette action sur les ateliers.",
+      "en": "Your role does not allow this action on workshops.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-ateliers.ts"]
+    },
+    {
+      "fr": "Ce plan ou cette version est introuvable ou ne vous est plus accessible.",
+      "en": "This plan or version cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-bancabilite.ts"]
+    },
+    {
+      "fr": "La bancabilité se calcule seulement sur une version VALIDÉE du modèle financier : faites valider la version voulue dans l'onglet « Modèle financier ».",
+      "en": "Bankability is only computed on an APPROVED version of the financial model: have the version you want approved in the \"Financial model\" tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-bancabilite.ts"]
+    },
+    {
+      "fr": "5 000 caractères au plus.",
+      "en": "5,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts", "apps/web/src/lib/taches-collaboration.ts"]
+    },
+    {
+      "fr": "Le début doit précéder l'échéance.",
+      "en": "The start must precede the due date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "Porteur hors liste",
+      "en": "Owner not in list",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "Sans porteur",
+      "en": "No owner",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-cascade.ts"]
+    },
+    {
+      "fr": "Statut inconnu.",
+      "en": "Unknown status.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/plan-cascade.ts",
+        "apps/web/src/lib/preuves-saisie.ts",
+        "apps/web/src/lib/qualite-froide-saisie.ts"
+      ]
+    },
+    {
+      "fr": "Cette notation est introuvable ou ne vous est pas accessible : rechargez la page.",
+      "en": "This rating cannot be found or is not accessible to you: reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-diagnostic.ts"]
+    },
+    {
+      "fr": "Votre rôle ne vous permet pas de modifier ce plan.",
+      "en": "Your role does not allow you to edit this plan.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/plan-diagnostic.ts",
+        "apps/web/src/lib/plan-feuille-de-route.ts"
+      ]
+    },
+    {
+      "fr": "Membre du cabinet (hors liste affichée)",
+      "en": "Firm member (not in the displayed list)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-liens.ts"]
+    },
+    {
+      "fr": "Responsable actuel (hors liste affichée)",
+      "en": "Current owner (not in the displayed list)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-liens.ts"]
+    },
+    {
+      "fr": "(aucun)",
+      "en": "(none)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-texte.ts"]
+    },
+    {
+      "fr": "année",
+      "en": "year",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-texte.ts"]
+    },
+    {
+      "fr": "initiative du plan",
+      "en": "plan initiative",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-texte.ts"]
+    },
+    {
+      "fr": "non estimés",
+      "en": "not estimated",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-elements-texte.ts"]
+    },
+    {
+      "fr": "Ce plan est introuvable ou ne vous est plus accessible.",
+      "en": "This plan cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "La feuille de route a changé depuis son affichage : rechargez la page puis réessayez.",
+      "en": "The roadmap has changed since it was displayed: reload the page and try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-feuille-de-route.ts"]
+    },
+    {
+      "fr": "Nombre attendu entre {0} et {1}.",
+      "en": "Number expected between {0} and {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-hypotheses-lecture.ts"]
+    },
+    {
+      "fr": "d'au moins {0}",
+      "en": "at least {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-hypotheses-lecture.ts"]
+    },
+    {
+      "fr": "d'au plus {0}",
+      "en": "at most {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-hypotheses-lecture.ts"]
+    },
+    {
+      "fr": "supérieur à {0}",
+      "en": "greater than {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-hypotheses-lecture.ts"]
+    },
+    {
+      "fr": "Année 0 : déjà en cours à l'ouverture",
+      "en": "Year 0: already under way at opening",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-hypotheses.ts"]
+    },
+    {
+      "fr": "Cet objectif est introuvable ou ne vous est plus accessible.",
+      "en": "This objective cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-kpi.ts"]
+    },
+    {
+      "fr": "Créer un KPI exige de pouvoir rédiger le plan et gérer les KPI, en responsable de la mission (directeur, chef de mission ou associé).",
+      "en": "Creating a KPI requires being able to write the plan and manage KPIs, as an engagement lead (director, engagement manager or partner).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-kpi.ts"]
+    },
+    {
+      "fr": "Capacité d'autofinancement cumulée",
+      "en": "Cumulative cash flow from operations (CAF)",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Chiffre d'affaires de la dernière année",
+      "en": "Revenue in the final year",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Résultat net cumulé",
+      "en": "Cumulative net income",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Taux de rendement interne",
+      "en": "Internal rate of return",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Taux de rendement interne des flux libres",
+      "en": "Internal rate of return of free cash flows",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Trésorerie nette finale",
+      "en": "Final net cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Valeur actuelle nette des flux libres",
+      "en": "Net present value of free cash flows",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "Valeur actuelle nette des flux libres (taux {0})",
+      "en": "Net present value of free cash flows (rate {0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": "alerte{0}",
+      "en": "alert{0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-modele-scenarios.ts"]
+    },
+    {
+      "fr": " (non validée)",
+      "en": " (not approved)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/plan-montecarlo.ts",
+        "apps/web/src/lib/plan-vivant-libelles.ts"
+      ]
+    },
+    {
+      "fr": " (validée)",
+      "en": " (approved)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/lib/plan-montecarlo.ts",
+        "apps/web/src/lib/plan-vivant-libelles.ts"
+      ]
+    },
+    {
+      "fr": "Ce plan a atteint le nombre maximal de simulations enregistrées.",
+      "en": "This plan has reached the maximum number of saved simulations.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Ce plan, cette version du modèle ou cette simulation est introuvable ou ne vous est plus accessible.",
+      "en": "This plan, model version or simulation cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Choisissez au moins une hypothèse incertaine.",
+      "en": "Choose at least one uncertain assumption.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Choisissez une version du modèle financier.",
+      "en": "Choose a version of the financial model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "De",
+      "en": "From",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "L'écart-type doit être strictement positif.",
+      "en": "The standard deviation must be strictly positive.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "La moyenne doit être comprise entre le minimum et le maximum.",
+      "en": "The mean must be between the minimum and the maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "La valeur la plus probable doit être comprise entre le minimum et le maximum.",
+      "en": "The most likely value must be between the minimum and the maximum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Lancer une simulation est réservé aux rédacteurs du plan.",
+      "en": "Running a simulation is reserved for the plan's editors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Le maximum doit être strictement supérieur au minimum.",
+      "en": "The maximum must be strictly greater than the minimum.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Nombre entre -{0} et {1}.",
+      "en": "Number between -{0} and {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Normale de moyenne {0} et d'écart-type {1}, bornée de {2} à {3} {4}",
+      "en": "Normal with mean {0} and standard deviation {1}, bounded from {2} to {3} {4}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Triangulaire de {0} à {1} {2}, le plus probable à {3}",
+      "en": "Triangular from {0} to {1} {2}, most likely at {3}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Trop de simulations lancées en peu de temps : patientez quelques minutes avant de recommencer.",
+      "en": "Too many simulations started in a short time: wait a few minutes before trying again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Uniforme de {0} à {1} {2}",
+      "en": "Uniform from {0} to {1} {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-montecarlo.ts"]
+    },
+    {
+      "fr": "Arbitrer le portefeuille est réservé aux responsables de la mission qui valident le plan.",
+      "en": "Prioritizing the portfolio is restricted to engagement leads who approve the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Au moins un poids non nul.",
+      "en": "At least one weight must be non-zero.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Ce plan ou cette initiative est introuvable ou ne vous est plus accessible.",
+      "en": "This plan or initiative cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Chaque écart à la proposition du moteur exige un motif.",
+      "en": "Each deviation from the engine's proposal requires a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Montant invalide.",
+      "en": "Invalid amount.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours-homme.",
+      "en": "Whole number of person-days.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Note de 1 à 5.",
+      "en": "Score from 1 to 5.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Poids entiers de 0 à 10.",
+      "en": "Whole-number weights from 0 to 10.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Trop de propositions calculées en peu de temps : patientez quelques minutes avant de recommencer.",
+      "en": "Too many proposals computed in a short time: wait a few minutes before trying again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Une initiative n'est pas à la fois obligatoire et exclue.",
+      "en": "An initiative cannot be both mandatory and excluded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-portefeuille.ts"]
+    },
+    {
+      "fr": "Donnez un titre au plan.",
+      "en": "Give the plan a title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Horizon de {0} à {1} ans.",
+      "en": "Horizon of {0} to {1} years.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Le plan ne contient encore aucun contenu (diagnostic, SWOT, axes…).",
+      "en": "The plan does not contain any content yet (diagnostic, SWOT, axes…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Modèle financier : la dernière version (version {0}) n'est pas validée.",
+      "en": "Financial model: the latest version (version {0}) is not approved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Seul un responsable de la mission (directeur, chef de mission ou associé) crée un plan stratégique ; vous pourrez ensuite en rédiger les contenus.",
+      "en": "Only an engagement lead (director, engagement manager or partner) creates a strategic plan; you can then write its content.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Votre rôle permet de consulter les plans stratégiques, pas d'en créer.",
+      "en": "Your role allows viewing strategic plans, not creating them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-strategique.ts"]
+    },
+    {
+      "fr": "Choisissez un exercice.",
+      "en": "Choose a fiscal year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez une méthode de re-prévision.",
+      "en": "Choose a re-forecast method.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Choisissez une version validée du modèle financier.",
+      "en": "Choose an approved version of the financial model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "L'EBE réalisé est obligatoire (négatif si perte).",
+      "en": "Actual EBITDA is required (negative if a loss).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Le chiffre d'affaires ne peut pas être négatif.",
+      "en": "Revenue cannot be negative.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Le chiffre d'affaires réalisé est obligatoire.",
+      "en": "Actual revenue is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Le commentaire compte au plus {0} caractères.",
+      "en": "The comment is {0} characters at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Le commentaire contient un caractère de contrôle.",
+      "en": "The comment contains a control character.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Seuil de 0,1 % à 100 %, avec une décimale au plus.",
+      "en": "Threshold from 0.1% to 100%, with one decimal at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant-saisie.ts"]
+    },
+    {
+      "fr": "Ce plan, cette version du modèle ou cette re-prévision est introuvable ou ne vous est plus accessible.",
+      "en": "This plan, model version or re-forecast cannot be found or is no longer accessible to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Cet exercice a atteint le nombre maximal de re-prévisions enregistrées.",
+      "en": "This fiscal year has reached the maximum number of saved re-forecasts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Cet exercice ne fait pas partie de l'horizon de la version du modèle choisie.",
+      "en": "This fiscal year is not part of the horizon of the selected model version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Cette action est réservée aux rédacteurs du plan.",
+      "en": "This action is reserved for the plan's editors.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "La mission est clôturée : le plan reste consultable mais ne se modifie plus.",
+      "en": "The engagement is closed: the plan remains viewable but can no longer be changed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "La re-prévision se calcule sur une version validée du modèle financier.",
+      "en": "The re-forecast is computed on an approved version of the financial model.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Le nombre maximal de versions de réalisés est atteint pour ce trimestre.",
+      "en": "The maximum number of actuals versions has been reached for this quarter.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Les trimestres se saisissent dans l'ordre, sans trou : saisissez d'abord le trimestre précédent.",
+      "en": "Quarters are entered in order, with no gaps: enter the previous quarter first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "Une autre personne vient d'enregistrer : rechargez la page puis recommencez.",
+      "en": "Someone else has just saved: reload the page and try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plan-vivant.ts"]
+    },
+    {
+      "fr": "260 jours ouvrés au plus, dans un sens ou l'autre.",
+      "en": "260 business days at most, in either direction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Choisissez la phase à décaler.",
+      "en": "Choose the phase to shift.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Choisissez la tâche.",
+      "en": "Choose the task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Choisissez le grade.",
+      "en": "Choose the grade.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts", "apps/web/src/lib/taux-clients.ts"]
+    },
+    {
+      "fr": "Choisissez le type d'absence.",
+      "en": "Choose the absence type.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Deux décimales au plus.",
+      "en": "Two decimal places at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Indiquez la date de début.",
+      "en": "Enter the start date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Indiquez la date de fin.",
+      "en": "Enter the end date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Indiquez le décalage en jours ouvrés.",
+      "en": "Enter the shift in business days.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Indiquez les jours alloués.",
+      "en": "Enter the allocated days.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Nombre de jours strictement positif (ex. 2,5).",
+      "en": "Strictly positive number of days (e.g. 2.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Nombre entier de jours ouvrés (ex. 3 ou -2).",
+      "en": "Whole number of business days (e.g. 3 or -2).",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Un décalage nul ne change rien.",
+      "en": "A zero shift changes nothing.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Une absence dure au plus un an.",
+      "en": "An absence lasts at most one year.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Une affectation couvre au plus 366 jours.",
+      "en": "An assignment covers at most 366 days.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "Valeur trop grande.",
+      "en": "Value too large.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/planification.ts"]
+    },
+    {
+      "fr": "1 utilisateur",
+      "en": "1 user",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Action refusée pour ce compte.",
+      "en": "Action refused for this account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Au moins {0} caractères, ou laissez vide pour en générer un.",
+      "en": "At least {0} characters, or leave empty to generate one.",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Aucun utilisateur",
+      "en": "No users",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Cabinet ou utilisateur introuvable. Rechargez la page.",
+      "en": "Firm or user not found. Reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Caractères de contrôle interdits.",
+      "en": "Control characters are not allowed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Certaines valeurs ont été refusées. Vérifiez les champs puis réessayez.",
+      "en": "Some values were rejected. Check the fields, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Saisissez l'adresse e-mail.",
+      "en": "Enter the email address.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "{0} utilisateurs",
+      "en": "{0} users",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/plateforme.ts"]
+    },
+    {
+      "fr": "Cochez la case pour accepter de recevoir des messages.",
+      "en": "Check the box to agree to receive messages.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-canaux.ts"]
+    },
+    {
+      "fr": "Saisissez votre numéro de téléphone.",
+      "en": "Enter your phone number.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-canaux.ts"]
+    },
+    {
+      "fr": "1 pièce à télécharger",
+      "en": "1 file to download",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-dd.ts"]
+    },
+    {
+      "fr": "Aucune pièce jointe",
+      "en": "No attachments",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-dd.ts"]
+    },
+    {
+      "fr": "{0} pièces à télécharger",
+      "en": "{0} files to download",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-dd.ts"]
+    },
+    {
+      "fr": "Ce lien d'invitation a expiré ou a déjà été utilisé. Demandez à votre interlocuteur au cabinet de vous envoyer une nouvelle invitation.",
+      "en": "This invitation link has expired or was already used. Ask your contact person at the firm to send you a new invitation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Cet élément n'est pas accessible avec votre accès. Pour toute question, contactez votre interlocuteur au cabinet.",
+      "en": "This item is not accessible with your access. For any question, contact your contact person at the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Cet élément n'existe pas ou n'est plus partagé avec vous.",
+      "en": "This item does not exist or is no longer shared with you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "La demande n'a pas pu être traitée. Revenez à la page précédente puis réessayez.",
+      "en": "The request could not be processed. Go back to the previous page, then try again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Les deux mots de passe sont identiques",
+      "en": "Both passwords are identical",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Trop de tentatives. Patientez quelques minutes avant de réessayer.",
+      "en": "Too many attempts. Wait a few minutes before trying again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Un compte existe déjà avec cette adresse e-mail. Connectez-vous avec ce compte, ou contactez votre interlocuteur au cabinet.",
+      "en": "An account already exists with this email address. Sign in with that account, or contact your contact person at the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Votre cabinet demande d'activer la double authentification : rendez-vous dans « Sécurité » pour continuer.",
+      "en": "Your firm requires two-factor authentication to be turned on: go to “Security” to continue.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-erreurs.ts"]
+    },
+    {
+      "fr": "Choisissez le rôle de la personne sur le portail.",
+      "en": "Choose the person's role on the portal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-acces.ts"]
+    },
+    {
+      "fr": "Saisissez l'adresse e-mail de la personne à inviter.",
+      "en": "Enter the email address of the person to invite.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-acces.ts", "apps/web/src/lib/utilisateurs.ts"]
+    },
+    {
+      "fr": "Ce client est introuvable.",
+      "en": "This client cannot be found.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Cet utilisateur du portail est introuvable. Rechargez la page.",
+      "en": "This portal user cannot be found. Reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Cette invitation n'est plus en attente : elle a été acceptée, a expiré ou a déjà été révoquée. Rechargez la page.",
+      "en": "This invitation is no longer pending: it was accepted, has expired or was already revoked. Reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Un élément coché n'est plus partageable (document remplacé ou contenu IA non validé). Rechargez la page.",
+      "en": "A checked item can no longer be shared (document replaced or AI content not approved). Reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Une mission cochée n'est pas sous votre responsabilité : seuls son directeur, son chef de mission ou un associé en modifient les partages. Rechargez la page.",
+      "en": "A checked engagement is not under your responsibility: only its director, its engagement manager or a partner can change its sharing. Reload the page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "Votre client ne voit plus aucune mission.",
+      "en": "Your client no longer sees any engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "factures émises",
+      "en": "issued invoices",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "intitulé, statut et dates",
+      "en": "title, status and dates",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts"]
+    },
+    {
+      "fr": "jalons",
+      "en": "milestones",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-gestion-resume.ts", "apps/web/src/lib/portail.ts"]
+    },
+    {
+      "fr": "Atteint, en attente de validation",
+      "en": "Reached, pending approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Ce jalon a déjà été validé. Rechargez la page pour voir la validation enregistrée.",
+      "en": "This milestone has already been approved. Reload the page to see the recorded approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Ce jalon n'est pas encore atteint : il pourra être validé quand le cabinet l'aura marqué comme atteint.",
+      "en": "This milestone has not been reached yet: it can be approved once the firm has marked it as reached.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Date à préciser",
+      "en": "Date to be confirmed",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Prévu le {0}",
+      "en": "Planned for {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Seul le dirigeant de votre entreprise peut valider un jalon.",
+      "en": "Only your company's executive can approve a milestone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Validé par votre entreprise le {0}",
+      "en": "Approved by your company on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Validé par vous le {0}",
+      "en": "Approved by you on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/lib/portail-jalons.ts"]
+    },
+    {
+      "fr": "Ce KPI est suspendu par votre cabinet : aucune saisie n'est possible pour le moment.",
+      "en": "This KPI is suspended by your firm: no entry is possible for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Le suivi de ce KPI n'a pas encore commencé : aucune mesure ne peut encore être datée.",
+      "en": "Tracking of this KPI has not started yet: no measurement can be dated yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Remplacée",
+      "en": "Replaced",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Saisie par le cabinet",
+      "en": "Entered by the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    },
+    {
+      "fr": "Saisie par un autre membre de votre entreprise",
+      "en": "Entered by another member of your company",
+      "motif": false,
+      "fichiers": ["apps/web/src/lib/portail-kpi.ts"]
+    }
+  ]
+}

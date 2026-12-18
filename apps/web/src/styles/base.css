@@ -77,6 +77,25 @@ h3 {
   letter-spacing: -0.01em;
 }
 
+/* Arabe : l'espacement des lettres et les majuscules cassent la liaison des lettres. Corps un peu
+   plus grand (+6 %), titres plus aérés. */
+html[lang="ar"] body {
+  font-size: calc(var(--mp-taille-m) * 1.06);
+}
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4 {
+  line-height: var(--mp-interligne-titre);
+}
+html[lang="ar"] body,
+html[lang="ar"] body *,
+html[lang="ar"] body *::before,
+html[lang="ar"] body *::after {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
 /* Chiffres alignés dans les tableaux et les valeurs de tête. */
 table,
 .mp-aligne-droite {
@@ -174,7 +193,7 @@ code {
 }
 
 .mp-aligne-droite {
-  text-align: right;
+  text-align: end;
   font-variant-numeric: tabular-nums;
 }
 
@@ -195,7 +214,7 @@ code {
   /* L'indicateur de chargement reste perceptible : anneau fixe (le texte « en cours » reste affiché). */
   .mp-bouton__indicateur {
     animation: none !important;
-    border-right-color: currentColor;
+    border-inline-end-color: currentColor;
     border-style: dotted;
   }
 }

@@ -142,5 +142,5 @@
   flex-direction: column;
   gap: var(--mp-esp-1);
   margin: 0;
-  padding-left: var(--mp-esp-5);
+  padding-inline-start: var(--mp-esp-5);
 }

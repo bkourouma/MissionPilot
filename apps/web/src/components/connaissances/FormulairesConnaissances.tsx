@@ -420,8 +420,8 @@ export function DecisionDeclaration({
       <RetourFormulaire erreur={f.erreurGlobale} succes={f.succes} refAlerte={f.refAlerte} />
       <p className="mp-texte-petit">
         {t(
-          `Niveau déclaré : ${libelleNiveauCompetence(niveau)}`,
-          `Declared level: ${libelleNiveauCompetence(niveau, "en")}`,
+          `Niveau déclaré : ${libelleNiveauCompetence(niveau, langue)}`,
+          `Declared level: ${libelleNiveauCompetence(niveau, langue)}`,
         )}
       </p>
       <Champ

@@ -11,6 +11,7 @@ import {
   estTerminal,
   type GenerationIa,
 } from "../../lib/ia-contenu";
+import { creerTraduire } from "@missionpilot/shared";
 
 export interface SuiviGeneration {
   generation: GenerationIa;
@@ -102,9 +103,10 @@ export function useSuiviGeneration(
         }
         erreurs += 1;
         setErreur(
-          langue === "en"
-            ? "Generation tracking interrupted (network): trying again in a moment."
-            : "Suivi de la génération interrompu (réseau) : nouvel essai dans un instant.",
+          creerTraduire(langue)(
+            "Suivi de la génération interrompu (réseau) : nouvel essai dans un instant.",
+            "Generation tracking interrupted (network): trying again in a moment.",
+          ),
         );
         planifier();
       }

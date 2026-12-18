@@ -145,7 +145,7 @@ ul.mp-badges {
 .mp-feuille__table td {
   position: relative; /* contient le texte masqué des en-têtes */
   padding: var(--mp-esp-2);
-  text-align: left;
+  text-align: start;
   vertical-align: middle;
   border-bottom: 1px solid var(--mp-bordure);
 }
@@ -158,7 +158,7 @@ ul.mp-badges {
   white-space: nowrap;
 }
 .mp-feuille__table thead th .mp-icone {
-  margin-left: var(--mp-esp-1);
+  margin-inline-start: var(--mp-esp-1);
   vertical-align: -2px;
 }
 
@@ -178,7 +178,7 @@ ul.mp-badges {
 
 .mp-feuille__case {
   width: 4.75rem;
-  text-align: right;
+  text-align: end;
 }
 
 .mp-feuille__saisie {
@@ -215,7 +215,7 @@ ul.mp-badges {
   color: var(--mp-danger);
   font-size: var(--mp-taille-xs);
   font-weight: 600;
-  text-align: left;
+  text-align: start;
 }
 
 .mp-feuille__valeur {
@@ -226,7 +226,7 @@ ul.mp-badges {
   color: var(--mp-texte-doux);
 }
 .mp-feuille__valeur--ferme .mp-icone {
-  margin-right: var(--mp-esp-1);
+  margin-inline-end: var(--mp-esp-1);
   vertical-align: -2px;
 }
 
@@ -244,10 +244,10 @@ ul.mp-badges {
 
 /* Alignements : les règles génériques des cellules (th, td) l'emportent sur une simple classe. */
 .mp-feuille__table .mp-feuille__total {
-  text-align: right;
+  text-align: end;
 }
 .mp-feuille__table thead th.mp-aligne-droite {
-  text-align: right;
+  text-align: end;
 }
 /* Jours : en-tête, saisie et total du jour partagent le même axe central. */
 .mp-feuille__table thead th.mp-feuille__jour,
@@ -320,7 +320,7 @@ ul.mp-badges {
 @media (min-width: 640px) {
   .mp-feuille__table tbody th.mp-feuille__libelle {
     position: sticky;
-    left: 0;
+    inset-inline-start: 0;
     z-index: 1;
     background: var(--mp-surface);
   }
@@ -380,7 +380,7 @@ ul.mp-badges {
   .mp-feuille__case,
   .mp-feuille__table .mp-feuille__total,
   .mp-feuille__table .mp-feuille__total--jour {
-    text-align: left;
+    text-align: start;
   }
   .mp-feuille__case,
   .mp-feuille__total {
@@ -474,6 +474,41 @@ ul.mp-badges {
   outline-offset: 2px;
 }
 
+/*
+ * Indice de défilement de la grille (recette R3) : les cellules sont opaques, une ombre de fond
+ * (comme `.mp-onglets`) resterait cachée. Le bord de fin s'estompe tant qu'il reste des semaines
+ * hors de vue, piloté par la position de défilement (`animation-timeline`) ; sans cette
+ * fonctionnalité, ou sans débordement (chronologie inactive), aucun masque n'est posé. Le début
+ * n'est pas estompé : la colonne des noms y reste collée.
+ */
+@property --mp-fondu-fin {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes mp-fondu-defilement {
+  from {
+    --mp-fondu-fin: 2.5rem;
+  }
+  to {
+    --mp-fondu-fin: 0px;
+  }
+}
+@supports (animation-timeline: scroll()) {
+  .mp-charge--grille {
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--mp-fondu-fin)), transparent);
+    animation: mp-fondu-defilement linear both;
+    animation-timeline: scroll(self inline);
+  }
+  [dir="rtl"] .mp-charge--grille {
+    mask-image: linear-gradient(to left, #000 calc(100% - var(--mp-fondu-fin)), transparent);
+  }
+  /* Le masque rogne ce qui dépasse de la boîte : contour de focus à l'intérieur. */
+  .mp-charge--grille:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
 .mp-charge__table {
   border-collapse: separate;
   border-spacing: 0;
@@ -483,7 +518,7 @@ ul.mp-badges {
 .mp-charge__table td {
   padding: var(--mp-esp-2) var(--mp-esp-3);
   border-bottom: 1px solid var(--mp-bordure);
-  text-align: right;
+  text-align: end;
   white-space: nowrap;
 }
 .mp-charge__table thead th {
@@ -496,13 +531,13 @@ ul.mp-badges {
 
 .mp-charge__nom {
   position: sticky;
-  left: 0;
+  inset-inline-start: 0;
   z-index: 1;
   min-width: 12rem;
   max-width: 16rem;
   background: var(--mp-surface);
-  border-right: 1px solid var(--mp-bordure);
-  text-align: left !important;
+  border-inline-end: 1px solid var(--mp-bordure);
+  text-align: start !important;
   white-space: normal !important;
 }
 .mp-charge__table thead .mp-charge__nom {
@@ -607,10 +642,10 @@ ul.mp-badges {
   display: inline-block;
 }
 .mp-suivi__niveau--1 {
-  padding-left: var(--mp-esp-4);
+  padding-inline-start: var(--mp-esp-4);
 }
 .mp-suivi__niveau--2 {
-  padding-left: var(--mp-esp-6);
+  padding-inline-start: var(--mp-esp-6);
 }
 
 /* ---------- Affectations ---------- */
@@ -679,7 +714,7 @@ ul.mp-badges {
 .mp-cloche__pastille {
   position: absolute;
   top: 4px;
-  right: 2px;
+  inset-inline-end: 2px;
   min-width: 1.25rem;
   height: 1.25rem;
   padding: 0 4px;
@@ -705,7 +740,7 @@ ul.mp-badges {
 }
 .mp-notification--non-lue {
   border-color: var(--mp-primaire);
-  box-shadow: inset 4px 0 0 var(--mp-primaire);
+  box-shadow: inset calc(4px * var(--mp-sens)) 0 0 var(--mp-primaire);
 }
 .mp-notification__entete {
   display: flex;

@@ -26,6 +26,7 @@ import {
   type StatutCampagneFroide,
   type StatutEchantillonFroid,
   type StrateEchantillon,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { ErreurApi, messageErreur } from "./api";
@@ -82,11 +83,11 @@ export const STRATES_LIBELLES_EN: Record<StrateEchantillon, string> = {
 };
 
 export const libelleStrate = (s: StrateEchantillon, langue: Langue = "fr") =>
-  langue === "en" ? STRATES_LIBELLES_EN[s] : STRATES_LIBELLES[s];
+  creerTraduire(langue)(STRATES_LIBELLES[s], STRATES_LIBELLES_EN[s]);
 
 /** Libellés de note (1 à 5) dans la langue demandée. */
 export const notesRevueFroide = (langue: Langue = "fr") =>
-  langue === "en" ? NOTES_REVUE_FROIDE_EN : NOTES_REVUE_FROIDE;
+  traduireValeurs(langue, NOTES_REVUE_FROIDE, NOTES_REVUE_FROIDE_EN);
 
 const LIBELLE_VIOLATION: Record<string, string> = {
   DIRECTEUR: "directeur de la mission",
@@ -112,7 +113,7 @@ const LIBELLE_VIOLATION_EN: Record<string, string> = {
 
 /** Raison courte d'inéligibilité ; le message complet de l'API sert de repli. */
 export const libelleViolationIndependance = (v: ViolationIndependance, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLE_VIOLATION_EN[v.code] : LIBELLE_VIOLATION[v.code]) ?? v.message;
+  traduireValeurs(langue, LIBELLE_VIOLATION[v.code], LIBELLE_VIOLATION_EN[v.code]) ?? v.message;
 
 const STATUT_CAMPAGNE_EN: Record<StatutCampagneFroide, string> = {
   ouverte: "Open",
@@ -142,16 +143,16 @@ const CONCLUSION_EN: Record<ConclusionRevueFroide, string> = {
 };
 
 export const libelleStatutCampagne = (s: StatutCampagneFroide, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_CAMPAGNE_EN[s] : STATUT_CAMPAGNE_FROIDE_LIBELLES[s]) ?? s;
+  creerTraduire(langue)(STATUT_CAMPAGNE_FROIDE_LIBELLES[s], STATUT_CAMPAGNE_EN[s]) ?? s;
 export const libelleStatutEchantillon = (s: StatutEchantillonFroid, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ECHANTILLON_EN[s] : STATUT_ECHANTILLON_FROID_LIBELLES[s]) ?? s;
+  creerTraduire(langue)(STATUT_ECHANTILLON_FROID_LIBELLES[s], STATUT_ECHANTILLON_EN[s]) ?? s;
 export const libelleStatutAction = (s: StatutActionFroide, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ACTION_EN[s] : STATUT_ACTION_FROIDE_LIBELLES[s]) ?? s;
+  creerTraduire(langue)(STATUT_ACTION_FROIDE_LIBELLES[s], STATUT_ACTION_EN[s]) ?? s;
 export const libelleGravite = (g: GraviteConstatFroid, langue: Langue = "fr") =>
-  (langue === "en" ? GRAVITE_EN[g] : GRAVITE_CONSTAT_FROID_LIBELLES[g]) ?? g;
+  creerTraduire(langue)(GRAVITE_CONSTAT_FROID_LIBELLES[g], GRAVITE_EN[g]) ?? g;
 export const libelleConclusion = (c: ConclusionRevueFroide | null, langue: Langue = "fr") =>
   c
-    ? ((langue === "en" ? CONCLUSION_EN[c] : CONCLUSION_REVUE_FROIDE_LIBELLES[c]) ?? c)
+    ? (creerTraduire(langue)(CONCLUSION_REVUE_FROIDE_LIBELLES[c], CONCLUSION_EN[c]) ?? c)
     : creerTraduire(langue)("Pas encore de conclusion", "No conclusion yet");
 
 const CRITERES_PAR_CODE = new Map<string, string>(
@@ -169,13 +170,13 @@ const CRITERES_PAR_CODE_EN = new Map<string, string>([
 ]);
 export const libelleCritere = (code: string | null, langue: Langue = "fr") => {
   if (code === null) return creerTraduire(langue)("Revue dans son ensemble", "Review as a whole");
-  const table = langue === "en" ? CRITERES_PAR_CODE_EN : CRITERES_PAR_CODE;
+  const table = traduireValeurs(langue, CRITERES_PAR_CODE, CRITERES_PAR_CODE_EN);
   return table.get(code) ?? code;
 };
 
 /** Motif du moteur : codes de critères remplacés par leur libellé de grille. */
 export const libelleMotifRevue = (motif: string, langue: Langue = "fr"): string =>
-  remplacerCodesTechniques(motif, langue === "en" ? CRITERES_PAR_CODE_EN : CRITERES_PAR_CODE);
+  remplacerCodesTechniques(motif, traduireValeurs(langue, CRITERES_PAR_CODE, CRITERES_PAR_CODE_EN));
 
 export function tonaliteConclusion(c: ConclusionRevueFroide | null): TonaliteStatut {
   if (c === "conforme") return "succes";
@@ -205,14 +206,15 @@ export const texteProgression = (
   total: number,
   unite: string,
   langue: Langue = "fr",
-) => (langue === "en" ? `${fait} of ${total} ${unite}` : `${fait} sur ${total} ${unite}`);
+) => creerTraduire(langue)(`${fait} sur ${total} ${unite}`, `${fait} of ${total} ${unite}`);
 
 /** Score sur 100 du moteur, « 72,5 sur 100 » ; absence → « — ». */
 export function formaterScore(score: number | null, langue: Langue = "fr"): string {
   if (score === null) return "—";
-  return langue === "en"
-    ? `${String(score)} out of 100`
-    : `${String(score).replace(".", ",")} sur 100`;
+  return creerTraduire(langue)(
+    `${String(score).replace(".", ",")} sur 100`,
+    `${String(score)} out of 100`,
+  );
 }
 
 /** Couverture du moteur (0 à 1) → « 75 % ». Mise en forme seulement. */
@@ -221,7 +223,7 @@ export const formaterCouverture = (c: number, langue: Langue = "fr") =>
 
 /** Taux de réalisation du moteur (0 à 100) → « 62,5 % ». */
 export const formaterTauxRealisation = (t: number, langue: Langue = "fr") =>
-  langue === "en" ? `${String(t)}%` : `${String(t).replace(".", ",")} %`;
+  creerTraduire(langue)(`${String(t).replace(".", ",")} %`, `${String(t)}%`);
 
 /** Une ligne par clé PRÉSENTE du budget (FIN-02) : aucune clé absente n'est évoquée. */
 export function lignesBudget(
@@ -416,7 +418,7 @@ export function messageFroide(e: unknown, langue: Langue = "fr"): string {
     }
     if (CODES_MESSAGE_API.has(e.code)) return e.message;
     if (e.statut === 404) {
-      return langue === "en" ? MESSAGE_INTROUVABLE_FROIDE_EN : MESSAGE_INTROUVABLE_FROIDE;
+      return creerTraduire(langue)(MESSAGE_INTROUVABLE_FROIDE, MESSAGE_INTROUVABLE_FROIDE_EN);
     }
     if (e.statut === 409) return e.message;
   }

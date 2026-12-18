@@ -220,7 +220,7 @@ export function FormulaireFiltrage({
               />
               {th.niveau !== "" ? (
                 <ZoneTexte
-                  libelle={`${t("Justification", "Justification")} : ${libelleTheme(th.code, langue)}`}
+                  libelle={`${t("Justification", "Justification")}${t(" :", ":")} ${libelleTheme(th.code, langue)}`}
                   rows={2}
                   required={niveauEsExigeJustification(th.niveau)}
                   value={th.justification}

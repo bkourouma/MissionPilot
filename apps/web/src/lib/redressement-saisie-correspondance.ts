@@ -122,11 +122,17 @@ export function compterReponses(reponses: Readonly<Record<string, string | undef
 
 /** « 12 questions sur 15 renseignées » (annoncé poliment). */
 export function libelleCompteur(repondues: number, total: number, langue: Langue = "fr"): string {
-  const s = repondues > 1 ? "s" : "";
-  if (langue === "en") {
-    return `${repondues} question${s} out of ${total} answered`;
-  }
-  return `${repondues} question${s} sur ${total} renseignée${s}`;
+  const t = creerTraduire(langue);
+  // Une phrase par nombre : un suffixe « s » collé n'est ni extrait ni traduisible en arabe.
+  return repondues > 1
+    ? t(
+        `${repondues} questions sur ${total} renseignées`,
+        `${repondues} questions out of ${total} answered`,
+      )
+    : t(
+        `${repondues} question sur ${total} renseignée`,
+        `${repondues} question out of ${total} answered`,
+      );
 }
 
 export type ChampUrgence = "reponses" | "commentaire";

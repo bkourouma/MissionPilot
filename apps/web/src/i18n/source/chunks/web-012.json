@@ -1,0 +1,2267 @@
+{
+  "morceau": 12,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Élargissez la période ou effacez les filtres.",
+      "en": "Widen the period or clear the filters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Élément concerné",
+      "en": "Item concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/journal/page.tsx"]
+    },
+    {
+      "fr": "Sections des paramètres",
+      "en": "Settings sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/layout.tsx"]
+    },
+    {
+      "fr": "Chargement des paramètres…",
+      "en": "Loading settings…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/loading.tsx"]
+    },
+    {
+      "fr": "Indice de confiance des notations : une note n'est publiable que si son indice (couverture des items, nombre de répondants, solidité des preuves) atteint le seuil du cabinet.",
+      "en": "Rating confidence index: a rating can be published only if its index (item coverage, number of respondents, evidence strength) reaches the firm's threshold.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/notation/page.tsx"]
+    },
+    {
+      "fr": "Les paramètres n'ont pas pu être chargés.",
+      "en": "The settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/notation/page.tsx"]
+    },
+    {
+      "fr": "Paramètres de la notation",
+      "en": "Rating settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/notation/page.tsx"]
+    },
+    {
+      "fr": "Réglage du cabinet, modifié le {0}",
+      "en": "Firm setting, modified on {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/notation/page.tsx"]
+    },
+    {
+      "fr": "Répondants cibles",
+      "en": "Target respondents",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/notation/page.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx"
+      ]
+    },
+    {
+      "fr": "Seuil de confiance",
+      "en": "Confidence threshold",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/notation/page.tsx",
+        "apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx"
+      ]
+    },
+    {
+      "fr": "Valeurs par défaut de la plateforme (aucun réglage enregistré)",
+      "en": "Platform default values (no setting saved)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/notation/page.tsx"]
+    },
+    {
+      "fr": " · fête nationale",
+      "en": " · national holiday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": " · propre au cabinet",
+      "en": " · specific to the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Ajoutez les jours fériés de votre pays avec le formulaire ci-dessous.",
+      "en": "Add your country's public holidays with the form below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Aucun jour férié enregistré pour {0}.",
+      "en": "No public holiday recorded for {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Identité du cabinet, devise et calendrier de travail utilisés par les plannings, les temps et les budgets.",
+      "en": "Firm identity, currency and work calendar used by schedules, time entries and budgets.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Informations générales",
+      "en": "General information",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Jours fériés {0}",
+      "en": "Public holidays {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Les fêtes musulmanes (Korité, Tabaski, Maouloud…) suivent le calendrier lunaire : leur date change chaque année. Saisissez-les dès leur annonce officielle.",
+      "en": "Muslim holidays (Korité, Tabaski, Maouloud…) follow the lunar calendar: their date changes every year. Enter them as soon as they are officially announced.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Les jours fériés n'ont pas pu être chargés.",
+      "en": "The public holidays could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Les paramètres du cabinet n'ont pas pu être chargés.",
+      "en": "The firm settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Paramètres du cabinet",
+      "en": "Firm settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Proposé par défaut, à vérifier",
+      "en": "Suggested by default, to be checked",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "À saisir chaque année",
+      "en": "To enter every year",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/page.tsx"]
+    },
+    {
+      "fr": "Activer ma double authentification",
+      "en": "Turn on my two-factor authentication",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx",
+        "apps/web/src/app/(app)/parametres/portail/page.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer la politique",
+      "en": "Save the policy",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx",
+        "apps/web/src/app/(app)/parametres/securite/FormulairePolitiqueTfa.tsx"
+      ]
+    },
+    {
+      "fr": "Exiger la double authentification pour tous les utilisateurs du portail client",
+      "en": "Require two-factor authentication for all client portal users",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx"]
+    },
+    {
+      "fr": "Politique enregistrée :",
+      "en": "Saved policy:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx"]
+    },
+    {
+      "fr": "Politique enregistrée : la double authentification est désormais exigée pour le portail. Les associés en sont avertis.",
+      "en": "Policy saved: two-factor authentication is now required for the portal. Partners are notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx"]
+    },
+    {
+      "fr": "Politique enregistrée : la double authentification est désormais facultative pour le portail. Les associés en sont avertis.",
+      "en": "Policy saved: two-factor authentication is now optional for the portal. Partners are notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx"]
+    },
+    {
+      "fr": "Une personne du portail sans double authentification devra l'activer à sa prochaine connexion avant d'accéder à quoi que ce soit.",
+      "en": "A portal user without two-factor authentication will have to turn it on at their next sign-in before accessing anything.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/FormulairePolitiquePortail.tsx"]
+    },
+    {
+      "fr": "Double authentification des utilisateurs du portail",
+      "en": "Two-factor authentication of portal users",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "La politique du portail n'a pas pu être chargée.",
+      "en": "The portal policy could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "Les comptes du cabinet ne sont pas concernés : leur politique se règle dans « Sécurité ».",
+      "en": "Firm accounts are not affected: their policy is set in “Security”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "Modifier cette politique exige votre mot de passe et un code de votre application.",
+      "en": "Changing this policy requires your password and a code from your app.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "Sécurité des accès que vos clients utilisent sur le portail. Ce que voit chaque client se règle depuis sa fiche, onglet « Portail client ».",
+      "en": "Security of the access your clients use on the portal. What each client sees is set from their profile, “Client portal” tab.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "Votre double authentification n'est pas active",
+      "en": "Your two-factor authentication is not active",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/portail/page.tsx"]
+    },
+    {
+      "fr": "Exiger la double authentification pour",
+      "en": "Require two-factor authentication for",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/FormulairePolitiqueTfa.tsx"]
+    },
+    {
+      "fr": "Les personnes concernées sans double authentification sont invitées à l'activer à chaque connexion.",
+      "en": "Affected people without two-factor authentication are asked to turn it on at every sign-in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/FormulairePolitiqueTfa.tsx"]
+    },
+    {
+      "fr": "Politique de double authentification enregistrée.",
+      "en": "Two-factor authentication policy saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/FormulairePolitiqueTfa.tsx"]
+    },
+    {
+      "fr": "Double authentification obligatoire",
+      "en": "Mandatory two-factor authentication",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/page.tsx"]
+    },
+    {
+      "fr": "La plateforme impose déjà la double authentification aux rôles :",
+      "en": "The platform already requires two-factor authentication for the roles:",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/page.tsx"]
+    },
+    {
+      "fr": "La politique n'a pas pu être chargée.",
+      "en": "The policy could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/page.tsx"]
+    },
+    {
+      "fr": "Politique de double authentification du cabinet. Chaque personne l'active depuis « Sécurité du compte » ; un associé peut la réinitialiser (téléphone perdu) depuis la liste des utilisateurs.",
+      "en": "The firm's two-factor authentication policy. Each person turns it on from “Account security”; a partner can reset it (lost phone) from the list of users.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/page.tsx"]
+    },
+    {
+      "fr": "Sécurité",
+      "en": "Security",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/securite/page.tsx",
+        "apps/web/src/app/portail/(espace)/securite/page.tsx"
+      ]
+    },
+    {
+      "fr": "Sécurité du cabinet",
+      "en": "Firm security",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/securite/page.tsx"]
+    },
+    {
+      "fr": "Activité {0} désactivée.",
+      "en": "Activity {0} deactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Activité {0} réactivée.",
+      "en": "Activity {0} reactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Activité « {0} » ajoutée.",
+      "en": "Activity \"{0}\" added.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Ajout impossible",
+      "en": "Could not add",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/components/appels-offres/ActionsAoExigence.tsx",
+        "apps/web/src/components/kpi/FormulairesArbreKpi.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter l'activité",
+      "en": "Add the activity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Ajouter une activité interne",
+      "en": "Add an internal activity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/temps/GrilleTemps.tsx"
+      ]
+    },
+    {
+      "fr": "C'est une absence (congé, maladie…)",
+      "en": "This is an absence (leave, sick leave…)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Désactiver",
+      "en": "Deactivate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx",
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/app/plateforme/(console)/console-logique.ts",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Ex. Formation, Prospection, Administration.",
+      "en": "E.g. Training, Business development, Administration.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Exclue du contrôle de capacité journalière.",
+      "en": "Excluded from the daily capacity check.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Journée au-delà de la capacité",
+      "en": "Day beyond capacity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Le chef et le directeur de mission sont alertés quand le réalisé atteint ce pourcentage du budget (ex. 80).",
+      "en": "The engagement manager and director are alerted when actuals reach this percentage of the budget (e.g. 80).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Minuscules, chiffres et tiret bas (ex. prospection).",
+      "en": "Lowercase letters, digits and underscores (e.g. prospecting).",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Modification impossible",
+      "en": "Could not update",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Paramètres de saisie des temps",
+      "en": "Time entry settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Paramètres des temps enregistrés.",
+      "en": "Time settings saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": "Seuil d'alerte de consommation (%)",
+      "en": "Consumption alert threshold (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/ParametresTemps.tsx"]
+    },
+    {
+      "fr": " (journée de {0} h)",
+      "en": " ({0}-hour day)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": " (pas de 0,5 jour)",
+      "en": " (0.5-day steps)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": " · absence",
+      "en": " · absence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": ".",
+      "en": ".",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Activités internes",
+      "en": "Internal activities",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Aucune activité interne.",
+      "en": "No internal activities.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Elle se change dans ",
+      "en": "It can be changed in ",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Formation, prospection, administration, congés : ajoutez-les ci-dessous.",
+      "en": "Training, business development, administration, leave: add them below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Les activités n'ont pas pu être chargées.",
+      "en": "Activities could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Les paramètres n'ont pas pu être chargés.",
+      "en": "Settings could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Paramètres des temps",
+      "en": "Time settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Saisie et alertes",
+      "en": "Entry and alerts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Temps",
+      "en": "Time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Unité de saisie, contrôle de la capacité journalière, seuil d'alerte et activités internes non facturables.",
+      "en": "Entry unit, daily capacity check, alert threshold and non-billable internal activities.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "les informations du cabinet",
+      "en": "the firm information",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/temps/page.tsx"]
+    },
+    {
+      "fr": "Envoyer l'invitation",
+      "en": "Send the invitation",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx",
+        "apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"
+      ]
+    },
+    {
+      "fr": "Invitation envoyée à {0}. Le lien est valable 7 jours.",
+      "en": "Invitation sent to {0}. The link is valid for 7 days.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx"]
+    },
+    {
+      "fr": "Invitation impossible",
+      "en": "Unable to invite",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx",
+        "apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"
+      ]
+    },
+    {
+      "fr": "La personne recevra un lien pour créer son compte.",
+      "en": "The person will receive a link to create their account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx"]
+    },
+    {
+      "fr": "Plusieurs rôles peuvent être cumulés. Seuls les associés et gestionnaires voient les coûts et les taux.",
+      "en": "Several roles can be combined. Only partners and managers see costs and rates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx"]
+    },
+    {
+      "fr": "Rôles",
+      "en": "Roles",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/FormulaireInvitationEnvoi.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Compte de {0} désactivé.",
+      "en": "Account of {0} deactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Compte de {0} réactivé.",
+      "en": "Account of {0} reactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Désactivation…",
+      "en": "Deactivating…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx",
+        "apps/web/src/components/preuves/ActionsLiens.tsx"
+      ]
+    },
+    {
+      "fr": "Désactiver le compte de {0}",
+      "en": "Deactivate the account of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Désactiver le compte de {0} ? Ses sessions seront fermées.",
+      "en": "Deactivate the account of {0}? Their sessions will be closed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Désactiver votre propre compte ? Vous serez déconnecté.",
+      "en": "Deactivate your own account? You will be signed out.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Enregistrer les rôles",
+      "en": "Save roles",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Modification impossible",
+      "en": "Unable to update",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier les rôles",
+      "en": "Edit roles",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Modifier les rôles de {0}",
+      "en": "Edit roles of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Oui, désactiver",
+      "en": "Yes, deactivate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Réactiver le compte de {0}",
+      "en": "Reactivate the account of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Rôles de {0}",
+      "en": "Roles of {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "Rôles de {0} enregistrés.",
+      "en": "Roles of {0} saved.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/GestionUtilisateur.tsx"]
+    },
+    {
+      "fr": "Confirmer la réinitialisation",
+      "en": "Confirm the reset",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Double authentification de {0} réinitialisée : ses sessions sont fermées.",
+      "en": "Two-factor authentication of {0} reset: their sessions are closed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Oui, réinitialiser",
+      "en": "Yes, reset",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Réinitialisation impossible",
+      "en": "Unable to reset",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Réinitialisation…",
+      "en": "Resetting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Réinitialiser la double authentification",
+      "en": "Reset two-factor authentication",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Réinitialiser la double authentification de {0}",
+      "en": "Reset the two-factor authentication of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Réinitialiser la double authentification de {0} ? Ses codes et ses sessions seront supprimés ; la personne devra la reconfigurer.",
+      "en": "Reset the two-factor authentication of {0}? Their codes and sessions will be deleted; the person will need to set it up again.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/ReinitialisationTfa.tsx"]
+    },
+    {
+      "fr": "Aucun utilisateur.",
+      "en": "No users.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"]
+    },
+    {
+      "fr": "Aucune invitation en attente.",
+      "en": "No pending invitations.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/components/portail-gestion/InvitationsPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Comptes du cabinet, rôles et invitations. Un rôle détermine les écrans et les données accessibles.",
+      "en": "Firm accounts, roles and invitations. A role determines which screens and data are accessible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"]
+    },
+    {
+      "fr": "Désactivé",
+      "en": "Deactivated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "La liste des utilisateurs n'a pas pu être chargée.",
+      "en": "The list of users could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"]
+    },
+    {
+      "fr": "Les invitations acceptées ou expirées n'apparaissent plus ici.",
+      "en": "Accepted or expired invitations no longer appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"]
+    },
+    {
+      "fr": "Les invitations n'ont pas pu être chargées.",
+      "en": "The invitations could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/parametres/utilisateurs/page.tsx"]
+    },
+    {
+      "fr": "Sans double authentification",
+      "en": "No two-factor authentication",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Utilisateurs",
+      "en": "Users",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/app/plateforme/(console)/ConsoleCabinets.tsx",
+        "apps/web/src/app/plateforme/(console)/cabinets/[id]/GestionUtilisateurs.tsx"
+      ]
+    },
+    {
+      "fr": "expire le",
+      "en": "expires on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/parametres/utilisateurs/page.tsx",
+        "apps/web/src/components/portail-gestion/InvitationsPortail.tsx"
+      ]
+    },
+    {
+      "fr": "Créer l'opportunité",
+      "en": "Create opportunity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Date de clôture prévue",
+      "en": "Expected close date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Entre 0 et 100.",
+      "en": "Between 0 and 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Exemple : Plan stratégique 2027-2031 de la société X.",
+      "en": "Example: 2027-2031 strategic plan for company X.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Liste des personnes indisponible",
+      "en": "List of people unavailable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Non désigné",
+      "en": "Not assigned",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/components/due-diligence/FormulaireAction.tsx",
+        "apps/web/src/lib/plan-elements-liens.ts",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Pas encore défini",
+      "en": "Not yet defined",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Probabilité de gain (%)",
+      "en": "Win probability (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Proposé par défaut pour générer la proposition.",
+      "en": "Suggested by default to generate the proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Type de mission envisagé",
+      "en": "Planned engagement type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx"]
+    },
+    {
+      "fr": "Étape",
+      "en": "Stage",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/FormulaireOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Changement d'étape impossible",
+      "en": "Stage change failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Changer d'étape",
+      "en": "Change stage",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Clôture impossible",
+      "en": "Closing failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Confirmer la perte",
+      "en": "Confirm the loss",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Déclarer l'opportunité perdue",
+      "en": "Declare the opportunity lost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Faire avancer l'opportunité",
+      "en": "Move the opportunity forward",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Issue",
+      "en": "Outcome",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Marquer cette opportunité gagnée ? Elle sera close et ne se modifiera plus.",
+      "en": "Mark this opportunity as won? It will be closed and can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Marquer gagnée",
+      "en": "Mark as won",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Marquer perdue",
+      "en": "Mark as lost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Motif de la perte",
+      "en": "Reason for the loss",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Obligatoire : prix, concurrent retenu, projet abandonné…",
+      "en": "Required: price, competitor selected, project abandoned…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Opportunité marquée perdue.",
+      "en": "Opportunity marked as lost.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Oui, gagnée",
+      "en": "Yes, won",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Supprimer définitivement cette opportunité ? Elle n'a encore aucune proposition.",
+      "en": "Permanently delete this opportunity? It has no proposal yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Supprimer l'opportunité",
+      "en": "Delete the opportunity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Étape mise à jour.",
+      "en": "Stage updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/ActionsOpportunite.tsx"]
+    },
+    {
+      "fr": "Aucun type actif dans le catalogue",
+      "en": "No active type in the catalog",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "Choisir un type…",
+      "en": "Choose a type…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "Génération impossible",
+      "en": "Generation failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx",
+        "apps/web/src/components/dossier/RapportEtatFinancier.tsx",
+        "apps/web/src/components/rapports/GenerationLivrable.tsx",
+        "apps/web/src/components/rapports/GenerationRapport.tsx"
+      ]
+    },
+    {
+      "fr": "Générer le brouillon",
+      "en": "Generate the draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx",
+        "apps/web/src/app/(app)/questionnaires/generation-ia/FormulaireGenerationIa.tsx"
+      ]
+    },
+    {
+      "fr": "Générer une proposition",
+      "en": "Generate a proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "Intitulé (facultatif)",
+      "en": "Title (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "Le découpage, l'équipe et les jours par grade du type sont recopiés dans un brouillon, à ajuster avant validation par un associé.",
+      "en": "The work breakdown, team and days per grade of the type are copied into a draft, to be adjusted before approval by a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "Par défaut : l'intitulé de l'opportunité.",
+      "en": "By default: the opportunity title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/GenerationProposition.tsx"]
+    },
+    {
+      "fr": "L'opportunité n'a pas pu être chargée.",
+      "en": "The opportunity could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Modifier l'opportunité",
+      "en": "Edit the opportunity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/[id]/modifier/page.tsx"]
+    },
+    {
+      "fr": "Opportunité",
+      "en": "Opportunity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/[id]/modifier/page.tsx",
+        "apps/web/src/app/(app)/pipeline/[id]/page.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Chargement du pipeline…",
+      "en": "Loading the pipeline…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/loading.tsx"]
+    },
+    {
+      "fr": "Nouvelle opportunité",
+      "en": "New opportunity",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/pipeline/page.tsx"
+      ]
+    },
+    {
+      "fr": "Pipeline",
+      "en": "Pipeline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/nouvelle/page.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Une piste commerciale : client, montant estimé et probabilité de gain.",
+      "en": "A sales lead: client, estimated amount and win probability.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/nouvelle/page.tsx"]
+    },
+    {
+      "fr": "Aucune opportunité ne correspond à ces filtres.",
+      "en": "No opportunity matches these filters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Aucune opportunité ouverte : rien à agréger.",
+      "en": "No open opportunity: nothing to aggregate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Aucune opportunité ouverte.",
+      "en": "No open opportunity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Clôture prévue",
+      "en": "Expected close date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Créer la première opportunité",
+      "en": "Create the first opportunity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Enregistrez une piste commerciale pour suivre sa probabilité de gain.",
+      "en": "Record a sales lead to track its win probability.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Filtrer les opportunités",
+      "en": "Filter opportunities",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "La synthèse du pipeline n'a pas pu être chargée.",
+      "en": "The pipeline summary could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Les opportunités n'ont pas pu être chargées.",
+      "en": "The opportunities could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Montant pondéré",
+      "en": "Weighted amount",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Montants par étape et par devise",
+      "en": "Amounts by stage and currency",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Nombre",
+      "en": "Count",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Opportunités",
+      "en": "Opportunities",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/page.tsx",
+        "apps/web/src/components/plan/ContenuElement.tsx",
+        "apps/web/src/components/plan/FormulaireElement.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx",
+        "apps/web/src/lib/plan-elements-texte.ts"
+      ]
+    },
+    {
+      "fr": "Opportunités en cours, montant pondéré par la probabilité de gain, propositions et passage en mission.",
+      "en": "Ongoing opportunities, amounts weighted by win probability, proposals and conversion into engagements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Pipeline commercial",
+      "en": "Sales pipeline",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Probabilité",
+      "en": "Probability",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Synthèse des opportunités ouvertes",
+      "en": "Summary of open opportunities",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Toutes les étapes",
+      "en": "All stages",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "gagnée(s)",
+      "en": "won",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "perdue(s)",
+      "en": "lost",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "pondéré, sur {0} estimés",
+      "en": "weighted, out of {0} estimated",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "{0} opportunité(s) en {1}",
+      "en": "{0} opportunity(ies) in {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/page.tsx"]
+    },
+    {
+      "fr": "Ajustez l'équipe et les jours, puis soumettez la proposition à un associé.",
+      "en": "Adjust the team and days, then submit the proposal to a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'acceptation du client ? L'opportunité sera marquée gagnée.",
+      "en": "Record the client's acceptance? The opportunity will be marked as won.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Enregistrer le refus du client pour cette version ?",
+      "en": "Record the client's refusal for this version?",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Enregistrez la réponse du client.",
+      "en": "Record the client's response.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Envoyez la proposition au client, puis enregistrez sa réponse.",
+      "en": "Send the proposal to the client, then record its response.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Le client a accepté : créez la mission depuis cette proposition.",
+      "en": "The client accepted: create the engagement from this proposal.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Le client a refusé cette version : créez-en une nouvelle si la négociation continue.",
+      "en": "The client declined this version: create a new one if the negotiation continues.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Oui, confirmer",
+      "en": "Yes, confirm",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Un associé valide la proposition, ou la renvoie en brouillon.",
+      "en": "A partner approves the proposal, or sends it back to draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Validation impossible : taux de vente manquant pour {0}.",
+      "en": "Approval impossible: selling rate missing for {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Valider cette proposition ? Elle ne sera plus modifiable.",
+      "en": "Approve this proposal? It can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Étapes de la proposition",
+      "en": "Proposal steps",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ActionsProposition.tsx"]
+    },
+    {
+      "fr": "Au centième de jour (ex. 2,5). Vide : grade absent.",
+      "en": "To the hundredth of a day (e.g. 2.5). Empty: grade absent.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"]
+    },
+    {
+      "fr": "Cette proposition n'a pas de découpage.",
+      "en": "This proposal has no work breakdown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"]
+    },
+    {
+      "fr": "Découpage de la proposition",
+      "en": "Proposal work breakdown",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"]
+    },
+    {
+      "fr": "Jours par grade",
+      "en": "Days per grade",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Le type de mission choisi n'a pas de modèle : complétez-le dans le catalogue.",
+      "en": "The selected engagement type has no template: complete it in the catalog.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx"]
+    },
+    {
+      "fr": "Libellé de 1 à 200 caractères.",
+      "en": "Label of 1 to 200 characters.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/ArbreProposition.tsx",
+        "apps/web/src/components/connaissances/efficacite-outils.ts",
+        "apps/web/src/lib/capitalisation-saisie.ts",
+        "apps/web/src/lib/echeancier.ts",
+        "apps/web/src/lib/missions-signature.ts"
+      ]
+    },
+    {
+      "fr": "Associé ou directeur de mission. Obligatoire pour signer la lettre de mission.",
+      "en": "Partner or engagement director. Required to sign the engagement letter.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"]
+    },
+    {
+      "fr": "Client, type, devise, découpage et jours par grade viennent de cette proposition. La lettre de mission se signe ensuite depuis la fiche mission.",
+      "en": "Client, type, currency, work breakdown and days per grade come from this proposal. The engagement letter is then signed from the engagement record.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"]
+    },
+    {
+      "fr": "Intitulé de la mission",
+      "en": "Engagement title",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx",
+        "apps/web/src/components/banque-ao/FormulairesReferences.tsx",
+        "apps/web/src/components/services-candidats/FormulaireMissionService.tsx"
+      ]
+    },
+    {
+      "fr": "Laissez « Vous-même » : vous serez chef de la mission.",
+      "en": "Leave \"Yourself\": you will be the engagement manager.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"]
+    },
+    {
+      "fr": "À désigner plus tard",
+      "en": "To be assigned later",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/CreationMission.tsx"]
+    },
+    {
+      "fr": "Aucun grade défini dans le cabinet.",
+      "en": "No grade defined in the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Aucune équipe renseignée.",
+      "en": "No team entered.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "En {0}, par jour.",
+      "en": "In {0}, per day.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'équipe",
+      "en": "Save the team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Enregistrer les taux",
+      "en": "Save the rates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Nombre de personnes par grade ; laisser vide si le grade n'intervient pas.",
+      "en": "Number of people per grade; leave empty if the grade is not involved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Taux enregistrés.",
+      "en": "Rates saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Taux journaliers de vente",
+      "en": "Daily selling rates",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Équipe enregistrée.",
+      "en": "Team saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Équipe proposée",
+      "en": "Proposed team",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "à renseigner",
+      "en": "to be entered",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/EquipeEtTaux.tsx"]
+    },
+    {
+      "fr": "Aucun jour chiffré pour l'instant.",
+      "en": "No priced days yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Cette version n'est plus modifiable : créez une nouvelle version pour l'ajuster.",
+      "en": "This version can no longer be edited: create a new version to adjust it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Chiffrage",
+      "en": "Pricing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Date de référence des taux",
+      "en": "Rate reference date",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Découpage et jours par grade",
+      "en": "Work breakdown and days per grade",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Envoyée le",
+      "en": "Sent on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/components/salle-mission/DemandeCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Grades chiffrés sans taux : {0}. La proposition ne peut pas être validée tant qu'un taux manque.",
+      "en": "Priced grades without a rate: {0}. The proposal cannot be approved while a rate is missing.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "La proposition n'a pas pu être chargée.",
+      "en": "The proposal could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Les taux journaliers par grade sont réservés aux associés et aux gestionnaires.",
+      "en": "Daily rates per grade are reserved for partners and managers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Proposition",
+      "en": "Proposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Réponse du client le",
+      "en": "Client response on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Taux de vente manquant",
+      "en": "Selling rate missing",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Toutes les versions",
+      "en": "All versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Validée le",
+      "en": "Approved on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/app/(app)/questionnaires/[id]/page.tsx",
+        "apps/web/src/components/redressement/TableauAutres.tsx"
+      ]
+    },
+    {
+      "fr": "Version {0} (affichée)",
+      "en": "Version {0} (shown)",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx",
+        "apps/web/src/components/plan/VersionsModele.tsx"
+      ]
+    },
+    {
+      "fr": "calculés par le moteur (jours × taux)",
+      "en": "computed by the engine (days × rate)",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "la proposition {0}, version {1}",
+      "en": "the proposal {0}, version {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "À renseigner",
+      "en": "To be entered",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/pipeline/propositions/[id]/page.tsx"]
+    },
+    {
+      "fr": "Annulation impossible",
+      "en": "Cancellation not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Annulation…",
+      "en": "Cancelling…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/components/ia/PanneauContenuIa.tsx",
+        "apps/web/src/components/kpi/HistoriqueMesures.tsx"
+      ]
+    },
+    {
+      "fr": "Annuler cette demande ({0}) ?",
+      "en": "Cancel this request ({0})?",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Annuler la demande",
+      "en": "Cancel the request",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/components/signatures/ActionsSignatureCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Demande de {0} envoyée : elle attend la validation du responsable des ressources.",
+      "en": "{0} request sent: it is awaiting approval by the resources manager.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Demande impossible",
+      "en": "Request not possible",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/app/(app)/temps/corrections/Corrections.tsx",
+        "apps/web/src/components/methodes/DerogationsFormulaires.tsx"
+      ]
+    },
+    {
+      "fr": "Demande refusée : le collaborateur est prévenu.",
+      "en": "Request rejected: the team member has been notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Demande validée : la capacité du collaborateur est mise à jour.",
+      "en": "Request approved: the team member's capacity is updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Demander une absence",
+      "en": "Request an absence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Dernier jour d'absence",
+      "en": "Last day of absence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Envoyer la demande",
+      "en": "Send request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Identique au premier jour pour une seule journée.",
+      "en": "Same as the first day for a single day.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Le motif est transmis au collaborateur.",
+      "en": "The reason is passed on to the team member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Le type n'est visible que de vous et des valideurs des congés.",
+      "en": "The type is visible only to you and to leave approvers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Motif du refus",
+      "en": "Reason for rejection",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/Conges.tsx",
+        "apps/web/src/app/(app)/planning/conges/page.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, annuler",
+      "en": "Yes, cancel",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Premier jour d'absence",
+      "en": "First day of absence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Refuser la demande",
+      "en": "Reject the request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Refuser…",
+      "en": "Reject…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Refus…",
+      "en": "Rejecting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Type d'absence",
+      "en": "Absence type",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Valider la demande",
+      "en": "Approve the request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/Conges.tsx"]
+    },
+    {
+      "fr": "Aucune demande d'absence.",
+      "en": "No absence requests.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Demandez une absence, suivez sa validation, annulez-la avant qu'elle ne commence. Seules les absences validées réduisent votre capacité.",
+      "en": "Request an absence, track its approval, cancel it before it starts. Only approved absences reduce your capacity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Demandée le",
+      "en": "Requested on",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/page.tsx",
+        "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+        "apps/web/src/app/(app)/temps/corrections/page.tsx"
+      ]
+    },
+    {
+      "fr": "Décidée le",
+      "en": "Decided on",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Faire une demande",
+      "en": "Make a request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Mes congés et absences",
+      "en": "My leave and absences",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Mes demandes",
+      "en": "My requests",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Nouvelle demande",
+      "en": "New request",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Pages des demandes",
+      "en": "Request pages",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/page.tsx",
+        "apps/web/src/app/(app)/planning/conges/validation/page.tsx"
+      ]
+    },
+    {
+      "fr": "Vos demandes apparaîtront ici avec leur état de validation.",
+      "en": "Your requests will appear here with their approval status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Vos demandes n'ont pas pu être chargées.",
+      "en": "Your requests could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/page.tsx"]
+    },
+    {
+      "fr": "Aucune demande en attente.",
+      "en": "No pending requests.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/validation/page.tsx"]
+    },
+    {
+      "fr": "C'est votre propre demande : un autre valideur la traitera.",
+      "en": "This is your own request: another approver will handle it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/validation/page.tsx"]
+    },
+    {
+      "fr": "Congés à valider",
+      "en": "Leave to approve",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/validation/page.tsx"]
+    },
+    {
+      "fr": "Demandes en attente, de la plus proche à la plus lointaine. Un refus exige un motif, transmis au collaborateur.",
+      "en": "Pending requests, from the nearest to the furthest. A rejection requires a reason, passed on to the team member.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/validation/page.tsx"]
+    },
+    {
+      "fr": "Les demandes n'ont pas pu être chargées.",
+      "en": "The requests could not be loaded.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/planning/conges/validation/page.tsx",
+        "apps/web/src/app/portail/(espace)/salle/page.tsx"
+      ]
+    },
+    {
+      "fr": "Les nouvelles demandes d'absence apparaîtront ici.",
+      "en": "New absence requests will appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/conges/validation/page.tsx"]
+    },
+    {
+      "fr": "Sections de mon planning",
+      "en": "My schedule sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/layout.tsx"]
+    },
+    {
+      "fr": "Chargement du planning…",
+      "en": "Loading schedule…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/loading.tsx"]
+    },
+    {
+      "fr": "Aucun événement",
+      "en": "No events",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Aucune fiche collaborateur n'est rattachée à votre compte.",
+      "en": "No team member profile is linked to your account.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Aucune tâche affectée cette semaine.",
+      "en": "No tasks assigned this week.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Aujourd'hui",
+      "en": "Today",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx", "apps/web/src/lib/brief.ts"]
+    },
+    {
+      "fr": "Capacité de la semaine",
+      "en": "Capacity for the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Changer de semaine du planning",
+      "en": "Change schedule week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Demander un congé ou une absence",
+      "en": "Request leave or an absence",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Férié",
+      "en": "Holiday",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Jour par jour",
+      "en": "Day by day",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Les sept jours de la semaine",
+      "en": "The seven days of the week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Mon planning",
+      "en": "My schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Saisir mes temps",
+      "en": "Enter my time",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Semaine chargée",
+      "en": "Heavy week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Synthèse de la semaine",
+      "en": "Week summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Tâche non accessible",
+      "en": "Task not accessible",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Tâches",
+      "en": "Tasks",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Vos affectations apparaissent ici dès qu'un chef de mission vous attribue des jours sur une tâche.",
+      "en": "Your assignments appear here as soon as an engagement manager allocates days to you on a task.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Vos jours alloués dépassent votre capacité de la semaine (jours fériés et absences validées déduits). Parlez-en à votre chef de mission.",
+      "en": "Your allocated days exceed your capacity for the week (public holidays and approved absences deducted). Talk to your engagement manager.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Vos tâches de la semaine",
+      "en": "Your tasks this week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Vos tâches et jours alloués de la semaine, vos absences et les jours fériés.",
+      "en": "Your tasks and allocated days for the week, your absences and public holidays.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Votre planning apparaîtra quand le responsable des ressources aura lié votre compte à votre fiche dans le référentiel des collaborateurs.",
+      "en": "Your schedule will appear once the resources manager has linked your account to your profile in the team directory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Votre planning n'a pas pu être chargé.",
+      "en": "Your schedule could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "cette semaine",
+      "en": "this week",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/planning/page.tsx"]
+    },
+    {
+      "fr": "Calcul des prévisions…",
+      "en": "Calculating forecasts…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/loading.tsx"]
+    },
+    {
+      "fr": "Carnet signé",
+      "en": "Signed backlog",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/previsions/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Charge / capacité",
+      "en": "Workload / capacity",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires et charge des 12 prochains mois : carnet signé (échéances non facturées) et pipeline pondéré par la probabilité, contre la capacité de l'équipe.",
+      "en": "Revenue and workload for the next 12 months: signed backlog (uninvoiced due dates) and probability-weighted pipeline, against team capacity.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Comment lire ces chiffres",
+      "en": "How to read these figures",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Horizon",
+      "en": "Horizon",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/previsions/page.tsx",
+        "apps/web/src/components/plan/FormulaireCreationPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Le carnet reprend les échéances de facturation non facturées des missions signées. Le pipeline est pondéré par la probabilité de chaque opportunité, réparti sur {0} mois à partir du mois qui suit la clôture prévue. Ce sont des estimations de gestion : elles ne remplacent ni la facturation ni le plan de charge.",
+      "en": "The backlog lists the uninvoiced billing due dates of signed engagements. The pipeline is weighted by the probability of each opportunity, spread over {0} months starting the month after the expected close. These are management estimates: they replace neither invoicing nor the workload plan.",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Les prévisions n'ont pas pu être calculées.",
+      "en": "The forecasts could not be calculated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Pipeline pondéré",
+      "en": "Weighted pipeline",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/previsions/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "Prévisions",
+      "en": "Forecasts",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Total prévu",
+      "en": "Total forecast",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/previsions/page.tsx",
+        "apps/web/src/components/previsions/TableauxPrevisions.tsx"
+      ]
+    },
+    {
+      "fr": "À savoir",
+      "en": "Good to know",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/previsions/page.tsx"]
+    },
+    {
+      "fr": "Chargement du dossier de qualité…",
+      "en": "Loading the quality file…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/loading.tsx"]
+    },
+    {
+      "fr": "Définition de terminé",
+      "en": "Definition of done",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/[id]/page.tsx",
+        "apps/web/src/components/methodes/FormulaireBrique.tsx",
+        "apps/web/src/components/methodes/VuesMethode.tsx"
+      ]
+    },
+    {
+      "fr": "Garde et signature",
+      "en": "Safeguard and signature",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/page.tsx"]
+    },
+    {
+      "fr": "Le parcours s'ouvre dès que la définition de terminé a été vérifiée.",
+      "en": "The review path opens once the definition of done has been verified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/page.tsx"]
+    },
+    {
+      "fr": "Livrable suivi",
+      "en": "Tracked deliverable",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/page.tsx"]
+    },
+    {
+      "fr": "Relever la classe de risque",
+      "en": "Raise the risk class",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/page.tsx"]
+    },
+    {
+      "fr": "Revue guidée",
+      "en": "Guided review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/[id]/page.tsx"]
+    },
+    {
+      "fr": "Acceptation de mission",
+      "en": "Engagement acceptance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/acceptation/page.tsx",
+        "apps/web/src/app/(app)/qualite/page.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun conflit détecté.",
+      "en": "No conflict detected.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune relation déclarée (même groupe, investisseur et cible, concurrent) ne lie ce client à un autre client du cabinet.",
+      "en": "No declared relationship (same group, investor and target, competitor) links this client to another client of the firm.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Aucune évaluation enregistrée.",
+      "en": "No assessment recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Client : {0}",
+      "en": "Client: {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx",
+        "apps/web/src/app/(app)/qualite/satisfaction/[missionId]/page.tsx"
+      ]
+    },
+    {
+      "fr": "Conflits d'intérêts détectés",
+      "en": "Conflicts of interest detected",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Historique des évaluations",
+      "en": "Assessment history",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "L'acceptation n'a pas pu être chargée.",
+      "en": "The acceptance could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Les relations se déclarent par un directeur de mission ou un associé.",
+      "en": "Relationships are declared by an engagement director or a partner.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Risque",
+      "en": "Risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "risque",
+      "en": "risk",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "{0} conflit(s)",
+      "en": "{0} conflict(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "{0} mission(s) en cours",
+      "en": "{0} ongoing engagement(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "À examiner",
+      "en": "To review",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Évaluer et décider",
+      "en": "Assess and decide",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/[missionId]/page.tsx"]
+    },
+    {
+      "fr": "Chargement de l'acceptation de mission…",
+      "en": "Loading engagement acceptance…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/loading.tsx"]
+    },
+    {
+      "fr": "Avant de s'engager : conflits d'intérêts avec les clients liés du cabinet et profil de risque du client.",
+      "en": "Before committing: conflicts of interest with the firm's related clients and the client's risk profile.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/page.tsx"]
+    },
+    {
+      "fr": "Créez une mission pour en évaluer l'acceptation.",
+      "en": "Create an engagement to assess its acceptance.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/page.tsx"]
+    },
+    {
+      "fr": "La liste est tronquée : affinez depuis la page des missions.",
+      "en": "The list is truncated: refine from the engagements page.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/acceptation/page.tsx"]
+    },
+    {
+      "fr": "Chargement des livrables suivis…",
+      "en": "Loading tracked deliverables…",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/loading.tsx"]
+    },
+    {
+      "fr": "Aucun autre livrable.",
+      "en": "No more deliverables.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Aucun livrable suivi.",
+      "en": "No tracked deliverables.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Classe de risque, revue guidée, quatre yeux et signature : plus l'IA produit, plus la relecture humaine doit être exigeante.",
+      "en": "Risk class, guided review, four eyes and signature: the more AI produces, the more demanding human review must be.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Les livrables de vos missions apparaîtront ici dès l'ouverture de leur suivi qualité.",
+      "en": "The deliverables of your engagements will appear here once their quality follow-up is opened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Les livrables n'ont pas pu être chargés.",
+      "en": "The deliverables could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Livrables suivis",
+      "en": "Tracked deliverables",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Livrables suivis de la mission",
+      "en": "Tracked deliverables of the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Ouvrez le suivi d'un livrable ci-dessus : sa classe de risque fixe la garde à franchir.",
+      "en": "Open a deliverable's follow-up above: its risk class sets the safeguard to complete.",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Ouvrir le suivi d'un livrable",
+      "en": "Open a deliverable's follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Qualité des livrables",
+      "en": "Deliverable quality",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    },
+    {
+      "fr": "Retour à la mission",
+      "en": "Back to the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/app/(app)/qualite/page.tsx"]
+    }
+  ]
+}

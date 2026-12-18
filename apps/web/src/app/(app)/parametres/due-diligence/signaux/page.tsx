@@ -217,11 +217,11 @@ export default async function PageSignauxDd({
                   )}
                 </p>
                 {s.question ? (
-                  <p className="mp-dd-texte">{`${t("Question à poser", "Question to ask")} : ${s.question}`}</p>
+                  <p className="mp-dd-texte">{`${t("Question à poser", "Question to ask")}${t(" :", ":")} ${s.question}`}</p>
                 ) : null}
                 {s.reference_publique ? (
                   <p className="mp-texte-doux mp-texte-petit">
-                    {`${t("Référence publique", "Public reference")} : ${s.reference_publique}`}
+                    {`${t("Référence publique", "Public reference")}${t(" :", ":")} ${s.reference_publique}`}
                   </p>
                 ) : null}
                 <details className="mp-dd-details">

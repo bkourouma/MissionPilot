@@ -89,7 +89,7 @@ export async function SuiviJalon({
   const langue = await obtenirLangue();
   const reports = libelleReports(j.nombre_reports, langue);
   const colonnes: ColonneTableau<RedSuiviComparaisonVue>[] = [
-    { cle: "ratio", entete: "Ratio", rendu: (c) => libelleRatioSuivi(c.ratio, langue) },
+    { cle: "ratio", entete: t("Ratio", "Ratio"), rendu: (c) => libelleRatioSuivi(c.ratio, langue) },
     {
       cle: "reference",
       entete: t("Clôture", "Close-out"),

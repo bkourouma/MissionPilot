@@ -39,7 +39,7 @@ export async function ListeLivrables({
               <span className="mp-portail-ligne__titre">{l.nom}</span>
               <span className="mp-portail-ligne__detail">
                 {t(
-                  `${libelleTypeLivrable(l.type)} · version ${l.version} · déposé le ${formaterDate(l.depose_le, "Africa/Abidjan")}`,
+                  `${libelleTypeLivrable(l.type, langue)} · version ${l.version} · déposé le ${formaterDate(l.depose_le, "Africa/Abidjan", langue)}`,
                   `${libelleTypeLivrable(l.type, langue)} · version ${l.version} · uploaded on ${formaterDate(l.depose_le, "Africa/Abidjan", langue)}`,
                 )}
               </span>

@@ -1,0 +1,2182 @@
+{
+  "morceau": 24,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Choisir une check-list…",
+      "en": "Choose a checklist…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistActivation.tsx"]
+    },
+    {
+      "fr": "Départ",
+      "en": "Starter",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistActivation.tsx"]
+    },
+    {
+      "fr": "Modèle du cabinet",
+      "en": "Firm template",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ChecklistActivation.tsx",
+        "apps/web/src/components/salle-mission/NouvelleDemande.tsx"
+      ]
+    },
+    {
+      "fr": "Activée le",
+      "en": "Activated on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Archivage impossible",
+      "en": "Archiving not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Archiver cette check-list ? Elle ne pourra plus être modifiée.",
+      "en": "Archive this checklist? It will no longer be editable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Archivée le",
+      "en": "Archived on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Aucun domaine évalué.",
+      "en": "No area assessed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Check-list archivée : elle n'est plus modifiable.",
+      "en": "Checklist archived: it can no longer be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Complétude et conformité par domaine : {0}",
+      "en": "Completeness and compliance by area: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Conformité",
+      "en": "Compliance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Répondre aux items",
+      "en": "Answer the items",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Voir les réponses",
+      "en": "View the answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistCarte.tsx"]
+    },
+    {
+      "fr": "Aide (facultative)",
+      "en": "Help (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Ajouter un item",
+      "en": "Add an item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Brouillon enregistré : publiez-le depuis la liste des versions.",
+      "en": "Draft saved: publish it from the version list.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Enregistrer un brouillon",
+      "en": "Save a draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ChecklistEditeur.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Libellé de l'item {0}",
+      "en": "Label of item {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Minuscules, chiffres, tiret ou tiret bas.",
+      "en": "Lowercase letters, digits, hyphen or underscore.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Motif de la version (facultatif)",
+      "en": "Version reason (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Nouveau modèle de check-list",
+      "en": "New checklist template",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": "Retirer l'item {0}",
+      "en": "Remove item {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistEditeur.tsx"]
+    },
+    {
+      "fr": " (remplacée)",
+      "en": " (replaced)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": " · brouillon version {0}",
+      "en": " · draft version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Aucune version en vigueur : le modèle ne peut pas encore être activé.",
+      "en": "No version in force: the template cannot be activated yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Publication impossible",
+      "en": "Publication not possible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Publier la version {0} ? Elle pourra être activée dans les dossiers.",
+      "en": "Publish version {0}? It will be able to be activated in the files.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Rédiger une nouvelle version",
+      "en": "Draft a new version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Version publiée : elle peut être activée dans les dossiers.",
+      "en": "Version published: it can be activated in the files.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Version {0} : {1} item(s)",
+      "en": "Version {0}: {1} item(s)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Version {0} en vigueur",
+      "en": "Version {0} in force",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Versions du modèle {0}",
+      "en": "Versions of template {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistModeles.tsx"]
+    },
+    {
+      "fr": "Enregistrer les réponses",
+      "en": "Save the answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistSaisie.tsx"]
+    },
+    {
+      "fr": "Non renseigné",
+      "en": "Not filled in",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistSaisie.tsx"]
+    },
+    {
+      "fr": "Réponses de la check-list",
+      "en": "Checklist answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistSaisie.tsx"]
+    },
+    {
+      "fr": "Réponses enregistrées.",
+      "en": "Answers saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ChecklistSaisie.tsx"]
+    },
+    {
+      "fr": "Accords en retard",
+      "en": "Agreements overdue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Accords respectés",
+      "en": "Agreements honored",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Accords rompus",
+      "en": "Agreements broken",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Accords soldés",
+      "en": "Agreements settled",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Actions abandonnées",
+      "en": "Abandoned actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Actions terminées",
+      "en": "Completed actions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Apurement",
+      "en": "Settlement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Aucun covenant défini",
+      "en": "No covenant defined",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Avancement du plan",
+      "en": "Plan progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Check-lists complètes",
+      "en": "Complete checklists",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Complétude moyenne",
+      "en": "Average completeness",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Conformité minimale",
+      "en": "Minimum compliance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Conformité moyenne",
+      "en": "Average compliance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Covenants non respectés",
+      "en": "Covenants not met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Covenants, check-lists et causes",
+      "en": "Covenants, checklists and causes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Covenants, check-lists et causes racines",
+      "en": "Covenants, checklists and root causes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Créanciers suivis",
+      "en": "Creditors tracked",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Encours initial",
+      "en": "Initial outstanding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Encours restant",
+      "en": "Remaining outstanding",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Impact retenu sur la trésorerie",
+      "en": "Retained impact on cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Impact retenu sur le résultat annuel",
+      "en": "Retained impact on annual result",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Impact réalisé sur la trésorerie",
+      "en": "Realized impact on cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Impact réalisé sur le résultat annuel",
+      "en": "Realized impact on annual result",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Montant échu",
+      "en": "Amount past due",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Non validées",
+      "en": "Not approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Plan d'action",
+      "en": "Action plan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Remises obtenues",
+      "en": "Write-offs obtained",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Situation des créanciers",
+      "en": "Creditor position",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Total payé",
+      "en": "Total paid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Validées ({0})",
+      "en": "Approved ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureAvancement.tsx"]
+    },
+    {
+      "fr": "Volet",
+      "en": "Track",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ClotureAvancement.tsx",
+        "apps/web/src/components/redressement/FormulaireAction.tsx"
+      ]
+    },
+    {
+      "fr": "Contrôles de complétude",
+      "en": "Completeness checks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Contrôles de complétude du bilan",
+      "en": "Review completeness checks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Informatif",
+      "en": "Informational",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Manquant",
+      "en": "Missing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Satisfait",
+      "en": "Satisfied",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Tous les contrôles bloquants sont satisfaits.",
+      "en": "All blocking checks are satisfied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "{0} contrôle(s) bloquant(s) à satisfaire avant la validation.",
+      "en": "{0} blocking check(s) to satisfy before approval.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureControles.tsx"]
+    },
+    {
+      "fr": "Améliorations",
+      "en": "Improvements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Bilan de clôture, version {0}",
+      "en": "Close-out review, version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Dégradations",
+      "en": "Deteriorations",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Motif :",
+      "en": "Reason:",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ClotureEntete.tsx",
+        "apps/web/src/components/redressement/KanbanActions.tsx"
+      ]
+    },
+    {
+      "fr": "Non comparables",
+      "en": "Not comparable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Stables",
+      "en": "Stable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Synthèse des évolutions",
+      "en": "Summary of changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Validé par {0} le {1}",
+      "en": "Approved by {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Établi par {0} le {1}",
+      "en": "Prepared by {0} on {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "État au {0}",
+      "en": "State as of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEntete.tsx"]
+    },
+    {
+      "fr": "Alerte précoce, urgence et trésorerie, de l'ouverture à la fin",
+      "en": "Early warning, urgency and cash, from opening to end",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEvolutions.tsx"]
+    },
+    {
+      "fr": "Alerte, urgence et trésorerie",
+      "en": "Alert, urgency and cash",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureEvolutions.tsx"]
+    },
+    {
+      "fr": "Ouverture",
+      "en": "Opening",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ClotureEvolutions.tsx",
+        "apps/web/src/components/redressement/ClotureRatios.tsx"
+      ]
+    },
+    {
+      "fr": "Génération du PDF en cours : cela peut prendre une trentaine de secondes.",
+      "en": "PDF generation in progress: this may take about thirty seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportGeneration.tsx"]
+    },
+    {
+      "fr": "Génération du document Word en cours.",
+      "en": "Word document generation in progress.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportGeneration.tsx"]
+    },
+    {
+      "fr": "Générer le rapport ({0})",
+      "en": "Generate the report ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportGeneration.tsx"]
+    },
+    {
+      "fr": "Aucun rapport généré pour ce bilan.",
+      "en": "No report generated for this review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportsListe.tsx"]
+    },
+    {
+      "fr": "Rapport de clôture ({0}) du {1}, bilan version {2}",
+      "en": "Close-out report ({0}) of {1}, review version {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportsListe.tsx"]
+    },
+    {
+      "fr": "Rapports de clôture générés",
+      "en": "Generated close-out reports",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRapportsListe.tsx"]
+    },
+    {
+      "fr": "Aucun ratio dans ce bilan.",
+      "en": "No ratio in this review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRatios.tsx"]
+    },
+    {
+      "fr": "Ratios à l'ouverture et à la fin du dossier",
+      "en": "Ratios at the opening and at the end of the file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRatios.tsx"]
+    },
+    {
+      "fr": "Variation (points)",
+      "en": "Change (points)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ClotureRatios.tsx",
+        "apps/web/src/components/redressement/SuiviJalon.tsx"
+      ]
+    },
+    {
+      "fr": "Après (dernière version publiée)",
+      "en": "After (latest published version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRenotation.tsx"]
+    },
+    {
+      "fr": "Avant (première version publiée)",
+      "en": "Before (first published version)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRenotation.tsx"]
+    },
+    {
+      "fr": "Non comparable",
+      "en": "Not comparable",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ClotureRenotation.tsx",
+        "apps/web/src/lib/notation-augmentee-calibration.ts"
+      ]
+    },
+    {
+      "fr": "Re-notation de la mission",
+      "en": "Engagement re-rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRenotation.tsx"]
+    },
+    {
+      "fr": "Score et classe avant et après",
+      "en": "Score and class before and after",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRenotation.tsx"]
+    },
+    {
+      "fr": "Écart de score",
+      "en": "Score gap",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureRenotation.tsx"]
+    },
+    {
+      "fr": "Bilan validé : il est figé.",
+      "en": "Review approved: it is frozen.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureValidation.tsx"]
+    },
+    {
+      "fr": "Motif ou commentaire de validation (facultatif)",
+      "en": "Reason or approval comment (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureValidation.tsx"]
+    },
+    {
+      "fr": "Nouveau bilan établi depuis l'état courant du dossier.",
+      "en": "New review created from the current state of the file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureValidation.tsx"]
+    },
+    {
+      "fr": "Établir un nouveau bilan",
+      "en": "Create a new review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureValidation.tsx"]
+    },
+    {
+      "fr": "Versions du bilan de clôture",
+      "en": "Close-out review versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ClotureVersions.tsx"]
+    },
+    {
+      "fr": "Ajouter un covenant",
+      "en": "Add a covenant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucun covenant : enregistrer cette version retire tous les covenants de l'évaluation.",
+      "en": "No covenant: saving this version removes all covenants from the assessment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsFormulaire.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de covenants enregistrée.",
+      "en": "New covenant version saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsFormulaire.tsx"]
+    },
+    {
+      "fr": "Prêteur (facultatif)",
+      "en": "Lender (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsFormulaire.tsx"]
+    },
+    {
+      "fr": "{0} sur {1} au plus.",
+      "en": "{0} of {1} at most.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucun covenant.",
+      "en": "No covenant.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsTableau.tsx"]
+    },
+    {
+      "fr": "Covenants de la version courante",
+      "en": "Covenants of the current version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsTableau.tsx"]
+    },
+    {
+      "fr": "Version {0}, par {1} le {2}.",
+      "en": "Version {0}, by {1} on {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsTableau.tsx"]
+    },
+    {
+      "fr": "{0} seuil(s) respecté(s), {1} seuil(s) non atteint(s), {2} non calculable(s) sur {3}.",
+      "en": "{0} threshold(s) met, {1} threshold(s) not reached, {2} not computable out of {3}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/CovenantsTableau.tsx"]
+    },
+    {
+      "fr": "Accord du",
+      "en": "Agreement of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Annuler ce paiement",
+      "en": "Cancel this payment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Annuler ce paiement ? Il reste visible dans le fil de négociation.",
+      "en": "Cancel this payment? It stays visible in the negotiation timeline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Conditions",
+      "en": "Terms",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Déjà payé",
+      "en": "Already paid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Montant convenu",
+      "en": "Agreed amount",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, annuler le paiement",
+      "en": "Yes, cancel the payment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Paiement annulé : il est retiré de l'imputation.",
+      "en": "Payment cancelled: it is removed from the allocation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Paiements imputés à l'accord",
+      "en": "Payments applied to the agreement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Rattaché à",
+      "en": "Linked to",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Remise obtenue",
+      "en": "Discount obtained",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Retard",
+      "en": "Overdue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Situation",
+      "en": "Position",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/GraphiqueSoldes.tsx",
+        "apps/web/src/components/redressement/GrilleTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Soldée",
+      "en": "Settled",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "restant",
+      "en": "remaining",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EcheancierAccord.tsx"]
+    },
+    {
+      "fr": "Échéance",
+      "en": "Installment",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/lib/redressement-saisie-creanciers.ts"
+      ]
+    },
+    {
+      "fr": "Échéancier de l'accord",
+      "en": "Agreement installment schedule",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/EcheancierAccord.tsx",
+        "apps/web/src/components/redressement/FormulaireEvenement.tsx"
+      ]
+    },
+    {
+      "fr": "Ce poste n'existe pas dans l'entreprise.",
+      "en": "This item does not exist in the company.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Codes et libellés du dernier état accepté ({0} lignes)",
+      "en": "Codes and labels of the latest accepted statement ({0} lines)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Correspondance enregistrée : les ratios sont recalculés avec cette version.",
+      "en": "Mapping saved: the ratios are recomputed with this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Enregistrer la correspondance",
+      "en": "Save the mapping",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Lignes du dernier état financier accepté",
+      "en": "Lines of the latest accepted financial statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Proposer la correspondance SYSCOHADA indicative",
+      "en": "Suggest the indicative SYSCOHADA mapping",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Proposition non enregistrée",
+      "en": "Suggestion not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Relisez chaque poste, puis enregistrez.",
+      "en": "Review each item, then save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": "Séparés par des virgules (ex. BB, BC).",
+      "en": "Separated by commas (e.g. BB, BC).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurCorrespondance.tsx"]
+    },
+    {
+      "fr": " : à corriger avant l'enregistrement",
+      "en": ": fix before saving",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Niveau « Critique » à partir de (sur 100)",
+      "en": "\"Critical\" level from (out of 100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Niveau « Modéré » à partir de (sur 100)",
+      "en": "\"Moderate\" level from (out of 100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Niveau « Élevé » à partir de (sur 100)",
+      "en": "\"High\" level from (out of 100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Part minimale de poids évalué (%)",
+      "en": "Minimum share of weight assessed (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Rédiger un brouillon de seuils",
+      "en": "Write a draft of thresholds",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Somme des poids :",
+      "en": "Sum of weights:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Sous cette part de poids évalué, le score est « Données insuffisantes ».",
+      "en": "Below this share of assessed weight, the score is \"Insufficient data\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Unité :",
+      "en": "Unit:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EditeurSeuils.tsx"]
+    },
+    {
+      "fr": "Aller à la synthèse du dossier",
+      "en": "Go to the file summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EtatsContexte.tsx"]
+    },
+    {
+      "fr": "Consulter les finances du client",
+      "en": "View the client's finances",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EtatsContexte.tsx"]
+    },
+    {
+      "fr": "Le dossier de redressement n'a pas pu être chargé.",
+      "en": "The turnaround file could not be loaded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EtatsContexte.tsx"]
+    },
+    {
+      "fr": "Le dossier s'ouvre depuis la synthèse ; les autres sections en dépendent.",
+      "en": "The file is opened from the summary; the other sections depend on it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/EtatsContexte.tsx"]
+    },
+    {
+      "fr": "Aucun événement de négociation enregistré.",
+      "en": "No negotiation event recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FilNegociation.tsx"]
+    },
+    {
+      "fr": "Conditions :",
+      "en": "Terms:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FilNegociation.tsx"]
+    },
+    {
+      "fr": "échéance",
+      "en": "installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FilNegociation.tsx"]
+    },
+    {
+      "fr": " : proposée, à relire",
+      "en": ": proposed, to review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucune ligne : ajoutez les emplois et les ressources de chaque période.",
+      "en": "No line: add the uses and resources of each period.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Date de début (1er du mois)",
+      "en": "Start date (1st of the month)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "De 1 à {0}.",
+      "en": "From 1 to {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Emplois et ressources",
+      "en": "Uses and resources",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Libellé (facultatif)",
+      "en": "Label (optional)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Nature",
+      "en": "Nature",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireCreancier.tsx"
+      ]
+    },
+    {
+      "fr": "Nouvelle version du plan de financement enregistrée.",
+      "en": "New financing plan version saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Pré-remplir depuis la trésorerie et les accords",
+      "en": "Pre-fill from the cash forecast and the agreements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Type de période",
+      "en": "Period type",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementFormulaire.tsx"]
+    },
+    {
+      "fr": "Aucune version de covenants.",
+      "en": "No covenant version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
+    },
+    {
+      "fr": "Aucune version du plan de financement.",
+      "en": "No financing plan version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
+    },
+    {
+      "fr": "Historique des versions du plan de financement",
+      "en": "Financing plan version history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
+    },
+    {
+      "fr": "Périodes",
+      "en": "Periods",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementHistoriques.tsx"]
+    },
+    {
+      "fr": "Aucun plan de financement.",
+      "en": "No financing plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Couverture totale",
+      "en": "Total coverage",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Emplois",
+      "en": "Uses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": "Insuffisance de financement, période(s) {0} ; manque maximal cumulé : {1}.",
+      "en": "Financing shortfall, period(s) {0}; maximum cumulative gap: {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Plan de financement par période",
+      "en": "Financing plan by period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Ressources",
+      "en": "Resources",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": "Solde",
+      "en": "Balance",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx",
+        "apps/web/src/components/redressement/TableauFinances.tsx"
+      ]
+    },
+    {
+      "fr": "Solde cumulé",
+      "en": "Cumulative balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Solde total",
+      "en": "Total balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Total des emplois",
+      "en": "Total uses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Total des ressources",
+      "en": "Total resources",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "année(s)",
+      "en": "year(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "au",
+      "en": "to",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "semestre(s)",
+      "en": "half-year(s)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Équilibre : les ressources couvrent les emplois sur toutes les périodes.",
+      "en": "Balanced: resources cover uses over all periods.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FinancementPlanTableau.tsx"]
+    },
+    {
+      "fr": "Action ajoutée au plan.",
+      "en": "Action added to the plan.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Action modifiée.",
+      "en": "Action updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Aucun levier",
+      "en": "No lever",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Créer aussi une tâche dans Mes tâches",
+      "en": "Also create a task in My tasks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Directeur, chef et équipe de la mission.",
+      "en": "Engagement director, manager and team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Le responsable la retrouve dans sa liste ; les statuts ne sont pas synchronisés.",
+      "en": "The owner finds it in their list; statuses are not synchronized.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Levier (facultatif)",
+      "en": "Lever (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Levier du catalogue",
+      "en": "Catalog lever",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Modifier l'action",
+      "en": "Edit the action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireAction.tsx"]
+    },
+    {
+      "fr": "Saisie invalide.",
+      "en": "Invalid input.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/SimulateurLevier.tsx"
+      ]
+    },
+    {
+      "fr": "Simuler",
+      "en": "Simulate",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireAction.tsx",
+        "apps/web/src/components/redressement/SimulateurLevier.tsx"
+      ]
+    },
+    {
+      "fr": "Ajouter le créancier",
+      "en": "Add the creditor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créance garantie",
+      "en": "Secured claim",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créance garantie (sûreté, hypothèque, caution…)",
+      "en": "Secured claim (security, mortgage, guarantee…)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créance mise à jour : l'ancienne version reste dans l'historique.",
+      "en": "Claim updated: the previous version stays in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créancier actif",
+      "en": "Active creditor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créancier ajouté.",
+      "en": "Creditor added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Créancier modifié.",
+      "en": "Creditor updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Date d'arrêté de la créance",
+      "en": "Claim cut-off date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Mise à jour impossible",
+      "en": "Could not update",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Nature de la créance (facultatif)",
+      "en": "Nature of the claim (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Nom du créancier",
+      "en": "Creditor name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Principal dû",
+      "en": "Principal due",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Référence (facultatif)",
+      "en": "Reference (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Saisissez un nom de 200 caractères au plus.",
+      "en": "Enter a name of 200 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Un créancier inactif sort des totaux ; son historique est conservé.",
+      "en": "An inactive creditor is left out of the totals; its history is kept.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Échéance initiale (facultative)",
+      "en": "Initial due date (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireCreancier.tsx"]
+    },
+    {
+      "fr": "Au moins 10 caractères. Un dossier clos ne reçoit plus d'écriture et ne se rouvre pas.",
+      "en": "At least 10 characters. A closed file accepts no more entries and cannot be reopened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Clore le dossier",
+      "en": "Close the file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Dossier clos.",
+      "en": "File closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Dossier modifié.",
+      "en": "File updated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Intitulé du dossier",
+      "en": "File title",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireDossier.tsx",
+        "apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Le dossier est en mise en œuvre.",
+      "en": "The file is now in implementation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Motif de clôture",
+      "en": "Closing reason",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Oui, passer en mise en œuvre",
+      "en": "Yes, move to implementation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Passer en mise en œuvre",
+      "en": "Move to implementation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Passer le dossier en mise en œuvre ?",
+      "en": "Move the file to implementation?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "Secteur d'activité",
+      "en": "Business sector",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireDossier.tsx",
+        "apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"
+      ]
+    },
+    {
+      "fr": "Un changement de secteur ne modifie jamais les scores déjà calculés.",
+      "en": "Changing the sector never alters scores already computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireDossier.tsx"]
+    },
+    {
+      "fr": "60 échéances au plus.",
+      "en": "60 installments at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Ajouter un événement de négociation",
+      "en": "Add a negotiation event",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Ajouter une échéance",
+      "en": "Add an installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Aucune échéance précise",
+      "en": "No specific installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Conditions (facultatif)",
+      "en": "Terms (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Confidentielles : jamais reprises dans le journal d'audit.",
+      "en": "Confidential: never copied into the audit log.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Date de l'événement",
+      "en": "Event date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Date de la première échéance",
+      "en": "First installment date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'événement",
+      "en": "Save the event",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Nombre d'échéances",
+      "en": "Number of installments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Oui, rompre l'accord",
+      "en": "Yes, break the agreement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Périodicité (mois)",
+      "en": "Frequency (months)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Retirer l'échéance {0}",
+      "en": "Remove installment {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Rompre l'accord",
+      "en": "Break the agreement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Rompre l'accord ? La rupture est enregistrée dans le fil de négociation.",
+      "en": "Break the agreement? The break is recorded in the negotiation timeline.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Rupture de l'accord enregistrée.",
+      "en": "Agreement break recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Échéance concernée",
+      "en": "Installment concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Échéance {0} : date",
+      "en": "Installment {0}: date",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Échéance {0} : montant",
+      "en": "Installment {0}: amount",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Échéancier explicite",
+      "en": "Explicit schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Échéancier régulier",
+      "en": "Regular schedule",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Événement enregistré.",
+      "en": "Event saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireEvenement.tsx"]
+    },
+    {
+      "fr": "Arriérés d'impôts ou de cotisations",
+      "en": "Tax or social contribution arrears",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Calcul impossible",
+      "en": "Could not compute",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/PointMort.tsx"
+      ]
+    },
+    {
+      "fr": "Fournisseurs payés avec plus de 90 jours de retard",
+      "en": "Suppliers paid more than 90 days late",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Inconnu",
+      "en": "Unknown",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Nombre de chèques ou prélèvements rejetés. Laisser vide si inconnu.",
+      "en": "Number of rejected checks or direct debits. Leave empty if unknown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireIncidents.tsx"]
+    },
+    {
+      "fr": "Nombre de fournisseurs concernés. Laisser vide si inconnu.",
+      "en": "Number of suppliers concerned. Leave empty if unknown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireIncidents.tsx"]
+    },
+    {
+      "fr": "Rejets bancaires sur 12 mois",
+      "en": "Bank rejections over 12 months",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/FormulaireIncidents.tsx",
+        "apps/web/src/components/redressement/HistoriqueScores.tsx"
+      ]
+    },
+    {
+      "fr": "Score calculé.",
+      "en": "Score computed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireIncidents.tsx"]
+    },
+    {
+      "fr": "Dossier de redressement ouvert.",
+      "en": "Turnaround file opened.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"]
+    },
+    {
+      "fr": "Ouverture impossible",
+      "en": "Could not open",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"]
+    },
+    {
+      "fr": "Ouvrir le dossier de redressement",
+      "en": "Open the turnaround file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"]
+    },
+    {
+      "fr": "Proposé d'après le secteur du client, à ajuster si besoin. Les seuils d'alerte précoce dépendent du secteur.",
+      "en": "Suggested from the client's sector, adjust if needed. Early-warning thresholds depend on the sector.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireOuvertureDossier.tsx"]
+    },
+    {
+      "fr": " : rattachée à l'échéance d'un accord",
+      "en": ": linked to an agreement installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": " {0} échéance(s) antérieure(s) et {1} postérieure(s) à la fenêtre ne sont pas reprises.",
+      "en": " {0} installment(s) before and {1} after the window are not included.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Aucune ligne : ajoutez les encaissements et décaissements attendus.",
+      "en": "No line: add the expected receipts and disbursements.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Date de début (un lundi)",
+      "en": "Start date (a Monday)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Importer les échéances des accords",
+      "en": "Import agreement installments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Lignes de la prévision",
+      "en": "Forecast lines",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Nouvelle version de la prévision enregistrée.",
+      "en": "New forecast version saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Première semaine de la fenêtre de 13 semaines.",
+      "en": "First week of the 13-week window.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Une semaine est en tension quand le solde projeté passe sous ce seuil.",
+      "en": "A week is tight when the projected balance falls below this threshold.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "{0} ligne(s) ajoutée(s) au brouillon, non enregistrée(s).{1}",
+      "en": "{0} line(s) added to the draft, not saved.{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Échéance d'accord",
+      "en": "Agreement installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"]
+    },
+    {
+      "fr": "Aucune semaine à tracer.",
+      "en": "No week to plot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Carré : semaine de tension",
+      "en": "Square: tight week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Semaine {0}",
+      "en": "Week {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Semaine {0} : tension",
+      "en": "Week {0}: tension",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Solde prévu",
+      "en": "Projected balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Solde retenu",
+      "en": "Retained balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Soldes de clôture par semaine (équivalent du graphique)",
+      "en": "Closing balances by week (chart equivalent)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Soldes de trésorerie sur 13 semaines",
+      "en": "Cash balances over 13 weeks",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Tension",
+      "en": "Tight",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "{0} semaines, dont {1} en tension. Ligne continue : solde retenu ; ligne pointillée : solde prévu ; droite en pointillés fins : seuil de tension. Les valeurs sont détaillées dans le tableau qui suit le graphique.",
+      "en": "{0} weeks, {1} of them tight. Solid line: retained balance; dashed line: projected balance; fine dotted line: tension threshold. Values are detailed in the table following the chart.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/GraphiqueSoldes.tsx"]
+    },
+    {
+      "fr": "Décaissements prévus",
+      "en": "Projected disbursements",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Encaissements prévus",
+      "en": "Projected receipts",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Flux net prévu",
+      "en": "Projected net flow",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Grille de trésorerie à 13 semaines",
+      "en": "13-week cash grid",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Réalisé : flux net",
+      "en": "Actual: net flow",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Solde bancaire constaté",
+      "en": "Recorded bank balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Solde de clôture prévu",
+      "en": "Projected closing balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Solde de clôture retenu",
+      "en": "Retained closing balance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Trésorerie par semaine",
+      "en": "Cash by week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Trésorerie à 13 semaines : prévu, réalisé, écart et solde retenu par semaine",
+      "en": "13-week cash: projected, actual, variance and retained balance by week",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Écart sur le flux net",
+      "en": "Net flow variance",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/GrilleTresorerie.tsx"]
+    },
+    {
+      "fr": "Aucun score d'alerte précoce calculé pour ce dossier.",
+      "en": "No early-warning score computed for this file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueScores.tsx"]
+    },
+    {
+      "fr": "Aucun état accepté",
+      "en": "No accepted statement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueScores.tsx"]
+    },
+    {
+      "fr": "Calculé par",
+      "en": "Computed by",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueScores.tsx"]
+    },
+    {
+      "fr": "Chargement impossible",
+      "en": "Could not load",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx"
+      ]
+    },
+    {
+      "fr": "Charger plus",
+      "en": "Load more",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/HistoriqueScores.tsx",
+        "apps/web/src/components/redressement/HistoriqueUrgences.tsx"
+      ]
+    },
+    {
+      "fr": "Exercice de référence",
+      "en": "Reference fiscal year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueScores.tsx"]
+    },
+    {
+      "fr": "Seuils appliqués à ce score",
+      "en": "Thresholds applied to this score",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueScores.tsx"]
+    },
+    {
+      "fr": "Historique des évaluations d'urgence",
+      "en": "Urgency assessment history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueUrgences.tsx"]
+    },
+    {
+      "fr": "Voyant global",
+      "en": "Overall indicator",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/HistoriqueUrgences.tsx"]
+    },
+    {
+      "fr": "Effet de trésorerie la première année",
+      "en": "Cash effect in the first year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Gain de résultat annuel",
+      "en": "Annual income gain",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ImpactLevier.tsx",
+        "apps/web/src/components/redressement/ResumePlan.tsx"
+      ]
+    },
+    {
+      "fr": "Hypothèses retenues :",
+      "en": "Assumptions used:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Impact :",
+      "en": "Impact:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Montants en",
+      "en": "Amounts in",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Plus ou moins-value",
+      "en": "Gain or loss on disposal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Trésorerie dégagée (une fois)",
+      "en": "Cash released (one-off)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/ImpactLevier.tsx",
+        "apps/web/src/components/redressement/ResumePlan.tsx"
+      ]
+    },
+    {
+      "fr": "de résultat par an",
+      "en": "of income per year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "de trésorerie (une fois),",
+      "en": "of cash (one-off),",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ImpactLevier.tsx"]
+    },
+    {
+      "fr": "Abandonnées",
+      "en": "Dropped",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Action déplacée.",
+      "en": "Action moved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Action {0} descendue.",
+      "en": "Action {0} moved down.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Action {0} montée.",
+      "en": "Action {0} moved up.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Aucune action.",
+      "en": "No action.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Choisissez un statut.",
+      "en": "Choose a status.",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/redressement/KanbanActions.tsx",
+        "apps/web/src/lib/canaux-simulateur.ts"
+      ]
+    },
+    {
+      "fr": "Commenter",
+      "en": "Comment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Commenter l'action",
+      "en": "Comment on the action",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Descendre l'action {0}",
+      "en": "Move action {0} down",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Déplacement refusé",
+      "en": "Move refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Déplacement…",
+      "en": "Moving…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Déplacer l'action {0}",
+      "en": "Move action {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Monter l'action {0}",
+      "en": "Move action {0} up",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Responsable :",
+      "en": "Owner:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Saisissez la date de fin.",
+      "en": "Enter the end date.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Saisissez un commentaire de 1 000 caractères au plus.",
+      "en": "Enter a comment of 1,000 characters at most.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Terminée le",
+      "en": "Completed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Un motif est demandé pour ce statut.",
+      "en": "A reason is required for this status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Une action terminée ou abandonnée ne change plus de statut.",
+      "en": "A completed or dropped action no longer changes status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "n°",
+      "en": "No.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Échéance",
+      "en": "Due",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/KanbanActions.tsx"]
+    },
+    {
+      "fr": "Créancier",
+      "en": "Creditor",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ListeCreanciers.tsx"]
+    },
+    {
+      "fr": "Garanti",
+      "en": "Secured",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ListeCreanciers.tsx"]
+    },
+    {
+      "fr": "Prochaine échéance",
+      "en": "Next installment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ListeCreanciers.tsx"]
+    },
+    {
+      "fr": "inactif",
+      "en": "inactive",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ListeCreanciers.tsx"]
+    },
+    {
+      "fr": "Échu",
+      "en": "Overdue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/ListeCreanciers.tsx"]
+    },
+    {
+      "fr": "Calculer le point mort",
+      "en": "Compute the break-even point",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Charges fixes de la période",
+      "en": "Fixed costs for the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Charges variables (coût des ventes)",
+      "en": "Variable costs (cost of sales)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires de la période",
+      "en": "Revenue for the period",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Durée de la période (jours)",
+      "en": "Length of the period (days)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Marge de sécurité",
+      "en": "Margin of safety",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Marge sur coûts variables",
+      "en": "Contribution margin",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Résultat d'exploitation",
+      "en": "Operating income",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Seuil de rentabilité",
+      "en": "Break-even revenue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "À saisir : loyers, salaires, assurances… hors coût des ventes.",
+      "en": "To enter: rent, salaries, insurance… excluding cost of sales.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/PointMort.tsx"]
+    },
+    {
+      "fr": "Reprendre les réponses de la dernière évaluation",
+      "en": "Reuse the answers of the latest assessment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/redressement/QuestionnaireUrgence.tsx"]
+    }
+  ]
+}

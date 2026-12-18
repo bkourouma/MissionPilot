@@ -15,6 +15,7 @@ import {
   type Langue,
   type MotifExclusionGroupe,
   type VueGroupe,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import { formaterMontantMineur, formaterNombre, VALEUR_ABSENTE, type Devise } from "./format";
 import { lireNombre, texteOuNull, type Resultat } from "./saisie";
@@ -137,7 +138,7 @@ export const LIBELLES_VUES_EN: Record<VueGroupe, string> = {
   client: "From this file",
 };
 export const libelleVue = (v: VueGroupe, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_VUES_EN : LIBELLES_VUES)[v];
+  creerTraduire(langue)(LIBELLES_VUES[v], LIBELLES_VUES_EN[v]);
 
 const MOTIF_EXCLUSION_EN: Record<MotifExclusionGroupe, string> = {
   ETAT_ABSENT: "No accepted financial statement for the fiscal year",
@@ -147,7 +148,10 @@ const MOTIF_EXCLUSION_EN: Record<MotifExclusionGroupe, string> = {
 };
 
 export function libelleMotifExclusion(motif: MotifExclusionGroupe, langue: Langue = "fr"): string {
-  return (langue === "en" ? MOTIF_EXCLUSION_EN : MOTIF_EXCLUSION_GROUPE_LIBELLES)[motif] ?? motif;
+  return (
+    creerTraduire(langue)(MOTIF_EXCLUSION_GROUPE_LIBELLES[motif], MOTIF_EXCLUSION_EN[motif]) ??
+    motif
+  );
 }
 
 const INDICATEUR_GROUPE_LIBELLES_EN: Record<IndicateurGroupe, string> = {
@@ -160,19 +164,17 @@ const INDICATEUR_GROUPE_LIBELLES_EN: Record<IndicateurGroupe, string> = {
 };
 /** Libellés des six indicateurs de consolidation dans la langue demandée. */
 export const libellesIndicateurs = (langue: Langue = "fr"): Record<IndicateurGroupe, string> =>
-  langue === "en" ? INDICATEUR_GROUPE_LIBELLES_EN : INDICATEUR_GROUPE_LIBELLES;
+  traduireValeurs(langue, INDICATEUR_GROUPE_LIBELLES, INDICATEUR_GROUPE_LIBELLES_EN);
 
 /** Nom d'un noeud ou d'une partie ; un dossier non visible n'a jamais de nom. */
 export function libelleNoeud(n: { visible: boolean; nom?: string }, langue: Langue = "fr"): string {
   return n.visible && n.nom
     ? n.nom
-    : langue === "en"
-      ? LIBELLE_NON_VISIBLE_EN
-      : LIBELLE_NON_VISIBLE;
+    : creerTraduire(langue)(LIBELLE_NON_VISIBLE, LIBELLE_NON_VISIBLE_EN);
 }
 
 export function libellePartie(p: PartieParticipation, langue: Langue = "fr"): string {
-  return p.visible ? p.nom : langue === "en" ? LIBELLE_NON_VISIBLE_EN : LIBELLE_NON_VISIBLE;
+  return p.visible ? p.nom : creerTraduire(langue)(LIBELLE_NON_VISIBLE, LIBELLE_NON_VISIBLE_EN);
 }
 
 // --- Dates ---------------------------------------------------------------------------------
@@ -207,9 +209,9 @@ export function formaterPart(points: number | null | undefined, langue: Langue =
   return `${formaterNombre(pointsVersPourcentage(points), 2, langue)}${NBSP}%`;
 }
 
-/** Valeur à remettre dans un champ de saisie : 3333 → « 33,33 ». */
-export function pointsVersSaisie(points: number): string {
-  return formaterNombre(pointsVersPourcentage(points), 2).replace(/\s/g, "");
+/** Valeur à remettre dans un champ de saisie : 3333 → « 33,33 » (« 33.33 » en anglais). */
+export function pointsVersSaisie(points: number, langue: Langue = "fr"): string {
+  return formaterNombre(pointsVersPourcentage(points), 2, langue).replace(/\s/g, "");
 }
 
 export const MESSAGE_POURCENTAGE =
@@ -222,7 +224,7 @@ export function lirePourcentage(
   saisie: string,
   langue: Langue = "fr",
 ): { ok: true; points: number } | { ok: false; erreur: string } {
-  const message = langue === "en" ? MESSAGE_POURCENTAGE_EN : MESSAGE_POURCENTAGE;
+  const message = creerTraduire(langue)(MESSAGE_POURCENTAGE, MESSAGE_POURCENTAGE_EN);
   const n = lireNombre(saisie.replace(/%/g, ""));
   if (n === null)
     return {
@@ -283,9 +285,10 @@ export function lignesIndicateurs(
 /** Indice de fiabilité pondéré (0..1000) → « 640 sur 1 000 ». */
 export function formaterFiabiliteGroupe(points: number | null, langue: Langue = "fr"): string {
   if (points === null) return VALEUR_ABSENTE;
-  return langue === "en"
-    ? `${formaterNombre(points, 0, langue)} out of 1,000`
-    : `${formaterNombre(points, 0)} sur 1${NNBSP}000`;
+  return creerTraduire(langue)(
+    `${formaterNombre(points, 0, langue)} sur 1${NNBSP}000`,
+    `${formaterNombre(points, 0, langue)} out of 1,000`,
+  );
 }
 
 export function libelleControle(controlee: boolean, langue: Langue = "fr"): string {

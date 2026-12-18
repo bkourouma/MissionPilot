@@ -68,8 +68,8 @@ export default async function PageSourceCitee({
         <div className="mp-pile">
           <p className="mp-texte-doux mp-texte-petit">
             {t(
-              `Source citée par le livrable « ${libelleLivrableCitation(livrable)} »`,
-              `Source cited by the deliverable "${libelleLivrableCitation(livrable, "en")}"`,
+              `Source citée par le livrable « ${libelleLivrableCitation(livrable, langue)} »`,
+              `Source cited by the deliverable "${libelleLivrableCitation(livrable, langue)}"`,
             )}
           </p>
           <EtiquettesPreuve preuve={p} />

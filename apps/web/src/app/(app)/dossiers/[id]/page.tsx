@@ -193,7 +193,7 @@ export default async function PageDossier({ params }: { params: Promise<{ id: st
               },
               {
                 cle: "source",
-                entete: "Source",
+                entete: t("Source", "Source"),
                 rendu: (f) => formaterSource(f.source, langue),
               },
             ]}

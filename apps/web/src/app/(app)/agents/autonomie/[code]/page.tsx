@@ -24,6 +24,7 @@ import { chargerServeur } from "../../../../../lib/api-serveur";
 import { formaterDateHeure } from "../../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../../lib/i18n/serveur";
 import { obtenirSession } from "../../../../../lib/session";
+import { flecheFin } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -173,7 +174,7 @@ export default async function PageBrique({ params }: { params: Promise<{ code: s
             {b.historique.evenements.map((e) => (
               <li key={e.id}>
                 <strong>{libelleEvenement(e.type, langue)}</strong>
-                {t(" :", ":")} {e.niveau_avant ? `${e.niveau_avant} → ` : ""}
+                {t(" :", ":")} {e.niveau_avant ? `${e.niveau_avant} ${flecheFin(langue)} ` : ""}
                 {e.niveau_apres} — {e.motif}
                 <span className="mp-texte-doux mp-texte-petit">
                   {" "}

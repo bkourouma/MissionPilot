@@ -15,6 +15,7 @@
 import type { Langue, QuestionQuestionnaire } from "@missionpilot/shared";
 import { formaterDate, formaterDateHeure, formaterNombre } from "./format";
 import type { ValeurReponse } from "./portail-questionnaires-contrats";
+import { creerTraduire } from "@missionpilot/shared";
 
 export * from "./portail-questionnaires-contrats";
 export * from "./portail-questionnaires-fins";
@@ -34,8 +35,7 @@ export function libelleReponse(
   v: ValeurReponse | null | undefined,
   langue: Langue = "fr",
 ): string {
-  const en = langue === "en";
-  const SANS_REPONSE = en ? SANS_REPONSE_EN : SANS_REPONSE_FR;
+  const SANS_REPONSE = creerTraduire(langue)(SANS_REPONSE_FR, SANS_REPONSE_EN);
   if (v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0)) {
     return SANS_REPONSE;
   }
@@ -43,13 +43,10 @@ export function libelleReponse(
     case "likert": {
       if (typeof v !== "number") return SANS_REPONSE;
       const texte = q.libelles[v - 1];
-      return en
-        ? texte
-          ? `${v} out of ${q.points}: ${texte}`
-          : `${v} out of ${q.points}`
-        : texte
-          ? `${v} sur ${q.points} : ${texte}`
-          : `${v} sur ${q.points}`;
+      return creerTraduire(langue)(
+        texte ? `${v} sur ${q.points} : ${texte}` : `${v} sur ${q.points}`,
+        texte ? `${v} out of ${q.points}: ${texte}` : `${v} out of ${q.points}`,
+      );
     }
     case "choix_unique":
       return q.options.find((o) => o.code === v)?.libelle ?? String(v);
@@ -58,7 +55,11 @@ export function libelleReponse(
       return codes.map((c) => q.options.find((o) => o.code === c)?.libelle ?? c).join(", ");
     }
     case "oui_non":
-      return v === true ? (en ? "Yes" : "Oui") : v === false ? (en ? "No" : "Non") : SANS_REPONSE;
+      return v === true
+        ? creerTraduire(langue)("Oui", "Yes")
+        : v === false
+          ? creerTraduire(langue)("Non", "No")
+          : SANS_REPONSE;
     case "numerique": {
       if (typeof v !== "number") return SANS_REPONSE;
       const nombre = formaterNombre(v, 4, langue);
@@ -90,47 +91,44 @@ export function texteSauvegarde(
   fuseau = "Africa/Abidjan",
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    switch (etat) {
-      case "a_jour":
-        return derniereSauvegarde
-          ? `Draft saved on ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`
-          : "No changes to save.";
-      case "modifie":
-        return "Changes waiting to be saved…";
-      case "enregistrement":
-        return "Saving the draft…";
-      case "hors_ligne":
-        return "Connection lost: automatic retry as soon as the network returns.";
-      case "indisponible":
-        return "Service temporarily unavailable: automatic retry.";
-      case "session":
-        return "Session expired: sign in again to save.";
-      case "refuse":
-        return "Some responses are not saved: correct the flagged questions.";
-      case "bloque":
-        return "Entry impossible: this questionnaire no longer accepts changes.";
-    }
-  }
+  const t = creerTraduire(langue);
   switch (etat) {
     case "a_jour":
       return derniereSauvegarde
-        ? `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau)}.`
-        : "Aucune modification à enregistrer.";
+        ? t(
+            `Brouillon enregistré le ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`,
+            `Draft saved on ${formaterDateHeure(derniereSauvegarde, fuseau, langue)}.`,
+          )
+        : t("Aucune modification à enregistrer.", "No changes to save.");
     case "modifie":
-      return "Modifications en attente d'enregistrement…";
+      return t("Modifications en attente d'enregistrement…", "Changes waiting to be saved…");
     case "enregistrement":
-      return "Enregistrement du brouillon…";
+      return t("Enregistrement du brouillon…", "Saving the draft…");
     case "hors_ligne":
-      return "Connexion perdue : nouvel essai automatique dès le retour du réseau.";
+      return t(
+        "Connexion perdue : nouvel essai automatique dès le retour du réseau.",
+        "Connection lost: automatic retry as soon as the network returns.",
+      );
     case "indisponible":
-      return "Service momentanément indisponible : nouvel essai automatique.";
+      return t(
+        "Service momentanément indisponible : nouvel essai automatique.",
+        "Service temporarily unavailable: automatic retry.",
+      );
     case "session":
-      return "Session expirée : reconnectez-vous pour enregistrer.";
+      return t(
+        "Session expirée : reconnectez-vous pour enregistrer.",
+        "Session expired: sign in again to save.",
+      );
     case "refuse":
-      return "Certaines réponses ne sont pas enregistrées : corrigez les questions signalées.";
+      return t(
+        "Certaines réponses ne sont pas enregistrées : corrigez les questions signalées.",
+        "Some responses are not saved: correct the flagged questions.",
+      );
     case "bloque":
-      return "Saisie impossible : ce questionnaire n'accepte plus de modification.";
+      return t(
+        "Saisie impossible : ce questionnaire n'accepte plus de modification.",
+        "Entry impossible: this questionnaire no longer accepts changes.",
+      );
   }
 }
 
@@ -144,40 +142,29 @@ export function annonceVisibilite(
   masquees: number,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    const partiesEn: string[] = [];
-    if (apparues > 0) {
-      partiesEn.push(
-        apparues === 1 ? "A new question is displayed" : `${apparues} new questions are displayed`,
-      );
-    }
-    if (masquees > 0) {
-      partiesEn.push(
-        masquees === 1
-          ? "a question is no longer displayed"
-          : `${masquees} questions are no longer displayed`,
-      );
-    }
-    if (partiesEn.length === 0) return "";
-    const phraseEn = partiesEn.join(" and ");
-    return `${phraseEn.charAt(0).toUpperCase()}${phraseEn.slice(1)}.`;
-  }
+  const t = creerTraduire(langue);
   const parties: string[] = [];
   if (apparues > 0) {
     parties.push(
       apparues === 1
-        ? "Une nouvelle question est affichée"
-        : `${apparues} nouvelles questions sont affichées`,
+        ? t("Une nouvelle question est affichée", "A new question is displayed")
+        : t(
+            `${apparues} nouvelles questions sont affichées`,
+            `${apparues} new questions are displayed`,
+          ),
     );
   }
   if (masquees > 0) {
     parties.push(
       masquees === 1
-        ? "une question n'est plus affichée"
-        : `${masquees} questions ne sont plus affichées`,
+        ? t("une question n'est plus affichée", "a question is no longer displayed")
+        : t(
+            `${masquees} questions ne sont plus affichées`,
+            `${masquees} questions are no longer displayed`,
+          ),
     );
   }
   if (parties.length === 0) return "";
-  const phrase = parties.join(" et ");
+  const phrase = parties.join(t(" et ", " and "));
   return `${phrase.charAt(0).toUpperCase()}${phrase.slice(1)}.`;
 }

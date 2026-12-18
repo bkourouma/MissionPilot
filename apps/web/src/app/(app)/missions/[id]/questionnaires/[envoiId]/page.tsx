@@ -22,6 +22,7 @@ import {
 import { exigerPermission } from "../../../../../../lib/session";
 import { ReponsesEnvoi } from "./ReponsesEnvoi";
 import { SuiviEnvoi } from "./SuiviEnvoi";
+import { creerTraduire } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -92,7 +93,7 @@ export default async function PageEnvoi({
         <dl className="mp-liste-def">
           <div>
             <dt>{t("Mode de réponse", "Response mode")}</dt>
-            <dd>{`${libelleMode(envoi.mode, langue)}${t(" : ", ": ")}${(langue === "en" ? AIDE_MODE_EN : AIDE_MODE)[envoi.mode] ?? ""}`}</dd>
+            <dd>{`${libelleMode(envoi.mode, langue)}${t(" : ", ": ")}${creerTraduire(langue)(AIDE_MODE[envoi.mode], AIDE_MODE_EN[envoi.mode]) ?? ""}`}</dd>
           </div>
           <div>
             <dt>{t("Réponses soumises", "Submitted responses")}</dt>

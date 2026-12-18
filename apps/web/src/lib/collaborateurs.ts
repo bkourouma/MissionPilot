@@ -10,6 +10,7 @@ import {
   type Langue,
   type Role,
   type TypeCollaborateur,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { DEVISES, type Devise } from "./format";
 import { decouperListe, joindreListe, lireMontant, lireNombre, type Resultat } from "./saisie";
@@ -73,7 +74,7 @@ export const TYPE_LIBELLES_EN: Record<TypeCollaborateur, string> = {
 };
 
 export const libelleTypeCollaborateur = (t: TypeCollaborateur, langue: Langue = "fr"): string =>
-  langue === "en" ? TYPE_LIBELLES_EN[t] : TYPE_LIBELLES[t];
+  creerTraduire(langue)(TYPE_LIBELLES[t], TYPE_LIBELLES_EN[t]);
 
 export const OPTIONS_TYPES = TYPES_COLLABORATEUR.map((t) => ({
   valeur: t,
@@ -180,14 +181,17 @@ function verifierListe(
   maxLongueur: number,
   langue: Langue = "fr",
 ) {
-  const en = langue === "en";
   if (liste.length > maxElements) {
-    return en ? `${maxElements} items at most.` : `${maxElements} éléments au plus.`;
+    return creerTraduire(langue)(
+      `${maxElements} éléments au plus.`,
+      `${maxElements} items at most.`,
+    );
   }
   if (liste.some((e) => e.length > maxLongueur)) {
-    return en
-      ? `Each item must be ${maxLongueur} characters at most.`
-      : `Chaque élément doit faire ${maxLongueur} caractères au plus.`;
+    return creerTraduire(langue)(
+      `Chaque élément doit faire ${maxLongueur} caractères au plus.`,
+      `Each item must be ${maxLongueur} characters at most.`,
+    );
   }
   return undefined;
 }
@@ -196,7 +200,7 @@ export function validerCollaborateur(
   s: SaisieCollaborateur,
   langue: Langue = "fr",
 ): Resultat<ChargeCollaborateur, ChampCollaborateur> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const erreurs: Partial<Record<ChampCollaborateur, string>> = {};
   const nom = s.nom.trim();
   if (nom === "")
@@ -255,10 +259,9 @@ export function validerCouts(
   s: SaisieCouts,
   langue: Langue = "fr",
 ): Resultat<CollaborateurCouts, ChampCouts | "global"> {
-  const en = langue === "en";
   const erreurs: Partial<Record<ChampCouts | "global", string>> = {};
   if (!(DEVISES as readonly string[]).includes(s.devise)) {
-    erreurs.devise = en ? "Choose a currency." : "Choisissez une devise.";
+    erreurs.devise = creerTraduire(langue)("Choisissez une devise.", "Choose a currency.");
     return { ok: false, erreurs };
   }
   const devise = s.devise as Devise;
@@ -269,24 +272,32 @@ export function validerCouts(
   };
   const msg =
     devise === "XOF" || devise === "XAF"
-      ? en
-        ? "Invalid amount: positive whole number expected (e.g. 150,000)."
-        : "Montant invalide : nombre entier positif attendu (ex. 150 000)."
-      : en
-        ? "Invalid amount: positive number, up to two decimals (e.g. 1,500.50)."
-        : "Montant invalide : nombre positif, deux décimales au plus (ex. 1 500,50).";
+      ? creerTraduire(langue)(
+          "Montant invalide : nombre entier positif attendu (ex. 150 000).",
+          "Invalid amount: positive whole number expected (e.g. 150,000).",
+        )
+      : creerTraduire(langue)(
+          "Montant invalide : nombre positif, deux décimales au plus (ex. 1 500,50).",
+          "Invalid amount: positive number, up to two decimals (e.g. 1,500.50).",
+        );
   for (const [champ, v] of Object.entries(montants) as [ChampCouts, number | null][]) {
     if (v !== null && Number.isNaN(v)) erreurs[champ] = msg;
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(s.depuis_le))
-    erreurs.depuis_le = en ? "Choose the effective date." : "Choisissez la date d'effet.";
+    erreurs.depuis_le = creerTraduire(langue)(
+      "Choisissez la date d'effet.",
+      "Choose the effective date.",
+    );
   if (
     Object.keys(erreurs).length === 0 &&
     montants.cout_journalier === null &&
     montants.taux_vente_specifique === null &&
     montants.cout_achat === null
   )
-    erreurs.global = en ? "Enter at least one amount." : "Renseignez au moins un montant.";
+    erreurs.global = creerTraduire(langue)(
+      "Renseignez au moins un montant.",
+      "Enter at least one amount.",
+    );
   if (Object.keys(erreurs).length > 0) return { ok: false, erreurs };
   return {
     ok: true,
@@ -309,7 +320,7 @@ export function validerGrade(
   creation: boolean,
   langue: Langue = "fr",
 ): Resultat<{ code?: string; libelle: string; ordre: number }, ChampGrade> {
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const erreurs: Partial<Record<ChampGrade, string>> = {};
   const code = s.code.trim();
   if (creation && !/^[a-z0-9_]{1,40}$/.test(code))
@@ -348,9 +359,11 @@ export function validerTauxGrade(
   devise: string,
   langue: Langue = "fr",
 ): Resultat<{ taux_vente_standard: number | null; devise: Devise }, "taux" | "devise"> {
-  const en = langue === "en";
   if (!(DEVISES as readonly string[]).includes(devise))
-    return { ok: false, erreurs: { devise: en ? "Choose a currency." : "Choisissez une devise." } };
+    return {
+      ok: false,
+      erreurs: { devise: creerTraduire(langue)("Choisissez une devise.", "Choose a currency.") },
+    };
   const d = devise as Devise;
   const v = lireMontant(saisie, d);
   if (v !== null && Number.isNaN(v))
@@ -359,12 +372,14 @@ export function validerTauxGrade(
       erreurs: {
         taux:
           d === "XOF" || d === "XAF"
-            ? en
-              ? "Positive whole number expected (e.g. 250,000)."
-              : "Nombre entier positif attendu (ex. 250 000)."
-            : en
-              ? "Positive number, up to two decimals."
-              : "Nombre positif, deux décimales au plus.",
+            ? creerTraduire(langue)(
+                "Nombre entier positif attendu (ex. 250 000).",
+                "Positive whole number expected (e.g. 250,000).",
+              )
+            : creerTraduire(langue)(
+                "Nombre positif, deux décimales au plus.",
+                "Positive number, up to two decimals.",
+              ),
       },
     };
   return { ok: true, charge: { taux_vente_standard: v, devise: d } };

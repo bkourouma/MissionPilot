@@ -65,7 +65,7 @@ export default async function PageModele({ params }: { params: Promise<{ id: str
         titre={m.titre}
         retour={{ href: "/questionnaires", libelle: t("Questionnaires", "Questionnaires") }}
         soustitre={t(
-          `Code ${m.code} · ${origineModele(m.origine)} · créé le ${formaterDateHeure(m.cree_le)}`,
+          `Code ${m.code} · ${origineModele(m.origine, langue)} · créé le ${formaterDateHeure(m.cree_le, undefined, langue)}`,
           `Code ${m.code} · ${origineModele(m.origine, langue)} · created on ${formaterDateHeure(m.cree_le, undefined, langue)}`,
         )}
         badges={
@@ -100,7 +100,7 @@ export default async function PageModele({ params }: { params: Promise<{ id: str
           <div className="mp-pile">
             <p>
               {t(
-                `La version ${brouillon.version} est un brouillon, modifié le ${formaterDateHeure(brouillon.modifie_le)}. Elle doit être validée pour pouvoir être envoyée.`,
+                `La version ${brouillon.version} est un brouillon, modifié le ${formaterDateHeure(brouillon.modifie_le, undefined, langue)}. Elle doit être validée pour pouvoir être envoyée.`,
                 `Version ${brouillon.version} is a draft, edited on ${formaterDateHeure(brouillon.modifie_le, undefined, langue)}. It must be approved before it can be sent.`,
               )}
             </p>

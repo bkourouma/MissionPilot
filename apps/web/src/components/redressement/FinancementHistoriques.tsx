@@ -23,7 +23,7 @@ export async function HistoriqueCovenants({ versions }: { versions: VersionCoven
         },
         {
           cle: "nombre",
-          entete: "Covenants",
+          entete: t("Covenants", "Covenants"),
           alignement: "droite",
           rendu: (v) => v.nombre_covenants,
         },

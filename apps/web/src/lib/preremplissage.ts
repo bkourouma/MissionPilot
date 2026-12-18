@@ -7,6 +7,7 @@ import {
   type Rangee,
   type UniteSaisie,
 } from "./temps";
+import { creerTraduire } from "@missionpilot/shared";
 
 /*
  * Pré-remplissage des temps (AUT-09) : types de la réponse de `GET /api/temps/preremplissage`
@@ -119,8 +120,8 @@ export function appliquerPropositions(
         cle,
         type: "tache",
         id: p.tache_id,
-        libelle: p.tache_libelle ?? (langue === "en" ? "Task" : "Tâche"),
-        groupe: p.mission_intitule ?? (langue === "en" ? "Engagement" : "Mission"),
+        libelle: p.tache_libelle ?? creerTraduire(langue)("Tâche", "Task"),
+        groupe: p.mission_intitule ?? creerTraduire(langue)("Mission", "Engagement"),
         mission_id: p.mission_id,
       });
     }

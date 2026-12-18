@@ -105,7 +105,7 @@ export default async function PagePlansMission({
                     <BadgePartage partage={p.partage_client} />
                     <span className="mp-texte-doux mp-texte-petit">
                       {t(
-                        `Horizon ${p.horizon} ans · ${libelleDevise(p.devise)} · créé le ${formaterDate(p.cree_le, "Africa/Abidjan")}`,
+                        `Horizon ${p.horizon} ans · ${libelleDevise(p.devise)} · créé le ${formaterDate(p.cree_le, "Africa/Abidjan", langue)}`,
                         `Horizon ${p.horizon} years · ${libelleDevise(p.devise)} · created on ${formaterDate(p.cree_le, "Africa/Abidjan", langue)}`,
                       )}
                     </span>

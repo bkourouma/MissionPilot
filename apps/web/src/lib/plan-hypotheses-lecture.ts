@@ -22,11 +22,13 @@ const traducteur = (err: Erreurs): Traduire => creerTraduire(langueDe(err));
 
 /** Aide sur la précision d'un montant, dans la langue demandée. */
 function aideMontantLangue(devise: Devise, langue: Langue): string {
+  // Mêmes paires que `aideSaisieMontant` (plan vivant) : es et ar passent par le catalogue.
   if (langue === "fr") return aideMontant(devise);
+  const t = creerTraduire(langue);
   const entier = devise === "XOF" || devise === "XAF";
   return entier
-    ? "Whole amount, no decimals (e.g. 150,000)."
-    : "Two decimals at most (e.g. 1,500.50).";
+    ? t("Montant entier, sans décimale (ex. 150 000).", "Whole amount, no decimals (e.g. 150,000).")
+    : t("Deux décimales au plus (ex. 1 500,50).", "Two decimals at most (e.g. 1,500.50).");
 }
 
 export const MESSAGE_REQUIS = "Champ obligatoire.";

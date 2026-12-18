@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { aPermission } from "@missionpilot/shared";
+import { aPermission, creerTraduire } from "@missionpilot/shared";
 import { Alerte } from "../../../../../components/ui/Alerte";
 import { BadgeStatut } from "../../../../../components/ui/BadgeStatut";
 import { Carte } from "../../../../../components/ui/Carte";
@@ -25,7 +25,7 @@ import {
 
 export async function generateMetadata(): Promise<Metadata> {
   const langue = await obtenirLangue();
-  return { title: langue === "en" ? "Engagement assignments" : "Affectations de la mission" };
+  return { title: creerTraduire(langue)("Affectations de la mission", "Engagement assignments") };
 }
 
 const CURSEUR = /^[A-Za-z0-9_=-]{1,500}$/;
@@ -38,7 +38,7 @@ export default async function PageAffectations({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const langue = await obtenirLangue();
-  const t = (fr: string, en: string) => (langue === "en" ? en : fr);
+  const t = creerTraduire(langue);
   const { id } = await params;
   const { utilisateur } = await exigerPermission("mission.lire");
   const roles = utilisateur.roles;
@@ -173,7 +173,7 @@ export default async function PageAffectations({
                           <span className="mp-texte-doux">
                             {[
                               t(
-                                `${formaterJours(a.jours_alloues)} du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)}`,
+                                `${formaterJours(a.jours_alloues, langue)} du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)}`,
                                 `${formaterJours(a.jours_alloues, langue)} from ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)}`,
                               ),
                               !a.a_pourvoir && a.grade_libelle ? a.grade_libelle : null,

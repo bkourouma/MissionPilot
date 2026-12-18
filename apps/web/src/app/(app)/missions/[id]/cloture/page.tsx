@@ -9,9 +9,11 @@ import { chargerServeur } from "../../../../../lib/api-serveur";
 import {
   clotureActivable,
   compterAnomalies,
+  descriptionControle,
   droitsCloture,
   ETAT_ITEM_CLOTURE,
   hrefControleCloture,
+  libelleControle,
   libelleEcarts,
   libelleEtatItemCloture,
   raisonClotureImpossible,
@@ -117,8 +119,10 @@ export default async function PageClotureMission({ params }: { params: Promise<{
               return (
                 <li key={item.controle} className="mp-liste-lignes__ligne">
                   <span className="mp-liste-lignes__texte">
-                    <strong>{item.libelle}</strong>
-                    <span className="mp-texte-doux">{item.description}</span>
+                    <strong>{libelleControle(item.controle, langue)}</strong>
+                    <span className="mp-texte-doux">
+                      {descriptionControle(item.controle, langue)}
+                    </span>
                     <span className="mp-texte-doux">
                       {item.bloquant
                         ? t("Bloquant", "Blocking")

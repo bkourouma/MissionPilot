@@ -329,12 +329,12 @@ function ReponsePartagee({ envoi }: { envoi: EnvoiDetail }) {
       <p className="mp-texte-doux mp-texte-petit">
         {c.statut === "soumise" && c.soumise_le
           ? t(
-              `Soumise le ${formaterDateHeure(c.soumise_le)}${c.soumise_par_nom ? ` par ${c.soumise_par_nom}` : ""} : elle est verrouillée.`,
+              `Soumise le ${formaterDateHeure(c.soumise_le, undefined, langue)}${c.soumise_par_nom ? ` par ${c.soumise_par_nom}` : ""} : elle est verrouillée.`,
               `Submitted on ${formaterDateHeure(c.soumise_le, undefined, langue)}${c.soumise_par_nom ? ` by ${c.soumise_par_nom}` : ""}: it is locked.`,
             )
           : c.derniere_saisie
             ? t(
-                `Dernière saisie le ${formaterDateHeure(c.derniere_saisie)}. Le contenu d'une saisie en cours n'est pas visible du cabinet.`,
+                `Dernière saisie le ${formaterDateHeure(c.derniere_saisie, undefined, langue)}. Le contenu d'une saisie en cours n'est pas visible du cabinet.`,
                 `Last entry on ${formaterDateHeure(c.derniere_saisie, undefined, langue)}. The content of an entry in progress is not visible to the firm.`,
               )
             : t("Aucune saisie pour l'instant.", "No entry yet.")}
@@ -384,12 +384,12 @@ function LigneRepondant({
           <span className="mp-texte-doux mp-texte-petit">
             {r.statut === "soumise" && r.soumise_le
               ? t(
-                  `Soumis le ${formaterDateHeure(r.soumise_le)}`,
+                  `Soumis le ${formaterDateHeure(r.soumise_le, undefined, langue)}`,
                   `Submitted on ${formaterDateHeure(r.soumise_le, undefined, langue)}`,
                 )
               : r.derniere_saisie
                 ? t(
-                    `Dernière saisie le ${formaterDateHeure(r.derniere_saisie)}`,
+                    `Dernière saisie le ${formaterDateHeure(r.derniere_saisie, undefined, langue)}`,
                     `Last entry on ${formaterDateHeure(r.derniere_saisie, undefined, langue)}`,
                   )
                 : envoi.mode === "collectif"
@@ -397,7 +397,7 @@ function LigneRepondant({
                   : t("Aucune saisie", "No entry")}
           </span>
           <span className="mp-texte-doux mp-texte-petit">
-            {`${texteRelances(r.relances, langue)}${r.derniere_relance ? t(`, la dernière le ${formaterDateHeure(r.derniere_relance)}`, `, the last on ${formaterDateHeure(r.derniere_relance, undefined, langue)}`) : ""}`}
+            {`${texteRelances(r.relances, langue)}${r.derniere_relance ? t(`, la dernière le ${formaterDateHeure(r.derniere_relance, undefined, langue)}`, `, the last on ${formaterDateHeure(r.derniere_relance, undefined, langue)}`) : ""}`}
           </span>
           {recente && relancer ? (
             <span className="mp-indice mp-texte-petit">

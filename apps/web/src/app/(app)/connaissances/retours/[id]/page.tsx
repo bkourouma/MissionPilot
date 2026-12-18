@@ -76,7 +76,7 @@ export default async function PageRetour({ params }: { params: Promise<{ id: str
           `Lessons learned: ${d.mission.intitule}`,
         )}
         soustitre={t(
-          `${d.mission.client} · ouvert le ${formaterDate(d.ouvert_le)}`,
+          `${d.mission.client} · ouvert le ${formaterDate(d.ouvert_le, "UTC", langue)}`,
           `${d.mission.client} · opened on ${formaterDate(d.ouvert_le, "UTC", langue)}`,
         )}
         retour={{

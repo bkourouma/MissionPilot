@@ -79,7 +79,7 @@ export async function FrisePlan100j({
                       <dd>
                         {avecDates && a.date_debut && a.date_fin
                           ? t(
-                              `Du ${formaterDate(a.date_debut)} au ${formaterDate(a.date_fin)} (${plageJours(a).toLowerCase()})`,
+                              `Du ${formaterDate(a.date_debut, "UTC", langue)} au ${formaterDate(a.date_fin, "UTC", langue)} (${plageJours(a).toLowerCase()})`,
                               `From ${formaterDate(a.date_debut, "UTC", langue)} to ${formaterDate(a.date_fin, "UTC", langue)} (${plageJours(a).toLowerCase()})`,
                             )
                           : plageJours(a)}

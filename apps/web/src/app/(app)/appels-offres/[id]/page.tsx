@@ -19,6 +19,7 @@ import {
 import { exigerLectureAo } from "../../../../lib/appels-offres-serveur";
 import { formaterDate, formaterDateHeure, formaterMontantMineur } from "../../../../lib/format";
 import { obtenirLangue, obtenirT } from "../../../../lib/i18n/serveur";
+import { flecheFin } from "@missionpilot/shared";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await obtenirT();
@@ -158,7 +159,9 @@ export default async function PageFicheAo({ params }: { params: Promise<{ id: st
             <li key={e.id} className="mp-liste-lignes__ligne">
               <div className="mp-liste-lignes__texte">
                 <span>
-                  {e.de_statut ? `${libelleStatutAo(e.de_statut, langue)} → ` : ""}
+                  {e.de_statut
+                    ? `${libelleStatutAo(e.de_statut, langue)} ${flecheFin(langue)} `
+                    : ""}
                   {libelleStatutAo(e.vers_statut, langue)}
                 </span>
                 <span className="mp-texte-doux mp-texte-petit">

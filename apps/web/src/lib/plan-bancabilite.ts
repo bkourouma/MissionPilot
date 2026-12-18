@@ -100,7 +100,7 @@ export const LIBELLES_RATIOS_EN: Record<CleRatio, string> = {
   bfr_jours: "Working capital in days of revenue",
 };
 export const libelleRatio = (cle: CleRatio, langue: Langue = "fr") =>
-  (langue === "en" ? LIBELLES_RATIOS_EN : LIBELLES_RATIOS)[cle];
+  creerTraduire(langue)(LIBELLES_RATIOS[cle], LIBELLES_RATIOS_EN[cle]);
 
 const STATUT_RATIO_LIBELLES_EN: Record<StatutRatio, string> = {
   conforme: "Compliant",
@@ -109,7 +109,7 @@ const STATUT_RATIO_LIBELLES_EN: Record<StatutRatio, string> = {
   non_calculable: "Not computable",
 };
 export const libelleStatutRatio = (s: StatutRatio, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_RATIO_LIBELLES_EN : STATUT_RATIO_LIBELLES)[s];
+  creerTraduire(langue)(STATUT_RATIO_LIBELLES[s], STATUT_RATIO_LIBELLES_EN[s]);
 
 const DECIMAL = (langue: Langue) =>
   new Intl.NumberFormat(LOCALES_INTL[langue], { maximumFractionDigits: 2 });
@@ -119,9 +119,11 @@ const ENTIER = (langue: Langue) =>
 /** Valeur entière du moteur affichée (points de base → « 1,25 x » ou « 3,5 an(s) » ; jours). */
 export function afficherRatio(cle: CleRatio, valeur: number | null, langue: Langue = "fr"): string {
   if (valeur === null) return "—";
-  if (cle === "bfr_jours") return `${ENTIER(langue).format(valeur)} ${langue === "en" ? "d" : "j"}`;
+  if (cle === "bfr_jours")
+    return `${ENTIER(langue).format(valeur)} ${creerTraduire(langue)("j", "d")}`;
   const decimal = DECIMAL(langue).format(valeur / 10_000);
-  if (cle === "capacite_remboursement") return `${decimal} ${langue === "en" ? "yr(s)" : "an(s)"}`;
+  if (cle === "capacite_remboursement")
+    return `${decimal} ${creerTraduire(langue)("an(s)", "yr(s)")}`;
   return `${decimal} x`;
 }
 
@@ -145,7 +147,7 @@ const VERDICT_BANCABILITE_LIBELLES_EN: Record<Verdict, string> = {
   defavorable: "Unfavorable",
 };
 export const libelleVerdict = (v: Verdict, langue: Langue = "fr") =>
-  (langue === "en" ? VERDICT_BANCABILITE_LIBELLES_EN : VERDICT_BANCABILITE_LIBELLES)[v] ?? v;
+  creerTraduire(langue)(VERDICT_BANCABILITE_LIBELLES[v], VERDICT_BANCABILITE_LIBELLES_EN[v]) ?? v;
 
 export const TONALITE_VERDICT: Record<Verdict, TonaliteStatut> = {
   favorable: "succes",
@@ -155,23 +157,19 @@ export const TONALITE_VERDICT: Record<Verdict, TonaliteStatut> = {
 
 /** Phrase des seuils indicatifs appliqués. */
 export function phraseSeuils(s: Bancabilite["seuils"], langue: Langue = "fr"): string {
-  if (langue === "en") {
-    return (
-      `Indicative thresholds (to be calibrated with the banks): debt service coverage of at least ` +
+  return creerTraduire(langue)(
+    `Seuils indicatifs (à calibrer avec les banques) : couverture du service de la dette d'au moins ` +
+      `${afficherRatio("couverture_service_dette", s.couverture_service_dette_min_pb, langue)}, endettement d'au plus ` +
+      `${afficherRatio("endettement", s.endettement_max_pb, langue)}, dette nette d'au plus ` +
+      `${afficherRatio("dette_nette_sur_ebe", s.dette_nette_sur_ebe_max_pb, langue)} l'EBE, remboursement en ` +
+      `${afficherRatio("capacite_remboursement", s.capacite_remboursement_max_pb, langue)} au plus, BFR d'au plus ` +
+      `${afficherRatio("bfr_jours", s.bfr_jours_max, langue)} de chiffre d'affaires.`,
+    `Indicative thresholds (to be calibrated with the banks): debt service coverage of at least ` +
       `${afficherRatio("couverture_service_dette", s.couverture_service_dette_min_pb, langue)}, leverage of at most ` +
       `${afficherRatio("endettement", s.endettement_max_pb, langue)}, net debt of at most ` +
       `${afficherRatio("dette_nette_sur_ebe", s.dette_nette_sur_ebe_max_pb, langue)} EBITDA, repayment in at most ` +
       `${afficherRatio("capacite_remboursement", s.capacite_remboursement_max_pb, langue)}, working capital of at most ` +
-      `${afficherRatio("bfr_jours", s.bfr_jours_max, langue)} of revenue.`
-    );
-  }
-  return (
-    `Seuils indicatifs (à calibrer avec les banques) : couverture du service de la dette d'au moins ` +
-    `${afficherRatio("couverture_service_dette", s.couverture_service_dette_min_pb)}, endettement d'au plus ` +
-    `${afficherRatio("endettement", s.endettement_max_pb)}, dette nette d'au plus ` +
-    `${afficherRatio("dette_nette_sur_ebe", s.dette_nette_sur_ebe_max_pb)} l'EBE, remboursement en ` +
-    `${afficherRatio("capacite_remboursement", s.capacite_remboursement_max_pb)} au plus, BFR d'au plus ` +
-    `${afficherRatio("bfr_jours", s.bfr_jours_max)} de chiffre d'affaires.`
+      `${afficherRatio("bfr_jours", s.bfr_jours_max, langue)} of revenue.`,
   );
 }
 

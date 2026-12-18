@@ -93,7 +93,7 @@ export default async function PageExecutions({
                   · {e.declencheur.nom} · {formaterDateHeure(e.cree_le, undefined, langue)}
                   {typeof e.cout_micro_usd === "number"
                     ? t(
-                        ` · coût ${formaterMicroUsd(e.cout_micro_usd)}`,
+                        ` · coût ${formaterMicroUsd(e.cout_micro_usd, langue)}`,
                         ` · cost ${formaterMicroUsd(e.cout_micro_usd, langue)}`,
                       )
                     : ""}
@@ -112,8 +112,8 @@ export default async function PageExecutions({
                     {e.donnees_non_fiables.join(", ")}
                     {e.signaux_injection.length > 0
                       ? t(
-                          ` — signaux relevés : ${e.signaux_injection.map((s) => libelleSignal(s)).join(", ")}`,
-                          ` — signals detected: ${e.signaux_injection.map((s) => libelleSignal(s, "en")).join(", ")}`,
+                          ` — signaux relevés : ${e.signaux_injection.map((s) => libelleSignal(s, langue)).join(", ")}`,
+                          ` — signals detected: ${e.signaux_injection.map((s) => libelleSignal(s, langue)).join(", ")}`,
                         )
                       : ""}
                   </span>

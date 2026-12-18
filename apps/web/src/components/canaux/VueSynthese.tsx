@@ -2,7 +2,12 @@
 
 import Link from "next/link";
 import { useLangue, useT } from "../i18n/FournisseurLangue";
-import { grouperSynthese, lienSynthese, phraseCompteur } from "../../lib/portail-canaux";
+import {
+  grouperSynthese,
+  libelleSectionSynthese,
+  lienSynthese,
+  phraseCompteur,
+} from "../../lib/portail-canaux";
 import type { SyntheseDirigeantApi } from "@missionpilot/shared";
 import "./canaux.css";
 
@@ -53,7 +58,11 @@ export function VueSynthese({ synthese, avecLiens }: VueSyntheseProps) {
               const href = avecLiens ? lienSynthese(s.lien) : null;
               return (
                 <li key={s.code}>
-                  {href ? <Link href={href}>{s.libelle}</Link> : <span>{s.libelle}</span>}
+                  {href ? (
+                    <Link href={href}>{libelleSectionSynthese(s, langue)}</Link>
+                  ) : (
+                    <span>{libelleSectionSynthese(s, langue)}</span>
+                  )}
                   <span className="mp-canaux__section-nombre">{s.nombre}</span>
                 </li>
               );

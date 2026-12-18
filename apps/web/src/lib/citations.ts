@@ -12,6 +12,7 @@ import {
   type Langue,
   type LectureSoliditeApi,
   type LivrableCitation,
+  creerTraduire,
 } from "@missionpilot/shared";
 import {
   formaterIndice,
@@ -62,16 +63,16 @@ export const TITRE_SECTION_CITATIONS = "Sources et citations";
 export const TITRE_SECTION_CITATIONS_EN = "Sources and citations";
 
 export const messageVerbatimMasque = (langue: Langue = "fr") =>
-  langue === "en" ? MESSAGE_VERBATIM_MASQUE_EN : MESSAGE_VERBATIM_MASQUE;
+  creerTraduire(langue)(MESSAGE_VERBATIM_MASQUE, MESSAGE_VERBATIM_MASQUE_EN);
 export const titreSectionCitations = (langue: Langue = "fr") =>
-  langue === "en" ? TITRE_SECTION_CITATIONS_EN : TITRE_SECTION_CITATIONS;
+  creerTraduire(langue)(TITRE_SECTION_CITATIONS, TITRE_SECTION_CITATIONS_EN);
 
 const LIVRABLE_CITATION_LIBELLES_EN: Record<LivrableCitation, string> = {
   notation: "Rating",
   plan: "Strategic plan",
 };
 export const libelleLivrableCitation = (l: LivrableCitation, langue: Langue = "fr") =>
-  (langue === "en" ? LIVRABLE_CITATION_LIBELLES_EN : LIVRABLE_CITATION_LIBELLES)[l];
+  creerTraduire(langue)(LIVRABLE_CITATION_LIBELLES[l], LIVRABLE_CITATION_LIBELLES_EN[l]);
 
 /** Le segment d'URL désigne-t-il un livrable cité ? */
 export function estLivrableCitation(v: string): v is LivrableCitation {
@@ -88,9 +89,9 @@ export function libelleSoliditeCitee(
   s: AssertionCiteeVue["solidite"],
   langue: Langue = "fr",
 ): string {
-  if (!s) return langue === "en" ? "Not rated" : "Non évaluée";
+  if (!s) return creerTraduire(langue)("Non évaluée", "Not rated");
   const lecture = libelleLecture(s.lecture, langue);
-  return `${lecture} (${formaterIndice(s.indice)})`;
+  return `${lecture} (${formaterIndice(s.indice, langue)})`;
 }
 
 /** « [1], [2] » ; chaîne vide sans renvoi. */
@@ -101,7 +102,7 @@ export function formaterRenvois(numeros: readonly number[]): string {
 /** « contre : [3] » ; chaîne vide sans renvoi. */
 export function formaterRenvoisContre(numeros: readonly number[], langue: Langue = "fr"): string {
   return numeros.length > 0
-    ? `${langue === "en" ? "against" : "contre"} : ${formaterRenvois(numeros)}`
+    ? `${creerTraduire(langue)("contre", "against")} : ${formaterRenvois(numeros)}`
     : "";
 }
 
@@ -142,13 +143,10 @@ export const hrefLivrableCitant = (missionId: string, livrable: LivrableCitation
   livrable === "plan" ? `/missions/${missionId}/plan` : `/missions/${missionId}/notation`;
 
 export const libelleRetourLivrable = (livrable: LivrableCitation, langue: Langue = "fr") =>
-  langue === "en"
-    ? livrable === "plan"
-      ? "Back to the strategic plan"
-      : "Back to the rating"
-    : livrable === "plan"
-      ? "Revenir au plan stratégique"
-      : "Revenir à la notation";
+  creerTraduire(langue)(
+    livrable === "plan" ? "Revenir au plan stratégique" : "Revenir à la notation",
+    livrable === "plan" ? "Back to the strategic plan" : "Back to the rating",
+  );
 
 /** Numéro [n] → source, pour nommer les renvois. */
 export function indexerSources(sources: readonly SourceCiteeVue[]): Map<number, SourceCiteeVue> {

@@ -215,9 +215,9 @@ export default async function PageEnvironnementSocialDd({
                   <li key={tc.regle} className="mp-dd-element">
                     <p className="mp-dd-element__titre">{tc.libelle}</p>
                     <p className="mp-texte-petit">
-                      {`${t("Critères touchés", "Criteria hit")} : ${tc.criteres.map((c) => L.CRITERE[c]).join(", ")}`}
+                      {`${t("Critères touchés", "Criteria hit")}${t(" :", ":")} ${tc.criteres.map((c) => L.CRITERE[c]).join(", ")}`}
                       {tc.mots_trouves.length > 0
-                        ? ` · ${t("mots trouvés", "words found")} : ${tc.mots_trouves.join(", ")}`
+                        ? ` · ${t("mots trouvés", "words found")}${t(" :", ":")} ${tc.mots_trouves.join(", ")}`
                         : ""}
                     </p>
                     <p className="mp-texte-petit mp-texte-doux">

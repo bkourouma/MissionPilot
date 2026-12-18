@@ -255,7 +255,7 @@ function VersionPrompt({
         <strong>{`Version ${v.version}`}</strong>
         <span className="mp-texte-doux">
           {t(
-            `créée le ${formaterDateHeure(v.cree_le)}`,
+            `créée le ${formaterDateHeure(v.cree_le, undefined, langue)}`,
             `created on ${formaterDateHeure(v.cree_le, undefined, langue)}`,
           )}
         </span>

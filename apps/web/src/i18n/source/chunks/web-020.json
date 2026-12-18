@@ -1,0 +1,2203 @@
+{
+  "morceau": 20,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "Supprimer la règle « {0} » ?",
+      "en": "Delete the rule \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "priorité",
+      "en": "priority",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "relevée depuis",
+      "en": "raised from",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/methodes/VuesMethode.tsx"]
+    },
+    {
+      "fr": "Ce qui ressort de la calibration : cas à discuter, consignes aux évaluateurs.",
+      "en": "What comes out of the calibration: cases to discuss, instructions to raters.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Clore cette session ? Plus aucune cotation ne sera acceptée ; les cotations de tous et la mesure d'écart deviennent visibles.",
+      "en": "Close this session? No further rating will be accepted; everyone's ratings and the gap measure become visible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Clore la session",
+      "en": "Close the session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Conclusion de la session",
+      "en": "Session conclusion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Oui, clore la session",
+      "en": "Yes, close the session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Rédigez la conclusion pour pouvoir clore la session.",
+      "en": "Write the conclusion to be able to close the session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Session close.",
+      "en": "Session closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CloturerCalibration.tsx"]
+    },
+    {
+      "fr": "Aucun évaluateur n'a encore coté ce cas.",
+      "en": "No rater has rated this case yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Cotation enregistrée.",
+      "en": "Rating saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Cotation impossible",
+      "en": "Rating failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Cotations visibles",
+      "en": "Visible ratings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Coter le cas « {0} »",
+      "en": "Rate the case \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Enregistrer ma cotation",
+      "en": "Save my rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Ma cotation : niveau",
+      "en": "My rating: level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Mon niveau",
+      "en": "My level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Motif de ma cotation (facultatif)",
+      "en": "Reason for my rating (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Niveau {0} sur {1}",
+      "en": "Level {0} of {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Une cotation ne se modifie pas : relisez avant d'enregistrer.",
+      "en": "A rating cannot be changed: review before saving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Votre rôle ne permet pas de coter dans cette session.",
+      "en": "Your role does not allow rating in this session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "Vous n'avez pas coté ce cas.",
+      "en": "You did not rate this case.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "définitive",
+      "en": "final",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/CotationCas.tsx"]
+    },
+    {
+      "fr": "niveau",
+      "en": "level",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/CotationCas.tsx",
+        "apps/web/src/components/notation/EcartsRepondants.tsx"
+      ]
+    },
+    {
+      "fr": "0 : les évaluateurs doivent coter le même niveau. Au plus {0}, inférieure au nombre de niveaux.",
+      "en": "0: raters must rate the same level. At most {0}, lower than the number of levels.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Ajouter un cas",
+      "en": "Add a case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Code (facultatif)",
+      "en": "Code (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Créer la session",
+      "en": "Create the session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Ex. Calibrage pilotage, T1 2027",
+      "en": "E.g. Steering calibration, Q1 2027",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Libellé du cas {0}",
+      "en": "Label of case {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Nombre de niveaux de l'échelle",
+      "en": "Number of scale levels",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Paramètres",
+      "en": "Settings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Retirer le cas {0}",
+      "en": "Remove case {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Session créée : ouverture de la session.",
+      "en": "Session created: opening the session.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Titre de la session",
+      "en": "Session title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Tolérance d'accord (niveaux)",
+      "en": "Agreement tolerance (levels)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Un cas est une situation réelle (une pratique d'une entreprise) que chaque évaluateur cote seul, à l'aveugle. Le code, facultatif, se déduit du libellé. Les évaluateurs se déclarent en cotant : aucune liste à saisir.",
+      "en": "A case is a real situation (a company's practice) that each rater rates alone, blind. The code, optional, is derived from the label. Raters identify themselves by rating: no list to enter.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireCalibration.tsx"]
+    },
+    {
+      "fr": "Ancrages réunis (aide de la question) : {0} / {1} caractères.",
+      "en": "Combined anchors (question help text): {0} / {1} characters.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Brouillon créé : ouverture de l'item.",
+      "en": "Draft created: opening the item.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Brouillon enregistré. Vous en êtes désormais le dernier modificateur : un autre expert métier devra le valider.",
+      "en": "Draft saved. You are now its last editor: another business expert will have to approve it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Chaque niveau est décrit par un comportement observable : deux évaluateurs doivent arriver au même niveau en lisant la même description.",
+      "en": "Each level is described by an observable behavior: two raters should reach the same level when reading the same description.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Code de l'item",
+      "en": "Item code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Comportement observable du niveau {0}",
+      "en": "Observable behavior of level {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Créer le brouillon",
+      "en": "Create draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "De 1 (cœur de la dimension) à 9.",
+      "en": "From 1 (core of the dimension) to 9.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "De 5 à 600 secondes.",
+      "en": "From 5 to 600 seconds.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Durée de réponse (secondes)",
+      "en": "Answer time (seconds)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Enregistrer le brouillon",
+      "en": "Save draft",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx",
+        "apps/web/src/components/questionnaires/EditeurDefinition.tsx"
+      ]
+    },
+    {
+      "fr": "Ex. pilotage",
+      "en": "E.g. steering",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Ex. pilotage_revue_mensuelle",
+      "en": "E.g. steering_monthly_review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Formulations par public",
+      "en": "Wordings by audience",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"
+      ]
+    },
+    {
+      "fr": "Identifiants en minuscules sans accent (lettres, chiffres, « _ », « . » ou « - »). La dimension et la pratique proposent celles de la grille générique, mais la saisie reste libre.",
+      "en": "Identifiers in lowercase without accents (letters, digits, \"_\", \".\" or \"-\"). Dimension and practice suggest those of the generic framework, but entry remains free.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Intitulé de la pratique (énoncé)",
+      "en": "Practice title (statement)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Le code, la dimension et la pratique ne changent pas d'une version à l'autre.",
+      "en": "The code, dimension and practice do not change from one version to the next.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Libellé du niveau {0}",
+      "en": "Label of level {0}",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Nombre de niveaux",
+      "en": "Number of levels",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Pratique évaluée",
+      "en": "Practice assessed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx",
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"
+      ]
+    },
+    {
+      "fr": "Supérieur à 0, au plus 100.",
+      "en": "Greater than 0, at most 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Sélection dans un questionnaire",
+      "en": "Selection in a questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Une formulation par public visé ; à défaut, le questionnaire retient la formulation « Tous publics ». Laissez vide un public sans formulation propre. Au moins une est obligatoire.",
+      "en": "One wording per target audience; otherwise the questionnaire uses the \"All audiences\" wording. Leave an audience empty if it has no wording of its own. At least one is required.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Une seule question par pratique dans un questionnaire.",
+      "en": "One question per practice in a questionnaire.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Échelle et ancrages comportementaux",
+      "en": "Scale and behavioral anchors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireItemBanque.tsx"]
+    },
+    {
+      "fr": "Au moins {0} (plancher), au plus {1}. Un nombre de jeux de réponses inférieur à la cible abaisse l'indice de confiance.",
+      "en": "At least {0} (floor), at most {1}. A number of answer sets below the target lowers the confidence index.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx"]
+    },
+    {
+      "fr": "Paramètres de confiance enregistrés.",
+      "en": "Confidence settings saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx"]
+    },
+    {
+      "fr": "Séparation des tâches",
+      "en": "Separation of duties",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/FormulaireParametresConfiance.tsx"]
+    },
+    {
+      "fr": "(1 : cœur de la dimension)",
+      "en": "(1: core of the dimension)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "Aucun comportement décrit.",
+      "en": "No behavior described.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "Durée de réponse",
+      "en": "Answer time",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "niveaux",
+      "en": "levels",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/LectureItemBanque.tsx",
+        "apps/web/src/components/notation/EcartsRepondants.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "secondes",
+      "en": "seconds",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "Échelle et ancrages",
+      "en": "Scale and anchors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "Étalonnage observé",
+      "en": "Observed calibration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/LectureItemBanque.tsx"]
+    },
+    {
+      "fr": "Valider cet item",
+      "en": "Approve this item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/ValiderItemBanque.tsx"]
+    },
+    {
+      "fr": "Valider la version {0} de l'item « {1} » ? Elle sera figée : seule une nouvelle version pourra la corriger.",
+      "en": "Approve version {0} of item \"{1}\"? It will be locked: only a new version can correct it.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/ValiderItemBanque.tsx"]
+    },
+    {
+      "fr": "Version {0} validée : elle est figée et peut servir aux questionnaires.",
+      "en": "Version {0} approved: it is locked and can be used in questionnaires.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation-augmentee/ValiderItemBanque.tsx"]
+    },
+    {
+      "fr": "Accord",
+      "en": "Agreement",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx",
+        "apps/web/src/components/redressement/ListeCreanciers.tsx"
+      ]
+    },
+    {
+      "fr": "Aucun cas à discuter pour le moment.",
+      "en": "No case to discuss for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Biais (niveaux)",
+      "en": "Bias (levels)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cas",
+      "en": "Case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cas comparés",
+      "en": "Cases compared",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cas doublement cotés",
+      "en": "Cases rated twice or more",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cas en accord",
+      "en": "Cases in agreement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cas à discuter en séance de calibrage",
+      "en": "Cases to discuss in the calibration session",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Cotations",
+      "en": "Ratings",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Le biais est l'écart moyen à la médiane du cas, sur les cas doublement cotés : positif, l'évaluateur est plus généreux que ses pairs.",
+      "en": "Bias is the average gap to the case median, over cases rated twice or more: positive means the rater is more generous than peers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Lecture",
+      "en": "Reading",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Mesure par cas",
+      "en": "Measure by case",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Mesure par évaluateur",
+      "en": "Measure by rater",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Mesure partielle : elle ne porte que sur les cas que vous avez cotés. La mesure complète apparaît à la clôture de la session.",
+      "en": "Partial measure: it covers only the cases you rated. The full measure appears when the session is closed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Niveau max.",
+      "en": "Max. level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Niveau min.",
+      "en": "Min. level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Taux d'accord",
+      "en": "Agreement rate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Un membre du cabinet",
+      "en": "A firm member",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Écart",
+      "en": "Gap",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Écart absolu moyen",
+      "en": "Mean absolute gap",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Écart moyen (niveaux)",
+      "en": "Average gap (levels)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Évaluateur",
+      "en": "Rater",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation-augmentee/VueMesureCalibration.tsx"]
+    },
+    {
+      "fr": "Créer un brouillon à partir de la dernière version ? La version validée reste inchangée et utilisable.",
+      "en": "Create a draft from the latest version? The approved version stays unchanged and usable.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": "Les poids enregistrés ne totalisent pas 100 partout : le moteur les ramènera à 100 en proportion. Vérifiez que c'est voulu avant de valider.",
+      "en": "The saved weights do not total 100 everywhere: the engine will scale them to 100 proportionally. Check that this is intended before approving.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": "Oui, créer le brouillon",
+      "en": "Yes, create the draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": "Valider cette version",
+      "en": "Approve this version",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ActionsGrille.tsx",
+        "apps/web/src/components/redressement/VersionsPlan.tsx"
+      ]
+    },
+    {
+      "fr": "Valider la version {0} telle qu'enregistrée ? Elle sera figée et pourra servir au calcul des notations.",
+      "en": "Approve version {0} as saved? It will be locked and can be used to compute ratings.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": "Version {0} créée en brouillon : ouverture de l'éditeur.",
+      "en": "Version {0} created as a draft: opening the editor.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": "Version {0} validée : elle est figée et peut servir au calcul.",
+      "en": "Version {0} approved: it is locked and can be used for computation.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ActionsGrille.tsx"]
+    },
+    {
+      "fr": " sur 100,",
+      "en": " out of 100,",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/BarresFamilles.tsx"]
+    },
+    {
+      "fr": "Dimension non notable : réponses insuffisantes.",
+      "en": "Dimension not rated: insufficient answers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/BarresFamilles.tsx"]
+    },
+    {
+      "fr": "Aucune notation publiée antérieure pour ce client parmi les missions que vous pouvez consulter : pas de comparaison possible.",
+      "en": "No earlier published rating for this client among the engagements you can view: no comparison possible.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ComparaisonNotation.tsx"]
+    },
+    {
+      "fr": "Cette version",
+      "en": "This version",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ComparaisonNotation.tsx"]
+    },
+    {
+      "fr": "Comparaison par dimension avec la notation précédente",
+      "en": "Comparison by dimension with the previous rating",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ComparaisonNotation.tsx"]
+    },
+    {
+      "fr": "Non notable",
+      "en": "Not rated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx"
+      ]
+    },
+    {
+      "fr": "Notation précédente : mission « {0} », version {1}, publiée le {2}.",
+      "en": "Previous rating: engagement \"{0}\", version {1}, published on {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ComparaisonNotation.tsx"]
+    },
+    {
+      "fr": "Précédente",
+      "en": "Previous",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/ui/Pagination.tsx"
+      ]
+    },
+    {
+      "fr": "Score global",
+      "en": "Overall score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "non notable",
+      "en": "not rated",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/notation/GraphiqueRadar.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx"
+      ]
+    },
+    {
+      "fr": "Écart",
+      "en": "Difference",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/notation/EcartsRepondants.tsx",
+        "apps/web/src/components/notation/HistoriqueAjustements.tsx",
+        "apps/web/src/components/plan/ComparaisonModeles.tsx"
+      ]
+    },
+    {
+      "fr": "Évolution",
+      "en": "Trend",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ComparaisonNotation.tsx",
+        "apps/web/src/components/redressement/ClotureEvolutions.tsx",
+        "apps/web/src/components/redressement/ClotureRatios.tsx"
+      ]
+    },
+    {
+      "fr": "écart",
+      "en": "difference",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ComparaisonNotation.tsx"]
+    },
+    {
+      "fr": "Aucun écart notable entre répondants : les réponses convergent à moins de deux niveaux près.",
+      "en": "No notable difference between respondents: answers are within two levels of each other.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "Niveau le plus bas",
+      "en": "Lowest level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "Niveau le plus haut",
+      "en": "Highest level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "Questionnaire collectif : une seule réponse partagée, donc aucun écart entre répondants.",
+      "en": "Collective questionnaire: a single shared answer, so no difference between respondents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "Répondants",
+      "en": "Respondents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "avec un écart entre répondants",
+      "en": "with a difference between respondents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "question",
+      "en": "question",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "questions",
+      "en": "questions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EcartsRepondants.tsx"]
+    },
+    {
+      "fr": "Ajouter un secteur",
+      "en": "Add a sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Anomalies relevées par le moteur",
+      "en": "Anomalies found by the engine",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Aucun secteur : seuls les poids par défaut s'appliquent.",
+      "en": "No sector: only the default weights apply.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Brouillon enregistré.",
+      "en": "Draft saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Brouillon enregistré. Les poids par défaut ne totalisent pas 100 : le moteur les ramènera à 100 en proportion.",
+      "en": "Draft saved. The default weights do not total 100: the engine will scale them to 100 proportionally.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Code du secteur",
+      "en": "Sector code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Libellé du secteur",
+      "en": "Sector label",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Minuscules sans accent (ex. btp). Les poids partent des poids par défaut.",
+      "en": "Lowercase without accents (e.g. construction). Weights start from the default weights.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Poids par défaut des dimensions",
+      "en": "Default weights of the dimensions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Pondérations par secteur",
+      "en": "Weightings by sector",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/notation/FormulaireCalcul.tsx"
+      ]
+    },
+    {
+      "fr": "Retirer ce secteur",
+      "en": "Remove this sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Secteur « {0} »",
+      "en": "Sector \"{0}\"",
+      "motif": true,
+      "fichiers": [
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/notation/PonderationsGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Seules les proportions comptent : le moteur ramène les poids à 100. Visez une somme de 100 pour qu'un poids se lise directement comme une part du score global.",
+      "en": "Only proportions matter: the engine scales the weights to 100. Aim for a sum of 100 so that a weight reads directly as a share of the overall score.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Titre de la grille",
+      "en": "Framework title",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Total des dimensions",
+      "en": "Total of dimensions",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/EditeurGrille.tsx",
+        "apps/web/src/components/notation/PonderationsGrille.tsx"
+      ]
+    },
+    {
+      "fr": "Un secteur remplace tout ou partie des poids par défaut ; un champ vide garde le poids par défaut de la dimension (indiqué en exemple).",
+      "en": "A sector replaces all or part of the default weights; an empty field keeps the dimension's default weight (shown as an example).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/EditeurGrille.tsx"]
+    },
+    {
+      "fr": "Aucune dimension n'atteint 65 sur 100.",
+      "en": "No dimension reaches 65 out of 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ForcesFaiblesses.tsx"]
+    },
+    {
+      "fr": "Aucune dimension sous 50 sur 100.",
+      "en": "No dimension below 50 out of 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ForcesFaiblesses.tsx"]
+    },
+    {
+      "fr": "Points faibles",
+      "en": "Weaknesses",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ForcesFaiblesses.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "Points forts",
+      "en": "Strengths",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ForcesFaiblesses.tsx",
+        "apps/web/src/components/plan/NotationDiagnostic.tsx"
+      ]
+    },
+    {
+      "fr": "sur 100",
+      "en": "out of 100",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ForcesFaiblesses.tsx",
+        "apps/web/src/components/notation/GraphiqueRadar.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx",
+        "apps/web/src/components/notation/VersionsNotation.tsx"
+      ]
+    },
+    {
+      "fr": "Ajustement enregistré : le score retenu et le score global ont été recalculés par le moteur.",
+      "en": "Adjustment saved: the retained score and the overall score were recomputed by the engine.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Ajustement refusé",
+      "en": "Adjustment refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'ajustement",
+      "en": "Save adjustment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Note terrain ou entretien qui justifie l'écart. Le motif est conservé dans l'historique, qui ne se modifie pas.",
+      "en": "Field note or interview that justifies the difference. The reason is kept in the history, which cannot be edited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Positif pour relever, négatif pour abaisser (ex. -4,5) ; une décimale au plus. Le score reste borné entre 0 et 100.",
+      "en": "Positive to raise, negative to lower (e.g. -4.5); one decimal at most. The score stays between 0 and 100.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Score retenu actuel : {0} sur 100.",
+      "en": "Current retained score: {0} out of 100.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Écart en points",
+      "en": "Difference in points",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireAjustement.tsx"]
+    },
+    {
+      "fr": "Calcul impossible",
+      "en": "Computation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Chaque calcul crée une nouvelle version en brouillon, figée et horodatée ; les versions précédentes restent consultables. Les ajustements d'une version ne sont pas reportés sur la suivante.",
+      "en": "Each computation creates a new draft version, locked and timestamped; earlier versions remain viewable. Adjustments made to one version are not carried over to the next.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Chargement des secteurs de la grille…",
+      "en": "Loading the framework sectors…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Grilles du cabinet non proposées faute de version validée : {0}. Une grille n'est proposée qu'une fois validée par un expert métier.",
+      "en": "Firm frameworks not offered for lack of an approved version: {0}. A framework is offered only once approved by a business expert.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Lancer le calcul",
+      "en": "Run the computation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Questionnaire noté",
+      "en": "Rated questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Réponses manquantes",
+      "en": "Missing answers",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/FormulaireCalcul.tsx",
+        "apps/web/src/components/notation/SyntheseNotation.tsx"
+      ]
+    },
+    {
+      "fr": "Seules les réponses SOUMISES par le client sont notées ; les brouillons sont ignorés.",
+      "en": "Only answers SUBMITTED by the client are rated; drafts are ignored.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "Une grille du cabinet n'est proposée qu'une fois validée par un expert métier.",
+      "en": "A firm framework is offered only once approved by a business expert.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCalcul.tsx"]
+    },
+    {
+      "fr": "10 dimensions en deux familles et 5 secteurs, à affiner par vos experts.",
+      "en": "10 dimensions in two families and 5 sectors, to be refined by your experts.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Aucune grille du cabinet à copier pour l'instant.",
+      "en": "No firm framework to copy for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Choisir une grille…",
+      "en": "Choose a framework…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Copie d'une grille du cabinet",
+      "en": "Copy of a firm framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Copie de la grille générique CabinetPilot",
+      "en": "Copy of the CabinetPilot generic framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Créer la grille",
+      "en": "Create the framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Facultatif : par défaut, celui de la grille copiée.",
+      "en": "Optional: defaults to the title of the copied framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Grille créée : ouverture de son brouillon.",
+      "en": "Framework created: opening its draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Grille à copier",
+      "en": "Framework to copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Identifiant stable et unique dans le cabinet (ex. grille_industrie).",
+      "en": "Stable identifier, unique within the firm (e.g. industry_framework).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Reprend la dernière version de la grille choisie.",
+      "en": "Takes the latest version of the chosen framework.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/FormulaireCreationGrille.tsx"]
+    },
+    {
+      "fr": "Le radar demande au moins trois dimensions : consultez le tableau des scores ci-dessous.",
+      "en": "The radar needs at least three dimensions: see the scores table below.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/GraphiqueRadar.tsx"]
+    },
+    {
+      "fr": "Les dimensions non notables (réponses insuffisantes) ne sont pas tracées.",
+      "en": "Dimensions not rated (insufficient answers) are not plotted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/GraphiqueRadar.tsx"]
+    },
+    {
+      "fr": "Légende du radar",
+      "en": "Radar legend",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/GraphiqueRadar.tsx"]
+    },
+    {
+      "fr": "Radar de maturité par dimension, sur 100",
+      "en": "Maturity radar by dimension, out of 100",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/GraphiqueRadar.tsx"]
+    },
+    {
+      "fr": "(borné à 0–100)",
+      "en": "(capped to 0–100)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/HistoriqueAjustements.tsx"]
+    },
+    {
+      "fr": "Aucun ajustement : les scores retenus sont ceux du calcul.",
+      "en": "No adjustment: the retained scores are those of the computation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/HistoriqueAjustements.tsx"]
+    },
+    {
+      "fr": "Historique des ajustements de la version {0}",
+      "en": "Adjustment history of version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/HistoriqueAjustements.tsx"]
+    },
+    {
+      "fr": "Score avant → après",
+      "en": "Score before → after",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/HistoriqueAjustements.tsx"]
+    },
+    {
+      "fr": " (étape actuelle)",
+      "en": " (current step)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Ce qui doit être revu (écart à justifier, réponse à compléter…). Le motif est conservé dans l'historique.",
+      "en": "What needs to be reviewed (difference to justify, answer to complete…). The reason is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Cette version n'a pas été publiée : un calcul plus récent l'a remplacée.",
+      "en": "This version was not published: a more recent computation replaced it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Elle ne se modifie plus : toute correction passe par un nouveau calcul, qui crée une nouvelle version à relire.",
+      "en": "It can no longer be edited: any correction goes through a new computation, which creates a new version to review.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Historique de la revue",
+      "en": "Review history",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "La version est en brouillon : le consultant ou le chef de mission doit la soumettre en revue avant qu'un expert métier puisse la publier.",
+      "en": "The version is a draft: the consultant or the engagement manager must submit it for review before a business expert can publish it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Motif du renvoi en brouillon",
+      "en": "Reason for sending back to draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Oui, soumettre",
+      "en": "Yes, submit",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Publication",
+      "en": "Publication",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/ParcoursRevue.tsx",
+        "apps/web/src/components/redressement/ChecklistModeles.tsx",
+        "apps/web/src/components/redressement/VersionsSeuils.tsx"
+      ]
+    },
+    {
+      "fr": "Publier la version {0} ? Elle sera figée : toute correction passera par un nouveau calcul.",
+      "en": "Publish version {0}? It will be locked: any correction will go through a new computation.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Renvoi…",
+      "en": "Sending back…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Renvoyer en brouillon",
+      "en": "Send back to draft",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Soumettre en revue",
+      "en": "Submit for review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Soumettre la version {0} à la revue d'un expert métier ? Elle ne pourra plus être ajustée, sauf renvoi en brouillon.",
+      "en": "Submit version {0} for review by a business expert? It can no longer be adjusted, unless sent back to draft.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Version publiée et figée",
+      "en": "Version published and locked",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "motif",
+      "en": "reason",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Étapes de revue de la version {0}",
+      "en": "Review steps of version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/ParcoursRevue.tsx"]
+    },
+    {
+      "fr": "Par défaut",
+      "en": "Default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/PonderationsGrille.tsx"]
+    },
+    {
+      "fr": "Pondérations de « {0} »",
+      "en": "Weightings of \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/PonderationsGrille.tsx"]
+    },
+    {
+      "fr": "par défaut",
+      "en": "default",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/PonderationsGrille.tsx"]
+    },
+    {
+      "fr": "Avant ajustements",
+      "en": "Before adjustments",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Barème des classes",
+      "en": "Class scale",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Couverture",
+      "en": "Coverage",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/SyntheseNotation.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx",
+        "apps/web/src/components/preuves/AffichagePreuves.tsx",
+        "apps/web/src/components/redressement/FinancementPlanTableau.tsx"
+      ]
+    },
+    {
+      "fr": "Dimension non notable : réponses insuffisantes",
+      "en": "Dimension not rated: insufficient answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Faute de réponses suffisantes (moins de la moitié du poids de leurs questions), ces dimensions ne reçoivent pas de score",
+      "en": "For lack of sufficient answers (less than half of the weight of their questions), these dimensions receive no score",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Faute de réponses suffisantes (moins de la moitié du poids de leurs questions), cette dimension ne reçoit pas de score",
+      "en": "For lack of sufficient answers (less than half of the weight of its questions), this dimension receives no score",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Grille",
+      "en": "Framework",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Les dimensions notables ne pèsent que {0} du poids total, sous le minimum requis (la moitié). Complétez les réponses du questionnaire puis relancez un calcul : cette version ne peut pas être soumise en revue.",
+      "en": "The rated dimensions weigh only {0} of the total weight, below the required minimum (half). Complete the questionnaire answers, then run a new computation: this version cannot be submitted for review.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Questionnaire de la mission",
+      "en": "Engagement questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Score calculé",
+      "en": "Computed score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/SyntheseNotation.tsx",
+        "apps/web/src/components/notation/TableauDimensions.tsx"
+      ]
+    },
+    {
+      "fr": "Score global non notable",
+      "en": "Overall score not rated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Une version plus récente existe : les actions portent sur la dernière version.",
+      "en": "A more recent version exists: actions apply to the latest version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Version antérieure, en lecture seule",
+      "en": "Earlier version, read-only",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "score",
+      "en": "score",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/notation/SyntheseNotation.tsx",
+        "apps/web/src/components/plan/PrioritisationPortefeuille.tsx"
+      ]
+    },
+    {
+      "fr": "{0} ({1}, version {2})",
+      "en": "{0} ({1}, version {2})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "{0} du poids des dimensions est notable",
+      "en": "{0} of the dimension weight is rated",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/SyntheseNotation.tsx"]
+    },
+    {
+      "fr": "Ajustement",
+      "en": "Adjustment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/TableauDimensions.tsx"]
+    },
+    {
+      "fr": "Aucune dimension dans cette version.",
+      "en": "No dimension in this version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/TableauDimensions.tsx"]
+    },
+    {
+      "fr": "Réponses insuffisantes",
+      "en": "Insufficient answers",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/TableauDimensions.tsx"]
+    },
+    {
+      "fr": "Score retenu",
+      "en": "Retained score",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/TableauDimensions.tsx"]
+    },
+    {
+      "fr": "Scores par dimension, version {0} (sur 100)",
+      "en": "Scores by dimension, version {0} (out of 100)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/notation/TableauDimensions.tsx"]
+    },
+    {
+      "fr": "Score non notable",
+      "en": "Score not rated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/VersionsNotation.tsx"]
+    },
+    {
+      "fr": "Versions de la notation",
+      "en": "Rating versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/VersionsNotation.tsx"]
+    },
+    {
+      "fr": "calculée le",
+      "en": "computed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/VersionsNotation.tsx"]
+    },
+    {
+      "fr": "publiée le",
+      "en": "published on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/notation/VersionsNotation.tsx"]
+    },
+    {
+      "fr": "Adhésion en cours…",
+      "en": "Joining…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Adhésion impossible",
+      "en": "Could not join",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Aucune contribution à retirer : versez d'abord les données du cabinet.",
+      "en": "No contribution to withdraw: contribute the firm's data first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Je confirme, au nom du cabinet, adhérer volontairement à l'observatoire.",
+      "en": "I confirm, on behalf of the firm, that it joins the observatory voluntarily.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Le cabinet verse des données agrégées et anonymes, et accède en retour aux agrégats des cabinets contributeurs. Le retrait reste possible à tout moment.",
+      "en": "The firm contributes aggregated, anonymous data, and in return accesses the aggregates of contributing firms. Withdrawal remains possible at any time.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Le retrait est immédiat : votre cabinet ne voit plus les agrégats et ses contributions ne sont plus retenues. Une nouvelle adhésion demandera de verser à nouveau.",
+      "en": "Withdrawal is immediate: your firm no longer sees the aggregates and its contributions are no longer counted. Joining again will require contributing again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Motif (facultatif)",
+      "en": "Reason (optional)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/observatoire/FormulairesObservatoire.tsx",
+        "apps/web/src/components/redressement/CovenantsFormulaire.tsx",
+        "apps/web/src/components/redressement/EditeurCorrespondance.tsx",
+        "apps/web/src/components/redressement/EditeurSeuils.tsx",
+        "apps/web/src/components/redressement/FinancementFormulaire.tsx",
+        "apps/web/src/components/redressement/FormulaireVersionTresorerie.tsx"
+      ]
+    },
+    {
+      "fr": "Oui, retirer le cabinet",
+      "en": "Yes, withdraw the firm",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retirer le cabinet de l'observatoire ? Les agrégats ne seront plus visibles et les contributions ne seront plus retenues.",
+      "en": "Withdraw the firm from the observatory? The aggregates will no longer be visible and contributions will no longer be counted.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retirer les contributions du cabinet ? Elles ne seront plus retenues dans les agrégats.",
+      "en": "Withdraw the firm's contributions? They will no longer be counted in the aggregates.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retirer mes contributions",
+      "en": "Withdraw my contributions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retirer mon cabinet de l'observatoire",
+      "en": "Withdraw my firm from the observatory",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retrait en cours…",
+      "en": "Withdrawing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retrait impossible",
+      "en": "Could not withdraw",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Versement en cours…",
+      "en": "Contributing…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Versement impossible",
+      "en": "Could not contribute",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Verser les données du cabinet",
+      "en": "Contribute the firm's data",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Vos contributions ont été retirées.",
+      "en": "Your contributions have been withdrawn.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Votre cabinet a adhéré à l'observatoire.",
+      "en": "Your firm has joined the observatory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Votre cabinet s'est retiré de l'observatoire.",
+      "en": "Your firm has withdrawn from the observatory.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/FormulairesObservatoire.tsx"]
+    },
+    {
+      "fr": "Aucun versement ce mois-ci.",
+      "en": "No contribution this month.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Aucun versement retenu pour l'instant.",
+      "en": "No contribution included for now.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Aucune marge publiée.",
+      "en": "No margin published.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Cases publiées",
+      "en": "Published cells",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Effectif",
+      "en": "Headcount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Effectif insuffisant",
+      "en": "Insufficient headcount",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "En attente (mois courant)",
+      "en": "Pending (current month)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Ensemble des cases publiées",
+      "en": "All published cells",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Groupe",
+      "en": "Group",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/observatoire/VuesObservatoire.tsx",
+        "apps/web/src/lib/dossier.ts"
+      ]
+    },
+    {
+      "fr": "Le principe de l'observatoire",
+      "en": "How the observatory works",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Marges par secteur",
+      "en": "Margins by sector",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Marges par taille",
+      "en": "Margins by size",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Moyenne",
+      "en": "Average",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Quartiles",
+      "en": "Quartiles",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Retenu dans les agrégats",
+      "en": "Included in the aggregates",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Répartition par tranche de score",
+      "en": "Distribution by score band",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Score global moyen et médian par secteur et par taille d'entreprise. Les cases à effectif insuffisant ne portent aucun chiffre.",
+      "en": "Average and median overall score by sector and company size. Cells with an insufficient headcount carry no figure.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/observatoire/VuesObservatoire.tsx"]
+    },
+    {
+      "fr": "Clore l'atelier",
+      "en": "Close the workshop",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ActionsAtelier.tsx"]
+    },
+    {
+      "fr": "Clore l'atelier ? Les contributions sont figées et les résultats calculés. Cette action est définitive.",
+      "en": "Close the workshop? Contributions are frozen and the results are computed. This action is final.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ActionsAtelier.tsx"]
+    },
+    {
+      "fr": "Oui, clore l'atelier",
+      "en": "Yes, close the workshop",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ActionsAtelier.tsx"]
+    },
+    {
+      "fr": "Ouvrir l'atelier aux participants",
+      "en": "Open the workshop to participants",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ActionsAtelier.tsx"]
+    },
+    {
+      "fr": " ({0} au plus par option)",
+      "en": " ({0} at most per option)",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Classement invalide.",
+      "en": "Invalid ranking.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Classez les options de la plus importante (1) à la moins importante.",
+      "en": "Rank the options from most important (1) to least important.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Descendre « {0} » au rang {1}",
+      "en": "Move \"{0}\" down to rank {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Enregistrer mes notes",
+      "en": "Save my scores",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Enregistrer mon classement",
+      "en": "Save my ranking",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Enregistrer mon vote",
+      "en": "Save my vote",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Matrice",
+      "en": "Matrix",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Monter « {0} » au rang {1}",
+      "en": "Move \"{0}\" up to rank {1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Notez chaque option de 1 à 5 sur les deux axes. {0}. {1}. Laissez vide une option que vous ne souhaitez pas placer.",
+      "en": "Score each option from 1 to 5 on both axes. {0}. {1}. Leave an option empty if you do not want to place it.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Points pour",
+      "en": "Points for",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Priorisation par classement",
+      "en": "Ranking",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Remplacer mes notes",
+      "en": "Replace my scores",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Remplacer mon classement",
+      "en": "Replace my ranking",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Remplacer mon vote",
+      "en": "Replace my vote",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Vos notes sont enregistrées. Vous pouvez les modifier tant que l'atelier est ouvert.",
+      "en": "Your scores are saved. You can change them as long as the workshop is open.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Vote par points",
+      "en": "Point voting",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-ateliers/ContributionAtelier.tsx",
+        "apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"
+      ]
+    },
+    {
+      "fr": "Votre classement est enregistré. Vous pouvez le modifier tant que l'atelier est ouvert.",
+      "en": "Your ranking is saved. You can change it as long as the workshop is open.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Votre vote est enregistré. Vous pouvez le modifier tant que l'atelier est ouvert.",
+      "en": "Your vote is saved. You can change it as long as the workshop is open.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "de",
+      "en": "of",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "déposée",
+      "en": "submitted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "{0} : 1 = faible (favorable), 5 = élevé",
+      "en": "{0}: 1 = low (favorable), 5 = high",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "{0} : 1 = faible, 5 = élevé",
+      "en": "{0}: 1 = low, 5 = high",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "{0} point{1} répartis sur {2}",
+      "en": "{0} point{1} allocated out of {2}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "« {0} » passe au rang {1}.",
+      "en": "\"{0}\" moves to rank {1}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ContributionAtelier.tsx"]
+    },
+    {
+      "fr": "Ajouter une option",
+      "en": "Add an option",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx",
+        "apps/web/src/components/questionnaires/EditeurQuestion.tsx"
+      ]
+    },
+    {
+      "fr": "Atelier créé en brouillon.",
+      "en": "Workshop created as a draft.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Atelier enregistré.",
+      "en": "Workshop saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Ce que vous attendez des participants (4 000 caractères au plus).",
+      "en": "What you expect from participants (4,000 characters at most).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Consigne aux participants",
+      "en": "Instructions for participants",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Créer l'atelier",
+      "en": "Create the workshop",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Description de l'option",
+      "en": "Option description",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Enregistrement refusé",
+      "en": "Save failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Modifier l'atelier",
+      "en": "Edit the workshop",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Méthodes activées",
+      "en": "Enabled methods",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Options à départager",
+      "en": "Options to compare",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Plafond de points par option",
+      "en": "Points cap per option",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Points à répartir par personne",
+      "en": "Points to allocate per person",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Premier axe (abscisse)",
+      "en": "First axis (x-axis)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Retirer l'option",
+      "en": "Remove option",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Second axe (ordonnée)",
+      "en": "Second axis (y-axis)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "Une note basse est favorable",
+      "en": "A low score is favorable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/FormulaireAtelier.tsx"]
+    },
+    {
+      "fr": "(cabinet)",
+      "en": "(firm)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "(dirigeant du client)",
+      "en": "(client executive)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Choisir",
+      "en": "Choose",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan-ateliers/InvitationAtelier.tsx",
+        "apps/web/src/components/plan/EvaluationInitiative.tsx"
+      ]
+    },
+    {
+      "fr": "Invitation impossible",
+      "en": "Invitation failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Invitation…",
+      "en": "Inviting…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Inviter un participant",
+      "en": "Invite a participant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "La liste est incomplète : seuls les premiers candidats par ordre alphabétique sont proposés.",
+      "en": "The list is incomplete: only the first candidates in alphabetical order are shown.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Participant",
+      "en": "Participant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Participant invité.",
+      "en": "Participant invited.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/InvitationAtelier.tsx"]
+    },
+    {
+      "fr": "Consensus",
+      "en": "Consensus",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Fois première",
+      "en": "Times ranked first",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Part des points",
+      "en": "Share of points",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Points (Borda)",
+      "en": "Points (Borda)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Quadrant",
+      "en": "Quadrant",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Rang moyen",
+      "en": "Average rank",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Résultats de la matrice",
+      "en": "Matrix results",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Résultats de la priorisation par classement",
+      "en": "Ranking results",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Résultats du vote par points",
+      "en": "Point voting results",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Votants",
+      "en": "Voters",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "axes",
+      "en": "axes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "et",
+      "en": "and",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "points répartis",
+      "en": "points allocated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/ResultatsAtelier.tsx"]
+    },
+    {
+      "fr": "Aucune synthèse n'a encore été générée pour cet atelier.",
+      "en": "No summary has been generated for this workshop yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx"]
+    },
+    {
+      "fr": "Brouillon de l'IA : il commente les résultats du moteur sans calculer aucun chiffre. Il n'est ni transmis au client ni repris dans un rapport tant qu'un consultant ne l'a pas validé. Les libellés des options et la consigne sont traités comme des données.",
+      "en": "AI draft: it comments on the engine results without computing any figure. It is neither sent to the client nor included in a report until a consultant has approved it. Option labels and the brief are treated as data.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx"]
+    },
+    {
+      "fr": "Générer une synthèse",
+      "en": "Generate a summary",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx"]
+    },
+    {
+      "fr": "Synthèse de l'atelier (brouillon)",
+      "en": "Workshop summary (draft)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx"]
+    },
+    {
+      "fr": "Synthèse non générée",
+      "en": "Summary not generated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-ateliers/SyntheseAtelier.tsx"]
+    },
+    {
+      "fr": "De 100 à 2 000.",
+      "en": "From 100 to 2,000.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Graine (facultative)",
+      "en": "Seed (optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Hypothèses incertaines (au plus 5)",
+      "en": "Uncertain assumptions (at most 5)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Lancer la simulation",
+      "en": "Run the simulation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Les lois proposées sont des valeurs de départ provisoires, autour des hypothèses de la version choisie : ajustez-les avec le dirigeant. Les écarts s'ajoutent aux hypothèses (en points pour les taux et la croissance, en pourcentage pour les charges fixes, en jours pour le délai de paiement).",
+      "en": "The proposed distributions are provisional starting values around the assumptions of the selected version: adjust them with the executive. Deviations are added to the assumptions (in points for rates and growth, in percent for fixed costs, in days for the payment term).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Loi de probabilité",
+      "en": "Probability distribution",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Moyenne",
+      "en": "Mean",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Nombre de tirages",
+      "en": "Number of draws",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Rendre cette hypothèse incertaine",
+      "en": "Make this assumption uncertain",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    },
+    {
+      "fr": "Revenir aux valeurs de départ",
+      "en": "Reset to starting values",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan-montecarlo/FormulaireSimulation.tsx"]
+    }
+  ]
+}

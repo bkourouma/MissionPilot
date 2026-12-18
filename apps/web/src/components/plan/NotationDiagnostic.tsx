@@ -127,7 +127,7 @@ export function NotationDiagnostic({
       ) : !courant.accessible || !courant.notation ? (
         <p className="mp-texte-doux">
           {t(
-            `${mentionLien(courant)}. La notation liée n'est pas accessible avec vos droits actuels.`,
+            `${mentionLien(courant, langue)}. La notation liée n'est pas accessible avec vos droits actuels.`,
             `${mentionLien(courant, langue)}. The linked rating is not accessible with your current rights.`,
           )}
         </p>

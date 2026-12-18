@@ -1,0 +1,2106 @@
+{
+  "morceau": 22,
+  "sur": 29,
+  "entrees": [
+    {
+      "fr": "TRI",
+      "en": "IRR",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "TRI « non défini » : les flux ne changent pas de signe exactement une fois (aucun taux unique ne les équilibre).",
+      "en": "IRR “undefined”: the cash flows do not change sign exactly once (no single rate balances them).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/RoiInitiatives.tsx"]
+    },
+    {
+      "fr": "Ajouter un emprunt",
+      "en": "Add a loan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Ajouter un investissement",
+      "en": "Add an investment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Ajouter une augmentation de capital",
+      "en": "Add a capital increase",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Ajouter une catégorie d'effectif",
+      "en": "Add a headcount category",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Amortissement constant du capital",
+      "en": "Constant principal repayment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Amortissement linéaire en année pleine dès l'acquisition.",
+      "en": "Straight-line depreciation over full years from acquisition.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Annuités constantes",
+      "en": "Constant annuities",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Année 0 : montant = capital restant dû, durée = durée restante.",
+      "en": "Year 0: amount = outstanding principal, term = remaining term.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Année d'acquisition",
+      "en": "Acquisition year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Année de déblocage",
+      "en": "Disbursement year",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Années où seuls les intérêts sont payés.",
+      "en": "Years in which only interest is paid.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Appliquée à partir de l'année 2.",
+      "en": "Applied from year 2.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Aucun emprunt.",
+      "en": "No loans.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Aucun investissement prévu.",
+      "en": "No planned investments.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Aucune augmentation de capital.",
+      "en": "No capital increases.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Aucune catégorie : le modèle ne compte aucune charge de personnel.",
+      "en": "No categories: the model includes no personnel expenses.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Augmentation de capital {0}",
+      "en": "Capital increase {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Différé compris.",
+      "en": "Including deferral.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Différé d'amortissement (années, facultatif)",
+      "en": "Repayment deferral (years, optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Durée d'amortissement (années)",
+      "en": "Depreciation period (years)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Durée totale (années)",
+      "en": "Total term (years)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Décimales admises (ex. 2,5 pour un temps partiel).",
+      "en": "Decimals allowed (e.g. 2.5 for part-time).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Effectifs (équivalents temps plein)",
+      "en": "Headcount (full-time equivalents)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Emprunt",
+      "en": "Loan",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "En année 1.",
+      "en": "In year 1.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Ex. « Consultants seniors ».",
+      "en": "E.g. “Senior consultants”.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Investissement",
+      "en": "Investment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Mode de remboursement",
+      "en": "Repayment mode",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Montant apporté ({0})",
+      "en": "Amount contributed ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Obligatoire : sans lui, le coût du personnel serait sous-estimé.",
+      "en": "Required: without it, staff cost would be underestimated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Revalorisation annuelle (%, facultatif)",
+      "en": "Annual raise (%, optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Salaire annuel brut par personne ({0})",
+      "en": "Gross annual salary per person ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Supprimer : {0}",
+      "en": "Delete: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Taux d'intérêt annuel (%)",
+      "en": "Annual interest rate (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Taux de charges sociales patronales (%)",
+      "en": "Employer payroll tax rate (%)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SaisiesListes.tsx"]
+    },
+    {
+      "fr": "Pas encore rédigé.",
+      "en": "Not written yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/SectionElementUnique.tsx"]
+    },
+    {
+      "fr": "code SYSCOHADA indicatif ",
+      "en": "indicative SYSCOHADA code ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/TableauEtat.tsx"]
+    },
+    {
+      "fr": "Une version validée ne se modifie plus : toute correction crée une nouvelle version.",
+      "en": "An approved version can no longer be edited: any correction creates a new version.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Validation refusée",
+      "en": "Approval refused",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Validation requise avant tout partage du plan au client.",
+      "en": "Approval is required before the plan is shared with the client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Valider la version {0} du modèle financier ? Ses chiffres, calculés par le moteur, deviendront la référence du plan.",
+      "en": "Approve version {0} of the financial model? Its figures, computed by the engine, will become the plan reference.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Version non validée",
+      "en": "Version not approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Version {0} validée : elle sert désormais de référence (ROI, rapport).",
+      "en": "Version {0} approved: it is now the reference (ROI, report).",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/ValidationVersionModele.tsx"]
+    },
+    {
+      "fr": "Afficher la version {0}",
+      "en": "Show version {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "Alertes (base)",
+      "en": "Alerts (base)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "Aucune version enregistrée.",
+      "en": "No saved versions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "Calculée le",
+      "en": "Computed on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "Pages des versions",
+      "en": "Version pages",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "Par",
+      "en": "By",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/plan/VersionsModele.tsx",
+        "apps/web/src/components/rapports/ListeRapports.tsx"
+      ]
+    },
+    {
+      "fr": "Versions du modèle financier",
+      "en": "Financial model versions",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": "{0} alerte{1}",
+      "en": "{0} alert{1}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/plan/VersionsModele.tsx"]
+    },
+    {
+      "fr": " : copiez-le et transmettez-le de façon sécurisée avant de fermer ce message.",
+      "en": ": copy it and pass it on securely before closing this message.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Ce mot de passe ne sera ",
+      "en": "This password will ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Copie automatique impossible : le texte est sélectionné, copiez-le avec Ctrl+C.",
+      "en": "Automatic copy is not possible: the text is selected, copy it with Ctrl+C.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Copier",
+      "en": "Copy",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Copié",
+      "en": "Copied",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "J'ai noté le mot de passe",
+      "en": "I have noted the password",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Mot de passe copié dans le presse-papiers.",
+      "en": "Password copied to the clipboard.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Mot de passe généré",
+      "en": "Generated password",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Mot de passe provisoire : à noter maintenant",
+      "en": "Temporary password: write it down now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "plus jamais affiché",
+      "en": "never be shown again",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/plateforme/MotDePasseGenere.tsx"]
+    },
+    {
+      "fr": "Rôle sur le portail",
+      "en": "Role on the portal",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/ChoixRolePortail.tsx"]
+    },
+    {
+      "fr": "Adresse professionnelle d'une personne de {0}. Elle recevra un lien personnel pour créer son accès ; ce lien n'est jamais affiché ici.",
+      "en": "Work email address of a person at {0}. They will receive a personal link to create their access; this link is never shown here.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"]
+    },
+    {
+      "fr": "Invitation envoyée à {0}. Le lien, valable 7 jours, lui parvient par e-mail.",
+      "en": "Invitation sent to {0}. The link, valid for 7 days, is sent to them by email.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"]
+    },
+    {
+      "fr": "Inviter une personne de {0}",
+      "en": "Invite a person from {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"]
+    },
+    {
+      "fr": "Le portail est fermé à ce client : réactivez sa fiche pour inviter quelqu'un.",
+      "en": "The portal is closed to this client: reactivate its profile to invite someone.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/FormulaireInvitationClient.tsx"]
+    },
+    {
+      "fr": "Invitation de {0} révoquée : le lien reçu ne fonctionne plus.",
+      "en": "Invitation of {0} revoked: the link they received no longer works.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Les invitations acceptées, expirées ou révoquées n'apparaissent plus ici.",
+      "en": "Accepted, expired or revoked invitations no longer appear here.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Oui, révoquer",
+      "en": "Yes, revoke",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révocation impossible",
+      "en": "Unable to revoke",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révocation…",
+      "en": "Revoking…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révoquer",
+      "en": "Revoke",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révoquer l'invitation de {0}",
+      "en": "Revoke the invitation of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révoquer l'invitation de {0} ? Le lien reçu cessera de fonctionner.",
+      "en": "Revoke the invitation of {0}? The link they received will stop working.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "Révoquée",
+      "en": "Revoked",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": "envoyée le",
+      "en": "sent on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/InvitationsPortail.tsx"]
+    },
+    {
+      "fr": " : ce résumé montre ce que votre client voit actuellement.",
+      "en": ": this summary shows what your client currently sees.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Annuler les modifications",
+      "en": "Cancel changes",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Aucun contact affiché",
+      "en": "No contact shown",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Aucun contact du cabinet n'est affiché à votre client.",
+      "en": "No firm contact is shown to your client.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Aucun document partagé.",
+      "en": "No document shared.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Aucun livrable ni lettre de mission déposé pour cette mission.",
+      "en": "No deliverable or engagement letter uploaded for this engagement.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Aucune modification en attente.",
+      "en": "No pending changes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Ce client n'a encore aucune mission à partager.",
+      "en": "This client has no engagement to share yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Ce que voit votre client",
+      "en": "What your client sees",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Contact du cabinet affiché :",
+      "en": "Firm contact shown:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Contact principal affiché au client",
+      "en": "Main contact shown to the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Des modifications ne sont pas enregistrées",
+      "en": "Some changes are not saved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Enregistrer les partages",
+      "en": "Save sharing",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Factures émises",
+      "en": "Issued invoices",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "La liste des documents de cette mission n'a pas pu être chargée : seuls ceux déjà partagés figurent ici. Rechargez la page pour en partager d'autres.",
+      "en": "The list of documents of this engagement could not be loaded: only those already shared appear here. Reload the page to share others.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Le client voit son intitulé, son statut et ses dates. Cocher un élément ci-dessous la partage aussi.",
+      "en": "The client sees its title, status and dates. Checking an item below also shares it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Le dirigeant client peut les valider.",
+      "en": "The client executive can approve them.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Les missions créées pour ce client apparaîtront ici, non partagées.",
+      "en": "Engagements created for this client will appear here, not shared.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Livrables et lettres de mission",
+      "en": "Deliverables and engagement letters",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Missions partagées avec le client",
+      "en": "Engagements shared with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Modifications non enregistrées : votre client ne les voit pas encore.",
+      "en": "Unsaved changes: your client does not see them yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Non partageable",
+      "en": "Not shareable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Non partagée",
+      "en": "Not shared",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Partager la mission",
+      "en": "Share the engagement",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Partages avec le client",
+      "en": "Sharing with the client",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Partages enregistrés.",
+      "en": "Sharing saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Partages gérés par le directeur ou le chef de cette mission : lecture seule.",
+      "en": "Sharing is managed by the director or manager of this engagement: read-only.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Partagée",
+      "en": "Shared",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Rien n'est partagé par défaut. Cochez plus bas les missions, jalons, factures et documents à lui montrer, puis enregistrez.",
+      "en": "Nothing is shared by default. Check below the engagements, milestones, invoices and documents to show them, then save.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Selon son rôle, le contributeur ne voit pas les factures et l'investisseur ne voit aucune mission. Le budget, les temps, les coûts et les échanges internes ne font pas partie des partages.",
+      "en": "Depending on their role, the contributor does not see invoices and the investor does not see any engagement. The budget, time entries, costs and internal discussions are not part of the shared items.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Seul nom du cabinet que votre client voit sur le portail, comme interlocuteur.",
+      "en": "The only firm name your client sees on the portal, as their contact person.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Seules les missions que vous pouvez consulter apparaissent : d'autres missions de ce client peuvent être partagées par leurs responsables.",
+      "en": "Only the engagements you can view appear: other engagements of this client may be shared by their managers.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Version {0} disponible : partagez-la pour remplacer celle-ci.",
+      "en": "Version {0} available: share it to replace this one.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Visibles du dirigeant client, avec leur état de paiement.",
+      "en": "Visible to the client executive, with their payment status.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Votre client ne voit encore aucune mission.",
+      "en": "Your client does not see any engagement yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/Partages.tsx"]
+    },
+    {
+      "fr": "Accès de {0} désactivé : ses sessions sont fermées.",
+      "en": "Access of {0} deactivated: their sessions are closed.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Accès de {0} réactivé.",
+      "en": "Access of {0} reactivated.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Double authentification active",
+      "en": "Two-factor authentication on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Double authentification à activer",
+      "en": "Two-factor authentication to turn on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Désactiver l'accès",
+      "en": "Deactivate access",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Désactiver l'accès de {0} au portail",
+      "en": "Deactivate the portal access of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Désactiver l'accès de {0} au portail ? Ses sessions sont fermées immédiatement.",
+      "en": "Deactivate the portal access of {0}? Their sessions are closed immediately.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Invitez une personne de l'entreprise ci-dessous : elle créera son accès depuis le lien reçu par e-mail.",
+      "en": "Invite a person from the company below: they will create their access from the link received by email.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Mise à jour de la liste…",
+      "en": "Updating the list…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Personne n'a encore accès au portail de ce client.",
+      "en": "No one has access to this client's portal yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Réactivation impossible tant que la fiche du client est archivée.",
+      "en": "Reactivation is not possible while the client profile is archived.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Réactiver l'accès",
+      "en": "Reactivate access",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Réactiver l'accès de {0} au portail",
+      "en": "Reactivate the portal access of {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Réactiver l'accès de {0} au portail ? Cette personne retrouvera ce qui est partagé avec son entreprise.",
+      "en": "Reactivate the portal access of {0}? This person will see again what is shared with their company.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "accès créé le",
+      "en": "access created on",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail-gestion/UtilisateursPortail.tsx"]
+    },
+    {
+      "fr": "Activez la double authentification",
+      "en": "Turn on two-factor authentication",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/CadrePortail.tsx"]
+    },
+    {
+      "fr": "Aller au contenu principal",
+      "en": "Skip to main content",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/CadrePortail.tsx"]
+    },
+    {
+      "fr": "L'activer maintenant",
+      "en": "Turn it on now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/CadrePortail.tsx"]
+    },
+    {
+      "fr": "Votre cabinet la demande pour protéger vos documents et vos factures : une fois activée, un code affiché sur votre téléphone vous sera demandé à la connexion.",
+      "en": "Your firm requires it to protect your documents and invoices: once it is on, you will be asked for a code shown on your phone when you sign in.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/CadrePortail.tsx"]
+    },
+    {
+      "fr": " : pas encore respectée",
+      "en": ": not met yet",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": " : respectée",
+      "en": ": met",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Ce lien est personnel : ne le transférez pas. Vous ne verrez que les informations que votre cabinet choisit de partager avec votre entreprise.",
+      "en": "This link is personal: do not forward it. You will only see the information your firm chooses to share with your company.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Création de l'accès impossible",
+      "en": "Unable to create access",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Création de votre accès…",
+      "en": "Creating your access…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Créer mon accès",
+      "en": "Create my access",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "J'ai déjà un accès : me connecter",
+      "en": "I already have access: sign in",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Ouverture de votre espace…",
+      "en": "Opening your space…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Ouvrez le lien complet reçu par e-mail, sans le modifier. S'il ne fonctionne toujours pas, demandez à votre interlocuteur au cabinet de vous envoyer une nouvelle invitation.",
+      "en": "Open the full link you received by email, without changing it. If it still does not work, ask your contact person at the firm to send you a new invitation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Règles du mot de passe",
+      "en": "Password rules",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Tel qu'il apparaîtra à l'équipe du cabinet, ex. Awa Koné.",
+      "en": "As it will appear to the firm's team, e.g. Awa Koné.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Une phrase facile à retenir convient, ex. « Notre usine ouvre à 7 h ».",
+      "en": "An easy-to-remember phrase works, e.g. \"Our factory opens at 7 am\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/FormulaireInvitationPortail.tsx"]
+    },
+    {
+      "fr": "Commentaire de validation : ",
+      "en": "Approval comment: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Confirmer la validation",
+      "en": "Confirm the approval",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Jalon validé",
+      "en": "Milestone approved",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Merci : votre validation est enregistrée et l'équipe du cabinet en est informée.",
+      "en": "Thank you: your approval has been recorded and the firm's team has been informed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Par exemple : « Conforme au compte rendu de la réunion ». {0} caractère{1} sur {2}.",
+      "en": "For example: \"Matches the meeting minutes\". {0} character{1} of {2}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Valider ce jalon",
+      "en": "Approve this milestone",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Valider le jalon « {0} » ?",
+      "en": "Approve the milestone \"{0}\"?",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Votre validation confirme au cabinet que ce jalon vous convient. Elle est définitive : elle sera datée, enregistrée à votre nom et transmise à l'équipe de la mission.",
+      "en": "Your approval confirms to the firm that this milestone suits you. It is final: it will be dated, recorded under your name and passed on to the engagement team.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/LigneJalon.tsx"]
+    },
+    {
+      "fr": "Fichier pas encore disponible",
+      "en": "File not yet available",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/ListeLivrables.tsx"]
+    },
+    {
+      "fr": "Rubriques de l'espace client",
+      "en": "Client space sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/NavigationPortail.tsx"]
+    },
+    {
+      "fr": "Cette rubrique n'est pas ouverte pour votre accès. Si vous en avez besoin, demandez à votre interlocuteur au cabinet de faire évoluer vos droits.",
+      "en": "This section is not open to your access. If you need it, ask your contact person at the firm to update your permissions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/NonDisponible.tsx"]
+    },
+    {
+      "fr": "Justificatif (facultatif)",
+      "en": "Supporting document (optional)",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx",
+        "apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"
+      ]
+    },
+    {
+      "fr": "La correction crée une nouvelle ligne ; l'ancienne reste visible dans l'historique.",
+      "en": "The correction creates a new line; the old one stays visible in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/kpi/HistoriqueMesuresPortail.tsx"]
+    },
+    {
+      "fr": "Au plus 15 chiffres, dont 6 décimales (ex. 1 250,5).",
+      "en": "At most 15 digits, including 6 decimals (e.g. 1250.5).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"]
+    },
+    {
+      "fr": "Mesure enregistrée. Votre cabinet en est informé.",
+      "en": "Measurement saved. Your firm has been notified.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/kpi/SaisieMesurePortail.tsx"]
+    },
+    {
+      "fr": "Mise à jour en cours…",
+      "en": "Updating…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Réponse par fonction",
+      "en": "Response by role",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Réponse partagée par votre entreprise : elle sera verrouillée à la première soumission",
+      "en": "Response shared by your company: it will be locked on the first submission",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Voir les dernières réponses de vos collègues",
+      "en": "See your colleagues' latest responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Vos collègues désignés complètent la même réponse que vous. Les réponses de chacun s'ajoutent ; sur une même question, la dernière réponse enregistrée l'emporte. Dès que l'un de vous l'envoie, plus personne ne peut la modifier.",
+      "en": "Your designated colleagues complete the same response as you. Everyone's responses add up; on the same question, the last saved response wins. As soon as one of you sends it, nobody can edit it anymore.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Vos réponses sont personnelles et seront rattachées à cette fonction. Si elle ne correspond pas à votre poste, signalez-le à votre interlocuteur au cabinet.",
+      "en": "Your responses are personal and will be attached to this role. If it does not match your position, let your point of contact at the firm know.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Votre fonction n'est pas renseignée : signalez-le à votre interlocuteur au cabinet avant de répondre.",
+      "en": "Your role is not set: let your point of contact at the firm know before responding.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": "Vous répondez en tant que : {0}",
+      "en": "You are responding as: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/BandeauMode.tsx"]
+    },
+    {
+      "fr": ". La vôtre, affichée ci-dessus, n'est pas encore enregistrée.",
+      "en": ". Yours, displayed above, is not saved yet.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Effacer la réponse",
+      "en": "Clear the response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Garder ma réponse",
+      "en": "Keep my response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Niveau {0}",
+      "en": "Level {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Reprendre sa réponse",
+      "en": "Use their response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Réponse mise à jour par un collègue",
+      "en": "Response updated by a colleague",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Réponse à choisir : {0}",
+      "en": "Response to choose: {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Sa réponse : ",
+      "en": "Their response: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Un collègue a aussi modifié cette réponse",
+      "en": "A colleague also edited this response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ChampQuestion.tsx"]
+    },
+    {
+      "fr": "Sans date limite",
+      "en": "No due date",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/portail/questionnaires/ElementQuestionnaire.tsx",
+        "apps/web/src/components/portail/questionnaires/ReponseQuestionnaire.tsx"
+      ]
+    },
+    {
+      "fr": "Après envoi, vous ne pourrez plus modifier la réponse de votre entreprise, vos collègues non plus.",
+      "en": "After sending, you will no longer be able to edit your company's response, and neither will your colleagues.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Après envoi, vous ne pourrez plus modifier vos réponses.",
+      "en": "After sending, you will no longer be able to edit your responses.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Elle sera transmise au cabinet, datée et enregistrée à votre nom.",
+      "en": "It will be sent to the firm, dated and recorded in your name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Elles seront transmises au cabinet, datées et enregistrées à votre nom.",
+      "en": "They will be sent to the firm, dated and recorded in your name.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoi en cours…",
+      "en": "Sending…",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx",
+        "apps/web/src/components/portail/salle/DepotPiece.tsx"
+      ]
+    },
+    {
+      "fr": "Envoi impossible",
+      "en": "Sending impossible",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer la réponse de l'entreprise",
+      "en": "Send the company's response",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer la réponse de votre entreprise ?",
+      "en": "Send your company's response?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer la réponse…",
+      "en": "Send the response…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer mes réponses…",
+      "en": "Send my responses…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer vos réponses",
+      "en": "Send your responses",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Envoyer vos réponses ?",
+      "en": "Send your responses?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Revenir au questionnaire",
+      "en": "Back to the questionnaire",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Se reconnecter dans un nouvel onglet",
+      "en": "Sign in again in a new tab",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Une question demande votre attention",
+      "en": "One question needs your attention",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "{0} questions demandent votre attention",
+      "en": "{0} questions need your attention",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/EnvoiQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Aucune réponse n'a été enregistrée.",
+      "en": "No response has been saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/LectureQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Progression",
+      "en": "Progress",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ProgressionQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Retour à vos questionnaires",
+      "en": "Back to your questionnaires",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/ReponseQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Aucune nouvelle réponse de vos collègues.",
+      "en": "No new responses from your colleagues.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaire.tsx"]
+    },
+    {
+      "fr": "Certaines réponses ont été refusées : corrigez les questions signalées.",
+      "en": "Some responses were rejected: correct the flagged questions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaire.tsx"]
+    },
+    {
+      "fr": " : le cabinet doit la prolonger pour que vos réponses soient de nouveau acceptées.",
+      "en": ": the firm must extend it for your responses to be accepted again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Attention",
+      "en": "Warning",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Date limite dépassée",
+      "en": "Due date passed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "La date limite était le ",
+      "en": "The due date was ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Les questions marquées d'un astérisque (*) sont obligatoires. Vos réponses sont enregistrées automatiquement au fil de la saisie : vous pouvez vous interrompre et reprendre plus tard.",
+      "en": "Questions marked with an asterisk (*) are required. Your responses are saved automatically as you type: you can stop and resume later.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Réponses au questionnaire « {0} »",
+      "en": "Responses to the questionnaire \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Sommaire",
+      "en": "Contents",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "sections",
+      "en": "sections",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/SaisieQuestionnaireVue.tsx"]
+    },
+    {
+      "fr": "Toutes vos réponses sont déjà enregistrées.",
+      "en": "All your responses are already saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/questionnaires/useSauvegardeQuestionnaire.ts"]
+    },
+    {
+      "fr": "(facultatif)",
+      "en": "(optional)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "Accusé de réception envoyé",
+      "en": "Acknowledgment of receipt sent",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/portail/salle/DemandePortailVue.tsx",
+        "apps/web/src/components/salle-mission/PieceCabinet.tsx"
+      ]
+    },
+    {
+      "fr": "Cette demande est close : elle n'accepte plus de document.",
+      "en": "This request is closed: it no longer accepts documents.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "Documents déposés pour « {0} »",
+      "en": "Documents uploaded for \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "Pourquoi déposer de nouveau : ",
+      "en": "Why upload again: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "par un collègue",
+      "en": "by a colleague",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "par vous",
+      "en": "by you",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DemandePortailVue.tsx"]
+    },
+    {
+      "fr": "Ce fichier était déjà bien reçu : rien n'a été envoyé en double.",
+      "en": "This file was already received: nothing was sent twice.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DepotPiece.tsx"]
+    },
+    {
+      "fr": "Document envoyé. Un accusé de réception vous est adressé.",
+      "en": "Document sent. An acknowledgment of receipt is being sent to you.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DepotPiece.tsx"]
+    },
+    {
+      "fr": "Déposer « {0} »",
+      "en": "Upload \"{0}\"",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/portail/salle/DepotPiece.tsx"]
+    },
+    {
+      "fr": "Envoyer le document",
+      "en": "Send the document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DepotPiece.tsx"]
+    },
+    {
+      "fr": "Réessayer maintenant",
+      "en": "Try again now",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/portail/salle/DepotPiece.tsx"]
+    },
+    {
+      "fr": "Ajouter la dimension",
+      "en": "Add the dimension",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Arbitrage refusé",
+      "en": "Arbitration rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Arbitrer la contradiction",
+      "en": "Arbitrate the contradiction",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Conservé avec votre nom et la date. Corriger la preuve plus tard rouvre la contradiction.",
+      "en": "Kept with your name and the date. Correcting the evidence later reopens the contradiction.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Contradiction arbitrée : l'indice a été recalculé.",
+      "en": "Contradiction arbitrated: the index was recomputed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Contredit l'assertion (contre)",
+      "en": "Contradicts the assertion (against)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Dimension ajoutée.",
+      "en": "Dimension added.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Dimension refusée",
+      "en": "Dimension rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Désactiver la dimension {0}",
+      "en": "Deactivate dimension {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'arbitrage",
+      "en": "Save the arbitration",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Lien refusé",
+      "en": "Link rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Lier la preuve",
+      "en": "Link the evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Nouvelle dimension",
+      "en": "New dimension",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Preuve liée : l'indice a été recalculé.",
+      "en": "Evidence linked: the index was recomputed.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Retirer le lien « {0} »",
+      "en": "Remove the \"{0}\" link",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Retirer le lien « {0} » ? L'indice de l'assertion sera recalculé ; l'événement reste dans le journal du registre.",
+      "en": "Remove the \"{0}\" link? The assertion index will be recomputed; the event stays in the register log.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Réactiver la dimension {0}",
+      "en": "Reactivate dimension {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Toutes les preuves de la mission sont déjà liées à cette assertion, ou le registre est vide.",
+      "en": "All the engagement's evidence is already linked to this assertion, or the register is empty.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Un axe d'analyse de la mission : gouvernance, finance, ressources humaines…",
+      "en": "An analysis axis of the engagement: governance, finance, human resources…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Va dans le sens de l'assertion (pour)",
+      "en": "Supports the assertion (for)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Votre décision",
+      "en": "Your decision",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/ActionsLiens.tsx"]
+    },
+    {
+      "fr": "Carte de triangulation",
+      "en": "Triangulation map",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Nominatif, accord recueilli",
+      "en": "Named, consent obtained",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Nominatif, sans accord",
+      "en": "Named, no consent",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Non attendue",
+      "en": "Not expected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Non couverte",
+      "en": "Not covered",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Preuves par dimension et par type de source ; « Non couverte » signale une zone attendue sans preuve.",
+      "en": "Evidence by dimension and source type; \"Not covered\" flags an expected area with no evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Verbatim nominatif masqué : l'accord de la personne n'est pas recueilli. Seuls son auteur et les responsables de la mission le voient.",
+      "en": "Named verbatim hidden: the person's consent has not been obtained. Only its author and the engagement leads can see it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "meilleure fiabilité {0}",
+      "en": "best reliability {0}",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "{0} preuve{1}",
+      "en": "{0} piece{1} of evidence",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/AffichagePreuves.tsx"]
+    },
+    {
+      "fr": "Indice de solidité : ",
+      "en": "Solidity index: ",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/BadgeSolidite.tsx"]
+    },
+    {
+      "fr": "Poids de fiabilité, plafond et seuils sont des valeurs de départ, à calibrer au pilote.",
+      "en": "Reliability weights, cap and thresholds are starting values, to be calibrated during the pilot.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/BadgeSolidite.tsx"]
+    },
+    {
+      "fr": "Pourquoi cet indice ?",
+      "en": "Why this index?",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/BadgeSolidite.tsx"]
+    },
+    {
+      "fr": "(ouvrir la source)",
+      "en": "(open the source)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/CitationsLivrable.tsx"]
+    },
+    {
+      "fr": "Aller à la source {0} dans la liste",
+      "en": "Go to source {0} in the list",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/preuves/CitationsLivrable.tsx"]
+    },
+    {
+      "fr": "Aucune source liée.",
+      "en": "No linked source.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/CitationsLivrable.tsx"]
+    },
+    {
+      "fr": "Solidité",
+      "en": "Solidity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/CitationsLivrable.tsx"]
+    },
+    {
+      "fr": "contre :",
+      "en": "against:",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/CitationsLivrable.tsx"]
+    },
+    {
+      "fr": "Assertion enregistrée.",
+      "en": "Assertion saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Assertion refusée",
+      "en": "Assertion rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Cette assertion est un avis d'expert, sans preuve",
+      "en": "This assertion is an expert opinion, with no evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Classe de risque du livrable cible",
+      "en": "Risk class of the target deliverable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'assertion",
+      "en": "Save the assertion",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Expérience, observation de terrain, référentiel de place…",
+      "en": "Experience, field observation, market framework…",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Facultatif : le nom du livrable regroupe les assertions pour le contrôle.",
+      "en": "Optional: the deliverable name groups assertions for the check.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Hypothèse concernée",
+      "en": "Hypothesis concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Il doit être motivé et signé pour compter dans le contrôle des livrables R2 et R3.",
+      "en": "It must be justified and signed to count in the check of R2 and R3 deliverables.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "La conclusion que vous voulez écrire dans le livrable, en une phrase vérifiable.",
+      "en": "The conclusion you want to write in the deliverable, in one verifiable sentence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "La signature porte sur cette version ; une correction ultérieure doit être signée à nouveau.",
+      "en": "The signature applies to this version; a later correction must be signed again.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Livrable cible",
+      "en": "Target deliverable",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "R2 et R3 : chaque assertion doit reposer sur une preuve ou sur un avis d'expert signé.",
+      "en": "R2 and R3: each assertion must rest on evidence or on a signed expert opinion.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Rattachement",
+      "en": "Link target",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Risque concerné",
+      "en": "Risk concerned",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "Référence ou intitulé court.",
+      "en": "Reference or short title.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulaireAssertion.tsx"]
+    },
+    {
+      "fr": "(désactivée)",
+      "en": "(deactivated)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "A : très fiable, D : peu fiable. À justifier dans le motif si elle change.",
+      "en": "A: highly reliable, D: low reliability. Justify in the reason if it changes.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Aucune dimension n'est déclarée pour cette mission : déclarez-les dans l'onglet « Triangulation » pour rattacher les preuves.",
+      "en": "No dimension is declared for this engagement: declare them in the \"Triangulation\" tab to link evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Conservé dans l'historique. Corriger une preuve rouvre les contradictions qu'elle concerne.",
+      "en": "Kept in the history. Correcting evidence reopens the contradictions it relates to.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Copiez l'identifiant depuis l'élément concerné.",
+      "en": "Copy the ID from the item concerned.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Date de la preuve",
+      "en": "Evidence date",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Dimensions éclairées",
+      "en": "Dimensions covered",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Document de la mission",
+      "en": "Engagement document",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Enregistrer la preuve",
+      "en": "Save the evidence",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Extrait",
+      "en": "Excerpt",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Fichier téléversé",
+      "en": "Uploaded file",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Identifiant de l'élément",
+      "en": "Item ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "L'extrait identifie une personne",
+      "en": "The excerpt identifies a person",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "La personne a donné son accord pour que l'extrait soit cité",
+      "en": "The person has agreed to the excerpt being quoted",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Les sources de types différents sont indépendantes : c'est ce qui fonde la triangulation.",
+      "en": "Sources of different types are independent: this is what underpins triangulation.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Lien vers un élément existant",
+      "en": "Link to an existing item",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Preuve enregistrée.",
+      "en": "Evidence saved.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Preuve refusée",
+      "en": "Evidence rejected",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Qui, quoi, où : « Entretien avec la direction financière », « Rapport annuel 2025, p. 14 ».",
+      "en": "Who, what, where: \"Interview with the finance department\", \"2025 annual report, p. 14\".",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Réponse de questionnaire",
+      "en": "Questionnaire answer",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Sans l'accord de la personne, l'extrait est masqué pour les membres de l'équipe qui ne l'ont pas recueilli.",
+      "en": "Without the person's consent, the excerpt is hidden from team members who did not collect it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Source précise",
+      "en": "Specific source",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Un seul lien par preuve.",
+      "en": "One link per piece of evidence.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Verbatim nominatif",
+      "en": "Named verbatim",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Verbatim, donnée ou passage cité. Facultatif si la preuve est un fichier.",
+      "en": "Verbatim, data or quoted passage. Optional if the evidence is a file.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/FormulairePreuve.tsx"]
+    },
+    {
+      "fr": "Arbitrée",
+      "en": "Arbitrated",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/PreuveLieeCarte.tsx"]
+    },
+    {
+      "fr": "Contradiction à arbitrer",
+      "en": "Contradiction to arbitrate",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/PreuveLieeCarte.tsx"]
+    },
+    {
+      "fr": "Un consultant de la mission doit arbitrer.",
+      "en": "A consultant on the engagement must arbitrate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/preuves/PreuveLieeCarte.tsx"]
+    },
+    {
+      "fr": "Aucun mois à afficher.",
+      "en": "No months to display.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Aucune opportunité ouverte.",
+      "en": "No open opportunities.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Capacité restante",
+      "en": "Remaining capacity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Carnet (affecté)",
+      "en": "Backlog (assigned)",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Charge en jours contre capacité, par mois",
+      "en": "Workload in days against capacity, by month",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Charge et capacité",
+      "en": "Workload and capacity",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Charge totale",
+      "en": "Total workload",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires prévu",
+      "en": "Forecast revenue",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Chiffre d'affaires prévu par mois",
+      "en": "Forecast revenue by month",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Jours de travail par mois. L'état compare la charge totale à la capacité (texte et icône, pas seulement la couleur).",
+      "en": "Working days per month. The status compares total workload to capacity (text and icon, not colour alone).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Montants en {0}.",
+      "en": "Amounts in {0}.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Montants en {0}. Le montant pondéré applique la probabilité de chaque opportunité.",
+      "en": "Amounts in {0}. The weighted amount applies each opportunity's probability.",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Pipeline ouvert par étape",
+      "en": "Open pipeline by stage",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Pipeline par étape",
+      "en": "Pipeline by stage",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "À pourvoir",
+      "en": "To be staffed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/previsions/TableauxPrevisions.tsx"]
+    },
+    {
+      "fr": "Attestation enregistrée.",
+      "en": "Attestation recorded.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Attestation motivée",
+      "en": "Reasoned attestation",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Attester",
+      "en": "Attest",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Attesté par le relecteur",
+      "en": "Attested by the reviewer",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Aucune définition de terminé n'est attachée à ce type de livrable : la revue humaine est la seule porte.",
+      "en": "No definition of done is attached to this deliverable type: human review is the only gate.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Contrôlé par le code",
+      "en": "Checked by code",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Des items obligatoires restent à satisfaire avant toute validation.",
+      "en": "Mandatory items remain to be satisfied before any approval.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Dites ce que vous avez vérifié ; le commentaire est conservé dans l'historique.",
+      "en": "State what you verified; the comment is kept in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Lancer la vérification et ouvrir la revue",
+      "en": "Run the verification and open the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Ouvrir la revue",
+      "en": "Open the review",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Relancer la vérification",
+      "en": "Rerun the verification",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Tous les items obligatoires sont satisfaits.",
+      "en": "All mandatory items are satisfied.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Vérification effectuée par le code.",
+      "en": "Verification performed by code.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/DefinitionTermine.tsx"]
+    },
+    {
+      "fr": "Vérification impossible",
+      "en": "Verification failed",
+      "motif": false,
+      "fichiers": [
+        "apps/web/src/components/qualite/DefinitionTermine.tsx",
+        "apps/web/src/components/qualite/FroideVerification.tsx"
+      ]
+    },
+    {
+      "fr": "Des conflits d'intérêts sont détectés : accepter, conditionner ou refuser exige un motif.",
+      "en": "Conflicts of interest were detected: accepting, conditioning or declining requires a reason.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Enregistrer l'évaluation",
+      "en": "Save assessment",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Le niveau calculé est le plus élevé des facteurs cochés ; vous pouvez le relever, jamais le baisser.",
+      "en": "The computed level is the highest of the checked factors; you can raise it, never lower it.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Niveau calculé par les facteurs",
+      "en": "Level computed from the factors",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Niveau retenu",
+      "en": "Selected level",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Obligatoire pour refuser ou accepter sous conditions.",
+      "en": "Required to decline or accept with conditions.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Profil de risque du client",
+      "en": "Client risk profile",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Seul un directeur de mission ou un associé décide ; vous pouvez enregistrer une évaluation.",
+      "en": "Only an engagement director or a partner decides; you can save an assessment.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Évaluation enregistrée dans l'historique.",
+      "en": "Assessment saved in the history.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireAcceptation.tsx"]
+    },
+    {
+      "fr": "Aucune mission visible : ouvrez d'abord une mission.",
+      "en": "No visible engagement: open an engagement first.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Classe minimale du type ({0})",
+      "en": "Minimum class for the type ({0})",
+      "motif": true,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Facultatif : un identifiant est généré.",
+      "en": "Optional: an ID is generated.",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Identifiant affiché par le module du livrable (rapport, notation, plan…).",
+      "en": "ID shown by the deliverable's module (report, rating, plan…).",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Identifiant du livrable",
+      "en": "Deliverable ID",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Nom du livrable",
+      "en": "Deliverable name",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Ouverture impossible",
+      "en": "Opening failed",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    },
+    {
+      "fr": "Ouvrir le suivi qualité",
+      "en": "Open quality follow-up",
+      "motif": false,
+      "fichiers": ["apps/web/src/components/qualite/FormulaireOuvertureSuivi.tsx"]
+    }
+  ]
+}

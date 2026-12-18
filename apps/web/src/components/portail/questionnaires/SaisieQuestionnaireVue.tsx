@@ -123,7 +123,11 @@ export function SaisieQuestionnaireVue({
       ) : null}
 
       <div className="mp-pq-suivi">
-        <ProgressionQuestionnaire progression={progression} id="mp-pq-progression" />
+        <ProgressionQuestionnaire
+          progression={progression}
+          id="mp-pq-progression"
+          langue={langue}
+        />
         <p className={etatAlerte ? "mp-pq-etat mp-pq-etat--alerte" : "mp-pq-etat"}>
           <Icone nom={etatAlerte ? "attention" : "nuage"} taille={16} />
           <span>{texteEtat}</span>

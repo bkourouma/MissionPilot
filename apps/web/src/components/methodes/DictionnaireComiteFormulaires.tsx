@@ -5,6 +5,7 @@ import {
   TYPES_FACTEUR_CONTEXTE,
   type Langue,
   type TypeFacteurContexte,
+  creerTraduire,
 } from "@missionpilot/shared";
 import { api } from "../../lib/api";
 import {
@@ -36,7 +37,7 @@ const TYPE_LIBELLES_EN: Record<TypeFacteurContexte, string> = {
   liste: "Several values from a list",
 };
 const libelleTypeFacteur = (t: TypeFacteurContexte, langue: Langue) =>
-  (langue === "en" ? TYPE_LIBELLES_EN : TYPE_LIBELLES)[t];
+  creerTraduire(langue)(TYPE_LIBELLES[t], TYPE_LIBELLES_EN[t]);
 
 /** Facteur de contexte propre au cabinet (STD-04), sans écraser un code du standard. */
 export function FormulaireFacteur() {

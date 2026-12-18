@@ -70,7 +70,7 @@
 .mp-tdb-liste dd {
   margin: 0;
   font-weight: 600;
-  text-align: right;
+  text-align: end;
   overflow-wrap: anywhere;
 }
 

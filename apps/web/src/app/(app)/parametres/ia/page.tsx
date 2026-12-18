@@ -182,7 +182,7 @@ async function ParametresCabinet({ p }: { p: ParametresIa }) {
       {p.modifie_le ? (
         <p className="mp-texte-petit mp-texte-doux">
           {t(
-            `Paramètres modifiés pour la dernière fois le ${formaterDateHeure(p.modifie_le)}.`,
+            `Paramètres modifiés pour la dernière fois le ${formaterDateHeure(p.modifie_le, undefined, langue)}.`,
             `Settings last modified on ${formaterDateHeure(p.modifie_le, undefined, langue)}.`,
           )}
         </p>

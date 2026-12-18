@@ -14,6 +14,8 @@ import {
   NOMBRE_QUESTIONS_IA_MIN,
   type Langue,
   type QuestionnaireGenerationIa,
+  creerTraduire,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterDateHeure } from "./format";
@@ -63,44 +65,45 @@ export const STATUT_CONTENU_IA: Record<StatutContenuIa, Libelle> = {
   },
 };
 
-const STATUT_CONTENU_IA_EN: Record<StatutContenuIa, string> = {
-  brouillon_ia: "AI draft, to be reviewed",
-  modifie: "Edited, pending approval",
-  valide: "Approved by a consultant",
+const STATUT_CONTENU_IA_EN: Record<StatutContenuIa, { libelle: string }> = {
+  brouillon_ia: { libelle: "AI draft, to be reviewed" },
+  modifie: { libelle: "Edited, pending approval" },
+  valide: { libelle: "Approved by a consultant" },
 };
 
 const INCONNU: Libelle = { libelle: "Statut inconnu", tonalite: "neutre" };
 
 export function libelleContenuIa(statut: string, langue: Langue = "fr"): Libelle {
   if (!Object.prototype.hasOwnProperty.call(STATUT_CONTENU_IA, statut)) {
-    return langue === "en" ? { libelle: "Unknown status", tonalite: "neutre" } : INCONNU;
+    return traduireValeurs(langue, INCONNU, { libelle: "Unknown status", tonalite: "neutre" });
   }
   const l = STATUT_CONTENU_IA[statut as StatutContenuIa];
-  return langue === "en"
-    ? { libelle: STATUT_CONTENU_IA_EN[statut as StatutContenuIa], tonalite: l.tonalite }
-    : l;
+  return {
+    ...l,
+    ...traduireValeurs(langue, STATUT_CONTENU_IA, STATUT_CONTENU_IA_EN)[statut as StatutContenuIa],
+  };
 }
 
 /** Ligne d'historique : « Brouillon IA proposé par Awa Koné, le 8 oct. 2026 à 09:00 ». */
 export function ligneHistoriqueIa(r: RangHistoriqueIa, langue: Langue = "fr"): string {
   const quand = formaterDateHeure(r.cree_le, undefined, langue);
-  if (langue === "en") {
-    switch (r.statut_contenu) {
-      case "brouillon_ia":
-        return `AI draft requested by ${r.auteur.nom}, on ${quand}`;
-      case "modifie":
-        return `Edited by ${r.auteur.nom}, on ${quand}`;
-      case "valide":
-        return `Approved by ${r.auteur.nom}, on ${quand}`;
-    }
-  }
+  const t = creerTraduire(langue);
   switch (r.statut_contenu) {
     case "brouillon_ia":
-      return `Brouillon IA demandé par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Brouillon IA demandé par ${r.auteur.nom}, le ${quand}`,
+        `AI draft requested by ${r.auteur.nom}, on ${quand}`,
+      );
     case "modifie":
-      return `Modifié par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Modifié par ${r.auteur.nom}, le ${quand}`,
+        `Edited by ${r.auteur.nom}, on ${quand}`,
+      );
     case "valide":
-      return `Validé par ${r.auteur.nom}, le ${quand}`;
+      return t(
+        `Validé par ${r.auteur.nom}, le ${quand}`,
+        `Approved by ${r.auteur.nom}, on ${quand}`,
+      );
   }
 }
 
@@ -109,22 +112,23 @@ export function aideContenuIa(
   ia: Pick<OrigineIa, "statut_contenu" | "gabarit">,
   langue: Langue = "fr",
 ): string {
-  if (langue === "en") {
-    if (ia.statut_contenu === "valide") {
-      return "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.";
-    }
-    const origineEn = ia.gabarit
-      ? "The AI could not propose questions (disabled, unavailable or unusable response): this generic questionnaire was built by a deterministic template from your topic."
-      : "This questionnaire was proposed by the AI.";
-    return `${origineEn} It cannot be sent until a consultant other than its author has reviewed and approved it. AI proposes, the expert decides.`;
-  }
+  const t = creerTraduire(langue);
   if (ia.statut_contenu === "valide") {
-    return "Un consultant a relu et validé ce questionnaire : il est figé et peut être envoyé aux répondants du client.";
+    return t(
+      "Un consultant a relu et validé ce questionnaire : il est figé et peut être envoyé aux répondants du client.",
+      "A consultant has reviewed and approved this questionnaire: it is locked and can be sent to the client's respondents.",
+    );
   }
   const origine = ia.gabarit
-    ? "L'IA n'a pas pu proposer de questions (désactivée, indisponible ou réponse inexploitable) : ce questionnaire générique a été construit par un gabarit déterministe à partir de votre thème."
-    : "Ce questionnaire a été proposé par l'IA.";
-  return `${origine} Il n'est pas envoyable tant qu'un consultant autre que son auteur ne l'a pas relu et validé. L'IA propose, l'expert dispose.`;
+    ? t(
+        "L'IA n'a pas pu proposer de questions (désactivée, indisponible ou réponse inexploitable) : ce questionnaire générique a été construit par un gabarit déterministe à partir de votre thème.",
+        "The AI could not propose questions (disabled, unavailable or unusable response): this generic questionnaire was built by a deterministic template from your topic.",
+      )
+    : t("Ce questionnaire a été proposé par l'IA.", "This questionnaire was proposed by the AI.");
+  return `${origine} ${t(
+    "Il n'est pas envoyable tant qu'un consultant autre que son auteur ne l'a pas relu et validé. L'IA propose, l'expert dispose.",
+    "It cannot be sent until a consultant other than its author has reviewed and approved it. AI proposes, the expert decides.",
+  )}`;
 }
 
 // --- Saisie du besoin -------------------------------------------------------------------------
@@ -156,26 +160,29 @@ export function validerGenerationIa(
   s: SaisieGenerationIa,
   langue: Langue = "fr",
 ): Resultat<QuestionnaireGenerationIa, ChampGenerationIa> {
-  const en = langue === "en";
   const erreurs: Partial<Record<ChampGenerationIa, string>> = {};
   const code = s.code.trim();
-  if (code === "") erreurs.code = en ? "The code is required." : "Le code est obligatoire.";
+  if (code === "")
+    erreurs.code = creerTraduire(langue)("Le code est obligatoire.", "The code is required.");
   else if (!identifiantGrilleSchema.safeParse(code).success) {
-    erreurs.code = en
-      ? 'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).'
-      : "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).";
+    erreurs.code = creerTraduire(langue)(
+      "Code invalide : minuscules sans accent, chiffres, « _ », « . » ou « - » (80 caractères au plus).",
+      'Invalid code: lowercase letters without accents, digits, "_", "." or "-" (80 characters at most).',
+    );
   }
-  const obligatoires = en
-    ? ({
-        service: "The service is required.",
-        population: "The surveyed population is required.",
-        theme: "The topic is required.",
-      } as const)
-    : ({
-        service: "Le service est obligatoire.",
-        population: "La population interrogée est obligatoire.",
-        theme: "Le thème est obligatoire.",
-      } as const);
+  const obligatoires = traduireValeurs(
+    langue,
+    {
+      service: "Le service est obligatoire.",
+      population: "La population interrogée est obligatoire.",
+      theme: "Le thème est obligatoire.",
+    } as const,
+    {
+      service: "The service is required.",
+      population: "The surveyed population is required.",
+      theme: "The topic is required.",
+    } as const,
+  );
   const valeurs = {
     service: s.service.trim(),
     population: s.population.trim(),
@@ -185,7 +192,10 @@ export function validerGenerationIa(
     const max = LONGUEURS_GENERATION_IA[champ];
     if (valeurs[champ] === "") erreurs[champ] = obligatoires[champ];
     else if (valeurs[champ].length > max) {
-      erreurs[champ] = en ? `${max} characters at most.` : `${max} caractères au plus.`;
+      erreurs[champ] = creerTraduire(langue)(
+        `${max} caractères au plus.`,
+        `${max} characters at most.`,
+      );
     }
   }
   const brut = s.nombre_questions.trim();
@@ -196,17 +206,19 @@ export function validerGenerationIa(
     n < NOMBRE_QUESTIONS_IA_MIN ||
     n > NOMBRE_QUESTIONS_IA_MAX
   ) {
-    erreurs.nombre_questions = en
-      ? `Choose a whole number between ${NOMBRE_QUESTIONS_IA_MIN} and ${NOMBRE_QUESTIONS_IA_MAX}.`
-      : `Choisissez un nombre entier entre ${NOMBRE_QUESTIONS_IA_MIN} et ${NOMBRE_QUESTIONS_IA_MAX}.`;
+    erreurs.nombre_questions = creerTraduire(langue)(
+      `Choisissez un nombre entier entre ${NOMBRE_QUESTIONS_IA_MIN} et ${NOMBRE_QUESTIONS_IA_MAX}.`,
+      `Choose a whole number between ${NOMBRE_QUESTIONS_IA_MIN} and ${NOMBRE_QUESTIONS_IA_MAX}.`,
+    );
   }
   const termes = decouperListe(s.termes_sensibles.replace(/\r/g, ""));
   if (termes.length > 200)
-    erreurs.termes_sensibles = en ? "200 terms at most." : "200 termes au plus.";
+    erreurs.termes_sensibles = creerTraduire(langue)("200 termes au plus.", "200 terms at most.");
   else if (termes.some((t) => t.length > 200)) {
-    erreurs.termes_sensibles = en
-      ? "Each term has 200 characters at most."
-      : "Chaque terme comporte 200 caractères au plus.";
+    erreurs.termes_sensibles = creerTraduire(langue)(
+      "Chaque terme comporte 200 caractères au plus.",
+      "Each term has 200 characters at most.",
+    );
   }
   if (Object.keys(erreurs).length > 0) return { ok: false, erreurs };
   return {

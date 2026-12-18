@@ -1,0 +1,1611 @@
+{
+  "morceau": 2,
+  "sur": 5,
+  "entrees": [
+    {
+      "fr": "Cette version de grille est déjà validée.",
+      "en": "This grid version is already approved.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version de grille est validée : elle est figée, créez une nouvelle version.",
+      "en": "This grid version is approved: it is frozen, create a new version.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version de la note a déjà fait l'objet d'une décision.",
+      "en": "This version of the note has already been decided.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version de plan est déjà validée.",
+      "en": "This plan version is already approved.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version de seuils est déjà publiée.",
+      "en": "This thresholds version is already published.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version du modèle est déjà validée.",
+      "en": "This model version is already approved.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version du prompt a déjà réussi le rejeu réel de ce jeu d'essai avec ce modèle : rien à rejouer.",
+      "en": "This prompt version has already passed the real replay of this test set with this model: nothing to replay.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version est déjà publiée.",
+      "en": "This version is already published.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version est déjà validée.",
+      "en": "This version is already approved.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version est validée : elle est figée, créez une nouvelle version.",
+      "en": "This version is approved: it is frozen, create a new version.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version n'est plus la dernière version soumise de la note : une version plus récente existe.",
+      "en": "This version is no longer the latest submitted version of the note: a more recent version exists.",
+      "motif": false
+    },
+    {
+      "fr": "Cette version n'est plus la dernière version soumise de la note.",
+      "en": "This version is no longer the latest submitted version of the note.",
+      "motif": false
+    },
+    {
+      "fr": "Cette écriture entre en conflit avec une autre.",
+      "en": "This write conflicts with another one.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape a déjà été franchie.",
+      "en": "This step has already been completed.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape de garde est impossible dans l'état du suivi.",
+      "en": "This approval chain step is impossible in the follow-up's state.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape de la garde n'est pas la prochaine à franchir.",
+      "en": "This approval chain step is not the next one to complete.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape de revue n'est pas possible maintenant.",
+      "en": "This review step is not possible now.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape est déjà confiée par une tâche.",
+      "en": "This step is already assigned through a task.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape est déjà franchie mais des éléments ont été déposés depuis : son auteur les parcourt pour la reconfirmer.",
+      "en": "This step is already completed but items have been submitted since: its author is reviewing them to reconfirm it.",
+      "motif": false
+    },
+    {
+      "fr": "Cette étape n'est pas requise pour la classe {0}.",
+      "en": "This step is not required for class {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Changement de niveau d'autonomie refusé.",
+      "en": "Autonomy level change refused.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque ligne a autant de cellules que de colonnes.",
+      "en": "Each row has as many cells as columns.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque paramètre cite une preuve de la mission ou un avis d'expert motivé.",
+      "en": "Each parameter cites evidence from the engagement or a justified expert opinion.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque pièce est un rapport validé de la version publiée de la note, encore disponible.",
+      "en": "Each document is an approved report of the published version of the note, still available.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque point à examiner porte une catégorie de l'analyse et un libellé de 1 à 300 caractères.",
+      "en": "Each review point carries an analysis category and a label of 1 to 300 characters.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque répondant doit être un dirigeant ou un contributeur actif du portail du client de la mission.",
+      "en": "Each respondent must be an active executive or contributor on the portal of the engagement's client.",
+      "motif": false
+    },
+    {
+      "fr": "Chaque écart à la proposition du moteur exige un motif.",
+      "en": "Each deviation from the engine's proposal requires a reason.",
+      "motif": false
+    },
+    {
+      "fr": "Check-list",
+      "en": "Checklist",
+      "motif": false
+    },
+    {
+      "fr": "Check-list de départ",
+      "en": "Starter checklist",
+      "motif": false
+    },
+    {
+      "fr": "Chef de mission",
+      "en": "Engagement manager",
+      "motif": false
+    },
+    {
+      "fr": "Cible sans dimension dans la grille de notation : sans effet sur le calcul.",
+      "en": "Target without a dimension in the rating grid: no effect on the calculation.",
+      "motif": false
+    },
+    {
+      "fr": "Cible sans effet sur le calcul de la note.",
+      "en": "Target with no effect on the rating calculation.",
+      "motif": false
+    },
+    {
+      "fr": "Classe de risque inférieure au plancher de la méthode pour cette brique ({0}).",
+      "en": "Risk class below the method's floor for this building block ({0}).",
+      "motif": true
+    },
+    {
+      "fr": "Classe de risque refusée pour cette brique.",
+      "en": "Risk class refused for this building block.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur Excel illisible : enregistrer le fichier au format .xlsx puis réessayer.",
+      "en": "Unreadable Excel workbook: save the file in .xlsx format and try again.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur ou feuille protégé : retirer la protection avant l'import.",
+      "en": "Protected workbook or sheet: remove the protection before the import.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur protégé en écriture : retirer la protection avant l'import.",
+      "en": "Write-protected workbook: remove the protection before the import.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur protégé par mot de passe : enregistrer une copie sans mot de passe.",
+      "en": "Password-protected workbook: save a copy without a password.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur protégé par mot de passe ou au format Excel 97-2003 (.xls) : enregistrer une copie au format .xlsx sans mot de passe.",
+      "en": "Password-protected workbook or Excel 97-2003 (.xls) format: save a copy in .xlsx format without a password.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur refusé : il contient des liaisons externes.",
+      "en": "Workbook refused: it contains external links.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur refusé : il contient des macros.",
+      "en": "Workbook refused: it contains macros.",
+      "motif": false
+    },
+    {
+      "fr": "Classeur refusé : plus de {0} éléments dans l'archive.",
+      "en": "Workbook refused: more than {0} items in the archive.",
+      "motif": true
+    },
+    {
+      "fr": "Classeur refusé : {0} colonnes renseignées au plus.",
+      "en": "Workbook refused: {0} populated columns at most.",
+      "motif": true
+    },
+    {
+      "fr": "Classeur refusé : {0} feuilles au plus.",
+      "en": "Workbook refused: {0} sheets at most.",
+      "motif": true
+    },
+    {
+      "fr": "Client",
+      "en": "Client",
+      "motif": false
+    },
+    {
+      "fr": "Client inconnu.",
+      "en": "Client unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Client, type de mission ou responsable inconnu dans ce cabinet.",
+      "en": "Client, engagement type, or owner unknown in this firm.",
+      "motif": false
+    },
+    {
+      "fr": "Client, type, directeur ou chef de mission inconnu dans ce cabinet.",
+      "en": "Client, type, director, or engagement manager unknown in this firm.",
+      "motif": false
+    },
+    {
+      "fr": "Clé de budget inconnue.",
+      "en": "Budget key unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Clôture impossible : la check-list comporte des items bloquants ({0}).",
+      "en": "Close-out impossible: the checklist has blocking items ({0}).",
+      "motif": true
+    },
+    {
+      "fr": "Code de vérification incorrect.",
+      "en": "Incorrect verification code.",
+      "motif": false
+    },
+    {
+      "fr": "Code incorrect : trop d'essais, demandez un nouveau code.",
+      "en": "Incorrect code: too many attempts, request a new code.",
+      "motif": false
+    },
+    {
+      "fr": "Collaborateur",
+      "en": "Staff member",
+      "motif": false
+    },
+    {
+      "fr": "Collaborateur inconnu ou inactif dans ce cabinet.",
+      "en": "Staff member unknown or inactive in this firm.",
+      "motif": false
+    },
+    {
+      "fr": "Colonnes manquantes : {0}.",
+      "en": "Missing columns: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Colonnes manquantes dans l'en-tête : {0}.",
+      "en": "Missing columns in the header: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Commentaire",
+      "en": "Comment",
+      "motif": false
+    },
+    {
+      "fr": "Compte de démonstration inconnu ou indisponible.",
+      "en": "Demo account unknown or unavailable.",
+      "motif": false
+    },
+    {
+      "fr": "Compétence",
+      "en": "Skill",
+      "motif": false
+    },
+    {
+      "fr": "Confirmez votre mot de passe (et votre code de vérification) pour changer la clé API IA ou relever le plafond.",
+      "en": "Confirm your password (and your verification code) to change the AI API key or raise the cap.",
+      "motif": false
+    },
+    {
+      "fr": "Confirmez votre mot de passe (et votre code de vérification) pour modifier les coordonnées bancaires.",
+      "en": "Confirm your password (and your verification code) to change the bank details.",
+      "motif": false
+    },
+    {
+      "fr": "Confirmez votre mot de passe (et votre code de vérification) pour raccourcir la durée de conservation des rapports.",
+      "en": "Confirm your password (and your verification code) to shorten the report retention period.",
+      "motif": false
+    },
+    {
+      "fr": "Confirmez votre mot de passe pour cette action.",
+      "en": "Confirm your password for this action.",
+      "motif": false
+    },
+    {
+      "fr": "Connexion requise.",
+      "en": "Sign-in required.",
+      "motif": false
+    },
+    {
+      "fr": "Constat",
+      "en": "Finding",
+      "motif": false
+    },
+    {
+      "fr": "Consultez le document avant de le signer.",
+      "en": "Review the document before signing it.",
+      "motif": false
+    },
+    {
+      "fr": "Contact",
+      "en": "Contact",
+      "motif": false
+    },
+    {
+      "fr": "Contact principal : utilisateur du cabinet inconnu.",
+      "en": "Primary contact: firm user unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu de lecture invalide.",
+      "en": "Invalid reading content.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu déjà validé : définitif.",
+      "en": "Content already approved: final.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu identique à la version courante.",
+      "en": "Content identical to the current version.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu modifié entre-temps ou déjà validé : rechargez-le.",
+      "en": "Content modified in the meantime or already approved: reload it.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu trop long pour ce prompt.",
+      "en": "Content too long for this prompt.",
+      "motif": false
+    },
+    {
+      "fr": "Contenu validé : définitif.",
+      "en": "Content approved: final.",
+      "motif": false
+    },
+    {
+      "fr": "Contexte invalide (contexte.{0}) : le type déclaré ({1}) n'est pas celui du facteur ({2}).",
+      "en": "Invalid context (contexte.{0}): the declared type ({1}) is not the factor's ({2}).",
+      "motif": true
+    },
+    {
+      "fr": "Contexte invalide ({0}) : {1}",
+      "en": "Invalid context ({0}): {1}",
+      "motif": true
+    },
+    {
+      "fr": "Contribution incomplète ou classement non contigu.",
+      "en": "Incomplete contribution or non-contiguous ranking.",
+      "motif": false
+    },
+    {
+      "fr": "Contribution refusée : méthode, option, version ou budget de points non conformes.",
+      "en": "Contribution refused: method, option, version, or points budget not compliant.",
+      "motif": false
+    },
+    {
+      "fr": "Corps du webhook invalide.",
+      "en": "Invalid webhook body.",
+      "motif": false
+    },
+    {
+      "fr": "Corps invalide.",
+      "en": "Invalid body.",
+      "motif": false
+    },
+    {
+      "fr": "Correction",
+      "en": "Correction",
+      "motif": false
+    },
+    {
+      "fr": "Corrections négatives sur la période du {0} : traiter l'écart par un avoir.",
+      "en": "Negative corrections for the period of {0}: handle the difference with a credit note.",
+      "motif": true
+    },
+    {
+      "fr": "Coût type en {0}, plan en {1} : saisir le budget de l'initiative.",
+      "en": "Standard cost in {0}, plan in {1}: enter the initiative's budget.",
+      "motif": true
+    },
+    {
+      "fr": "Coûts en {0} non convertibles en {1} sans taux figé.",
+      "en": "Costs in {0} cannot be converted into {1} without a fixed rate.",
+      "motif": true
+    },
+    {
+      "fr": "Créancier",
+      "en": "Creditor",
+      "motif": false
+    },
+    {
+      "fr": "Crédit insuffisant chez le fournisseur d'IA.",
+      "en": "Insufficient credit with the AI provider.",
+      "motif": false
+    },
+    {
+      "fr": "Curseur de pagination invalide.",
+      "en": "Invalid pagination cursor.",
+      "motif": false
+    },
+    {
+      "fr": "Curseur invalide.",
+      "en": "Invalid cursor.",
+      "motif": false
+    },
+    {
+      "fr": "Date de mesure hors de la période de suivi du KPI.",
+      "en": "Measurement date outside the KPI's tracking period.",
+      "motif": false
+    },
+    {
+      "fr": "Date hors de la semaine de la feuille.",
+      "en": "Date outside the timesheet's week.",
+      "motif": false
+    },
+    {
+      "fr": "Demande",
+      "en": "Request",
+      "motif": false
+    },
+    {
+      "fr": "Demande IA",
+      "en": "AI request",
+      "motif": false
+    },
+    {
+      "fr": "Demande close : aucune pièce ne s'y ajoute.",
+      "en": "Request closed: no document can be added to it.",
+      "motif": false
+    },
+    {
+      "fr": "Demande close : définitive.",
+      "en": "Request closed: final.",
+      "motif": false
+    },
+    {
+      "fr": "Demande d'évaluation",
+      "en": "Evaluation request",
+      "motif": false
+    },
+    {
+      "fr": "Demande d'évaluation incohérente avec son état.",
+      "en": "Evaluation request inconsistent with its state.",
+      "motif": false
+    },
+    {
+      "fr": "Demande de contre-passation",
+      "en": "Reversal request",
+      "motif": false
+    },
+    {
+      "fr": "Demande de signature",
+      "en": "Signature request",
+      "motif": false
+    },
+    {
+      "fr": "Demande envoyée : ses pièces sont figées.",
+      "en": "Request sent: its documents are frozen.",
+      "motif": false
+    },
+    {
+      "fr": "Demande envoyée : seules l'échéance et les relances changent.",
+      "en": "Request sent: only the due date and reminders change.",
+      "motif": false
+    },
+    {
+      "fr": "Des bornes ne s'appliquent qu'à un facteur de type nombre.",
+      "en": "Bounds only apply to a number-type factor.",
+      "motif": false
+    },
+    {
+      "fr": "Des décisions ou des actions de la revue sont encore ouvertes : terminez-les ou abandonnez-les (avec motif).",
+      "en": "Decisions or actions of the review are still open: complete them or abandon them (with a reason).",
+      "motif": false
+    },
+    {
+      "fr": "Des décisions ou des actions de la revue sont encore ouvertes.",
+      "en": "Decisions or actions of the review are still open.",
+      "motif": false
+    },
+    {
+      "fr": "Des nombres de cette version ne viennent pas des moteurs : relisez-les puis acquittez.",
+      "en": "Some numbers in this version do not come from the engines: review them, then acknowledge.",
+      "motif": false
+    },
+    {
+      "fr": "Des nombres de la cartographie ne viennent pas des moteurs de calcul : vérifiez-les puis acquittez-les explicitement.",
+      "en": "Some numbers in the map do not come from the calculation engines: verify them, then explicitly acknowledge them.",
+      "motif": false
+    },
+    {
+      "fr": "Des nombres du contenu ne viennent pas des moteurs de calcul : vérifiez-les puis acquittez-les explicitement.",
+      "en": "Some numbers in the content do not come from the calculation engines: verify them, then explicitly acknowledge them.",
+      "motif": false
+    },
+    {
+      "fr": "Des nombres du questionnaire ne viennent pas des moteurs de calcul : vérifiez-les puis acquittez-les explicitement.",
+      "en": "Some numbers in the questionnaire do not come from the calculation engines: verify them, then explicitly acknowledge them.",
+      "motif": false
+    },
+    {
+      "fr": "Des étapes de garde sont à reconfirmer : leurs auteurs parcourent d'abord les éléments déposés depuis.",
+      "en": "Approval chain steps need reconfirmation: their authors first review the items submitted since.",
+      "motif": false
+    },
+    {
+      "fr": "Destinataire",
+      "en": "Recipient",
+      "motif": false
+    },
+    {
+      "fr": "Deux lignes portent la clé « {0} ».",
+      "en": "Two lines have the key \"{0}\".",
+      "motif": true
+    },
+    {
+      "fr": "Deux lignes portent la même clé.",
+      "en": "Two lines have the same key.",
+      "motif": false
+    },
+    {
+      "fr": "Deux règles pondèrent la dimension « {0} » : le comité méthode doit trancher.",
+      "en": "Two rules weight the dimension \"{0}\": the method committee must decide.",
+      "motif": true
+    },
+    {
+      "fr": "Dimension",
+      "en": "Dimension",
+      "motif": false
+    },
+    {
+      "fr": "Dimension inconnue pour cette mission : {0}.",
+      "en": "Dimension unknown for this engagement: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Dimensionnement",
+      "en": "Sizing",
+      "motif": false
+    },
+    {
+      "fr": "Directeur de mission",
+      "en": "Engagement director",
+      "motif": false
+    },
+    {
+      "fr": "Document",
+      "en": "Document",
+      "motif": false
+    },
+    {
+      "fr": "Document inconnu.",
+      "en": "Document unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Document refusé : macros ou objets binaires embarqués.",
+      "en": "Document refused: macros or embedded binary objects.",
+      "motif": false
+    },
+    {
+      "fr": "Données invalides.",
+      "en": "Invalid data.",
+      "motif": false
+    },
+    {
+      "fr": "Données refusées : rôle, nom, e-mail ou pays invalide.",
+      "en": "Data refused: invalid role, name, email, or country.",
+      "motif": false
+    },
+    {
+      "fr": "Dossier",
+      "en": "File",
+      "motif": false
+    },
+    {
+      "fr": "Dossier de redressement",
+      "en": "Turnaround file",
+      "motif": false
+    },
+    {
+      "fr": "Dossier texte limité à 1 Mo.",
+      "en": "Text file limited to 1 MB.",
+      "motif": false
+    },
+    {
+      "fr": "Dossier trop long : 200 000 caractères au plus.",
+      "en": "File too long: 200,000 characters at most.",
+      "motif": false
+    },
+    {
+      "fr": "Doublon : même collaborateur, même tâche, même jour.",
+      "en": "Duplicate: same staff member, same task, same day.",
+      "motif": false
+    },
+    {
+      "fr": "Débours",
+      "en": "Expenses",
+      "motif": false
+    },
+    {
+      "fr": "Débours dans une autre devise que la mission.",
+      "en": "Expenses in a currency other than the engagement's.",
+      "motif": false
+    },
+    {
+      "fr": "Débours inconnu dans cette mission.",
+      "en": "Expense unknown in this engagement.",
+      "motif": false
+    },
+    {
+      "fr": "Débours soumis ou validé : figé.",
+      "en": "Expense submitted or approved: frozen.",
+      "motif": false
+    },
+    {
+      "fr": "Débours soumis ou validé : son justificatif est figé.",
+      "en": "Expense submitted or approved: its receipt is frozen.",
+      "motif": false
+    },
+    {
+      "fr": "Décision",
+      "en": "Decision",
+      "motif": false
+    },
+    {
+      "fr": "Décision impossible : l'enregistrement est remplacé, ou un fait extrait par l'IA doit être confirmé séparément.",
+      "en": "Decision not possible: the record has been replaced, or a fact extracted by AI must be confirmed separately.",
+      "motif": false
+    },
+    {
+      "fr": "Décision refusée : dérogation déjà décidée, ou approbation par son demandeur.",
+      "en": "Decision refused: waiver already decided, or approval by its requester.",
+      "motif": false
+    },
+    {
+      "fr": "Décision réservée au déclencheur, au chef ou au directeur de la mission, ou à un associé.",
+      "en": "Decision reserved for the trigger, the engagement manager, the engagement director, or a partner.",
+      "motif": false
+    },
+    {
+      "fr": "Déclaration",
+      "en": "Declaration",
+      "motif": false
+    },
+    {
+      "fr": "Définition d'automatisation invalide pour cet événement.",
+      "en": "Invalid automation definition for this event.",
+      "motif": false
+    },
+    {
+      "fr": "Délai dépassé : l'issue de l'envoi est inconnue.",
+      "en": "Timeout: the outcome of the send is unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Dépendance",
+      "en": "Dependency",
+      "motif": false
+    },
+    {
+      "fr": "Dépôt",
+      "en": "Deposit",
+      "motif": false
+    },
+    {
+      "fr": "Dépôt déjà reçu.",
+      "en": "Deposit already received.",
+      "motif": false
+    },
+    {
+      "fr": "Dépôt refusé : toutes les exigences obligatoires doivent être conformes ou sans objet.",
+      "en": "Submission refused: all mandatory requirements must be compliant or not applicable.",
+      "motif": false
+    },
+    {
+      "fr": "Dérogation",
+      "en": "Waiver",
+      "motif": false
+    },
+    {
+      "fr": "Dérogation déjà décidée.",
+      "en": "Waiver already decided.",
+      "motif": false
+    },
+    {
+      "fr": "Désactivez d'abord les enfants du nœud ; la racine ne se désactive pas.",
+      "en": "Disable the node's children first; the root cannot be disabled.",
+      "motif": false
+    },
+    {
+      "fr": "Désigner d'abord le directeur de mission.",
+      "en": "Assign the engagement director first.",
+      "motif": false
+    },
+    {
+      "fr": "E-mail ou mot de passe incorrect.",
+      "en": "Incorrect email or password.",
+      "motif": false
+    },
+    {
+      "fr": "Empreinte du document invalide (SHA-256 hexadécimal attendu).",
+      "en": "Invalid document fingerprint (hexadecimal SHA-256 expected).",
+      "motif": false
+    },
+    {
+      "fr": "En-tête Idempotency-Key invalide (8 à 100 caractères : A-Z a-z 0-9 _ -).",
+      "en": "Invalid Idempotency-Key header (8 to 100 characters: A-Z a-z 0-9 _ -).",
+      "motif": false
+    },
+    {
+      "fr": "En-tête If-Match (numéro de version) attendu.",
+      "en": "If-Match header (version number) expected.",
+      "motif": false
+    },
+    {
+      "fr": "Encaissement",
+      "en": "Payment received",
+      "motif": false
+    },
+    {
+      "fr": "Encaissement antérieur à l'émission de la facture {0} : l'enregistrer en avance.",
+      "en": "Payment received predates the issue of invoice {0}: record it as an advance.",
+      "motif": true
+    },
+    {
+      "fr": "Encaissement contre-passé : plus d'imputation possible.",
+      "en": "Payment received reversed: no further allocation possible.",
+      "motif": false
+    },
+    {
+      "fr": "Encaissement déjà contre-passé.",
+      "en": "Payment received already reversed.",
+      "motif": false
+    },
+    {
+      "fr": "Enregistrement déjà existant.",
+      "en": "Record already exists.",
+      "motif": false
+    },
+    {
+      "fr": "Entité liée : type et identifiant vont ensemble.",
+      "en": "Linked entity: type and identifier go together.",
+      "motif": false
+    },
+    {
+      "fr": "Entrée de la génération illisible (clé de chiffrement changée ?).",
+      "en": "Generation input unreadable (encryption key changed?).",
+      "motif": false
+    },
+    {
+      "fr": "Erreur inattendue.",
+      "en": "Unexpected error.",
+      "motif": false
+    },
+    {
+      "fr": "Erreur interne pendant la génération.",
+      "en": "Internal error during generation.",
+      "motif": false
+    },
+    {
+      "fr": "Exigence",
+      "en": "Requirement",
+      "motif": false
+    },
+    {
+      "fr": "Extraction",
+      "en": "Extraction",
+      "motif": false
+    },
+    {
+      "fr": "Exécution",
+      "en": "Run",
+      "motif": false
+    },
+    {
+      "fr": "Exécution de l'agent non terminée.",
+      "en": "Agent run not completed.",
+      "motif": false
+    },
+    {
+      "fr": "Exécution refusée : la version active du prompt n'a pas réussi le dernier jeu d'essai avec le modèle de sa tâche.",
+      "en": "Run refused: the active prompt version did not pass the latest test set with its task's model.",
+      "motif": false
+    },
+    {
+      "fr": "Facteur de contexte",
+      "en": "Context factor",
+      "motif": false
+    },
+    {
+      "fr": "Facteur de contexte figé : identité (code, type, porteur) ou facteur du standard.",
+      "en": "Context factor frozen: identity (code, type, owner) or standard factor.",
+      "motif": false
+    },
+    {
+      "fr": "Facteur inconnu du référentiel de méthodes.",
+      "en": "Factor unknown in the method framework.",
+      "motif": false
+    },
+    {
+      "fr": "Facteurs du cabinet : {0} au plus.",
+      "en": "Firm factors: {0} at most.",
+      "motif": true
+    },
+    {
+      "fr": "Facture",
+      "en": "Invoice",
+      "motif": false
+    },
+    {
+      "fr": "Facture déjà encaissée : contre-passer les encaissements imputés avant l'avoir.",
+      "en": "Invoice already paid: reverse the allocated payments received before the credit note.",
+      "motif": false
+    },
+    {
+      "fr": "Facture déjà marquée envoyée.",
+      "en": "Invoice already marked as sent.",
+      "motif": false
+    },
+    {
+      "fr": "Facture inconnue.",
+      "en": "Invoice unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Facture soumise ou émise : la corriger par un avoir.",
+      "en": "Invoice submitted or issued: correct it with a credit note.",
+      "motif": false
+    },
+    {
+      "fr": "Facture {0} non émise ou annulée.",
+      "en": "Invoice {0} not issued or canceled.",
+      "motif": true
+    },
+    {
+      "fr": "Fait",
+      "en": "Fact",
+      "motif": false
+    },
+    {
+      "fr": "Fenêtre de la tâche de prolongation introuvable.",
+      "en": "Extension task window not found.",
+      "motif": false
+    },
+    {
+      "fr": "Fenêtre de prolongation sans jour ouvré.",
+      "en": "Extension window with no working day.",
+      "motif": false
+    },
+    {
+      "fr": "Feuille de temps",
+      "en": "Timesheet",
+      "motif": false
+    },
+    {
+      "fr": "Feuille de temps déjà soumise : saisie abandonnée.",
+      "en": "Timesheet already submitted: entry abandoned.",
+      "motif": false
+    },
+    {
+      "fr": "Feuille de temps non soumise : validation abandonnée.",
+      "en": "Timesheet not submitted: approval abandoned.",
+      "motif": false
+    },
+    {
+      "fr": "Feuille de temps soumise ou validée : elle ne se modifie plus.",
+      "en": "Timesheet submitted or approved: it can no longer be edited.",
+      "motif": false
+    },
+    {
+      "fr": "Feuille de temps soumise ou validée : modification refusée.",
+      "en": "Timesheet submitted or approved: edit refused.",
+      "motif": false
+    },
+    {
+      "fr": "Fichier",
+      "en": "File",
+      "motif": false
+    },
+    {
+      "fr": "Fichier attendu dans le champ « {0} ».",
+      "en": "File expected in the field \"{0}\".",
+      "motif": true
+    },
+    {
+      "fr": "Fichier audio",
+      "en": "Audio file",
+      "motif": false
+    },
+    {
+      "fr": "Filière inconnue ou étrangère au secteur choisi.",
+      "en": "Industry unknown or foreign to the chosen sector.",
+      "motif": false
+    },
+    {
+      "fr": "Filtrage",
+      "en": "Filtering",
+      "motif": false
+    },
+    {
+      "fr": "Fixez d'abord le prix fixe du service « {0} » : son type de mission ne peut pas être activé sans prix.",
+      "en": "Set the fixed price of the service \"{0}\" first: its engagement type cannot be enabled without a price.",
+      "motif": true
+    },
+    {
+      "fr": "Fixez une échéance avant d'envoyer la demande.",
+      "en": "Set a due date before sending the request.",
+      "motif": false
+    },
+    {
+      "fr": "Forfait avec part variable : indiquer la part variable (montant maximum, atteinte, date).",
+      "en": "Fixed fee with variable portion: specify the variable portion (maximum amount, achievement, date).",
+      "motif": false
+    },
+    {
+      "fr": "Fournisseur indisponible : l'issue de l'envoi est inconnue.",
+      "en": "Provider unavailable: the outcome of the send is unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Gabarit : seules les variables « {{nom}} » (minuscules) sont admises.",
+      "en": "Template: only lowercase \"{{name}}\" variables are allowed.",
+      "motif": false
+    },
+    {
+      "fr": "Gabarit de CV",
+      "en": "CV template",
+      "motif": false
+    },
+    {
+      "fr": "Gains annuels : exactement {0} valeurs attendues.",
+      "en": "Annual gains: exactly {0} values expected.",
+      "motif": true
+    },
+    {
+      "fr": "Garde non respectée : {0}.",
+      "en": "Guard not satisfied: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Grade",
+      "en": "Grade",
+      "motif": false
+    },
+    {
+      "fr": "Grade inconnu ou inactif dans ce cabinet.",
+      "en": "Grade unknown or inactive in this firm.",
+      "motif": false
+    },
+    {
+      "fr": "Grade ou collaborateur inconnu dans ce cabinet.",
+      "en": "Grade or staff member unknown in this firm.",
+      "motif": false
+    },
+    {
+      "fr": "Grade(s) inconnu(s) dans ce cabinet : {0}.",
+      "en": "Grade(s) unknown in this firm: {0}.",
+      "motif": true
+    },
+    {
+      "fr": "Grille de notation",
+      "en": "Rating grid",
+      "motif": false
+    },
+    {
+      "fr": "Groupe de dérogations",
+      "en": "Waiver group",
+      "motif": false
+    },
+    {
+      "fr": "Guichet de financement",
+      "en": "Financing window",
+      "motif": false
+    },
+    {
+      "fr": "Génération",
+      "en": "Generation",
+      "motif": false
+    },
+    {
+      "fr": "Génération déjà terminée : rien à annuler.",
+      "en": "Generation already completed: nothing to cancel.",
+      "motif": false
+    },
+    {
+      "fr": "Générez ou saisissez l'ordre du jour avant de tenir la revue.",
+      "en": "Generate or enter the agenda before holding the review.",
+      "motif": false
+    },
+    {
+      "fr": "Historique IA en ajout seul : créer une nouvelle version.",
+      "en": "AI history is append-only: create a new version.",
+      "motif": false
+    },
+    {
+      "fr": "Historique des agents en ajout seul.",
+      "en": "Agent history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "Historique des automatisations en ajout seul.",
+      "en": "Automation history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "Historique en ajout seul.",
+      "en": "Append-only history.",
+      "motif": false
+    },
+    {
+      "fr": "Historique financier en ajout seul : opération refusée.",
+      "en": "Financial history is append-only: operation refused.",
+      "motif": false
+    },
+    {
+      "fr": "Horodatage du webhook hors de la fenêtre admise.",
+      "en": "Webhook timestamp outside the allowed window.",
+      "motif": false
+    },
+    {
+      "fr": "Identité d'un guichet figée : cabinet, auteur et date de création ne changent pas.",
+      "en": "Identity of a window is frozen: firm, author, and creation date do not change.",
+      "motif": false
+    },
+    {
+      "fr": "Imputation ou contre-passation incohérente.",
+      "en": "Inconsistent allocation or reversal.",
+      "motif": false
+    },
+    {
+      "fr": "Indicateur de l'observatoire inconnu.",
+      "en": "Observatory indicator unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Indice de confiance {0} sous le seuil du cabinet ({1}) : complétez les réponses, les répondants ou les preuves avant de publier.",
+      "en": "Confidence index {0} is below the firm's threshold ({1}): complete the responses, respondents, or evidence before publishing.",
+      "motif": true
+    },
+    {
+      "fr": "Initiative active du plan",
+      "en": "Active plan initiative",
+      "motif": false
+    },
+    {
+      "fr": "Initiative de plan inconnue.",
+      "en": "Plan initiative unknown.",
+      "motif": false
+    },
+    {
+      "fr": "Initiative du plan",
+      "en": "Plan initiative",
+      "motif": false
+    },
+    {
+      "fr": "Initiative du standard",
+      "en": "Standard initiative",
+      "motif": false
+    },
+    {
+      "fr": "Initiative type",
+      "en": "Template initiative",
+      "motif": false
+    },
+    {
+      "fr": "Invitation",
+      "en": "Invitation",
+      "motif": false
+    },
+    {
+      "fr": "Invitation invalide, expirée ou déjà utilisée.",
+      "en": "Invitation invalid, expired, or already used.",
+      "motif": false
+    },
+    {
+      "fr": "Invitez au moins un participant avant d'ouvrir.",
+      "en": "Invite at least one participant before opening.",
+      "motif": false
+    },
+    {
+      "fr": "Item de la banque",
+      "en": "Bank item",
+      "motif": false
+    },
+    {
+      "fr": "Item inconnu dans la check-list.",
+      "en": "Item unknown in the checklist.",
+      "motif": false
+    },
+    {
+      "fr": "Jalon de suivi",
+      "en": "Monitoring milestone",
+      "motif": false
+    },
+    {
+      "fr": "Jalon inconnu dans cette mission.",
+      "en": "Milestone unknown in this engagement.",
+      "motif": false
+    },
+    {
+      "fr": "Jalon sans évaluation.",
+      "en": "Milestone without an evaluation.",
+      "motif": false
+    },
+    {
+      "fr": "Je n'ai pas pu préparer ce commentaire : vérifiez son texte.",
+      "en": "I could not prepare this comment: check its text.",
+      "motif": false
+    },
+    {
+      "fr": "Je n'ai pas pu préparer cette tâche : vérifiez l'intitulé (200 caractères au plus) et la date d'échéance.",
+      "en": "I could not prepare this task: check the title (200 characters at most) and the due date.",
+      "motif": false
+    },
+    {
+      "fr": "Je ne trouve aucun collaborateur correspondant à « {0} ».",
+      "en": "I cannot find any staff member matching \"{0}\".",
+      "motif": true
+    },
+    {
+      "fr": "Jeu d'essai",
+      "en": "Test set",
+      "motif": false
+    },
+    {
+      "fr": "Jeu d'essai refusé : une variable est insérée dans les consignes du prompt ({0}).",
+      "en": "Test set refused: a variable is inserted in the prompt's instructions ({0}).",
+      "motif": true
+    },
+    {
+      "fr": "Jour férié",
+      "en": "Public holiday",
+      "motif": false
+    },
+    {
+      "fr": "Jours fériés par défaut disponibles pour les pays de l'UEMOA uniquement.",
+      "en": "Default public holidays are available for WAEMU countries only.",
+      "motif": false
+    },
+    {
+      "fr": "KPI inactif : aucune mesure ne peut être saisie.",
+      "en": "Inactive KPI: no measurement can be entered.",
+      "motif": false
+    },
+    {
+      "fr": "KPI racine",
+      "en": "Root KPI",
+      "motif": false
+    },
+    {
+      "fr": "L'IA est désactivée pour le cabinet : activez-la avant de tester le fournisseur.",
+      "en": "AI is disabled for the firm: enable it before testing the provider.",
+      "motif": false
+    },
+    {
+      "fr": "L'IA est désactivée pour le cabinet : la revue contradictoire est impossible.",
+      "en": "AI is disabled for the firm: the adversarial review is impossible.",
+      "motif": false
+    },
+    {
+      "fr": "L'IA est désactivée pour le cabinet : le rejeu réel est impossible.",
+      "en": "AI is disabled for the firm: the real replay is impossible.",
+      "motif": false
+    },
+    {
+      "fr": "L'accord visé n'est pas un accord de ce créancier.",
+      "en": "The referenced agreement is not an agreement of this creditor.",
+      "motif": false
+    },
+    {
+      "fr": "L'action exige le champ « {0} », absent de cet événement.",
+      "en": "The action requires the field \"{0}\", which is missing from this event.",
+      "motif": true
+    },
+    {
+      "fr": "L'animateur d'une revue est un membre actif de l'équipe de la mission qui lit les KPI.",
+      "en": "A review's facilitator is an active member of the engagement team who can read KPIs.",
+      "motif": false
+    },
+    {
+      "fr": "L'arbre d'hypothèses ne dépasse pas {0} niveaux.",
+      "en": "The hypothesis tree does not exceed {0} levels.",
+      "motif": true
+    },
+    {
+      "fr": "L'assertion du point est introuvable.",
+      "en": "The assertion of the point was not found.",
+      "motif": false
+    },
+    {
+      "fr": "L'assertion du risque est introuvable.",
+      "en": "The assertion of the risk was not found.",
+      "motif": false
+    },
+    {
+      "fr": "L'assertion n'appartient pas à la mission du dossier.",
+      "en": "The assertion does not belong to the file's engagement.",
+      "motif": false
+    },
+    {
+      "fr": "L'assigné n'a pas accès aux appels d'offres.",
+      "en": "The assignee does not have access to tenders.",
+      "motif": false
+    },
+    {
+      "fr": "L'atelier n'est pas dans l'état attendu pour cette opération.",
+      "en": "The workshop is not in the expected state for this operation.",
+      "motif": false
+    },
+    {
+      "fr": "L'attestation se fait pendant la revue : lancez d'abord la vérification.",
+      "en": "Attestation is done during the review: start the check first.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'un contenu ne le valide pas lui-même : la faire valider par un autre responsable.",
+      "en": "The author of a content item does not approve it themselves: have another manager approve it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'un débours ne le valide pas lui-même.",
+      "en": "The author of an expense does not approve it themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une check-list ne la publie pas lui-même.",
+      "en": "The author of a checklist does not publish it themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une facture ne l'approuve pas lui-même : la faire approuver par un associé.",
+      "en": "The author of an invoice does not approve it themselves: have a partner approve it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une proposition ne la confirme pas lui-même : la faire confirmer par un autre membre.",
+      "en": "The author of a proposal does not confirm it themselves: have another member confirm it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une proposition ne la publie pas lui-même (sauf associé).",
+      "en": "The author of a proposal does not publish it themselves (except a partner).",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une proposition ne la relit pas lui-même.",
+      "en": "The author of a proposal does not review it themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une révision ne la valide pas lui-même : la faire valider par un associé.",
+      "en": "The author of a revision does not approve it themselves: have a partner approve it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur d'une version du modèle ne la valide pas lui-même : la faire valider par un autre responsable.",
+      "en": "The author of a model version does not approve it themselves: have another manager approve it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur de ce livrable est celui du module qui l'a produit : il ne se déclare pas.",
+      "en": "The author of this deliverable is the one from the module that produced it: it is not declared.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur de l'assertion ou de la preuve contraire ne lève pas lui-même la contradiction : un autre membre de l'équipe ou un associé arbitre.",
+      "en": "The author of the assertion or of the contradicting evidence does not resolve the contradiction themselves: another team member or a partner arbitrates.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur de l'assertion ou de la preuve contraire ne lève pas lui-même la contradiction.",
+      "en": "The author of the assertion or of the contradicting evidence does not resolve the contradiction themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur de seuils ne les publie pas lui-même.",
+      "en": "The author of thresholds does not publish them themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du calcul, d'un ajustement ou de la soumission ne publie pas la notation : un autre expert doit la relire.",
+      "en": "The author of the calculation, of an adjustment, or of the submission does not publish the rating: another expert must review it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du filtrage ne décide pas lui-même d'une exclusion (sauf associé).",
+      "en": "The author of the filtering does not decide on an exclusion themselves (except a partner).",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du filtrage ne décide pas lui-même d'une exclusion : un autre membre ou un associé le fait.",
+      "en": "The author of the filtering does not decide on an exclusion themselves: another member or a partner does.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du livrable n'atteste pas sa propre définition de terminé : un autre relecteur atteste.",
+      "en": "The author of the deliverable does not attest to their own definition of done: another reviewer attests.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du livrable n'atteste pas sa propre définition de terminé.",
+      "en": "The author of the deliverable does not attest to their own definition of done.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur du téléversement, le demandeur de la lecture et le dernier modificateur ne valident pas leur propre brouillon : le faire valider par un autre membre.",
+      "en": "The uploader, the reader requester, and the last editor do not approve their own draft: have another member approve it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur désigné doit être un membre actif de la mission.",
+      "en": "The designated author must be an active member of the engagement.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur ou le dernier modificateur d'un contenu ne le valide pas lui-même.",
+      "en": "The author or last editor of a content item does not approve it themselves.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur ou le dernier modificateur d'un item ne le valide pas : un autre expert doit relire.",
+      "en": "The author or last editor of an item does not approve it: another expert must review it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur ou le dernier modificateur d'une version de grille ne la valide pas : un autre expert doit la relire.",
+      "en": "The author or last editor of a grid version does not approve it: another expert must review it.",
+      "motif": false
+    },
+    {
+      "fr": "L'auteur ou le dernier modificateur ne valide pas : un autre expert métier doit relire.",
+      "en": "The author or last editor does not approve: another subject-matter expert must review.",
+      "motif": false
+    },
+    {
+      "fr": "L'automatisation est déjà active.",
+      "en": "The automation is already active.",
+      "motif": false
+    },
+    {
+      "fr": "L'automatisation est déjà inactive.",
+      "en": "The automation is already inactive.",
+      "motif": false
+    },
+    {
+      "fr": "L'effet ne se mesure que pour une recommandation mise en oeuvre.",
+      "en": "The effect can only be measured for an implemented recommendation.",
+      "motif": false
+    },
+    {
+      "fr": "L'efficacité se mesure sur une action terminée.",
+      "en": "Effectiveness is measured on a completed action.",
+      "motif": false
+    },
+    {
+      "fr": "L'empreinte de la population rejouée diffère de celle enregistrée.",
+      "en": "The fingerprint of the replayed population differs from the recorded one.",
+      "motif": false
+    },
+    {
+      "fr": "L'empreinte du contenu relu n'est pas encore enregistrée : relancez la vérification de la définition de terminé.",
+      "en": "The fingerprint of the reviewed content is not yet recorded: rerun the definition-of-done check.",
+      "motif": false
+    },
+    {
+      "fr": "L'extension du nom ne correspond pas au contenu du fichier.",
+      "en": "The name's extension does not match the file's content.",
+      "motif": false
+    },
+    {
+      "fr": "L'extraction cite des nombres non vérifiés : relisez-les puis acquittez-les pour valider.",
+      "en": "The extraction cites unverified numbers: review them, then acknowledge them to approve.",
+      "motif": false
+    },
+    {
+      "fr": "L'extraction par l'IA a échoué : réessayez plus tard.",
+      "en": "AI extraction failed: try again later.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique IA du questionnaire est en ajout seul et suit chaque modification.",
+      "en": "The questionnaire's AI history is append-only and follows every change.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique d'adhésion est en ajout seul.",
+      "en": "The membership history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique d'efficacité est en ajout seul.",
+      "en": "The effectiveness history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique de clôture est en ajout seul : ajouter une nouvelle ligne.",
+      "en": "Close-out history is append-only: add a new line.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique de la capitalisation est en ajout seul.",
+      "en": "The capitalization history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique de la revue à froid est en ajout seul.",
+      "en": "Cold review history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique de la veille est en ajout seul : il ne se modifie pas.",
+      "en": "The monitoring history is append-only: it cannot be edited.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique de notation est en ajout seul : lancez un nouveau calcul.",
+      "en": "The rating history is append-only: run a new calculation.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique des KPI est en ajout seul.",
+      "en": "KPI history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique des causes racines est en ajout seul, par rangs consécutifs.",
+      "en": "Root cause history is append-only, in consecutive ranks.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique des relances est en ajout seul.",
+      "en": "The reminder history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique du redressement est en ajout seul.",
+      "en": "Turnaround history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'historique qualité est en ajout seul.",
+      "en": "Quality history is append-only.",
+      "motif": false
+    },
+    {
+      "fr": "L'hypothèse est retirée : aucun verdict.",
+      "en": "The hypothesis is removed: no verdict.",
+      "motif": false
+    },
+    {
+      "fr": "L'identité d'une recommandation est figée.",
+      "en": "A recommendation's identity is frozen.",
+      "motif": false
+    },
+    {
+      "fr": "L'import est limité à {0} lignes.",
+      "en": "The import is limited to {0} rows.",
+      "motif": true
+    },
+    {
+      "fr": "L'importateur n'accepte pas lui-même un état en écart, de tolérance non nulle ou qui en remplace un accepté : le faire accepter par un autre membre.",
+      "en": "The importer does not accept a status with a variance, a non-zero tolerance, or one that replaces an accepted one themselves: have another member accept it.",
+      "motif": false
+    },
+    {
+      "fr": "L'imputation dépasse le reste à payer de la facture {0} (trop-perçu refusé).",
+      "en": "The allocation exceeds the remaining amount due on invoice {0} (overpayment refused).",
+      "motif": true
+    },
+    {
+      "fr": "L'indice de confiance de cette version est sous le seuil du cabinet : publication refusée.",
+      "en": "This version's confidence index is below the firm's threshold: publication refused.",
+      "motif": false
+    },
+    {
+      "fr": "L'initiative désignée n'appartient pas à un plan visible du même client.",
+      "en": "The designated initiative does not belong to a visible plan of the same client.",
+      "motif": false
+    },
+    {
+      "fr": "L'initiative type vient d'être modifiée : rechargez la page.",
+      "en": "The template initiative has just been modified: reload the page.",
+      "motif": false
+    },
+    {
+      "fr": "L'invitation de ce compte a changé : rechargez la page puis recommencez.",
+      "en": "This account's invitation has changed: reload the page and start again.",
+      "motif": false
+    },
+    {
+      "fr": "L'observatoire est réservé aux cabinets adhérents : adhérez et versez vos données pour y accéder.",
+      "en": "The observatory is reserved for member firms: join and contribute your data to access it.",
+      "motif": false
+    },
+    {
+      "fr": "L'opportunité est close.",
+      "en": "The opportunity is closed.",
+      "motif": false
+    },
+    {
+      "fr": "L'ordre du jour d'une revue tenue est figé.",
+      "en": "The agenda of a held review is frozen.",
+      "motif": false
+    },
+    {
+      "fr": "L'échéance doit être aujourd'hui ou plus tard.",
+      "en": "The due date must be today or later.",
+      "motif": false
+    },
+    {
+      "fr": "L'échéance ne peut pas être antérieure à aujourd'hui.",
+      "en": "The due date cannot be earlier than today.",
+      "motif": false
+    },
+    {
+      "fr": "L'échéance visée n'existe pas dans l'accord.",
+      "en": "The referenced installment does not exist in the agreement.",
+      "motif": false
+    },
+    {
+      "fr": "L'échéance « {0} » n'est pas à facturer.",
+      "en": "The installment \"{0}\" is not to be invoiced.",
+      "motif": true
+    },
+    {
+      "fr": "L'échéancier existe déjà : ajouter ou modifier des échéances.",
+      "en": "The payment schedule already exists: add or edit installments.",
+      "motif": false
+    },
+    {
+      "fr": "L'échéancier se construit après la signature de la lettre de mission.",
+      "en": "The payment schedule is built after the engagement letter is signed.",
+      "motif": false
+    },
+    {
+      "fr": "L'étape désignée n'appartient pas à ce dossier.",
+      "en": "The designated step does not belong to this file.",
+      "motif": false
+    },
+    {
+      "fr": "L'étape « {0} » ne contient aucune brique.",
+      "en": "The step \"{0}\" contains no building block.",
+      "motif": true
+    },
+    {
+      "fr": "L'état du dossier a changé depuis la construction de ce bilan : construisez-en un nouveau.",
+      "en": "The file's state has changed since this report was built: build a new one.",
+      "motif": false
+    },
+    {
+      "fr": "L'évaluation dépasserait {0} périodes : choisissez une date d'arrêté plus proche du début du suivi ou réduisez le nombre de KPI suivis.",
+      "en": "The evaluation would exceed {0} periods: choose a cutoff date closer to the start of tracking or reduce the number of tracked KPIs.",
+      "motif": true
+    },
+    {
+      "fr": "L'évaluation vient d'être modifiée : rechargez la page.",
+      "en": "The evaluation has just been modified: reload the page.",
+      "motif": false
+    },
+    {
+      "fr": "L'événement ne désigne pas de jalon.",
+      "en": "The event does not designate a milestone.",
+      "motif": false
+    },
+    {
+      "fr": "La banque validée est trop volumineuse pour une sélection : restreignez les dimensions.",
+      "en": "The approved bank is too large for a selection: narrow the dimensions.",
+      "motif": false
+    }
+  ]
+}

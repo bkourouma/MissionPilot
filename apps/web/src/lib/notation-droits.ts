@@ -59,7 +59,7 @@ export function libelleDimension(
 
 /** « Nom (fonction) », ou un libellé neutre si le nom n'est plus connu. */
 export function nomRepondant(r: RepondantEcart, langue: Langue = "fr"): string {
-  const nom = r.nom?.trim() || (langue === "en" ? "Respondent" : "Répondant");
+  const nom = r.nom?.trim() || creerTraduire(langue)("Répondant", "Respondent");
   return r.fonction ? `${nom} (${r.fonction})` : nom;
 }
 
@@ -95,7 +95,7 @@ export function contributionsUtilisateur(
 
 function enumerer(elements: readonly string[], langue: Langue): string {
   if (elements.length <= 1) return elements.join("");
-  const et = langue === "en" ? "and" : "et";
+  const et = creerTraduire(langue)("et", "and");
   return `${elements.slice(0, -1).join(", ")} ${et} ${elements[elements.length - 1]}`;
 }
 
@@ -135,8 +135,10 @@ export function droitsVersion(
   const raisons = contributionsUtilisateur(vue, ctx.utilisateurId, langue);
   let explicationPublication: string | null = null;
   if (enRevue && !expert) {
-    explicationPublication =
-      langue === "en" ? MESSAGE_PUBLICATION_EXPERT_EN : MESSAGE_PUBLICATION_EXPERT;
+    explicationPublication = creerTraduire(langue)(
+      MESSAGE_PUBLICATION_EXPERT,
+      MESSAGE_PUBLICATION_EXPERT_EN,
+    );
   } else if (enRevue && raisons.length > 0) {
     explicationPublication = t(
       `Vous ne pouvez pas publier cette version : ${enumerer(raisons, langue)}. Un autre expert métier doit la relire et la publier (séparation des tâches).`,

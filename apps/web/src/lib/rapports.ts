@@ -18,6 +18,7 @@ import {
   type Langue,
   type Permission,
   type Role,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import {
   CODE_TFA_A_CONFIGURER,
@@ -105,7 +106,7 @@ const FORMATS_EN: Record<FormatRapport, { libelle: string; court: string; aide: 
 
 /** Libellés d'un format dans la langue demandée. */
 export const formatRapport = (f: FormatRapport, langue: Langue = "fr") =>
-  langue === "en" ? FORMATS_EN[f] : FORMATS[f];
+  traduireValeurs(langue, FORMATS[f], FORMATS_EN[f]);
 
 export const estFormatRapport = (v: unknown): v is FormatRapport =>
   typeof v === "string" && (FORMATS_RAPPORT as readonly string[]).includes(v);
@@ -115,7 +116,7 @@ export const libelleFormat = (f: string) => (estFormatRapport(f) ? FORMATS[f].co
 
 /** Idem, dans la langue demandée (fonction à part : `libelleFormat` sert de rappel à `map`). */
 export const libelleFormatRapport = (f: string, langue: Langue = "fr") =>
-  estFormatRapport(f) ? formatRapport(f, langue).court : langue === "en" ? "File" : "Fichier";
+  estFormatRapport(f) ? formatRapport(f, langue).court : creerTraduire(langue)("Fichier", "File");
 
 // --- Niveaux -----------------------------------------------------------------------------
 
@@ -243,8 +244,10 @@ const NIVEAUX_EN: Record<NiveauAffichable, { libelle: string; explication: strin
 };
 
 /** Niveau d'un rapport (libellé, icône, tonalité, explication) dans la langue demandée. */
-export const niveauRapport = (n: NiveauAffichable, langue: Langue = "fr") =>
-  langue === "en" ? { ...NIVEAUX[n], ...NIVEAUX_EN[n] } : NIVEAUX[n];
+export const niveauRapport = (n: NiveauAffichable, langue: Langue = "fr") => ({
+  ...NIVEAUX[n],
+  ...traduireValeurs(langue, NIVEAUX, NIVEAUX_EN)[n],
+});
 
 export const estNiveauRapport = (v: unknown): v is NiveauAffichable =>
   typeof v === "string" && (TOUS_NIVEAUX as readonly string[]).includes(v);
@@ -311,8 +314,8 @@ export function contenuRapport(
   langue: Langue = "fr",
 ): { inclus: string[]; exclus: string[] } {
   const rang = NIVEAUX_RAPPORT.indexOf(niveau);
-  const sections = langue === "en" ? SECTIONS_EN : SECTIONS;
-  const absents = langue === "en" ? ABSENTS_EN : ABSENTS;
+  const sections = traduireValeurs(langue, SECTIONS, SECTIONS_EN);
+  const absents = traduireValeurs(langue, ABSENTS, ABSENTS_EN);
   const inclus = NIVEAUX_RAPPORT.slice(0, rang + 1).flatMap((n) => sections[n]);
   const exclus = NIVEAUX_RAPPORT.slice(rang + 1).map(
     (n) => absents[n as Exclude<NiveauRapport, "base">],
@@ -341,7 +344,7 @@ const MODELES_EN: Record<string, string> = {
   etat_financier: "Financial statement report",
 };
 export const libelleModele = (m: string, langue: Langue = "fr") =>
-  (langue === "en" ? MODELES_EN : MODELES)[m] ?? (langue === "en" ? "Report" : "Rapport");
+  traduireValeurs(langue, MODELES, MODELES_EN)[m] ?? creerTraduire(langue)("Rapport", "Report");
 
 /** Libellé d'un rapport avec sa variante éventuelle : « Note au comité (synthèse exécutive) ». */
 export function libelleModeleVariante(
@@ -365,8 +368,8 @@ const STATUTS_EN: Record<string, string> = {
   valide: "Approved",
 };
 export const libelleStatutRapport = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? STATUTS_EN : STATUTS)[s] ??
-  (langue === "en" ? "Unrecognized status" : "Statut non reconnu");
+  traduireValeurs(langue, STATUTS, STATUTS_EN)[s] ??
+  creerTraduire(langue)("Statut non reconnu", "Unrecognized status");
 
 /** Personnes dont le nom est connu : référentiel du cabinet puis équipe de la mission. */
 export function personnesConnues(
@@ -511,7 +514,7 @@ export function etatMissionChange(e: unknown): boolean {
 export function messageRapport(e: unknown, langue: Langue = "fr"): string {
   if (!(e instanceof ErreurApi)) return messageErreur(e, langue);
   if (e.code === CODE_TFA_A_CONFIGURER) {
-    return langue === "en" ? MESSAGE_TFA_A_CONFIGURER_EN : MESSAGE_TFA_A_CONFIGURER;
+    return creerTraduire(langue)(MESSAGE_TFA_A_CONFIGURER, MESSAGE_TFA_A_CONFIGURER_EN);
   }
   const t = creerTraduire(langue);
   const limite = t(MESSAGE_LIMITE_RAPPORTS, MESSAGE_LIMITE_RAPPORTS_EN);

@@ -70,7 +70,7 @@ export function VersionsSeuils({
           { cle: "motif", entete: t("Motif", "Reason"), rendu: (v) => v.motif ?? "—" },
           {
             cle: "action",
-            entete: "Action",
+            entete: t("Action", "Action"),
             rendu: (v) =>
               v.statut === "brouillon" && peutParametrer ? (
                 peutPublier ? (

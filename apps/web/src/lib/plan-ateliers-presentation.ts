@@ -9,6 +9,7 @@ import {
   type MethodeAtelier,
   type Role,
   type StatutAtelier,
+  traduireValeurs,
 } from "@missionpilot/shared";
 import type { TonaliteStatut } from "../components/ui/BadgeStatut";
 import { formaterNombre } from "./format";
@@ -28,16 +29,20 @@ export const STATUT_ATELIER_LIBELLES_EN: Record<StatutAtelier, string> = {
   clos: "Closed",
 };
 export const libelleStatutAtelier = (s: string, langue: Langue = "fr") =>
-  (langue === "en" ? STATUT_ATELIER_LIBELLES_EN : STATUT_ATELIER_LIBELLES)[s as StatutAtelier] ??
-  "—";
+  creerTraduire(langue)(
+    STATUT_ATELIER_LIBELLES[s as StatutAtelier],
+    STATUT_ATELIER_LIBELLES_EN[s as StatutAtelier],
+  ) ?? "—";
 export const METHODE_ATELIER_LIBELLES_EN: Record<MethodeAtelier, string> = {
   vote: "Point voting",
   priorisation: "Ranking",
   matrice: "Impact / effort matrix",
 };
 export const libelleMethode = (m: string, langue: Langue = "fr") =>
-  (langue === "en" ? METHODE_ATELIER_LIBELLES_EN : METHODE_ATELIER_LIBELLES)[m as MethodeAtelier] ??
-  m;
+  creerTraduire(langue)(
+    METHODE_ATELIER_LIBELLES[m as MethodeAtelier],
+    METHODE_ATELIER_LIBELLES_EN[m as MethodeAtelier],
+  ) ?? m;
 
 export const QUADRANT_LIBELLES: Record<string, string> = {
   gains_rapides: "Gains rapides",
@@ -52,15 +57,15 @@ export const QUADRANT_LIBELLES_EN: Record<string, string> = {
   a_ecarter: "To drop",
 };
 export const libelleQuadrant = (q: string | null, langue: Langue = "fr") => {
-  if (q === null) return langue === "en" ? "Not placed" : "Non placée";
-  return (langue === "en" ? QUADRANT_LIBELLES_EN : QUADRANT_LIBELLES)[q] ?? q;
+  if (q === null) return creerTraduire(langue)("Non placée", "Not placed");
+  return traduireValeurs(langue, QUADRANT_LIBELLES, QUADRANT_LIBELLES_EN)[q] ?? q;
 };
 
 /** Centièmes de pourcent du moteur → « 66,67 % » (présentation seule). */
 export function formaterTauxCentiemes(n: number | null | undefined, langue: Langue = "fr"): string {
   return n === null || n === undefined
     ? "—"
-    : `${formaterNombre(n / 100, 2, langue)}${langue === "en" ? "%" : " %"}`;
+    : `${formaterNombre(n / 100, 2, langue)}${langue !== "fr" ? "%" : " %"}`;
 }
 
 /** Centièmes du moteur (moyenne, rang moyen) → « 4,00 » (présentation seule). */
@@ -70,14 +75,21 @@ export function formaterCentiemes(n: number | null | undefined, langue: Langue =
 
 /** Phrase de participation pendant l'atelier. */
 export function phraseParticipation(p: ParticipationAtelier, langue: Langue = "fr"): string {
-  if (langue === "en") {
-    if (p.ayant_contribue === null)
-      return `${p.invites} ${p.invites > 1 ? "people" : "person"} invited.`;
-    return `${p.ayant_contribue} ${p.ayant_contribue > 1 ? "participants" : "participant"} out of ${p.invites} invited (${formaterTauxCentiemes(p.taux_centiemes_pourcent, langue)}).`;
+  const t = creerTraduire(langue);
+  const i = p.invites;
+  if (p.ayant_contribue === null) {
+    return i > 1
+      ? t(`${i} personnes invitées.`, `${i} people invited.`)
+      : t(`${i} personne invitée.`, `${i} person invited.`);
   }
-  if (p.ayant_contribue === null)
-    return `${p.invites} personne${p.invites > 1 ? "s" : ""} invitée${p.invites > 1 ? "s" : ""}.`;
-  return `${p.ayant_contribue} participant${p.ayant_contribue > 1 ? "s" : ""} sur ${p.invites} invité${p.invites > 1 ? "s" : ""} (${formaterTauxCentiemes(p.taux_centiemes_pourcent)}).`;
+  const c = p.ayant_contribue;
+  const participants =
+    c > 1 ? t(`${c} participants`, `${c} participants`) : t(`${c} participant`, `${c} participant`);
+  const invites =
+    i > 1
+      ? t(`sur ${i} invités`, `out of ${i} invited`)
+      : t(`sur ${i} invité`, `out of ${i} invited`);
+  return `${participants} ${invites} (${formaterTauxCentiemes(p.taux_centiemes_pourcent, langue)}).`;
 }
 
 export const libelleOption = (
@@ -86,7 +98,7 @@ export const libelleOption = (
   langue: Langue = "fr",
 ) =>
   options.find((o) => o.id === id)?.libelle ??
-  (langue === "en" ? "Option removed" : "Option retirée");
+  creerTraduire(langue)("Option retirée", "Option removed");
 
 /** Lignes d'un tableau de résultats, dans l'ordre des rangs (le moteur a déjà tranché les égalités). */
 export function lignesParRang<T extends { rang: number }>(lignes: readonly T[]): T[] {
