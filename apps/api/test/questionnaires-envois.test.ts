@@ -45,6 +45,9 @@ const corpsEnvoi = (
   repondants,
 });
 
+// Échéance toujours dans le futur : indépendante de la date du jour.
+const DATE_LIMITE = new Date(Date.now() + 60 * 86_400_000).toISOString().slice(0, 10);
+
 describe("création et envoi par le cabinet", () => {
   it("401, 403 (sans questionnaire.gerer), 404 (hors équipe, autre cabinet)", async () => {
     const url = `/api/missions/${s.missionId}/questionnaires`;
@@ -115,11 +118,11 @@ describe("création et envoi par le cabinet", () => {
         { utilisateur_id: s.contributeur.utilisateurId, fonction: "Responsable qualité" },
       ],
       "par_fonction",
-      { date_limite: "2026-12-15" },
+      { date_limite: DATE_LIMITE },
     );
     const mails = boite.slice(avant);
     expect(mails.map((m) => m.a).sort()).toEqual([s.dirigeant.email, s.contributeur.email].sort());
-    expect(mails[0]?.texte).toMatch(/2026-12-15/);
+    expect(mails[0]?.texte).toMatch(new RegExp(DATE_LIMITE));
     const jobs = await ctx.db.withTenant(
       s.a.cabinetId,
       async (db) =>
